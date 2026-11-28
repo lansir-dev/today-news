@@ -1,6 +1,6 @@
 {
  "day": "2026-11-27",
- "fetched": "2026-11-28 20:35",
+ "fetched": "2026-11-28 21:05",
  "note": "由次日抓取补存的昨日列表",
  "items": [
   {
@@ -1260,11 +1260,11 @@
  ],
  "ai": [
   {
-   "title": "Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
-   "link": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc",
-   "meta": "卡兹克 · 发布于 11-27 20:38 · 教程",
-   "summary": "卡兹克分享一个 Antigravity 使用技巧，针对模型长时间闷头干活不输出信息的问题，只需在 GEMINI.md 中加一句话，要求动手前说要做什么、有发现、换方向、卡住或连干四五步时再说一句，即可获得类似 Claude 或 Codex 那种实时汇报进度的交互体验。",
-   "origin": "https://x.com/Khazix0918/status/2126294658431201385"
+   "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+   "link": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
+   "meta": "公众号：MiniMax · 发布于 11-28 20:52 · 论文",
+   "summary": "MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。",
+   "origin": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw"
   }
  ]
 }

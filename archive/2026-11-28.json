@@ -1,8 +1,20 @@
 {
  "day": "2026-11-28",
- "fetched": "2026-11-28 20:35",
+ "fetched": "2026-11-28 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "大风蓝色预警！新疆等8省区部分地区阵风可达7至9级",
+   "link": "https://news.cctv.com/2026/11/28/ARTIr3uYGT3UeNkUZRRisn4z261128.shtml",
+   "pub": "2026-11-28 20:56",
+   "source": "央视网"
+  },
+  {
+   "title": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤",
+   "link": "https://news.cctv.com/2026/11/28/ARTI9ZQhfdeq58VT7Nyd1Ymg261128.shtml",
+   "pub": "2026-11-28 20:46",
+   "source": "央视网"
+  },
   {
    "title": "【铸牢共同体 中华一家亲】新疆伊宁六星街：奏响民族团结最美和声",
    "link": "https://news.cctv.com/2026/11/28/ARTIgXtf5kTMXqYhlRPCRJCV261128.shtml",
