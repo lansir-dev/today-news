@@ -1,8 +1,14 @@
 {
  "day": "2026-11-28",
- "fetched": "2026-11-28 22:05",
+ "fetched": "2026-11-28 23:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "直击全国应急通信比武 沉浸式体验特种兵训练",
+   "link": "https://news.cctv.com/2026/11/28/ARTILXYK8WODVkoxt600sKo5261128.shtml",
+   "pub": "2026-11-28 23:00",
+   "source": "央视网"
+  },
   {
    "title": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕 5人被立案审查",
    "link": "https://news.cctv.com/2026/11/28/ARTIEismJYqSGAdBgqrbopUk261128.shtml",
