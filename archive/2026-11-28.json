@@ -1,8 +1,20 @@
 {
  "day": "2026-11-28",
- "fetched": "2026-11-28 21:05",
+ "fetched": "2026-11-28 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "校馆弦歌丨走进这两所大学图书馆 感受一脉书香向家国",
+   "link": "https://news.cctv.com/2026/11/28/ARTIJXJU4HK9b7JZSAu2ye4w261128.shtml",
+   "pub": "2026-11-28 21:28",
+   "source": "央视网"
+  },
+  {
+   "title": "得了流感到底怎么用药？这件事做错反而加重病情→",
+   "link": "https://news.cctv.com/2026/11/28/ARTIb2bn8VKWiEEgvhe5HVaw261128.shtml",
+   "pub": "2026-11-28 21:20",
+   "source": "央视网"
+  },
   {
    "title": "大风蓝色预警！新疆等8省区部分地区阵风可达7至9级",
    "link": "https://news.cctv.com/2026/11/28/ARTIr3uYGT3UeNkUZRRisn4z261128.shtml",
