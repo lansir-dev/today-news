@@ -1,8 +1,14 @@
 {
  "day": "2026-11-29",
- "fetched": "2026-11-29 15:35",
+ "fetched": "2026-11-29 16:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "外媒关注中国经济持续向好多个积极信号",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739626.shtml",
+   "pub": "2026-11-29 15:55",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "美国大学入学考试组织方遭网攻 部分用户信息恐外泄",
    "link": "https://news.cctv.com/2026/11/29/ARTI9Of0drGdVjIkT0ej0vPQ261129.shtml",
@@ -146,6 +152,12 @@
    "link": "https://news.cctv.com/2026/11/29/ARTIjzy2Irq6xbE0tHUQzym2261129.shtml",
    "pub": "2026-11-29 13:34",
    "source": "央视网"
+  },
+  {
+   "title": "大额存单新规来了！起存门槛降到10万",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739557.shtml",
+   "pub": "2026-11-29 13:30",
+   "source": "中国新闻网"
   },
   {
    "title": "歼-35A将首次真机静态展示！释放怎样的信号？",
