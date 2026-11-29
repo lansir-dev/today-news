@@ -1,13 +1,115 @@
 {
  "day": "2026-11-29",
- "fetched": "2026-11-29 19:05",
- "note": "今日抓取",
+ "fetched": "2026-11-29 19:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739716.shtml",
+   "pub": "2026-11-29 19:27",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "巴基斯坦宣布向沙特阿拉伯派遣部队",
+   "link": "https://news.cctv.com/2026/11/29/ARTIdjEJ27HZUnX6lnF59w3g261129.shtml",
+   "pub": "2026-11-29 19:27",
+   "source": "央视网"
+  },
+  {
+   "title": "暴雪大暴雪！这里局地新增积雪50厘米！",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739715.shtml",
+   "pub": "2026-11-29 19:25",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新版《军语》新词新义折射备战打仗鲜明导向",
+   "link": "https://military.cctv.com/2026/11/29/ARTIR1iEYijkdNu6yNdECTzO261129.shtml",
+   "pub": "2026-11-29 19:24",
+   "source": "央视网"
+  },
+  {
+   "title": "朋友结婚男子准备随礼20000元，民警：绝交吧！",
+   "link": "https://news.cctv.com/2026/11/29/ARTIiGL5zSD3jN97vX639bIN261129.shtml",
+   "pub": "2026-11-29 19:22",
+   "source": "央视网"
+  },
+  {
+   "title": "习言道｜乡村振兴“好样子”！石椅羌寨生活越过越红火",
+   "link": "https://news.cctv.com/2026/11/29/ARTI7sOkdftMUS5yunPJhEJr261129.shtml",
+   "pub": "2026-11-29 19:21",
+   "source": "央视网"
+  },
+  {
+   "title": "从河长制看河长治——习近平总书记引领新时代全面推进江河保护治理",
+   "link": "https://news.cctv.com/2026/11/29/ARTIGaFuiOICRvPTVlc6g60b261129.shtml",
+   "pub": "2026-11-29 19:20",
+   "source": "央视网"
+  },
+  {
+   "title": "“南客北上”，“冰雪+”释放消费热动能",
+   "link": "https://news.cctv.com/2026/11/29/ARTIcg9Td4K6EhadDKpbVXz1261129.shtml",
+   "pub": "2026-11-29 19:20",
+   "source": "央视网"
+  },
+  {
+   "title": "巡河日记里的绿水青山",
+   "link": "https://news.cctv.com/2026/11/29/ARTIzE184JK7gFJgljroOdfc261129.shtml",
+   "pub": "2026-11-29 19:20",
+   "source": "央视网"
+  },
+  {
+   "title": "超强厄尔尼诺影响正加强 各地各部门部署应对",
+   "link": "https://news.cctv.com/2026/11/29/ARTI01VoETgdLHsI3mDndYNY261129.shtml",
+   "pub": "2026-11-29 19:20",
+   "source": "央视网"
+  },
+  {
+   "title": "稳资本市场就是稳发展大局",
+   "link": "https://news.cctv.com/2026/11/29/ARTIra6p46OBmCBgWRC8boHb261129.shtml",
+   "pub": "2026-11-29 19:20",
+   "source": "央视网"
+  },
+  {
+   "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
+   "link": "https://news.cctv.com/2026/11/29/ARTIGvIUbQJe6TIpMVGjJos1261129.shtml",
+   "pub": "2026-11-29 19:20",
+   "source": "央视网"
+  },
+  {
+   "title": "A股重要调整 明起实施",
+   "link": "https://jingji.cctv.com/2026/11/29/ARTI5Dkg5uKWrY0rfBsE0pDD261129.shtml",
+   "pub": "2026-11-29 19:17",
+   "source": "央视网"
+  },
+  {
+   "title": "中缅边境云南西双版纳：一位民警的三十年坚守",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739663.shtml",
+   "pub": "2026-11-29 19:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "泽连斯基：乌方愿沿当前战线停火并与俄方谈判",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739710.shtml",
+   "pub": "2026-11-29 19:10",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国海警位中国黄岩岛领海及周边区域执法巡查",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739699.shtml",
+   "pub": "2026-11-29 19:06",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "11件中外艺术家作品串起浙江温州龙湾“一峰一谷”",
    "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739653.shtml",
    "pub": "2026-11-29 18:59",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "第十届“强网论坛”河南郑州论道智能时代网安新局",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739651.shtml",
+   "pub": "2026-11-29 18:58",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "稻田里的“超级碗”：广西苍梧非遗抢花炮点燃冬日乡村",
@@ -20,6 +122,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739648.shtml",
    "pub": "2026-11-29 18:57",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "广西党代会观察：向海而兴 智联东盟",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739645.shtml",
+   "pub": "2026-11-29 18:56",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "淮河流域最大跨径斜拉桥通车",
@@ -70,16 +178,16 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "涉及武器装备、教育培训、野外训练三件罪证公布 侵华日军化学战再添铁证",
-   "link": "https://news.cctv.com/2026/11/29/ARTIYcMzzx4pFjBisbpiRibN261129.shtml",
-   "pub": "2026-11-29 18:24",
-   "source": "央视网"
-  },
-  {
    "title": "解放军南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739682.shtml",
    "pub": "2026-11-29 18:24",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "涉及武器装备、教育培训、野外训练三件罪证公布 侵华日军化学战再添铁证",
+   "link": "https://news.cctv.com/2026/11/29/ARTIYcMzzx4pFjBisbpiRibN261129.shtml",
+   "pub": "2026-11-29 18:24",
+   "source": "央视网"
   },
   {
    "title": "美媒曝：伊朗曾用“星链”协助打击美军，马斯克怒了",
@@ -130,12 +238,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "中国海警位中国黄岩岛领海及周边区域执法巡查",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739660.shtml",
-   "pub": "2026-11-29 17:32",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "湖北成立联合调查组 对公安县丹水河受污染情况展开调查",
    "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739658.shtml",
    "pub": "2026-11-29 17:26",
@@ -148,16 +250,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "075型两栖攻击舰湖北舰将面向公众开放 英模与水兵共话强军传承",
-   "link": "https://news.cctv.com/2026/11/29/ARTIci6sNEYgVgtmqeihkAYa261129.shtml",
-   "pub": "2026-11-29 17:23",
-   "source": "央视网"
-  },
-  {
    "title": "（走进中国乡村）三峡菊花香飘四海",
    "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739633.shtml",
    "pub": "2026-11-29 17:23",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "075型两栖攻击舰湖北舰将面向公众开放 英模与水兵共话强军传承",
+   "link": "https://news.cctv.com/2026/11/29/ARTIci6sNEYgVgtmqeihkAYa261129.shtml",
+   "pub": "2026-11-29 17:23",
+   "source": "央视网"
   },
   {
    "title": "中国人民解放军南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
@@ -274,16 +376,16 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "“冷”冰雪持续释放“热”活力 多元冰雪业态蓬勃兴起涌动冬季文旅无限生机",
-   "link": "https://news.cctv.com/2026/11/29/ARTIEiKBuWudgR4GWDwHwnk8261129.shtml",
-   "pub": "2026-11-29 15:10",
-   "source": "央视网"
-  },
-  {
    "title": "千年吴哥里的青春来信",
    "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739587.shtml",
    "pub": "2026-11-29 15:10",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“冷”冰雪持续释放“热”活力 多元冰雪业态蓬勃兴起涌动冬季文旅无限生机",
+   "link": "https://news.cctv.com/2026/11/29/ARTIEiKBuWudgR4GWDwHwnk8261129.shtml",
+   "pub": "2026-11-29 15:10",
+   "source": "央视网"
   },
   {
    "title": "今年上海口岸出入境人员数突破4000万人次",
@@ -346,16 +448,16 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "长征六号丙遥三运载火箭发射成功",
-   "link": "https://news.cctv.com/2026/11/29/ARTI2LpkjsjJyDt3mbTtCOie261129.shtml",
-   "pub": "2026-11-29 13:44",
-   "source": "央视网"
-  },
-  {
    "title": "中国天基云技术验证双星成功发射 在轨验证天基信息服务体系建设",
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml",
    "pub": "2026-11-29 13:44",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "长征六号丙遥三运载火箭发射成功",
+   "link": "https://news.cctv.com/2026/11/29/ARTI2LpkjsjJyDt3mbTtCOie261129.shtml",
+   "pub": "2026-11-29 13:44",
+   "source": "央视网"
   },
   {
    "title": "生态景观解锁游客出游新空间 “非遗+美食”拓展文旅消费新体验",
@@ -484,22 +586,10 @@
    "source": "央视网"
   },
   {
-   "title": "河北滦州：一“丑”扭出乡土韵 40载守得“秧歌春”",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739520.shtml",
-   "pub": "2026-11-29 11:23",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "中国驻多米尼加使馆发言人“四问”美国驻多大使涉华错误言论",
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739521.shtml",
    "pub": "2026-11-29 11:22",
    "source": "中国新闻网"
-  },
-  {
-   "title": "三亚文旅市场持续升温 迎来暖冬“黄金窗口”",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739519.shtml",
-   "pub": "2026-11-29 11:22",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "第21届世界非遗大会将于30日在福建厦门开幕",
@@ -634,16 +724,16 @@
    "source": "央视网"
   },
   {
-   "title": "80%！透过数据看脑卒中防治“百万减残工程”成效 切实让群众健康有“医”靠",
-   "link": "https://news.cctv.com/2026/11/29/ARTISn6PI5NEBfgy8gN6hACW261129.shtml",
-   "pub": "2026-11-29 09:24",
-   "source": "央视网"
-  },
-  {
    "title": "A股利好来了：重要调整明起实施，近4000亿增量资金即将进场",
    "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739487.shtml",
    "pub": "2026-11-29 09:24",
    "source": "中国新闻网"
+  },
+  {
+   "title": "80%！透过数据看脑卒中防治“百万减残工程”成效 切实让群众健康有“医”靠",
+   "link": "https://news.cctv.com/2026/11/29/ARTISn6PI5NEBfgy8gN6hACW261129.shtml",
+   "pub": "2026-11-29 09:24",
+   "source": "央视网"
   },
   {
    "title": "国有可移动革命文物达151万余件/套",
