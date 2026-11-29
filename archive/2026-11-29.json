@@ -1,8 +1,14 @@
 {
  "day": "2026-11-29",
- "fetched": "2026-11-29 21:35",
+ "fetched": "2026-11-29 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "焦点访谈｜正风肃纪 坚定不移一体推进不敢腐不能腐不想腐",
+   "link": "https://news.cctv.com/2026/11/29/ARTIxATyZ8UdgnZyQhogHRSf261129.shtml",
+   "pub": "2026-11-29 21:52",
+   "source": "央视网"
+  },
   {
    "title": "我国首个核电设计“源头工具”发布，功能几何？",
    "link": "https://news.cctv.com/2026/11/29/ARTIjO5wT5EinKYGk3dbLSv0261129.shtml",
