@@ -1,8 +1,14 @@
 {
  "day": "2026-11-29",
- "fetched": "2026-11-29 22:05",
+ "fetched": "2026-11-29 22:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "“直-20家族”再添新成员 直-20F首次公开亮相！",
+   "link": "https://military.cctv.com/2026/11/29/ARTIFX8SN1PCPpUqwbfZrb6P261129.shtml",
+   "pub": "2026-11-29 22:22",
+   "source": "央视网"
+  },
   {
    "title": "焦点访谈｜正风肃纪 坚定不移一体推进不敢腐不能腐不想腐",
    "link": "https://news.cctv.com/2026/11/29/ARTIxATyZ8UdgnZyQhogHRSf261129.shtml",
