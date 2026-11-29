@@ -1,8 +1,50 @@
 {
  "day": "2026-11-29",
- "fetched": "2026-11-29 21:05",
+ "fetched": "2026-11-29 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "我国首个核电设计“源头工具”发布，功能几何？",
+   "link": "https://news.cctv.com/2026/11/29/ARTIjO5wT5EinKYGk3dbLSv0261129.shtml",
+   "pub": "2026-11-29 21:26",
+   "source": "央视网"
+  },
+  {
+   "title": "罗文当选中共河北省委书记",
+   "link": "https://news.cctv.com/2026/11/29/ARTIsqiE9RIeREOH7wLsXq4g261129.shtml",
+   "pub": "2026-11-29 21:19",
+   "source": "央视网"
+  },
+  {
+   "title": "赵龙当选中共福建省委书记",
+   "link": "https://news.cctv.com/2026/11/29/ARTIy2Rw3BJIrppnJv08zm41261129.shtml",
+   "pub": "2026-11-29 21:17",
+   "source": "央视网"
+  },
+  {
+   "title": "负债3800万后丈夫立即“净身出户”，还称双方早已分居，债权人起诉了！",
+   "link": "https://news.cctv.com/2026/11/29/ARTI1DU72ctegZULBiZgnLCb261129.shtml",
+   "pub": "2026-11-29 21:14",
+   "source": "央视网"
+  },
+  {
+   "title": "见1人收6200元？五部门整治婚介乱象",
+   "link": "https://news.cctv.com/2026/11/29/ARTINVrn07qd6SaZeK8ynuhw261129.shtml",
+   "pub": "2026-11-29 21:12",
+   "source": "央视网"
+  },
+  {
+   "title": "“血压升高”标准更新了 如何预防、自测记住这几点",
+   "link": "https://news.cctv.com/2026/11/29/ARTIQ1KYtLTg7FkFuuHWtTZV261129.shtml",
+   "pub": "2026-11-29 21:09",
+   "source": "央视网"
+  },
+  {
+   "title": "眼前一黑别大意 警惕“眼中风”！严重可致永久失明",
+   "link": "https://news.cctv.com/2026/11/29/ARTIYCthvsMEPV76L2NVNTAY261129.shtml",
+   "pub": "2026-11-29 21:04",
+   "source": "央视网"
+  },
   {
    "title": "武汉警方通报“一橘园50余人逃单仅1人留下10元”",
    "link": "https://news.cctv.com/2026/11/29/ARTILgz5CCiJDqZdC0G4h0vG261129.shtml",
