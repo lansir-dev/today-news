@@ -1,8 +1,122 @@
 {
  "day": "2026-11-29",
- "fetched": "2026-11-29 19:35",
+ "fetched": "2026-11-29 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "广西下达2026年水库移民资金37.7亿元",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739718.shtml",
+   "pub": "2026-11-29 20:01",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "厦门口岸今年出入境旅客量破600万人次 台胞同比增超25%",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739717.shtml",
+   "pub": "2026-11-29 19:56",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "台湾省全国人大代表赴广东调研：以湾区机遇促两岸融合发展",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739703.shtml",
+   "pub": "2026-11-29 19:55",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“一地三区”何以成引领河北发展定向标？",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739692.shtml",
+   "pub": "2026-11-29 19:54",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "西藏墨脱2026年“冬游墨脱·奔赴暖阳”系列文旅活动启幕",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739690.shtml",
+   "pub": "2026-11-29 19:52",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "西藏在建投资最大的中型水库梅帕塘水库正式并网发电",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739684.shtml",
+   "pub": "2026-11-29 19:49",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "草原上的生命守护者：让民族医学守护好群众健康",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739678.shtml",
+   "pub": "2026-11-29 19:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "江西生态“高颜值”如何变经济“高价值”？",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739677.shtml",
+   "pub": "2026-11-29 19:47",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "【新思想引领新征程】厚植全民法治信仰 筑牢法治中国根基",
+   "link": "https://news.cctv.com/2026/11/29/ARTIcyCohcqxKMhALowcHJwo261129.shtml",
+   "pub": "2026-11-29 19:45",
+   "source": "央视网"
+  },
+  {
+   "title": "健康中国浙江先行：让“全生命周期健康”更具实感",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739705.shtml",
+   "pub": "2026-11-29 19:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "非遗拥抱数字浪潮 广西马山推动文化瑰宝“活”起来",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739707.shtml",
+   "pub": "2026-11-29 19:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "携手世界知识产权组织  同济大学持续深化国际化高端知识产权人才培养",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739708.shtml",
+   "pub": "2026-11-29 19:40",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "第十二届北京高校兵棋推演大赛在清华大学举办",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739712.shtml",
+   "pub": "2026-11-29 19:40",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "水务领域人工智能体深圳同台“比武”秀能力",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739675.shtml",
+   "pub": "2026-11-29 19:39",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "莫高义当选中共云南省委书记",
+   "link": "https://news.cctv.com/2026/11/29/ARTITX7N1awYJmSxsKxX6Vix261129.shtml",
+   "pub": "2026-11-29 19:39",
+   "source": "央视网"
+  },
+  {
+   "title": "北京南中轴文博集群将用上绿色集中供能",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739669.shtml",
+   "pub": "2026-11-29 19:38",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "王志军当选中共湖南省委书记",
+   "link": "https://news.cctv.com/2026/11/29/ARTIY0gU11sRysswyqXmEmiJ261129.shtml",
+   "pub": "2026-11-29 19:37",
+   "source": "央视网"
+  },
+  {
+   "title": "中国核电领域首个自主可控三维工厂设计软件“核枢龙宸”发布",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739672.shtml",
+   "pub": "2026-11-29 19:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "赵龙当选中共福建省委书记",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739719.shtml",
+   "pub": "2026-11-29 19:34",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪",
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739716.shtml",
@@ -412,12 +526,6 @@
    "source": "央视网"
   },
   {
-   "title": "甘肃丝路游兴起“火星之旅”",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739586.shtml",
-   "pub": "2026-11-29 14:34",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "超1.1万个充电宝被召回！将全额退款 赶快自查→",
    "link": "https://news.cctv.com/2026/11/29/ARTIHzWjk4KSQq7ZnHBox8rM261129.shtml",
    "pub": "2026-11-29 14:27",
@@ -428,24 +536,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739583.shtml",
    "pub": "2026-11-29 14:25",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "黑龙江集贤县：楼下看病楼上养老 创新医养模式守护“夕阳红”",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739581.shtml",
-   "pub": "2026-11-29 14:23",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "广东徐闻地震 官方：原震区近日发生4级以上地震可能性不大",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739578.shtml",
-   "pub": "2026-11-29 14:22",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "第十届“强网杯”全国网络安全挑战赛线下总决赛河南郑州开赛",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739556.shtml",
-   "pub": "2026-11-29 14:00",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "中国天基云技术验证双星成功发射 在轨验证天基信息服务体系建设",
@@ -520,12 +610,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "20余名缅甸华裔青年博主在云南普洱探寻茶咖交融文旅新貌",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739540.shtml",
-   "pub": "2026-11-29 12:25",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "“考生雇人假报名挤走对手”，“公考围岗”如何治？",
    "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml",
    "pub": "2026-11-29 12:18",
@@ -562,18 +646,6 @@
    "source": "央视网"
   },
   {
-   "title": "那4米不能占！消防通道上锁酿悲剧 勿给生命通道设“堵局”",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739536.shtml",
-   "pub": "2026-11-29 11:53",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "在“世界佤乡”云南沧源为幸福“加码”",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739529.shtml",
-   "pub": "2026-11-29 11:51",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "民生一件事｜智慧管理、透明照护、优质平价 家门口有了“育儿管家”",
    "link": "https://news.cctv.com/2026/11/29/ARTIaSKsOtofZH0N0WpOjLrF261129.shtml",
    "pub": "2026-11-29 11:47",
@@ -590,12 +662,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739521.shtml",
    "pub": "2026-11-29 11:22",
    "source": "中国新闻网"
-  },
-  {
-   "title": "第21届世界非遗大会将于30日在福建厦门开幕",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739527.shtml",
-   "pub": "2026-11-29 11:19",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "多地公交不再逢站必停 “响应式停靠”如何提升公交效率",
@@ -694,28 +760,10 @@
    "source": "中国新闻网"
   },
   {
-   "title": "福建漳州：转变作风 把全会精神落到民生一线 山东青岛：党建引领 服务企业更好发展",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739497.shtml",
-   "pub": "2026-11-29 09:48",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "12月起这些新规将影响你我生活 涉及食品安全、交通出行等多个领域",
    "link": "https://news.cctv.com/2026/11/29/ARTIaZQz4Uwg7flpyN8psnT5261129.shtml",
    "pub": "2026-11-29 09:43",
    "source": "央视网"
-  },
-  {
-   "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739494.shtml",
-   "pub": "2026-11-29 09:41",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "湾区立潮头 亚太共扬帆（观沧海）",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739491.shtml",
-   "pub": "2026-11-29 09:39",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "存贷款利率新规出台有哪些变化？贷款逾期是不是罚得更轻？一文解读↓",
@@ -763,7 +811,7 @@
    "title": "俄媒：俄罗斯堪察加半岛发生6.2级地震",
    "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739482.shtml",
    "pub": "2026-11-29 09:06",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕 5人被立案审查",
@@ -805,7 +853,7 @@
    "title": "埃森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
    "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739470.shtml",
    "pub": "2026-11-29 06:38",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "纽约举行感恩节大游行 100个大型充气装置创纪录",
