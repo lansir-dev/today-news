@@ -1,8 +1,38 @@
 {
  "day": "2026-11-29",
- "fetched": "2026-11-29 20:05",
+ "fetched": "2026-11-29 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "各地小麦田间管理有序开展",
+   "link": "https://news.cctv.com/2026/11/29/ARTIavcPFsvVOSWGTgsUvj8Z261129.shtml",
+   "pub": "2026-11-29 20:33",
+   "source": "央视网"
+  },
+  {
+   "title": "我国新能源装备循环利用体系加快成型",
+   "link": "https://news.cctv.com/2026/11/29/ARTIWQjJCdP0uMc0GvQWYQuv261129.shtml",
+   "pub": "2026-11-29 20:23",
+   "source": "央视网"
+  },
+  {
+   "title": "县域流通短板加速补齐 消费供给扩容提质",
+   "link": "https://news.cctv.com/2026/11/29/ARTIlkCiAGd9SVdq2IzPDezX261129.shtml",
+   "pub": "2026-11-29 20:23",
+   "source": "央视网"
+  },
+  {
+   "title": "【学习贯彻五中全会精神在基层】辽宁本溪：让路灯亮到百姓的心坎上 新疆乌鲁木齐：回应群众关切 办好民生实事",
+   "link": "https://news.cctv.com/2026/11/29/ARTIVbkCGnhmysxR9ejqV8UM261129.shtml",
+   "pub": "2026-11-29 20:23",
+   "source": "央视网"
+  },
+  {
+   "title": "东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪",
+   "link": "https://news.cctv.com/2026/11/29/ARTIAPE2RQkphf3EN39fb0Vc261129.shtml",
+   "pub": "2026-11-29 20:11",
+   "source": "央视网"
+  },
   {
    "title": "广西下达2026年水库移民资金37.7亿元",
    "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739718.shtml",
