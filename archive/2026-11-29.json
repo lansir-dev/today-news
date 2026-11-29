@@ -1,8 +1,50 @@
 {
  "day": "2026-11-29",
- "fetched": "2026-11-29 16:35",
+ "fetched": "2026-11-29 17:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "泽连斯基：乌克兰愿沿当前战线停火并启动谈判",
+   "link": "https://news.cctv.com/2026/11/29/ARTIxMB0wCEHnSmdLInoxcrn261129.shtml",
+   "pub": "2026-11-29 17:01",
+   "source": "央视网"
+  },
+  {
+   "title": "川渝特高压交流工程四川段完成首次“体检”",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739602.shtml",
+   "pub": "2026-11-29 16:56",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "山西平遥通报“丸子加工点生产环境脏乱”",
+   "link": "https://news.cctv.com/2026/11/29/ARTIBU8Ks3BENJdYaILgHiM0261129.shtml",
+   "pub": "2026-11-29 16:52",
+   "source": "央视网"
+  },
+  {
+   "title": "退役18年，他依然没下哨！",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739646.shtml",
+   "pub": "2026-11-29 16:50",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "成渝铁路改造工程新金家岩隧道顺利贯通",
+   "link": "https://news.cctv.com/2026/11/29/ARTIUPQII1rgQy7hGyADm8xu261129.shtml",
+   "pub": "2026-11-29 16:49",
+   "source": "央视网"
+  },
+  {
+   "title": "巴基斯坦楼房坍塌事故死亡人数升至15人",
+   "link": "https://news.cctv.com/2026/11/29/ARTI45s7MFiVkOJe2EgVMS0F261129.shtml",
+   "pub": "2026-11-29 16:36",
+   "source": "央视网"
+  },
+  {
+   "title": "中原首个“量超智融合计算系统”上线",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739632.shtml",
+   "pub": "2026-11-29 16:33",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "12月新规，一起来看",
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739641.shtml",
@@ -19,7 +61,7 @@
    "title": "南京大屠杀幸存者缺席的家祭：记忆传承永不停止",
    "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739611.shtml",
    "pub": "2026-11-29 16:07",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "外媒关注中国经济持续向好多个积极信号",
@@ -85,12 +127,6 @@
    "title": "广西开展婴幼儿食品抽查 从源头使用AI监管质量",
    "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739588.shtml",
    "pub": "2026-11-29 14:52",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "成渝铁路改造工程新金家岩隧道顺利贯通",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739599.shtml",
-   "pub": "2026-11-29 14:51",
    "source": "中国新闻网·社会"
   },
   {
@@ -181,7 +217,7 @@
    "title": "歼-35A将首次真机静态展示！释放怎样的信号？",
    "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739552.shtml",
    "pub": "2026-11-29 13:23",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "物流网建设全面推进 物流基础设施从“布点畅线”向“成链成网”转型升级",
@@ -229,7 +265,7 @@
    "title": "巴西帕尔梅拉斯队第四次夺得南美解放者杯冠军",
    "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739530.shtml",
    "pub": "2026-11-29 12:10",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "美国加州突发5级地震",
