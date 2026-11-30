@@ -1,8 +1,26 @@
 {
  "day": "2026-11-29",
- "fetched": "2026-11-29 22:35",
+ "fetched": "2026-11-30 09:47",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
+   "link": "https://news.cctv.com/2026/11/29/ARTIUPQZpauMPwFB0i1yv6Ox261129.shtml",
+   "pub": "2026-11-29 23:53",
+   "source": "央视网"
+  },
+  {
+   "title": "中国经济大讲堂 | 剖析具身智能产业新机遇",
+   "link": "https://jingji.cctv.com/2026/11/29/ARTILonXATxIrQitdn0iHVWd261129.shtml",
+   "pub": "2026-11-29 22:53",
+   "source": "央视网"
+  },
+  {
+   "title": "建而不用！总台曝光个别地区民心饮水工程成“摆设”",
+   "link": "https://news.cctv.com/2026/11/29/ARTISiOL1yCfYCUEHGudDoZw261129.shtml",
+   "pub": "2026-11-29 22:37",
+   "source": "央视网"
+  },
   {
    "title": "“直-20家族”再添新成员 直-20F首次公开亮相！",
    "link": "https://military.cctv.com/2026/11/29/ARTIFX8SN1PCPpUqwbfZrb6P261129.shtml",
