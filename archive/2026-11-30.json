@@ -1,8 +1,32 @@
 {
  "day": "2026-11-30",
- "fetched": "2026-11-30 13:35",
+ "fetched": "2026-11-30 14:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "视频丨二十四节气申遗成功十周年：四时有序 文明不息",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740012.shtml",
+   "pub": "2026-11-30 13:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "日本人士表示长崎修改南京大屠杀展陈表述是篡改历史的错误行为",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740020.shtml",
+   "pub": "2026-11-30 13:43",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "湖北一中学通报“学生购买演出服穿完退货”",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740017.shtml",
+   "pub": "2026-11-30 13:37",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "网络直播间里热闹相亲竟是剧本诈骗 26人被刑拘",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740023.shtml",
+   "pub": "2026-11-30 13:36",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "四川宜宾市长宁县发生3.4级地震，震源深度5千米",
    "link": "https://news.cctv.com/2026/11/30/ARTI56kFWEezGV7bcKhjp1Fj261130.shtml",
@@ -607,12 +631,6 @@
    "title": "巴基斯坦航天员齐尚·阿里已经出舱",
    "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739799.shtml",
    "pub": "2026-11-30 06:18",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "“天宫”的神秘礼物揭晓！",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739798.shtml",
-   "pub": "2026-11-30 06:11",
    "source": "中国新闻网·国内"
   },
   {
