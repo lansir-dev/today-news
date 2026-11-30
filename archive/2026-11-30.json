@@ -1,8 +1,32 @@
 {
  "day": "2026-11-30",
- "fetched": "2026-11-30 21:05",
+ "fetched": "2026-11-30 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "匠心护非遗 文脉续新篇",
+   "link": "https://news.cctv.com/2026/11/30/ARTINuc9FegQYrzTEaQ6oOoG261130.shtml",
+   "pub": "2026-11-30 21:12",
+   "source": "央视网"
+  },
+  {
+   "title": "由“林公堤”“林公井”想到的（金台随笔）",
+   "link": "https://news.cctv.com/2026/11/30/ARTIvkWOQooADyNYKWAoanNb261130.shtml",
+   "pub": "2026-11-30 21:10",
+   "source": "央视网"
+  },
+  {
+   "title": "“想要一个深圳”背后的创新之道（人民时评）",
+   "link": "https://news.cctv.com/2026/11/30/ARTIhL3JnPFbodb235S1Ny3O261130.shtml",
+   "pub": "2026-11-30 21:09",
+   "source": "央视网"
+  },
+  {
+   "title": "通讯丨科技赋能早期预警 中非深化防灾减灾合作",
+   "link": "https://news.cctv.com/2026/11/30/ARTIyRGtAjNWyqUeHYnHsfP8261130.shtml",
+   "pub": "2026-11-30 21:07",
+   "source": "央视网"
+  },
   {
    "title": "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
    "link": "https://news.cctv.com/2026/11/30/ARTIWNOrQ6NZvo5gxWzlEjOs261130.shtml",
