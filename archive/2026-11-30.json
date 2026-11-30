@@ -1,8 +1,104 @@
 {
  "day": "2026-11-30",
- "fetched": "2026-11-30 15:05",
+ "fetched": "2026-11-30 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "精彩天象轮番上演！今晚，记得抬头看",
+   "link": "https://news.cctv.com/2026/11/30/ARTIGZ2mTHCMcci8sI5IIScz261130.shtml",
+   "pub": "2026-11-30 15:31",
+   "source": "央视网"
+  },
+  {
+   "title": "24小时发90条动态，马斯克集中发文批美国国际开发署：“洗钱”、搞政权更迭",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10740106.shtml",
+   "pub": "2026-11-30 15:30",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "收藏！12月电影片单来了→",
+   "link": "https://news.cctv.com/2026/11/30/ARTIdQ9ZX2XD9kCdI5G6dkDL261130.shtml",
+   "pub": "2026-11-30 15:30",
+   "source": "央视网"
+  },
+  {
+   "title": "外交部：台湾是中国的一个省，没有什么“总统选举”",
+   "link": "https://news.cctv.com/2026/11/30/ARTIooiIHW5ymTpCpNDvqIfE261130.shtml",
+   "pub": "2026-11-30 15:30",
+   "source": "央视网"
+  },
+  {
+   "title": "中国贸促会：10月累计签发各类证书同比增长7.26%",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740093.shtml",
+   "pub": "2026-11-30 15:27",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "外交部：愿推动中西全面战略伙伴关系稳定发展",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740102.shtml",
+   "pub": "2026-11-30 15:24",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "一粒种子、一管藻液、一件件新材料从太空归来 积攒长期驻留深空底气",
+   "link": "https://news.cctv.com/2026/11/30/ARTILhofG2zHveAFCZcCmXSI261130.shtml",
+   "pub": "2026-11-30 15:20",
+   "source": "央视网"
+  },
+  {
+   "title": "中国官方将学生人工智能素养纳入教育质量评估体系",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740096.shtml",
+   "pub": "2026-11-30 15:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "让市场走得更稳、更健康，“稳股市”还有招→",
+   "link": "https://news.cctv.com/2026/11/30/ARTIdaEwo5QkRcOBG5wB9zWP261130.shtml",
+   "pub": "2026-11-30 15:19",
+   "source": "央视网"
+  },
+  {
+   "title": "“定制化锻炼处方+定期心理评估” 保障航天员一年期太空驻留良好状态",
+   "link": "https://news.cctv.com/2026/11/30/ARTIYQw3oGGdG2Wn5QC0FJ1I261130.shtml",
+   "pub": "2026-11-30 15:19",
+   "source": "央视网"
+  },
+  {
+   "title": "日本民众抗议高市扩军政策：日本正偏离和平发展轨道",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10740086.shtml",
+   "pub": "2026-11-30 15:10",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "在“未来之国”巴西寻找茨威格",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10740067.shtml",
+   "pub": "2026-11-30 15:07",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "A股收评：大涨日，超4900只个股飘红，三大指数集体收涨",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740088.shtml",
+   "pub": "2026-11-30 15:06",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "使互联网成为思想引领、道德培育、文化传承的重要阵地",
+   "link": "https://news.cctv.com/2026/11/30/ARTIV3E2QlAGDMZBYopxPAkb261130.shtml",
+   "pub": "2026-11-30 15:05",
+   "source": "央视网"
+  },
+  {
+   "title": "《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+   "link": "https://news.cctv.com/2026/11/30/ARTI7nU6IT8UjQ3vp56jIXha261130.shtml",
+   "pub": "2026-11-30 15:04",
+   "source": "央视网"
+  },
+  {
+   "title": "市场监管总局公布打击劣质低价典型案例（第三批）",
+   "link": "https://news.cctv.com/2026/11/30/ARTI74WOHAO7uzfV0Oga4T0f261130.shtml",
+   "pub": "2026-11-30 15:03",
+   "source": "央视网"
+  },
   {
    "title": "巴基斯坦总统祝贺神舟载人飞船安全返回",
    "link": "https://news.cctv.com/2026/11/30/ARTIrANFTqdrqV3I48kwzw9j261130.shtml",
@@ -25,7 +121,7 @@
    "title": "美太空探索技术公司称《华盛顿邮报》报道失实，要求撤稿道歉",
    "link": "https://www.chinanews.com.cn/gj/2026/11-30/10740073.shtml",
    "pub": "2026-11-30 14:40",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "俄方预期新一轮俄美乌三方谈判在年底前举行",
@@ -266,6 +362,12 @@
    "link": "https://news.cctv.com/2026/11/30/ARTIHSsE4xCf50ytyE7uTg47261130.shtml",
    "pub": "2026-11-30 11:53",
    "source": "央视网"
+  },
+  {
+   "title": "教育部发布《素养框架》，培养学生安全、规范应用人工智能",
+   "link": "https://www.chinanews.com.cn/edu/2026/11-30/10739984.shtml",
+   "pub": "2026-11-30 11:50",
+   "source": "中国新闻网"
   },
   {
    "title": "合蚌高铁动态检测试验时速达385公里",
@@ -646,12 +748,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "神二十三飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739808.shtml",
-   "pub": "2026-11-30 07:26",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "AI正悄悄“接管”作业，家长“管不管”？",
    "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739807.shtml",
    "pub": "2026-11-30 07:21",
@@ -667,7 +763,7 @@
    "title": "也门胡塞武装宣布打击沙特多个目标",
    "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739804.shtml",
    "pub": "2026-11-30 07:09",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "西班牙人民党宣布赢得议会选举",
@@ -680,24 +776,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739802.shtml",
    "pub": "2026-11-30 06:43",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "搭乘神舟二十三号载人飞船返回的3名航天员安全顺利出舱",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739801.shtml",
-   "pub": "2026-11-30 06:22",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "多地中小学探索推迟到校时间 取消早读让孩子多睡一会儿",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739795.shtml",
-   "pub": "2026-11-30 06:07",
-   "source": "中国新闻网"
-  },
-  {
-   "title": "明日起个税专项附加扣除开始确认！这些易错点要注意",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739793.shtml",
-   "pub": "2026-11-30 05:58",
-   "source": "中国新闻网"
   },
   {
    "title": "返回舱成功着陆 神舟二十三号载人飞行任务取得圆满成功",
