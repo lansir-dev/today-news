@@ -1,8 +1,26 @@
 {
  "day": "2026-11-30",
- "fetched": "2026-11-30 17:35",
+ "fetched": "2026-11-30 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平对法治宣传教育工作作出重要指示",
+   "link": "https://news.cctv.com/2026/11/30/ARTIgWMmxL4XF85ZZp8MZ6WD261130.shtml",
+   "pub": "2026-11-30 17:49",
+   "source": "央视网"
+  },
+  {
+   "title": "《习近平法治思想学习纲要（2025年版）》英文版出版发行",
+   "link": "https://news.cctv.com/2026/11/30/ARTIyjeNhAQQhsdyJb9sELzh261130.shtml",
+   "pub": "2026-11-30 17:46",
+   "source": "央视网"
+  },
+  {
+   "title": "让法治精神春风化雨深入人心——贯彻习近平法治思想推动新时代法治宣传教育开创新局面",
+   "link": "https://news.cctv.com/2026/11/30/ARTILnSPNw4nWmDqwIfvC0oP261130.shtml",
+   "pub": "2026-11-30 17:39",
+   "source": "央视网"
+  },
   {
    "title": "【光明论坛】为老有所为创造更好条件",
    "link": "https://news.cctv.com/2026/11/30/ARTIpYFzaNsq8h1RT4HydfdP261130.shtml",
