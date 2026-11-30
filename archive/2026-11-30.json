@@ -1,8 +1,50 @@
 {
  "day": "2026-11-30",
- "fetched": "2026-11-30 11:05",
+ "fetched": "2026-11-30 11:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "红星照耀中国丨 “红色沃土”花繁叶茂 育出乡村振兴“新硕果”",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739975.shtml",
+   "pub": "2026-11-30 11:29",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "第二届新时代党的基层组织建设研讨会在京举办",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739968.shtml",
+   "pub": "2026-11-30 11:20",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "水利部：全面推行河长制十年来累计清理河湖库“四乱”问题31.5万个",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739970.shtml",
+   "pub": "2026-11-30 11:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "交通运输部：1—10月新能源重卡市场渗透率达39.8%",
+   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739962.shtml",
+   "pub": "2026-11-30 11:17",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "全国首个国风机器人剧场首演 成都再添“科技+消费”创新场景",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739958.shtml",
+   "pub": "2026-11-30 11:09",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "山西平遥通报“丸子加工点生产环境脏乱”问题",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739947.shtml",
+   "pub": "2026-11-30 11:08",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "三名中外航天员圆满完成首飞之旅 “天宫”神秘礼物揭晓",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739953.shtml",
+   "pub": "2026-11-30 11:06",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "婴幼儿背带（袋）国家标准12月1日起将实施",
    "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739946.shtml",
@@ -64,16 +106,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "多名男子在高铁静音车厢打“掼蛋” 12306回应",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739906.shtml",
+   "title": "水、电、治安：南非约堡新市长上任“三把火”",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739809.shtml",
    "pub": "2026-11-30 10:17",
    "source": "中国新闻网"
   },
   {
-   "title": "水、电、治安：南非约堡新市长上任“三把火”",
-   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739809.shtml",
+   "title": "多名男子在高铁静音车厢打“掼蛋” 12306回应",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739906.shtml",
    "pub": "2026-11-30 10:17",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "联合国教科文组织第21届非遗大会开幕",
@@ -424,12 +466,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739787.shtml",
-   "pub": "2026-11-30 04:58",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "神舟二十三号飞船推进舱与返回舱分离",
    "link": "https://news.cctv.com/2026/11/30/ARTIszlpN44hKYoUFfHEvITT261130.shtml",
    "pub": "2026-11-30 04:57",
@@ -446,12 +482,6 @@
    "link": "https://news.cctv.com/2026/11/30/ARTIfaEUSdPKHhNC9gLsKfnP261130.shtml",
    "pub": "2026-11-30 04:56",
    "source": "央视网"
-  },
-  {
-   "title": "神舟二十三号载人飞船轨道舱与返回舱分离",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739786.shtml",
-   "pub": "2026-11-30 04:33",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "天津海河历史文化展启幕 202件（套）展品讲述城与河",
@@ -490,12 +520,6 @@
    "source": "央视网"
   },
   {
-   "title": "直播海报：神舟二十三号载人飞船返回东风着陆场",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739784.shtml",
-   "pub": "2026-11-30 04:01",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "81岁奶奶含泪上交旧枪，民警悄悄做了一件事……",
    "link": "https://news.cctv.com/2026/11/30/ARTIMCS1EWsi299dIavdpFEq261129.shtml",
    "pub": "2026-11-30 03:17",
@@ -518,12 +542,6 @@
    "link": "https://news.cctv.com/2026/11/30/ARTIX8uuzBkK2oEBBX8RuB7g261129.shtml",
    "pub": "2026-11-30 03:02",
    "source": "央视网"
-  },
-  {
-   "title": "神舟二十三号飞船返回在即 一起回顾“太空出差”成绩单",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739783.shtml",
-   "pub": "2026-11-30 02:57",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "多所高校探索建设无手机自习室 “主动隔绝”手机为何受热捧？",
