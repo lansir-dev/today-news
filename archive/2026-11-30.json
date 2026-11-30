@@ -1,13 +1,85 @@
 {
  "day": "2026-11-30",
- "fetched": "2026-11-30 17:05",
+ "fetched": "2026-11-30 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "【光明论坛】为老有所为创造更好条件",
+   "link": "https://news.cctv.com/2026/11/30/ARTIpYFzaNsq8h1RT4HydfdP261130.shtml",
+   "pub": "2026-11-30 17:27",
+   "source": "央视网"
+  },
+  {
+   "title": "金观平：中国经济优势正被重新定义",
+   "link": "https://news.cctv.com/2026/11/30/ARTIVChaiU1uojijTlpcHCXZ261130.shtml",
+   "pub": "2026-11-30 17:26",
+   "source": "央视网"
+  },
+  {
+   "title": "稳中求进每月看丨蓄势聚能阔步行——11月全国各地经济社会发展观察",
+   "link": "https://jingji.cctv.com/2026/11/30/ARTI712p2Db3Q9K5naoUlsER261130.shtml",
+   "pub": "2026-11-30 17:25",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗称缴获的“星链”设备属合法战利品",
+   "link": "https://news.cctv.com/2026/11/30/ARTI2rap3VLQ3YoaQKQSYe6P261130.shtml",
+   "pub": "2026-11-30 17:24",
+   "source": "央视网"
+  },
+  {
+   "title": "金融支持实体经济力度持续提升 多视角“数”说11月份中国采购经理指数",
+   "link": "https://news.cctv.com/2026/11/30/ARTIWkRQCjOXUk7CMzk4tojZ261130.shtml",
+   "pub": "2026-11-30 17:24",
+   "source": "央视网"
+  },
+  {
+   "title": "480.1亿吨、10%、6677亿元……1至10月交通运输经济呈现多维度新亮点",
+   "link": "https://news.cctv.com/2026/11/30/ARTInbiG0T5QPM5LBWKntPrS261130.shtml",
+   "pub": "2026-11-30 17:23",
+   "source": "央视网"
+  },
+  {
+   "title": "四大维度提升中小学生人工智能素养 如何统筹推进？ | 解读→",
+   "link": "https://news.cctv.com/2026/11/30/ARTIko2E5wEX1PyilqCl4iux261130.shtml",
+   "pub": "2026-11-30 17:23",
+   "source": "央视网"
+  },
+  {
+   "title": "【学习贯彻五中全会精神在基层】辽宁本溪：让路灯亮到百姓的心坎上 新疆乌鲁木齐：回应群众关切 办好民生实事",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740087.shtml",
+   "pub": "2026-11-30 17:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "我国新能源装备循环利用体系加快成型",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740165.shtml",
+   "pub": "2026-11-30 17:07",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "各地小麦田间管理有序开展",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740163.shtml",
+   "pub": "2026-11-30 17:06",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "四部门：加快提升锂电池铁路运输服务保障能力",
    "link": "https://news.cctv.com/2026/11/30/ARTIIQYnJLUVnTzHsqMBNeYB261130.shtml",
    "pub": "2026-11-30 17:03",
    "source": "央视网"
+  },
+  {
+   "title": "非遗大会首次在我国举办 将审议64项非遗申报",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740152.shtml",
+   "pub": "2026-11-30 17:00",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "学习贯彻五中全会精神·板报微课堂⑩：阳光物业守护群众安居梦",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740150.shtml",
+   "pub": "2026-11-30 16:58",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "机构鱼龙混杂 陪诊师考证竟被诱导当“号贩子”",
@@ -688,18 +760,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "联合国教科文组织第21届非遗大会开幕",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739901.shtml",
-   "pub": "2026-11-30 10:11",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "全面推行河长制10年来累计清理河湖库“四乱”问题31.5万个",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739899.shtml",
-   "pub": "2026-11-30 10:09",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "教育部印发《中小学生人工智能素养框架（2026年版）》",
    "link": "https://news.cctv.com/2026/11/30/ARTIV8hpWzz8TEK1k1qwE6OC261130.shtml",
    "pub": "2026-11-30 10:09",
@@ -752,18 +812,6 @@
    "link": "https://news.cctv.com/2026/11/30/ARTIIGSvF9X2ZZ4h2u5oFpci261130.shtml",
    "pub": "2026-11-30 09:30",
    "source": "央视网"
-  },
-  {
-   "title": "未来三天新疆北部有持续性降雪 冷空气势力不强气温回升",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739828.shtml",
-   "pub": "2026-11-30 09:22",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "连摸鼻子都可能出错？航天员在轨一年，身体要过多少关？",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739845.shtml",
-   "pub": "2026-11-30 09:22",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "12月起，这些新规将影响你我生活！",
