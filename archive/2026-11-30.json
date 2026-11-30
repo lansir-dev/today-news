@@ -1,8 +1,62 @@
 {
  "day": "2026-11-30",
- "fetched": "2026-11-30 12:05",
+ "fetched": "2026-11-30 12:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "今天来，明天来，还能看见，挺幸福！一家网红茶馆守护一群老人悠闲日常",
+   "link": "https://news.cctv.com/2026/11/30/ARTIuzZz9EDdMeHchtkj6m7I261130.shtml",
+   "pub": "2026-11-30 12:27",
+   "source": "央视网"
+  },
+  {
+   "title": "古村秋收“丰”景聚人气 “崖居晒秋”催生多样“家门口”共富业态",
+   "link": "https://news.cctv.com/2026/11/30/ARTIn2IxfpYoA0vlUlaD8955261130.shtml",
+   "pub": "2026-11-30 12:27",
+   "source": "央视网"
+  },
+  {
+   "title": "千年技艺“活”在当下 “非遗”传承和受众身份在年轻人身上重叠",
+   "link": "https://news.cctv.com/2026/11/30/ARTIJ4sPLXPvWJSEHv8wGq3K261130.shtml",
+   "pub": "2026-11-30 12:27",
+   "source": "央视网"
+  },
+  {
+   "title": "“微更新”“轻改造”“重置景”让沉寂工厂变身“时光片场” 释放多元活力",
+   "link": "https://news.cctv.com/2026/11/30/ARTIXIXflyT3jALbTlSUqPZI261130.shtml",
+   "pub": "2026-11-30 12:26",
+   "source": "央视网"
+  },
+  {
+   "title": "多方协力织密家门口“一老一小”服务 新模式、新举措惠及你我生活",
+   "link": "https://news.cctv.com/2026/11/30/ARTIZ5pDBoxAe4a19yJ5Yf0T261130.shtml",
+   "pub": "2026-11-30 12:26",
+   "source": "央视网"
+  },
+  {
+   "title": "解疑释惑 | 只标注到期日、营养标签变“6+1”……读懂食品包装标签新变化",
+   "link": "https://news.cctv.com/2026/11/30/ARTIy2N1RFYCBDxwa8h2tcoE261130.shtml",
+   "pub": "2026-11-30 12:26",
+   "source": "央视网"
+  },
+  {
+   "title": "“成链成网”“出村进城”“组织中枢” 借助关键词透视物流业新亮点、新变化",
+   "link": "https://news.cctv.com/2026/11/30/ARTIANp8xZpvjpabCtWBOYsp261130.shtml",
+   "pub": "2026-11-30 12:25",
+   "source": "央视网"
+  },
+  {
+   "title": "联合国教科文组织第21届非遗大会在厦门举办 李书磊宣读习近平主席贺信并发表主旨演讲",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739998.shtml",
+   "pub": "2026-11-30 12:21",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "美国阿拉斯加附近海域发生7.4级地震 美方发布海啸预警",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739996.shtml",
+   "pub": "2026-11-30 12:00",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "看好中国发展 外企持续加码布局中国市场",
    "link": "https://news.cctv.com/2026/11/30/ARTIPNqtrFk33zSfrzimkYgq261130.shtml",
@@ -529,12 +583,6 @@
    "title": "神舟二十三号载人飞船返回舱舱门打开",
    "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739790.shtml",
    "pub": "2026-11-30 05:35",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "神舟二十三号载人飞船返回舱在东风着陆场着陆",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739789.shtml",
-   "pub": "2026-11-30 05:23",
    "source": "中国新闻网·国内"
   },
   {
