@@ -1,8 +1,50 @@
 {
  "day": "2026-11-30",
- "fetched": "2026-11-30 16:35",
+ "fetched": "2026-11-30 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "四部门：加快提升锂电池铁路运输服务保障能力",
+   "link": "https://news.cctv.com/2026/11/30/ARTIIQYnJLUVnTzHsqMBNeYB261130.shtml",
+   "pub": "2026-11-30 17:03",
+   "source": "央视网"
+  },
+  {
+   "title": "机构鱼龙混杂 陪诊师考证竟被诱导当“号贩子”",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740148.shtml",
+   "pub": "2026-11-30 16:56",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "西藏举行“全国交通安全日”主题宣传活动",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740139.shtml",
+   "pub": "2026-11-30 16:50",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新疆举办首届眼镜行业职业技能竞赛",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740135.shtml",
+   "pub": "2026-11-30 16:49",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "两岸农渔合作再结硕果：“给台湾同胞带来更多实实在在的好处”",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740140.shtml",
+   "pub": "2026-11-30 16:48",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "印度发生交通事故 致26人死亡12人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10740133.shtml",
+   "pub": "2026-11-30 16:34",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中国海空军多型参展装备陆续飞抵珠海",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740131.shtml",
+   "pub": "2026-11-30 16:32",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "工业和信息化部等四部门印发《生物制造产业发展“十五五”规划》",
    "link": "https://news.cctv.com/2026/11/30/ARTIC7TMmaQnOZOaUrvYfNm8261130.shtml",
@@ -169,13 +211,7 @@
    "title": "在“未来之国”巴西寻找茨威格",
    "link": "https://www.chinanews.com.cn/gj/2026/11-30/10740067.shtml",
    "pub": "2026-11-30 15:07",
-   "source": "中国新闻网"
-  },
-  {
-   "title": "A股收评：大涨日，超4900只个股飘红，三大指数集体收涨",
-   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740088.shtml",
-   "pub": "2026-11-30 15:06",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "使互联网成为思想引领、道德培育、文化传承的重要阵地",
@@ -670,18 +706,6 @@
    "source": "央视网"
   },
   {
-   "title": "“统战”怎么就成了台湾社会的“原罪”？——张凌赫被骂中的“麦卡锡效应”",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739900.shtml",
-   "pub": "2026-11-30 10:08",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "长征六号丙遥三“一箭四星”发射成功 空天光子8台星载光纤放大器随星入轨",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739870.shtml",
-   "pub": "2026-11-30 10:01",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
    "link": "https://news.cctv.com/2026/11/30/ARTI6Q1Rl7IzYhJ9H3K8Hjc4261130.shtml",
    "pub": "2026-11-30 10:01",
@@ -742,12 +766,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "AI时代，青年让文化遗产“活”起来",
-   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739829.shtml",
-   "pub": "2026-11-30 09:07",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "12月起，这些新规将影响你我生活！",
    "link": "https://news.cctv.com/2026/11/30/ARTI46cnf2ErUzi8IwINK6AM261130.shtml",
    "pub": "2026-11-30 09:07",
@@ -776,6 +794,12 @@
    "link": "https://news.cctv.com/2026/11/30/ARTIsRN82rf8gvbr4oY6HLGa261130.shtml",
    "pub": "2026-11-30 08:14",
    "source": "央视网"
+  },
+  {
+   "title": "《中国户外运动产业发展报告（2025—2026）》发布 超5亿人爱上户外运动",
+   "link": "https://www.chinanews.com.cn/ty/2026/11-30/10739814.shtml",
+   "pub": "2026-11-30 07:44",
+   "source": "中国新闻网"
   },
   {
    "title": "西班牙首相桑切斯承认败选 特朗普、马克龙、梅洛尼发声",
