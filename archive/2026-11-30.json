@@ -1,13 +1,67 @@
 {
  "day": "2026-11-30",
- "fetched": "2026-11-30 13:05",
+ "fetched": "2026-11-30 13:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "四川宜宾市长宁县发生3.4级地震，震源深度5千米",
+   "link": "https://news.cctv.com/2026/11/30/ARTI56kFWEezGV7bcKhjp1Fj261130.shtml",
+   "pub": "2026-11-30 13:33",
+   "source": "央视网"
+  },
+  {
+   "title": "医保钱包代缴居民医保费统筹地区全覆盖",
+   "link": "https://news.cctv.com/2026/11/30/ARTILHjcZlokcIksGyNKzbZb261130.shtml",
+   "pub": "2026-11-30 13:31",
+   "source": "央视网"
+  },
+  {
+   "title": "深耕林区优服务 贴心窗口暖民心",
+   "link": "https://news.cctv.com/2026/11/30/ARTIY57MCo5JXZf8E7blaaNW261130.shtml",
+   "pub": "2026-11-30 13:27",
+   "source": "央视网"
+  },
+  {
+   "title": "广东省新增11款已完成登记的生成式人工智能服务",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739981.shtml",
+   "pub": "2026-11-30 13:26",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "湖北一中学通报“学生购买演出服穿完退货”：正积极与商家对接",
+   "link": "https://news.cctv.com/2026/11/30/ARTIqJWanS6e9pAAYTahSVi1261130.shtml",
+   "pub": "2026-11-30 13:26",
+   "source": "央视网"
+  },
+  {
+   "title": "世预赛两连败 中国男篮致歉",
+   "link": "https://www.chinanews.com.cn/ty/2026/11-30/10739978.shtml",
+   "pub": "2026-11-30 13:19",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
+   "link": "https://news.cctv.com/2026/11/30/ARTIjnSkvr0jstqVjsTWy5QF261130.shtml",
+   "pub": "2026-11-30 13:16",
+   "source": "央视网"
+  },
+  {
+   "title": "水利部：全国重点河湖基本生态流量达标率稳定在90%以上",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739977.shtml",
+   "pub": "2026-11-30 13:09",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "搭乘神舟二十三号载人飞船返回的3名航天员平安抵京",
+   "link": "https://news.cctv.com/2026/11/30/ARTIf959wT2pSdD26melmiJp261130.shtml",
+   "pub": "2026-11-30 13:04",
+   "source": "央视网"
+  },
   {
    "title": "马斯克现身海湖庄园与特朗普同框合照：两人面带微笑，竖起大拇指",
    "link": "https://www.chinanews.com.cn/gj/2026/11-30/10740009.shtml",
    "pub": "2026-11-30 13:03",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "新车上牌“一件事”网办 5项公安交管新措施明起实施",
@@ -19,18 +73,12 @@
    "title": "陈刚当选中共广西壮族自治区党委书记",
    "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740004.shtml",
    "pub": "2026-11-30 12:56",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "全球首个技贸措施评议人员能力提升国际标准正式发布",
    "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740003.shtml",
    "pub": "2026-11-30 12:46",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "搭乘神舟二十三号载人飞船返回的3名航天员平安抵京",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740001.shtml",
-   "pub": "2026-11-30 12:40",
    "source": "中国新闻网·国内"
   },
   {
@@ -97,7 +145,7 @@
    "title": "美国阿拉斯加附近海域发生7.4级地震 美方发布海啸预警",
    "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739996.shtml",
    "pub": "2026-11-30 12:00",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "看好中国发展 外企持续加码布局中国市场",
@@ -328,12 +376,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "A股三大指数翻绿又火速翻红，超3500只个股上涨",
-   "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739892.shtml",
-   "pub": "2026-11-30 10:01",
-   "source": "中国新闻网"
-  },
-  {
    "title": "长征六号丙遥三“一箭四星”发射成功 空天光子8台星载光纤放大器随星入轨",
    "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739870.shtml",
    "pub": "2026-11-30 10:01",
@@ -457,7 +499,7 @@
    "title": "巴基斯坦出兵增援沙特 “伊斯兰版北约”机制迎来实战检验",
    "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739820.shtml",
    "pub": "2026-11-30 08:29",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "全国大部天气晴朗干燥 南方多地将挑战12月最暖纪录",
@@ -493,7 +535,7 @@
    "title": "西班牙首相桑切斯承认败选 特朗普、马克龙、梅洛尼发声",
    "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739813.shtml",
    "pub": "2026-11-30 07:37",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "三名航天员顺利出舱，“天宫”神秘礼物揭晓",
@@ -571,18 +613,6 @@
    "title": "“天宫”的神秘礼物揭晓！",
    "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739798.shtml",
    "pub": "2026-11-30 06:11",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "来自香港的航天员黎家盈已经出舱",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739797.shtml",
-   "pub": "2026-11-30 06:09",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "来自香港的航天员黎家盈正在出舱",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739796.shtml",
-   "pub": "2026-11-30 06:08",
    "source": "中国新闻网·国内"
   },
   {
