@@ -1,8 +1,50 @@
 {
  "day": "2026-11-30",
- "fetched": "2026-11-30 12:35",
+ "fetched": "2026-11-30 13:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "马斯克现身海湖庄园与特朗普同框合照：两人面带微笑，竖起大拇指",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10740009.shtml",
+   "pub": "2026-11-30 13:03",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "新车上牌“一件事”网办 5项公安交管新措施明起实施",
+   "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740008.shtml",
+   "pub": "2026-11-30 13:02",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "陈刚当选中共广西壮族自治区党委书记",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740004.shtml",
+   "pub": "2026-11-30 12:56",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "全球首个技贸措施评议人员能力提升国际标准正式发布",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740003.shtml",
+   "pub": "2026-11-30 12:46",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "搭乘神舟二十三号载人飞船返回的3名航天员平安抵京",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740001.shtml",
+   "pub": "2026-11-30 12:40",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "内塔尼亚胡为躲罢免“服软”：“总理你来当，但我先干几个月”；对手：拒绝！",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10740000.shtml",
+   "pub": "2026-11-30 12:39",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "航天员张志远、黎家盈、齐尚·阿里平安抵达北京",
+   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739999.shtml",
+   "pub": "2026-11-30 12:30",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "今天来，明天来，还能看见，挺幸福！一家网红茶馆守护一群老人悠闲日常",
    "link": "https://news.cctv.com/2026/11/30/ARTIuzZz9EDdMeHchtkj6m7I261130.shtml",
@@ -550,40 +592,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "神舟二十三号返回任务指令长张志远已经出舱",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739794.shtml",
-   "pub": "2026-11-30 06:02",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "明日起个税专项附加扣除开始确认！这些易错点要注意",
    "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739793.shtml",
    "pub": "2026-11-30 05:58",
    "source": "中国新闻网"
   },
   {
-   "title": "神舟二十三号载人飞船返回舱成功着陆",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739792.shtml",
-   "pub": "2026-11-30 05:52",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "返回舱成功着陆 神舟二十三号载人飞行任务取得圆满成功",
    "link": "https://news.cctv.com/2026/11/30/ARTIFMbdmDuyCB4SFf1jRa7U261130.shtml",
    "pub": "2026-11-30 05:52",
    "source": "央视网"
-  },
-  {
-   "title": "航天员张志远、黎家盈、齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739791.shtml",
-   "pub": "2026-11-30 05:45",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "神舟二十三号载人飞船返回舱舱门打开",
-   "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739790.shtml",
-   "pub": "2026-11-30 05:35",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "刚果（金）本轮埃博拉疫情死亡病例超6000例",
