@@ -1,8 +1,20 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 19:35",
+ "fetched": "2026-12-01 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "时政画说丨从平壤到北京",
+   "link": "https://news.cctv.com/2026/12/01/ARTI1g0mFvzWWZ4urOrOnw7G261201.shtml",
+   "pub": "2026-12-01 19:58",
+   "source": "央视网"
+  },
+  {
+   "title": "《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+   "link": "https://news.cctv.com/2026/12/01/ARTIhJx3CeJDqANHHHMoZYdc261201.shtml",
+   "pub": "2026-12-01 19:38",
+   "source": "央视网"
+  },
   {
    "title": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
    "link": "https://news.cctv.com/2026/12/01/ARTIDPdCUWHiFJXSsC8WVXCG261201.shtml",
