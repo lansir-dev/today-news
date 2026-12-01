@@ -1,8 +1,38 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 20:05",
+ "fetched": "2026-12-01 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "商务部新闻发言人就美国发布中国商业风险提示答记者问",
+   "link": "https://news.cctv.com/2026/12/01/ARTIksYpa4bRw8tgA05AmceP261201.shtml",
+   "pub": "2026-12-01 20:31",
+   "source": "央视网"
+  },
+  {
+   "title": "“中餐”列入人类非物质文化遗产代表作名录",
+   "link": "https://news.cctv.com/2026/12/01/ARTIYMJ9jzodOgQFyc9sEYCO261201.shtml",
+   "pub": "2026-12-01 20:22",
+   "source": "央视网"
+  },
+  {
+   "title": "《朱德书信选集》出版发行",
+   "link": "https://news.cctv.com/2026/12/01/ARTIKvJQJ7gH1ZBsAmrOHKHW261201.shtml",
+   "pub": "2026-12-01 20:21",
+   "source": "央视网"
+  },
+  {
+   "title": "促进非遗焕发时代光彩 推动文明美美与共——习近平主席致联合国教科文组织第21届非遗大会的贺信引发热烈反响",
+   "link": "https://news.cctv.com/2026/12/01/ARTIBP57GueMSNdUtiGch55b261201.shtml",
+   "pub": "2026-12-01 20:08",
+   "source": "央视网"
+  },
+  {
+   "title": "奋力做好新时代法治宣传教育工作——习近平总书记对法治宣传教育工作作出重要指示引发热烈反响",
+   "link": "https://news.cctv.com/2026/12/01/ARTIFRz2a6PksCuGZOCsYgrS261201.shtml",
+   "pub": "2026-12-01 20:08",
+   "source": "央视网"
+  },
   {
    "title": "时政画说丨从平壤到北京",
    "link": "https://news.cctv.com/2026/12/01/ARTI1g0mFvzWWZ4urOrOnw7G261201.shtml",
