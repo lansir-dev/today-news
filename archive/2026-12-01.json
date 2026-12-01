@@ -1,8 +1,14 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 20:35",
+ "fetched": "2026-12-01 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "大国外交最前线丨习近平同金正恩会谈 让中朝传统友好“百尺竿头更进一步”",
+   "link": "https://news.cctv.com/2026/12/01/ARTIPU8KcDGkad1Hh9Q79ZZz261201.shtml",
+   "pub": "2026-12-01 20:37",
+   "source": "央视网"
+  },
   {
    "title": "商务部新闻发言人就美国发布中国商业风险提示答记者问",
    "link": "https://news.cctv.com/2026/12/01/ARTIksYpa4bRw8tgA05AmceP261201.shtml",
