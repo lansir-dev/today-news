@@ -1,8 +1,38 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 18:35",
+ "fetched": "2026-12-01 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
+   "link": "https://news.cctv.com/2026/12/01/ARTIDPdCUWHiFJXSsC8WVXCG261201.shtml",
+   "pub": "2026-12-01 19:31",
+   "source": "央视网"
+  },
+  {
+   "title": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话",
+   "link": "https://news.cctv.com/2026/12/01/ARTItbbj1gGrsw89sSwORbJX261201.shtml",
+   "pub": "2026-12-01 19:30",
+   "source": "央视网"
+  },
+  {
+   "title": "22岁女子徒步昏厥后离世，官方通报",
+   "link": "https://news.cctv.com/2026/12/01/ARTIXPCh08hKrQgPOnNxFxmx261201.shtml",
+   "pub": "2026-12-01 19:25",
+   "source": "央视网"
+  },
+  {
+   "title": "宁夏一烂尾楼盘活项目审批程序被卡 官方通报：已成立联合调查组",
+   "link": "https://news.cctv.com/2026/12/01/ARTIQIn7dd4quN2I49PEJ4pA261201.shtml",
+   "pub": "2026-12-01 19:17",
+   "source": "央视网"
+  },
+  {
+   "title": "大国外交最前线丨听！孩子们歌声里的中朝友谊",
+   "link": "https://news.cctv.com/2026/12/01/ARTI6Xg3btStjPm0O8HQHhzf261201.shtml",
+   "pub": "2026-12-01 19:05",
+   "source": "央视网"
+  },
   {
    "title": "喜报 | 《书香赞》入选“CMG央视好书”",
    "link": "https://news.cctv.com/2026/12/01/ARTIPgRXhKtDISLZO000tI6f261201.shtml",
