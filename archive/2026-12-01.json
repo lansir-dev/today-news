@@ -1,8 +1,62 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 09:35",
+ "fetched": "2026-12-01 10:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "湖北武汉：候鸟翔集沉湖湿地",
+   "link": "https://photo.cctv.com/2026/12/01/PHOA0lsgddv9oKBbZMV4138b261201.shtml",
+   "pub": "2026-12-01 10:03",
+   "source": "央视网"
+  },
+  {
+   "title": "广西北海：跨海特大桥加紧施工",
+   "link": "https://photo.cctv.com/2026/12/01/PHOAiljDrujXzVaSrnWWC0Ks261201.shtml",
+   "pub": "2026-12-01 10:00",
+   "source": "央视网"
+  },
+  {
+   "title": "安徽黄山：初冬奇墅湖雾霭缥缈",
+   "link": "https://photo.cctv.com/2026/12/01/PHOAdTGZbPDDHpsPJNKWwHBt261201.shtml",
+   "pub": "2026-12-01 09:57",
+   "source": "央视网"
+  },
+  {
+   "title": "排队到2027年！这一行业非常缺人→",
+   "link": "https://news.cctv.com/2026/12/01/ARTIaySlodCwoDAdKkxD5xqg261201.shtml",
+   "pub": "2026-12-01 09:54",
+   "source": "央视网"
+  },
+  {
+   "title": "上海：延中绿地五彩斑斓",
+   "link": "https://photo.cctv.com/2026/12/01/PHOAN0ZpzYWbx8cAQkS2XYd3261201.shtml",
+   "pub": "2026-12-01 09:52",
+   "source": "央视网"
+  },
+  {
+   "title": "个税专项附加扣除信息确认今天开始！操作教程来了",
+   "link": "https://news.cctv.com/2026/12/01/ARTImAXdYLy2baL8fvVatTyF261201.shtml",
+   "pub": "2026-12-01 09:39",
+   "source": "央视网"
+  },
+  {
+   "title": "两部门印发《铁路标准化发展“十五五”规划》",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740402.shtml",
+   "pub": "2026-12-01 09:38",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "人间至味是中餐",
+   "link": "https://news.cctv.com/2026/12/01/ARTIfrwVPAbm8WuhCPqTP8ou261201.shtml",
+   "pub": "2026-12-01 09:33",
+   "source": "央视网"
+  },
+  {
+   "title": "多地立法明确艾滋病“双轨告知”制度",
+   "link": "https://news.cctv.com/2026/12/01/ARTITJyxuuTQOONf5pioKeiu261201.shtml",
+   "pub": "2026-12-01 09:32",
+   "source": "央视网"
+  },
   {
    "title": "湖北恩施通报“两家火锅店共建窝点涉嫌加工回收油”：3人被刑事拘留",
    "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740394.shtml",
@@ -20,6 +74,12 @@
    "link": "https://news.cctv.com/2026/12/01/ARTI81y0VcoAXTBIrMb6Scz7261201.shtml",
    "pub": "2026-12-01 09:25",
    "source": "央视网"
+  },
+  {
+   "title": "第一观察｜习近平主席贺信传递非遗保护传承利用的中国智慧",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740399.shtml",
+   "pub": "2026-12-01 09:25",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "拾光纪·读者、受众在哪里，“宣传报道的触角就要伸向哪里”",
@@ -61,7 +121,7 @@
    "title": "中央气象台：12月上旬我国大部地区气温较常年同期偏高",
    "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740382.shtml",
    "pub": "2026-12-01 09:13",
-   "source": "中国新闻网"
+   "source": "中国新闻网·社会"
   },
   {
    "title": "“小城良方”里，有他们真实经历的“投影”",
