@@ -1,8 +1,50 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 09:19",
+ "fetched": "2026-12-01 09:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "湖北恩施通报“两家火锅店共建窝点涉嫌加工回收油”：3人被刑事拘留",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740394.shtml",
+   "pub": "2026-12-01 09:31",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "AI时代，理工科会“专业消亡”吗？",
+   "link": "https://news.cctv.com/2026/12/01/ARTIuQocqyHkc5eB3hyB1LCF261201.shtml",
+   "pub": "2026-12-01 09:27",
+   "source": "央视网"
+  },
+  {
+   "title": "从“黎曼猜想被证明”到密码安全的现实风险，AI距离“终极解密”还有多远",
+   "link": "https://news.cctv.com/2026/12/01/ARTI81y0VcoAXTBIrMb6Scz7261201.shtml",
+   "pub": "2026-12-01 09:25",
+   "source": "央视网"
+  },
+  {
+   "title": "拾光纪·读者、受众在哪里，“宣传报道的触角就要伸向哪里”",
+   "link": "https://news.cctv.com/2026/12/01/ARTImD5unFxyK6KY6ou7tGyJ261201.shtml",
+   "pub": "2026-12-01 09:23",
+   "source": "央视网"
+  },
+  {
+   "title": "全国多地气温超25℃，为什么大家叫它“坏回暖”？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740395.shtml",
+   "pub": "2026-12-01 09:19",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "用人单位没有存放档案资质，员工的档案哪里存放？人社部解答",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740386.shtml",
+   "pub": "2026-12-01 09:18",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "（寻味中华｜技艺）苗族银饰：千锤万錾　银上花开",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-01/10740391.shtml",
+   "pub": "2026-12-01 09:15",
+   "source": "中国新闻网"
+  },
   {
    "title": "我国地质学家重建贵州西部3400年生态演化史",
    "link": "https://news.cctv.com/2026/12/01/ARTILsalhSUNRLmnUzdmmHhX261201.shtml",
@@ -14,6 +56,12 @@
    "link": "https://news.cctv.com/2026/12/01/ARTI94KngAPQBpwWs4SlJIDX261201.shtml",
    "pub": "2026-12-01 09:13",
    "source": "央视网"
+  },
+  {
+   "title": "中央气象台：12月上旬我国大部地区气温较常年同期偏高",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740382.shtml",
+   "pub": "2026-12-01 09:13",
+   "source": "中国新闻网"
   },
   {
    "title": "“小城良方”里，有他们真实经历的“投影”",
@@ -43,19 +91,19 @@
    "title": "陪拍、陪爬山、陪打球、陪诊…… 越来越多人开始花钱买陪伴",
    "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740381.shtml",
    "pub": "2026-12-01 08:42",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "6G试点，试什么？",
    "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740378.shtml",
    "pub": "2026-12-01 08:25",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "中国牵头的AI标准，海外用起来了吗？",
    "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740377.shtml",
    "pub": "2026-12-01 08:21",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "台湾自媒体人频访大陆——“让更多台湾年轻人愿意跨到海峡这边来”",
@@ -68,6 +116,12 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740375.shtml",
    "pub": "2026-12-01 08:14",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "当越来越多特殊儿童走进普通班级 如何给每个孩子“适合的教育”？",
+   "link": "https://www.chinanews.com.cn/edu/2026/12-01/10740373.shtml",
+   "pub": "2026-12-01 08:07",
+   "source": "中国新闻网"
   },
   {
    "title": "【8点见】12月5日起国内航线燃油附加费调整",
@@ -109,7 +163,7 @@
    "title": "帮别人买高铁票 线上也能代开发票了！新规今起施行",
    "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740362.shtml",
    "pub": "2026-12-01 07:28",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "以军在加沙地带南部开火，已致2死17伤",
