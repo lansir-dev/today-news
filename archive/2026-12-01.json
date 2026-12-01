@@ -1,8 +1,116 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 10:05",
+ "fetched": "2026-12-01 10:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "两千人滞留克里特岛，官员称“局势已经失控”，希腊拉响欧洲新一轮移民潮警报",
+   "link": "https://news.cctv.com/2026/12/01/ARTISUH6uezzwCA7YZlywrqb261201.shtml",
+   "pub": "2026-12-01 10:28",
+   "source": "央视网"
+  },
+  {
+   "title": "极右翼谋求入阁，“防火墙”千疮百孔，西班牙大选“变天”冲击欧洲",
+   "link": "https://news.cctv.com/2026/12/01/ARTIhyyoW4XAMCGo1VfDjHIS261201.shtml",
+   "pub": "2026-12-01 10:28",
+   "source": "央视网"
+  },
+  {
+   "title": "农业农村部部署推进小麦油菜冬前田管",
+   "link": "https://news.cctv.com/2026/12/01/ARTIDxb6wT7rOEOSSzqdXf7H261201.shtml",
+   "pub": "2026-12-01 10:26",
+   "source": "央视网"
+  },
+  {
+   "title": "2026中国版权工作展在日内瓦开展",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740428.shtml",
+   "pub": "2026-12-01 10:24",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "最高人民法院发布第六批老年人权益保护典型案例",
+   "link": "https://news.cctv.com/2026/12/01/ARTICTbdhgdSW46pfYIj0e8N261201.shtml",
+   "pub": "2026-12-01 10:23",
+   "source": "央视网"
+  },
+  {
+   "title": "从报纸、电视到AI“投毒”，日媒对华抹黑套路更隐蔽、更危险",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740448.shtml",
+   "pub": "2026-12-01 10:22",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "警惕日本数智化“洗白”新套路",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740446.shtml",
+   "pub": "2026-12-01 10:20",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "巴黎公交和地铁票价2027年将上调",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740424.shtml",
+   "pub": "2026-12-01 10:18",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“弱光之美”摄影艺术巡回展在加德满都举行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740423.shtml",
+   "pub": "2026-12-01 10:17",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "巴西副总统阿尔克明：巴中应深化合作互利共赢",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740367.shtml",
+   "pub": "2026-12-01 10:16",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "我国成功发射天罡系统01组卫星",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740441.shtml",
+   "pub": "2026-12-01 10:15",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "学习贯彻五中全会精神·板报微课堂⑪：幸福感藏在暖心小事里",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740385.shtml",
+   "pub": "2026-12-01 10:14",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "北美观察丨避免政府停摆谈判陷僵局 美国仅剩11天窗口期",
+   "link": "https://news.cctv.com/2026/12/01/ARTIVZz446xHm4IBZzES9Qfq261201.shtml",
+   "pub": "2026-12-01 10:11",
+   "source": "央视网"
+  },
+  {
+   "title": "铁路部门今起优化客运电子发票服务",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740439.shtml",
+   "pub": "2026-12-01 10:10",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "最高法发布老年人权益保护典型案例",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740438.shtml",
+   "pub": "2026-12-01 10:09",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "巴黎上诉法院维持萨科齐在卡扎菲献金案中的有罪判决",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740366.shtml",
+   "pub": "2026-12-01 10:09",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "德国11月通胀率降至2.6%",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740365.shtml",
+   "pub": "2026-12-01 10:04",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "浙江杭州：守护“一老一小”，让健康公共服务“更有感”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740416.shtml",
+   "pub": "2026-12-01 10:04",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "湖北武汉：候鸟翔集沉湖湿地",
    "link": "https://photo.cctv.com/2026/12/01/PHOA0lsgddv9oKBbZMV4138b261201.shtml",
