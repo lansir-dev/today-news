@@ -1,8 +1,14 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 21:05",
+ "fetched": "2026-12-01 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "焦点访谈｜神舟载客归 逐梦探苍穹",
+   "link": "https://news.cctv.com/2026/12/01/ARTII1kvwsE0q9VDta1qyeAA261201.shtml",
+   "pub": "2026-12-01 21:02",
+   "source": "央视网"
+  },
   {
    "title": "大国外交最前线丨习近平同金正恩会谈 让中朝传统友好“百尺竿头更进一步”",
    "link": "https://news.cctv.com/2026/12/01/ARTIPU8KcDGkad1Hh9Q79ZZz261201.shtml",
