@@ -1,8 +1,68 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 10:35",
+ "fetched": "2026-12-01 11:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "最高法发布第六批老年人权益保护典型案例",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740440.shtml",
+   "pub": "2026-12-01 11:03",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "河南省政协港澳台侨和外事委员会原副主任张春香被开除党籍",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740436.shtml",
+   "pub": "2026-12-01 10:58",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "韩国发生森林火灾致478名居民紧急疏散，李在明发声",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740464.shtml",
+   "pub": "2026-12-01 10:55",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "当AI也能拿出证明，数学家接下来做什么？菲尔兹奖得主：还有很多事可做",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740471.shtml",
+   "pub": "2026-12-01 10:49",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "巴黎奥利机场因能见度显著下降削减三成航班",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740425.shtml",
+   "pub": "2026-12-01 10:46",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "全国多地气温超25℃ 为什么大家叫它“坏回暖”？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740463.shtml",
+   "pub": "2026-12-01 10:44",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "两部门联合印发《铁路标准化发展“十五五”规划》",
+   "link": "https://news.cctv.com/2026/12/01/ARTIlhd8mdgNaYRHHKAEjTd3261201.shtml",
+   "pub": "2026-12-01 10:41",
+   "source": "央视网"
+  },
+  {
+   "title": "全国多地气温超25℃，为什么大家叫它“坏回暖”？",
+   "link": "https://news.cctv.com/2026/12/01/ARTIUVKrX2QdO8Y9GEmhqX8u261201.shtml",
+   "pub": "2026-12-01 10:39",
+   "source": "央视网"
+  },
+  {
+   "title": "铁路部门今起优化客运电子发票服务",
+   "link": "https://news.cctv.com/2026/12/01/ARTIJALpWT6cJmUlFNpwLmek261201.shtml",
+   "pub": "2026-12-01 10:34",
+   "source": "央视网"
+  },
+  {
+   "title": "广东校园食堂的“AI守门人”：当技术“不讲情面”，守护才最有温度",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740429.shtml",
+   "pub": "2026-12-01 10:34",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "两千人滞留克里特岛，官员称“局势已经失控”，希腊拉响欧洲新一轮移民潮警报",
    "link": "https://news.cctv.com/2026/12/01/ARTISUH6uezzwCA7YZlywrqb261201.shtml",
@@ -37,13 +97,19 @@
    "title": "从报纸、电视到AI“投毒”，日媒对华抹黑套路更隐蔽、更危险",
    "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740448.shtml",
    "pub": "2026-12-01 10:22",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "警惕日本数智化“洗白”新套路",
    "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740446.shtml",
    "pub": "2026-12-01 10:20",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "旧金改款、创意定制 黄金加工工作室该如何走好未来路？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740445.shtml",
+   "pub": "2026-12-01 10:18",
+   "source": "中国新闻网"
   },
   {
    "title": "巴黎公交和地铁票价2027年将上调",
@@ -73,19 +139,13 @@
    "title": "学习贯彻五中全会精神·板报微课堂⑪：幸福感藏在暖心小事里",
    "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740385.shtml",
    "pub": "2026-12-01 10:14",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国内"
   },
   {
    "title": "北美观察丨避免政府停摆谈判陷僵局 美国仅剩11天窗口期",
    "link": "https://news.cctv.com/2026/12/01/ARTIVZz446xHm4IBZzES9Qfq261201.shtml",
    "pub": "2026-12-01 10:11",
    "source": "央视网"
-  },
-  {
-   "title": "铁路部门今起优化客运电子发票服务",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740439.shtml",
-   "pub": "2026-12-01 10:10",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "最高法发布老年人权益保护典型案例",
@@ -118,6 +178,12 @@
    "source": "央视网"
   },
   {
+   "title": "2030年我国生物制造产值有望较“十四五”末翻一番",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740431.shtml",
+   "pub": "2026-12-01 10:03",
+   "source": "中国新闻网"
+  },
+  {
    "title": "广西北海：跨海特大桥加紧施工",
    "link": "https://photo.cctv.com/2026/12/01/PHOAiljDrujXzVaSrnWWC0Ks261201.shtml",
    "pub": "2026-12-01 10:00",
@@ -134,6 +200,12 @@
    "link": "https://news.cctv.com/2026/12/01/ARTIaySlodCwoDAdKkxD5xqg261201.shtml",
    "pub": "2026-12-01 09:54",
    "source": "央视网"
+  },
+  {
+   "title": "中新网评：孩子们的课桌，不该成为低俗短剧的流量入口",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-01/10740397.shtml",
+   "pub": "2026-12-01 09:54",
+   "source": "中国新闻网"
   },
   {
    "title": "上海：延中绿地五彩斑斓",
@@ -194,12 +266,6 @@
    "link": "https://news.cctv.com/2026/12/01/ARTImD5unFxyK6KY6ou7tGyJ261201.shtml",
    "pub": "2026-12-01 09:23",
    "source": "央视网"
-  },
-  {
-   "title": "全国多地气温超25℃，为什么大家叫它“坏回暖”？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740395.shtml",
-   "pub": "2026-12-01 09:19",
-   "source": "中国新闻网"
   },
   {
    "title": "用人单位没有存放档案资质，员工的档案哪里存放？人社部解答",
