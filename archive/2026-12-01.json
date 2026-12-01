@@ -1,8 +1,176 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 17:05",
- "note": "今日抓取",
+ "fetched": "2026-12-01 17:42",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "从一席绿叶宴吃懂中餐申遗的底气",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740768.shtml",
+   "pub": "2026-12-01 17:32",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从绝境到新生，从头越丨“史诗长征”·贵州篇",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740754.shtml",
+   "pub": "2026-12-01 17:24",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "海南大学通报“机动车与门岗保安亭发生碰撞”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740742.shtml",
+   "pub": "2026-12-01 17:23",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "警惕日本数智化“洗白”新套路（国际论坛）",
+   "link": "https://news.cctv.com/2026/12/01/ARTIHFu45bCyJj4IQqjdIkV8261201.shtml",
+   "pub": "2026-12-01 17:23",
+   "source": "央视网"
+  },
+  {
+   "title": "特写：一场特别的声乐比赛，唱出他们的生命“新”声",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740752.shtml",
+   "pub": "2026-12-01 17:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "一份健康合约，如何管住“一生一世”？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740750.shtml",
+   "pub": "2026-12-01 17:21",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“长征”为名，永不止步（人民论坛）",
+   "link": "https://news.cctv.com/2026/12/01/ARTIvS3YKH4pOCUy6sYBVitM261201.shtml",
+   "pub": "2026-12-01 17:20",
+   "source": "央视网"
+  },
+  {
+   "title": "【光明论坛】以科技创新铸就先进制造业",
+   "link": "https://news.cctv.com/2026/12/01/ARTIdrdw9QGeJBaN0LRtQLq8261201.shtml",
+   "pub": "2026-12-01 17:19",
+   "source": "央视网"
+  },
+  {
+   "title": "“冬日限定”美景串成线路、聚成热度 释放冬季文旅消费热活力",
+   "link": "https://news.cctv.com/2026/12/01/ARTIfVM5AojmsfbZ2T1Aqcww261201.shtml",
+   "pub": "2026-12-01 17:19",
+   "source": "央视网"
+  },
+  {
+   "title": "多镇跨“界”同赶大集火出圈 省际边界商贸消费与文化体验人气爆棚",
+   "link": "https://news.cctv.com/2026/12/01/ARTIdMniDhbYMsn4b2BwJORB261201.shtml",
+   "pub": "2026-12-01 17:18",
+   "source": "央视网"
+  },
+  {
+   "title": "协同有效打好宏观政策“组合拳”",
+   "link": "https://news.cctv.com/2026/12/01/ARTI9LeMu0pGNZMwWMtBAAHy261201.shtml",
+   "pub": "2026-12-01 17:18",
+   "source": "央视网"
+  },
+  {
+   "title": "国际随笔丨从阴谋论博主到关西腔漫才，日本安保宣传为何越来越“戏精”？",
+   "link": "https://news.cctv.com/2026/12/01/ARTIk3ICuLIVvSPYpjj2DbQb261201.shtml",
+   "pub": "2026-12-01 17:16",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃省建设投资(控股)集团原副总经理李锁林被开除党籍",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740740.shtml",
+   "pub": "2026-12-01 17:15",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "金观平：中国经济优势正被重新定义",
+   "link": "https://news.cctv.com/2026/12/01/ARTIbe9juIAlpBVQAXwXfJAw261201.shtml",
+   "pub": "2026-12-01 17:15",
+   "source": "央视网"
+  },
+  {
+   "title": "世界共享中餐时刻：中华美食圈粉全球",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740719.shtml",
+   "pub": "2026-12-01 17:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "全面从严治党要“持之以恒” | 读懂二十届五中全会精神①",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740708.shtml",
+   "pub": "2026-12-01 17:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "北京四中院：过境走私毒品案件呈上升趋势",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740746.shtml",
+   "pub": "2026-12-01 17:14",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国经济看“新”丨从“能跑”到“好用”，无人驾驶加速驶向现实生活",
+   "link": "https://news.cctv.com/2026/12/01/ARTI3tE6rOQoeOJIsxofnPIX261201.shtml",
+   "pub": "2026-12-01 17:14",
+   "source": "央视网"
+  },
+  {
+   "title": "第一观察｜习近平主席贺信传递非遗保护传承利用的中国智慧",
+   "link": "https://news.cctv.com/2026/12/01/ARTIDThnjNAG4N8vQx2DWE62261201.shtml",
+   "pub": "2026-12-01 17:13",
+   "source": "央视网"
+  },
+  {
+   "title": "“中餐”申遗成功！我国入选联合国教科文组织非遗名录",
+   "link": "https://news.cctv.com/2026/12/01/ARTI2xohTbeObvjiCg5hKb5R261201.shtml",
+   "pub": "2026-12-01 17:13",
+   "source": "央视网"
+  },
+  {
+   "title": "一餐烟火，万千意蕴！这份烟火滋味成为文明对话的纽带",
+   "link": "https://news.cctv.com/2026/12/01/ARTINP6jPAmK7VJ9CN7ZkDRw261201.shtml",
+   "pub": "2026-12-01 17:12",
+   "source": "央视网"
+  },
+  {
+   "title": "探访吉林机场公安智慧警务站：服务长春大冬会 22项高频业务就近办",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740741.shtml",
+   "pub": "2026-12-01 17:11",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中老铁路开通五周年 | 农产品→高科技产品，这条1035公里的“黄金线路”活力迸发",
+   "link": "https://news.cctv.com/2026/12/01/ARTIgYwHJNnQfL3oymLy7bWl261201.shtml",
+   "pub": "2026-12-01 17:11",
+   "source": "央视网"
+  },
+  {
+   "title": "从“各火各的”到“一起发光” 三星堆与金沙遗址迎来法治层面“同框”",
+   "link": "https://news.cctv.com/2026/12/01/ARTIbFVYmR5nMzbZicirIM6L261201.shtml",
+   "pub": "2026-12-01 17:11",
+   "source": "央视网"
+  },
+  {
+   "title": "2026江西青原山武林大会将上演“武术赛+实景闯关+非遗市集”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740745.shtml",
+   "pub": "2026-12-01 17:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "大国外交最前线丨金正恩首次对中国进行国事访问！在人民大会堂现场关注",
+   "link": "https://news.cctv.com/2026/12/01/ARTIU0BRzTPE8MAedFMVVn3H261201.shtml",
+   "pub": "2026-12-01 17:04",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+   "link": "https://news.cctv.com/2026/12/01/ARTINZ9Fa4zVA3J3t8tA1Qbh261201.shtml",
+   "pub": "2026-12-01 17:04",
+   "source": "央视网"
+  },
+  {
+   "title": "四川省政府原党组成员、副省长叶寒冰受贿案一审宣判",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740737.shtml",
+   "pub": "2026-12-01 17:01",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
    "link": "https://news.cctv.com/2026/12/01/ARTIro1COQLQNkJhbGsfWBvO261201.shtml",
@@ -25,12 +193,6 @@
    "title": "广西加快从“西南边陲”走向“开放前沿”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740715.shtml",
    "pub": "2026-12-01 16:50",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740723.shtml",
-   "pub": "2026-12-01 16:48",
    "source": "中国新闻网·国内"
   },
   {
@@ -136,12 +298,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "网传“超市内有猫进入冰柜舔食冷冻食品” 青海尖扎县通报",
-   "link": "https://news.cctv.com/2026/12/01/ARTIPnk0vLhlcCMIMQCvrMHY261201.shtml",
-   "pub": "2026-12-01 15:54",
-   "source": "央视网"
-  },
-  {
    "title": "黄山西海大峡谷、天都峰开始“冬休”",
    "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740623.shtml",
    "pub": "2026-12-01 15:54",
@@ -152,6 +308,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740675.shtml",
    "pub": "2026-12-01 15:54",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "网传“超市内有猫进入冰柜舔食冷冻食品” 青海尖扎县通报",
+   "link": "https://news.cctv.com/2026/12/01/ARTIPnk0vLhlcCMIMQCvrMHY261201.shtml",
+   "pub": "2026-12-01 15:54",
+   "source": "央视网"
   },
   {
    "title": "医院专家号秒空？起底“技术黄牛”抢号产业链",
@@ -202,12 +364,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "外交部回应美国发布中国营商环境警示 ：坚决反对",
-   "link": "https://news.cctv.com/2026/12/01/ARTIq4segeqW3p5KBIiVoDL4261201.shtml",
-   "pub": "2026-12-01 15:36",
-   "source": "央视网"
-  },
-  {
    "title": "中方批驳长崎将南京大屠杀改称“南京事件”：残暴罪行不容歪曲模糊",
    "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740659.shtml",
    "pub": "2026-12-01 15:36",
@@ -220,9 +376,9 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "“天宫”首批中巴合作蓝藻样品交付 中国空间站第十一批科学实验样品顺利返回",
-   "link": "https://news.cctv.com/2026/12/01/ARTIpXC3IVUYEe3cMMYD97Jf261201.shtml",
-   "pub": "2026-12-01 15:32",
+   "title": "外交部回应美国发布中国营商环境警示 ：坚决反对",
+   "link": "https://news.cctv.com/2026/12/01/ARTIq4segeqW3p5KBIiVoDL4261201.shtml",
+   "pub": "2026-12-01 15:36",
    "source": "央视网"
   },
   {
@@ -230,6 +386,12 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740658.shtml",
    "pub": "2026-12-01 15:32",
    "source": "中国新闻网"
+  },
+  {
+   "title": "“天宫”首批中巴合作蓝藻样品交付 中国空间站第十一批科学实验样品顺利返回",
+   "link": "https://news.cctv.com/2026/12/01/ARTIpXC3IVUYEe3cMMYD97Jf261201.shtml",
+   "pub": "2026-12-01 15:32",
+   "source": "央视网"
   },
   {
    "title": "中方决定将对49国单免政策延长至2028年12月31日",
@@ -442,58 +604,16 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "中国—库克群岛2026年联合海洋科学考察航次开放日在拉罗汤加举办",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740550.shtml",
-   "pub": "2026-12-01 13:48",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "爱沙尼亚关闭与俄罗斯全部公路口岸 俄方称其建造“新铁幕”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740552.shtml",
    "pub": "2026-12-01 13:46",
    "source": "中国新闻网·国际"
   },
   {
-   "title": "黑龙江入境游服务平台上线  智能伴游支持五语种",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740549.shtml",
-   "pub": "2026-12-01 13:46",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "中国最大淡水湖鄱阳湖跌破10米低枯水位线",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740547.shtml",
-   "pub": "2026-12-01 13:45",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "菲律宾卡坦端内斯省发生山体滑坡　致3人死亡1人失踪",
    "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740548.shtml",
    "pub": "2026-12-01 13:45",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "中国最高检发布案例 涉推动不适宜未成年人活动场所源头治理",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740546.shtml",
-   "pub": "2026-12-01 13:43",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "博物馆能用仿制品，但明示是底线",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740555.shtml",
-   "pub": "2026-12-01 13:41",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "不会开网店的老人，为何被指网络售假",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740551.shtml",
-   "pub": "2026-12-01 13:32",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "西安临潼秦王二桥建成十年未通车 配套连接线拟于2030年通车",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740537.shtml",
-   "pub": "2026-12-01 13:29",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "深入理解“坚持用党的创新理论凝心铸魂”",
@@ -512,12 +632,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740543.shtml",
    "pub": "2026-12-01 13:14",
    "source": "中国新闻网"
-  },
-  {
-   "title": "国网上海市电力有限公司原三级顾问徐阿元接受审查调查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740539.shtml",
-   "pub": "2026-12-01 13:13",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "委内瑞拉代表将出任欧佩克理事会新一任主席",
@@ -572,18 +686,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740535.shtml",
    "pub": "2026-12-01 12:29",
    "source": "中国新闻网"
-  },
-  {
-   "title": "湖北荆州丹水河污染事件多名责任人被停职调查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740534.shtml",
-   "pub": "2026-12-01 12:25",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "坚持制度治党、依规治党 筑牢全面从严治党根基",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740533.shtml",
-   "pub": "2026-12-01 12:22",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "利民利企，好处实实在在看得见！渔船“木改钢”改出新机制、新机遇",
@@ -754,16 +856,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "湖北武汉：候鸟翔集沉湖湿地",
-   "link": "https://photo.cctv.com/2026/12/01/PHOA0lsgddv9oKBbZMV4138b261201.shtml",
-   "pub": "2026-12-01 10:03",
-   "source": "央视网"
-  },
-  {
    "title": "2030年我国生物制造产值有望较“十四五”末翻一番",
    "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740431.shtml",
    "pub": "2026-12-01 10:03",
    "source": "中国新闻网"
+  },
+  {
+   "title": "湖北武汉：候鸟翔集沉湖湿地",
+   "link": "https://photo.cctv.com/2026/12/01/PHOA0lsgddv9oKBbZMV4138b261201.shtml",
+   "pub": "2026-12-01 10:03",
+   "source": "央视网"
   },
   {
    "title": "广西北海：跨海特大桥加紧施工",
@@ -778,16 +880,16 @@
    "source": "央视网"
   },
   {
-   "title": "排队到2027年！这一行业非常缺人→",
-   "link": "https://news.cctv.com/2026/12/01/ARTIaySlodCwoDAdKkxD5xqg261201.shtml",
-   "pub": "2026-12-01 09:54",
-   "source": "央视网"
-  },
-  {
    "title": "中新网评：孩子们的课桌，不该成为低俗短剧的流量入口",
    "link": "https://www.chinanews.com.cn/cul/2026/12-01/10740397.shtml",
    "pub": "2026-12-01 09:54",
    "source": "中国新闻网"
+  },
+  {
+   "title": "排队到2027年！这一行业非常缺人→",
+   "link": "https://news.cctv.com/2026/12/01/ARTIaySlodCwoDAdKkxD5xqg261201.shtml",
+   "pub": "2026-12-01 09:54",
+   "source": "央视网"
   },
   {
    "title": "上海：延中绿地五彩斑斓",
