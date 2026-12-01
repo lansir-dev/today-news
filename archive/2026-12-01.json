@@ -1,8 +1,26 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 18:05",
+ "fetched": "2026-12-01 18:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "喜报 | 《书香赞》入选“CMG央视好书”",
+   "link": "https://news.cctv.com/2026/12/01/ARTIPgRXhKtDISLZO000tI6f261201.shtml",
+   "pub": "2026-12-01 18:12",
+   "source": "央视网"
+  },
+  {
+   "title": "以防长重申解除哈马斯武装前加沙不会开始重建",
+   "link": "https://news.cctv.com/2026/12/01/ARTI4gb8J7eZtn5vzkTdmNyy261201.shtml",
+   "pub": "2026-12-01 18:06",
+   "source": "央视网"
+  },
+  {
+   "title": "西班牙官方公报发布皇家法令 首相桑切斯及其内阁成员正式解职",
+   "link": "https://news.cctv.com/2026/12/01/ARTIrK821Yk6crQx2O4K7imv261201.shtml",
+   "pub": "2026-12-01 18:06",
+   "source": "央视网"
+  },
   {
    "title": "中方将对49国单方面免签政策延期至2028年底 名单公布",
    "link": "https://news.cctv.com/2026/12/01/ARTI2ua0nNy64qPFB8PsdBWH261201.shtml",
