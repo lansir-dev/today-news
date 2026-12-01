@@ -1,8 +1,50 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 14:05",
+ "fetched": "2026-12-01 14:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "企业把工厂体验前置到雪场打出爆款 滑雪装备从“大众化”升级为“私人定制”",
+   "link": "https://news.cctv.com/2026/12/01/ARTIUzMEDDBBw1KJNOcpPfXI261201.shtml",
+   "pub": "2026-12-01 14:33",
+   "source": "央视网"
+  },
+  {
+   "title": "盘点老街老厂“新”账本 看存量空间持续释放新价值让百姓受益",
+   "link": "https://news.cctv.com/2026/12/01/ARTIwpYrqODX12xGyF47iwuh261201.shtml",
+   "pub": "2026-12-01 14:33",
+   "source": "央视网"
+  },
+  {
+   "title": "生物制造加快产业化 “技术转化+产销对接+供需匹配”助推更多新品首发首用",
+   "link": "https://news.cctv.com/2026/12/01/ARTIFViLs1m53US3yxNEjTYF261201.shtml",
+   "pub": "2026-12-01 14:33",
+   "source": "央视网"
+  },
+  {
+   "title": "算好生态与发展“长远账” “AI河长”让水乡治水从“治理”到“智理”",
+   "link": "https://news.cctv.com/2026/12/01/ARTIpxXqAlC5l4yyitpB4JvZ261201.shtml",
+   "pub": "2026-12-01 14:33",
+   "source": "央视网"
+  },
+  {
+   "title": "以水聚业态带动消费升级 清水激活古镇文旅消费生态价值转化提速",
+   "link": "https://news.cctv.com/2026/12/01/ARTIReeP1FIKP4CHwj8TWQJq261201.shtml",
+   "pub": "2026-12-01 14:32",
+   "source": "央视网"
+  },
+  {
+   "title": "朝鲜劳动党总书记、国务委员长金正恩抵达北京",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740581.shtml",
+   "pub": "2026-12-01 14:15",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“雪龙”号顺利抵达南极中山站固定冰外缘",
+   "link": "https://news.cctv.com/2026/12/01/ARTIqDB92Zi1T7EJcsfsPIsK261201.shtml",
+   "pub": "2026-12-01 14:12",
+   "source": "央视网"
+  },
   {
    "title": "（走进中国乡村）老锄头挖出新甜头：浙江山乡甘薯产业升级",
    "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740562.shtml",
@@ -110,6 +152,12 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740538.shtml",
    "pub": "2026-12-01 13:11",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "AI广告引发公众反感，根源何在？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740541.shtml",
+   "pub": "2026-12-01 13:09",
+   "source": "中国新闻网"
   },
   {
    "title": "西藏相关部门辟谣“相关经营场所突击检查”",
