@@ -1,8 +1,20 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 21:35",
+ "fetched": "2026-12-01 22:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "航行警告：渤海到黄海执行军事任务",
+   "link": "https://news.cctv.com/2026/12/01/ARTIGeMTA4O3rsNF9v45DimW261201.shtml",
+   "pub": "2026-12-01 22:00",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+   "link": "https://news.cctv.com/2026/12/01/ARTIP1CZCxSDkZEo89j4i9sE261201.shtml",
+   "pub": "2026-12-01 21:38",
+   "source": "央视网"
+  },
   {
    "title": "焦点访谈｜神舟载客归 逐梦探苍穹",
    "link": "https://news.cctv.com/2026/12/01/ARTII1kvwsE0q9VDta1qyeAA261201.shtml",
