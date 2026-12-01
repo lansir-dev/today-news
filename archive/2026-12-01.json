@@ -1,8 +1,44 @@
 {
  "day": "2026-12-01",
- "fetched": "2026-12-01 17:42",
+ "fetched": "2026-12-01 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中方将对49国单方面免签政策延期至2028年底 名单公布",
+   "link": "https://news.cctv.com/2026/12/01/ARTI2ua0nNy64qPFB8PsdBWH261201.shtml",
+   "pub": "2026-12-01 17:55",
+   "source": "央视网"
+  },
+  {
+   "title": "前三季度4.6%，这个增速怎么看？",
+   "link": "https://news.cctv.com/2026/12/01/ARTIlv5UyD5ROLqBs5XDnEle261201.shtml",
+   "pub": "2026-12-01 17:50",
+   "source": "央视网"
+  },
+  {
+   "title": "写在神舟二十三号载人飞船返回地球之际",
+   "link": "https://news.cctv.com/2026/12/01/ARTIBE3qgx7dNF9PBSumaeI3261201.shtml",
+   "pub": "2026-12-01 17:48",
+   "source": "央视网"
+  },
+  {
+   "title": "江河保护治理格局实现整体性重构（权威发布）",
+   "link": "https://news.cctv.com/2026/12/01/ARTI3APYaQbBmMo9S006eidV261201.shtml",
+   "pub": "2026-12-01 17:45",
+   "source": "央视网"
+  },
+  {
+   "title": "同心致远，共赴中国—东盟“3.0之约”（和音）",
+   "link": "https://news.cctv.com/2026/12/01/ARTIJtdhFvDbqVYFLlyZlwuE261201.shtml",
+   "pub": "2026-12-01 17:44",
+   "source": "央视网"
+  },
+  {
+   "title": "“你我心里响的是同一段旋律”（现场评论·铸牢共同体 中华一家亲）",
+   "link": "https://news.cctv.com/2026/12/01/ARTIhzDdIKOz0IAEhywPCa1a261201.shtml",
+   "pub": "2026-12-01 17:43",
+   "source": "央视网"
+  },
   {
    "title": "从一席绿叶宴吃懂中餐申遗的底气",
    "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740768.shtml",
@@ -376,7 +412,7 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "外交部回应美国发布中国营商环境警示 ：坚决反对",
+   "title": "外交部回应美国发布中国营商环境警示：坚决反对",
    "link": "https://news.cctv.com/2026/12/01/ARTIq4segeqW3p5KBIiVoDL4261201.shtml",
    "pub": "2026-12-01 15:36",
    "source": "央视网"
