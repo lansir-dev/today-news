@@ -1,8 +1,50 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 13:05",
+ "fetched": "2026-12-02 13:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "台舆论怒斥日本长崎将把南京大屠杀改称“南京事件”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741276.shtml",
+   "pub": "2026-12-02 13:32",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "转卖亡夫剩余止痛药牟利 女子获刑六个月",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741281.shtml",
+   "pub": "2026-12-02 13:32",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "警方提醒：身份证后4位千万别乱发！",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741277.shtml",
+   "pub": "2026-12-02 13:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "第一批重要水利遗产名单公布 都江堰等入选",
+   "link": "https://news.cctv.com/2026/12/02/ARTIcaFHcV9yLlEBhyWJV1rg261202.shtml",
+   "pub": "2026-12-02 13:21",
+   "source": "央视网"
+  },
+  {
+   "title": "外媒：萨伊契奇获候选人提名，将参加塞尔维亚总统选举",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741268.shtml",
+   "pub": "2026-12-02 13:20",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "个人信息明码标价 居民楼里藏着个人信息咨询“生意”",
+   "link": "https://www.chinanews.com.cn/fz/2026/12-02/10741273.shtml",
+   "pub": "2026-12-02 13:15",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "为他们打通职称申报“最后一公里”，意义何在？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741269.shtml",
+   "pub": "2026-12-02 13:09",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "495万个智能体“上岗” AI开始自己干活了",
    "link": "https://news.cctv.com/2026/12/02/ARTIcenAMwuzljS5NixjYVaq261202.shtml",
@@ -14,6 +56,12 @@
    "link": "https://military.cctv.com/2026/12/02/ARTIzR3eb8KDsxCTNKv3kJSV261202.shtml",
    "pub": "2026-12-02 13:01",
    "source": "央视网"
+  },
+  {
+   "title": "国家体育总局：着力推动“三大球”改革振兴",
+   "link": "https://www.chinanews.com.cn/ty/2026/12-02/10741263.shtml",
+   "pub": "2026-12-02 13:00",
+   "source": "中国新闻网"
   },
   {
    "title": "国台办回应尊重台湾人民选择言论",
@@ -40,22 +88,22 @@
    "source": "中国新闻网·国际"
   },
   {
+   "title": "一艘移民船在毛里塔尼亚海岸附近倾覆 致上百人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741250.shtml",
+   "pub": "2026-12-02 12:52",
+   "source": "中国新闻网"
+  },
+  {
    "title": "中国官方：依法加强对查封、扣押、冻结等强制措施监督",
    "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741259.shtml",
    "pub": "2026-12-02 12:52",
    "source": "中国新闻网·国内"
   },
   {
-   "title": "一艘移民船在毛里塔尼亚海岸附近倾覆 致上百人死亡",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741250.shtml",
-   "pub": "2026-12-02 12:52",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "第一批重要水利遗产名单公布 都江堰等36项水利遗产入选",
    "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741255.shtml",
    "pub": "2026-12-02 12:51",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "萨尔瓦多法院集中审判563名黑帮头目",
@@ -79,7 +127,7 @@
    "title": "云南元阳“4·30”较大道路交通事故调查报告发布",
    "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741261.shtml",
    "pub": "2026-12-02 12:45",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "张耀光同志逝世",
@@ -115,7 +163,7 @@
    "title": "5美元到万亿商业帝国：“股神”的传奇一生",
    "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741251.shtml",
    "pub": "2026-12-02 12:10",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "第四次全国农业普查宣传月在北京启动 现场登记2027年1月1日全面开启",
@@ -199,7 +247,7 @@
    "title": "中国完成国内激光通信最高速率无线实验验证 助力卫星网络高速通信",
    "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741235.shtml",
    "pub": "2026-12-02 11:40",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国内"
   },
   {
    "title": "国家广播电视总局推进微短剧专项治理",
@@ -445,12 +493,6 @@
    "title": "国台办：民进党对美国强征关税点头哈腰",
    "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741159.shtml",
    "pub": "2026-12-02 10:45",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "国台办回应台陆委会涉张凌赫赴台言论：敦促顺应两岸同胞交流意愿 摒弃政治操弄",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741158.shtml",
-   "pub": "2026-12-02 10:44",
    "source": "中国新闻网·国内"
   },
   {
@@ -907,12 +949,6 @@
    "title": "“中餐”申遗成功！外媒：中餐早已融入世界",
    "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741037.shtml",
    "pub": "2026-12-02 00:44",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "“承诺落地生根”中国—东盟自贸开启新篇章",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741036.shtml",
-   "pub": "2026-12-02 00:37",
    "source": "中国新闻网·国际"
   }
  ],
