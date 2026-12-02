@@ -1,8 +1,26 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 16:05",
+ "fetched": "2026-12-02 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "广西博白警方通报“一珠宝店发生抢劫案”：已抓获一名犯罪嫌疑人",
+   "link": "https://news.cctv.com/2026/12/02/ARTIZz97XqCAeb1bWri490r9261202.shtml",
+   "pub": "2026-12-02 16:28",
+   "source": "央视网"
+  },
+  {
+   "title": "“中餐”申遗成功 与世界共品跨越千年的中华饮食智慧",
+   "link": "https://news.cctv.com/2026/12/02/ARTIMovQ7fknXjTDmEocSFsJ261202.shtml",
+   "pub": "2026-12-02 16:26",
+   "source": "央视网"
+  },
+  {
+   "title": "官方：涉哈尔滨洗浴中心警方通报系谣言",
+   "link": "https://news.cctv.com/2026/12/02/ARTIrgxB6r0yzoQJ9lVrXktN261202.shtml",
+   "pub": "2026-12-02 16:25",
+   "source": "央视网"
+  },
   {
    "title": "政策红利激活消费“新”动能 “真金白银”补贴惠及百姓乐享“焕”新",
    "link": "https://news.cctv.com/2026/12/02/ARTI7lrnxD01JBCHFyqAKL6Q261202.shtml",
