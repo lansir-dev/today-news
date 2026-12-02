@@ -1,8 +1,32 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 19:05",
+ "fetched": "2026-12-02 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "《习近平谈治国理政》第五卷阿拉伯文版埃及推介会在开罗举行",
+   "link": "https://news.cctv.com/2026/12/02/ARTIJLZu8hkL0sdwzAsLliZU261202.shtml",
+   "pub": "2026-12-02 19:31",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平复信“读懂中国之友”",
+   "link": "https://news.cctv.com/2026/12/02/ARTIREOWCqSbDA44O3FvxNz8261202.shtml",
+   "pub": "2026-12-02 19:29",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+   "link": "https://news.cctv.com/2026/12/02/ARTI765Tp2VL3Txio3r3nT6T261202.shtml",
+   "pub": "2026-12-02 19:25",
+   "source": "央视网"
+  },
+  {
+   "title": "原四川银监局党委书记、局长王泽平受贿案一审宣判",
+   "link": "https://news.cctv.com/2026/12/02/ARTITQzlCZPC4X15qZ31Qmbf261202.shtml",
+   "pub": "2026-12-02 19:15",
+   "source": "央视网"
+  },
   {
    "title": "美国务卿：美在欧军事部署审查报告将“很快”公布",
    "link": "https://news.cctv.com/2026/12/02/ARTIVRdynGDgGtGi3GpBb3y5261202.shtml",
