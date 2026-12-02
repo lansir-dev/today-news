@@ -1,8 +1,26 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 20:35",
+ "fetched": "2026-12-02 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国公民所乘车辆被砸抢 中国驻津巴布韦使馆发布安全提醒",
+   "link": "https://news.cctv.com/2026/12/02/ARTI7G0Roq6lBnAylRKKeKqg261202.shtml",
+   "pub": "2026-12-02 20:58",
+   "source": "央视网"
+  },
+  {
+   "title": "广东省江门市委原常委、市纪委原书记李志被“双开”",
+   "link": "https://news.cctv.com/2026/12/02/ARTIWdRJTMscRImiEoc44qtB261202.shtml",
+   "pub": "2026-12-02 20:57",
+   "source": "央视网"
+  },
+  {
+   "title": "中国篮协辟谣：“某位球员是主教练干儿子”“国家队内部不和”系不实言论",
+   "link": "https://news.cctv.com/2026/12/02/ARTIeZyqXgBP95ip2ZraEsuh261202.shtml",
+   "pub": "2026-12-02 20:56",
+   "source": "央视网"
+  },
   {
    "title": "民建十二届五中全会在京开幕",
    "link": "https://news.cctv.com/2026/12/02/ARTI3XsE5w4pHwaOHgvHM9AM261202.shtml",
