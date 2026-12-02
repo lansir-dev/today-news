@@ -1,8 +1,38 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 21:35",
+ "fetched": "2026-12-02 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "海南离岛免税购物金额累计突破3000亿元",
+   "link": "https://news.cctv.com/2026/12/02/ARTIr5hrXxtMfoVEduaYexal261202.shtml",
+   "pub": "2026-12-02 22:02",
+   "source": "央视网"
+  },
+  {
+   "title": "霍尔木兹海峡一液化天然气运输船遭不明飞行物袭击",
+   "link": "https://news.cctv.com/2026/12/02/ARTIUzT8fHDTtYWHAM0MKk8I261202.shtml",
+   "pub": "2026-12-02 21:59",
+   "source": "央视网"
+  },
+  {
+   "title": "国际移民组织说毛里塔尼亚沿海船只倾覆恐致百余人遇难",
+   "link": "https://news.cctv.com/2026/12/02/ARTI2d7nsOUZUq4lcPgq39uQ261202.shtml",
+   "pub": "2026-12-02 21:55",
+   "source": "央视网"
+  },
+  {
+   "title": "扎哈罗娃：俄罗斯不会向乌克兰进行任何“赔偿”",
+   "link": "https://news.cctv.com/2026/12/02/ARTI5E9z2o2KfpmsYXZiouhc261202.shtml",
+   "pub": "2026-12-02 21:54",
+   "source": "央视网"
+  },
+  {
+   "title": "法国与荷兰就核威慑合作框架达成一致",
+   "link": "https://news.cctv.com/2026/12/02/ARTIcnjlhWOqcLSS315nUzfI261202.shtml",
+   "pub": "2026-12-02 21:52",
+   "source": "央视网"
+  },
   {
    "title": "焦点访谈｜河长制推行十周年：看“一河清水”到“幸福河湖”的蝶变",
    "link": "https://news.cctv.com/2026/12/02/ARTIVOtyr251rCx3X8TsSZn8261202.shtml",
