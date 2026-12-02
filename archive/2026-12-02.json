@@ -1,8 +1,14 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 21:05",
+ "fetched": "2026-12-02 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "焦点访谈｜河长制推行十周年：看“一河清水”到“幸福河湖”的蝶变",
+   "link": "https://news.cctv.com/2026/12/02/ARTIVOtyr251rCx3X8TsSZn8261202.shtml",
+   "pub": "2026-12-02 21:33",
+   "source": "央视网"
+  },
   {
    "title": "中国公民所乘车辆被砸抢 中国驻津巴布韦使馆发布安全提醒",
    "link": "https://news.cctv.com/2026/12/02/ARTI7G0Roq6lBnAylRKKeKqg261202.shtml",
