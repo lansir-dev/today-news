@@ -1,13 +1,79 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 14:05",
+ "fetched": "2026-12-02 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
   {
    "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741288.shtml",
-   "pub": "2026-12-02 13:55",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741305.shtml",
+   "pub": "2026-12-02 14:31",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "联合国教科文组织文化助理总干事高度评价中国非遗保护实践",
+   "link": "https://news.cctv.com/2026/12/02/ARTIOfpV2a7GrUeOezKtS4S5261202.shtml",
+   "pub": "2026-12-02 14:29",
+   "source": "央视网"
+  },
+  {
+   "title": "内塔尼亚胡动员“最后一搏” 正直党斥煽风点火",
+   "link": "https://news.cctv.com/2026/12/02/ARTIBcKsyk0vw5urtB7ab0BY261202.shtml",
+   "pub": "2026-12-02 14:22",
+   "source": "央视网"
+  },
+  {
+   "title": "贵州印发“一规则”“一清单” 推进慈善组织综合监管",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741310.shtml",
+   "pub": "2026-12-02 14:20",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "楼盘烂尾千余户业主无房可收，府院协调实现保交楼",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741307.shtml",
+   "pub": "2026-12-02 14:16",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "三千多人办卡充值的珠宝店破产，卡里的钱怎么办？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741306.shtml",
+   "pub": "2026-12-02 14:15",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "浙江公布2026年缩小“三大差距”标志性成果",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741302.shtml",
+   "pub": "2026-12-02 14:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "国台办以四个“不会改变”回应“九合一”选举结果",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741298.shtml",
+   "pub": "2026-12-02 14:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "民生一件事 | 把家长“操心事”办成教育“暖心事” 多方合力守护孩子就学",
+   "link": "https://news.cctv.com/2026/12/02/ARTI0qdt2ZIPpSWnjDA6W6J5261202.shtml",
+   "pub": "2026-12-02 14:08",
+   "source": "央视网"
+  },
+  {
+   "title": "中越边境归春河畔焕新颜",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741295.shtml",
+   "pub": "2026-12-02 14:05",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "国家体育总局：明确多元化国家队办队模式",
+   "link": "https://news.cctv.com/2026/12/02/ARTInigBI4PJCQOvAmFRnslw261202.shtml",
+   "pub": "2026-12-02 14:05",
+   "source": "央视网"
+  },
+  {
+   "title": "电热毯、“小太阳”使用不当隐患大！消防试验警示取暖安全",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741296.shtml",
+   "pub": "2026-12-02 14:01",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "第十三届中国－中亚合作论坛在南京开幕",
@@ -502,28 +568,10 @@
    "source": "央视网"
   },
   {
-   "title": "白皮书：中国持续强化残疾人权益法治保障",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741165.shtml",
-   "pub": "2026-12-02 10:50",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "从APEC围巾，感悟传统产业“也能发展新质生产力”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741123.shtml",
-   "pub": "2026-12-02 10:47",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "通山海、汇机遇、聚民心 中老铁路 “黄金大通道”效应持续放大",
    "link": "https://news.cctv.com/2026/12/02/ARTIHOKdEejbooWutc5rsaRB261202.shtml",
    "pub": "2026-12-02 10:47",
    "source": "央视网"
-  },
-  {
-   "title": "最高人民法院发布破产审判领域典型案例",
-   "link": "https://www.chinanews.com.cn/fz/2026/12-02/10741132.shtml",
-   "pub": "2026-12-02 10:36",
-   "source": "中国新闻网"
   },
   {
    "title": "多元服务点亮实体书店“灯火” 拓展公共阅读空间让书香触手可及",
@@ -955,13 +1003,7 @@
    "title": "消息人士：日本政府考虑删除武器出口文件中核相关表述",
    "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741040.shtml",
    "pub": "2026-12-02 01:01",
-   "source": "中国新闻网"
-  },
-  {
-   "title": "定轴高光美瞳，是拍照神器还是伤眼隐患？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741038.shtml",
-   "pub": "2026-12-02 00:57",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网·国际"
   }
  ],
  "ai": []
