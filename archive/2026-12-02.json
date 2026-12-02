@@ -1,13 +1,73 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 14:35",
+ "fetched": "2026-12-02 15:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国驻哈使领馆提醒跨境运输司机注意冬季出行安全",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741342.shtml",
+   "pub": "2026-12-02 14:57",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "2026 WebNovel全球年度征文大赛颁奖典礼在伦敦举行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741335.shtml",
+   "pub": "2026-12-02 14:56",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "如何让无酒精饮品口感更像酒？机器学习鉴定出可添加混合物成分",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741332.shtml",
+   "pub": "2026-12-02 14:56",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "柬埔寨新增艾滋病病毒感染人数实现大幅下降",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741311.shtml",
+   "pub": "2026-12-02 14:54",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "11月份全国蔬菜价格环比小幅下降 “菜篮子”供应总体充足",
+   "link": "https://news.cctv.com/2026/12/02/ARTIIIwwJVhLQAgnVKJqhgHm261202.shtml",
+   "pub": "2026-12-02 14:54",
+   "source": "央视网"
+  },
+  {
+   "title": "再谈张凌赫赴台 国台办要求正视民众期盼",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741339.shtml",
+   "pub": "2026-12-02 14:53",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "12月初罕见大回暖，暗藏断崖式寒潮风险",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741336.shtml",
+   "pub": "2026-12-02 14:45",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "四川都江堰、东风堰入选水利部首批重要水利遗产",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741333.shtml",
+   "pub": "2026-12-02 14:44",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "广东食品安全治理的深层逻辑：让好产品卖出好价钱",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741331.shtml",
+   "pub": "2026-12-02 14:39",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
    "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741305.shtml",
    "pub": "2026-12-02 14:31",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "以“狗抓兔子”为噱头设赌 沈阳警方铲除“村霸式”涉恶团伙",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741323.shtml",
+   "pub": "2026-12-02 14:31",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "联合国教科文组织文化助理总干事高度评价中国非遗保护实践",
@@ -74,6 +134,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741296.shtml",
    "pub": "2026-12-02 14:01",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "近六百年过去，人们为何仍在给于谦写信？",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-02/10741292.shtml",
+   "pub": "2026-12-02 13:57",
+   "source": "中国新闻网"
   },
   {
    "title": "第十三届中国－中亚合作论坛在南京开幕",
@@ -502,22 +568,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "周杰伦转发多则“中国台北”贴文 国台办回应",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741183.shtml",
-   "pub": "2026-12-02 11:05",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "最高检、公安部联合发布《关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》",
    "link": "https://news.cctv.com/2026/12/02/ARTI44z7cq0pW0TH94Kr5MyW261202.shtml",
    "pub": "2026-12-02 11:04",
    "source": "央视网"
-  },
-  {
-   "title": "国台办回应赖清德造势前现场播放大陆爱国歌曲",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741181.shtml",
-   "pub": "2026-12-02 11:01",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "中美专家联合随访巴基斯坦术后患者 跨国诊疗闭环在天津完成",
@@ -952,18 +1006,6 @@
    "source": "央视网"
   },
   {
-   "title": "特朗普：美国无意与伊朗达成协议以结束冲突",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741057.shtml",
-   "pub": "2026-12-02 06:40",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "伊朗放话若再开战将瞄准美方经济目标 特朗普：已无意与伊达成协议",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741056.shtml",
-   "pub": "2026-12-02 06:36",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "古特雷斯称不会留任联合国秘书长",
    "link": "https://news.cctv.com/2026/12/02/ARTITjWjzkwZUQgutl4EHEhu261202.shtml",
    "pub": "2026-12-02 06:29",
@@ -974,36 +1016,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741050.shtml",
    "pub": "2026-12-02 01:35",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "世界艾滋病日：织密“服务网”“关爱网”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741048.shtml",
-   "pub": "2026-12-02 01:31",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "“不开票不用报税”“白条能抵成本”？别让这些“习惯性操作”变成偷税！",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741047.shtml",
-   "pub": "2026-12-02 01:18",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "如何一眼看清买的是不是“贴牌”食品？新规明确",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741046.shtml",
-   "pub": "2026-12-02 01:15",
-   "source": "中国新闻网"
-  },
-  {
-   "title": "中餐申遗成功！一餐通山海 看美食如何搭起文明交流之桥",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741043.shtml",
-   "pub": "2026-12-02 01:09",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "消息人士：日本政府考虑删除武器出口文件中核相关表述",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741040.shtml",
-   "pub": "2026-12-02 01:01",
-   "source": "中国新闻网·国际"
   }
  ],
  "ai": []
