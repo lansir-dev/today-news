@@ -1,8 +1,14 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 16:35",
+ "fetched": "2026-12-02 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "至味是中餐 | 一双筷子，藏着怎样的中式礼仪？",
+   "link": "https://news.cctv.com/2026/12/02/ARTIkH6P8fc37JcB0s1zlkz9261202.shtml",
+   "pub": "2026-12-02 17:19",
+   "source": "央视网"
+  },
   {
    "title": "广西博白警方通报“一珠宝店发生抢劫案”：已抓获一名犯罪嫌疑人",
    "link": "https://news.cctv.com/2026/12/02/ARTIZz97XqCAeb1bWri490r9261202.shtml",
@@ -10,7 +16,7 @@
    "source": "央视网"
   },
   {
-   "title": "“中餐”申遗成功 与世界共品跨越千年的中华饮食智慧",
+   "title": "“中餐”申遗成功 让世界看见一餐一饭里的中国文化",
    "link": "https://news.cctv.com/2026/12/02/ARTIMovQ7fknXjTDmEocSFsJ261202.shtml",
    "pub": "2026-12-02 16:26",
    "source": "央视网"
