@@ -1,0 +1,842 @@
+{
+ "day": "2026-12-02",
+ "fetched": "2026-12-02 11:59",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
+ "items": [
+  {
+   "title": "文旅新探丨上山博物馆：一万年前“稻花香”",
+   "link": "https://news.cctv.com/2026/12/02/ARTI4UcnGmdaouWBUyxDkS2C261202.shtml",
+   "pub": "2026-12-02 11:57",
+   "source": "央视网"
+  },
+  {
+   "title": "个人放弃休年休假 可以要求单位补偿吗？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741244.shtml",
+   "pub": "2026-12-02 11:51",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "泰国前总理他信涉嫌冒犯君主罪案二审维持无罪判决",
+   "link": "https://news.cctv.com/2026/12/02/ARTIVU3fmrwMEJZfUHaD6mwf261202.shtml",
+   "pub": "2026-12-02 11:50",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗议长：伊朗与中国在各领域持续深化合作",
+   "link": "https://news.cctv.com/2026/12/02/ARTIrAnmG7tAfWfIslPIFgXs261202.shtml",
+   "pub": "2026-12-02 11:50",
+   "source": "央视网"
+  },
+  {
+   "title": "二十年来，中国残疾人事业迈上新台阶、取得新成就",
+   "link": "https://news.cctv.com/2026/12/02/ARTILOPg5jba6hczQz3AoSC5261202.shtml",
+   "pub": "2026-12-02 11:46",
+   "source": "央视网"
+  },
+  {
+   "title": "A股午评：超3400只个股上涨，三大指数集体收涨",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741242.shtml",
+   "pub": "2026-12-02 11:43",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "为国际非遗保护事业贡献中国智慧",
+   "link": "https://news.cctv.com/2026/12/02/ARTIClEPyS9dvOCFlcJwMgtW261202.shtml",
+   "pub": "2026-12-02 11:43",
+   "source": "央视网"
+  },
+  {
+   "title": "“中餐”申遗成功：世界共品烟火中国",
+   "link": "https://news.cctv.com/2026/12/02/ARTIzrJPBYWOttz2VQ5DzoNI261202.shtml",
+   "pub": "2026-12-02 11:43",
+   "source": "央视网"
+  },
+  {
+   "title": "国际随笔丨中餐申遗，一桌菜里的中国与世界",
+   "link": "https://news.cctv.com/2026/12/02/ARTIHluzlGiwzrlfNUW8T3FZ261202.shtml",
+   "pub": "2026-12-02 11:43",
+   "source": "央视网"
+  },
+  {
+   "title": "“股神”也会赔钱！巴菲特账本上的“错题集”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741241.shtml",
+   "pub": "2026-12-02 11:41",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中国完成国内激光通信最高速率无线实验验证 助力卫星网络高速通信",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741235.shtml",
+   "pub": "2026-12-02 11:40",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "国家广播电视总局推进微短剧专项治理",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741237.shtml",
+   "pub": "2026-12-02 11:38",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "安来高速湖北段168公里全面建成",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741221.shtml",
+   "pub": "2026-12-02 11:35",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "民生一件事 | 做好治堵“加减法” 畅通医院门前交通“最后一公里”",
+   "link": "https://news.cctv.com/2026/12/02/ARTIzjRVuFkwtQQ9YFJhwsYc261202.shtml",
+   "pub": "2026-12-02 11:26",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈丨天宫寄回“奋斗、幸福、友谊”礼包 航天合作结出新成果",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741218.shtml",
+   "pub": "2026-12-02 11:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办：沈伯洋就是外部势力安插在台湾的一枚棋子",
+   "link": "https://news.cctv.com/2026/12/02/ARTIYTmcuyEoAsYslzqBjPWl261202.shtml",
+   "pub": "2026-12-02 11:23",
+   "source": "央视网"
+  },
+  {
+   "title": "（乡村行·看振兴）山乡仰星河：吉林乡村做热“星空经济”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741203.shtml",
+   "pub": "2026-12-02 11:21",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "免签红利集中释放 民航业迎来“双向回暖”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741208.shtml",
+   "pub": "2026-12-02 11:20",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "今年前10个月四川法院执结45.74万件 同比增长10.3%",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741200.shtml",
+   "pub": "2026-12-02 11:20",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "河长制十年，幸福河湖有“数”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741207.shtml",
+   "pub": "2026-12-02 11:19",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国队2:4不敌塞尔维亚队 无缘U17世界杯16强",
+   "link": "https://www.chinanews.com.cn/ty/2026/12-02/10741190.shtml",
+   "pub": "2026-12-02 11:18",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "【央视快评】推动建设更高水平的社会主义法治国家",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741153.shtml",
+   "pub": "2026-12-02 11:17",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "此行间·这首友谊之歌，见证中朝传统友好“百尺竿头更进一步”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741149.shtml",
+   "pub": "2026-12-02 11:17",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "青海祁连：“绿色娘子军”扎根祁连山守护青绿",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741198.shtml",
+   "pub": "2026-12-02 11:17",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“蝙蝠侠失去了他的管家”，英国知名演员迈克尔·凯恩去世",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-02/10741188.shtml",
+   "pub": "2026-12-02 11:15",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "《残疾人权利公约》通过20周年 一组数据看成就",
+   "link": "https://news.cctv.com/2026/12/02/ARTIPqLI4yKofmzCGIT5GR5V261202.shtml",
+   "pub": "2026-12-02 11:15",
+   "source": "央视网"
+  },
+  {
+   "title": "五万英魂铺就的渡口丨“史诗长征”·广西篇",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741162.shtml",
+   "pub": "2026-12-02 11:12",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "安徽黟县：冬日古村人气旺",
+   "link": "https://photo.cctv.com/2026/12/02/PHOAZWx9XNG2YavGG9TLNfn4261202.shtml",
+   "pub": "2026-12-02 11:08",
+   "source": "央视网"
+  },
+  {
+   "title": "国台办批民进党修“恶法”偷渡“两国论”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741185.shtml",
+   "pub": "2026-12-02 11:07",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "苏州：天平山“五彩枫”层林尽染迎客来",
+   "link": "https://photo.cctv.com/2026/12/02/PHOAftICSZt2l59KzhO7I6T0261202.shtml",
+   "pub": "2026-12-02 11:07",
+   "source": "央视网"
+  },
+  {
+   "title": "让百姓出行更畅通、更有序、更安全",
+   "link": "https://news.cctv.com/2026/12/02/ARTIPLc7P1gZGcWGPMZ79jS0261202.shtml",
+   "pub": "2026-12-02 11:06",
+   "source": "央视网"
+  },
+  {
+   "title": "央行这两部新规，将如何影响你的“钱袋子”",
+   "link": "https://news.cctv.com/2026/12/02/ARTIoUpMXoNcgYMZKtiYYY9i261202.shtml",
+   "pub": "2026-12-02 11:06",
+   "source": "央视网"
+  },
+  {
+   "title": "超强厄尔尼诺影响正加强，多部门积极应对",
+   "link": "https://news.cctv.com/2026/12/02/ARTIPYuytrpAJ2rIO3a9KbTJ261202.shtml",
+   "pub": "2026-12-02 11:06",
+   "source": "央视网"
+  },
+  {
+   "title": "当心！这个助眠方法让听力受伤害 | 科普时间",
+   "link": "https://news.cctv.com/2026/12/02/ARTIO4XHkHQgQ7jy6sseBGNz261202.shtml",
+   "pub": "2026-12-02 11:06",
+   "source": "央视网"
+  },
+  {
+   "title": "民进党对大陆芯片出口管制被批",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741184.shtml",
+   "pub": "2026-12-02 11:05",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "周杰伦转发多则“中国台北”贴文 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741183.shtml",
+   "pub": "2026-12-02 11:05",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "最高检、公安部联合发布《关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》",
+   "link": "https://news.cctv.com/2026/12/02/ARTI44z7cq0pW0TH94Kr5MyW261202.shtml",
+   "pub": "2026-12-02 11:04",
+   "source": "央视网"
+  },
+  {
+   "title": "国台办回应赖清德造势前现场播放大陆爱国歌曲",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741181.shtml",
+   "pub": "2026-12-02 11:01",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中美专家联合随访巴基斯坦术后患者 跨国诊疗闭环在天津完成",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741169.shtml",
+   "pub": "2026-12-02 11:01",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "广西柳江：特色活动润童心",
+   "link": "https://photo.cctv.com/2026/12/02/PHOAGFQQdf9rbrEvPXwwmHEg261202.shtml",
+   "pub": "2026-12-02 11:01",
+   "source": "央视网"
+  },
+  {
+   "title": "克林顿夫妇发文悼念巴菲特：会怀念他的智慧和幽默",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741174.shtml",
+   "pub": "2026-12-02 10:59",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "田湾核电7号机组正式投产",
+   "link": "https://photo.cctv.com/2026/12/02/PHOAKehY245XvwrEM12X41ym261202.shtml",
+   "pub": "2026-12-02 10:59",
+   "source": "央视网"
+  },
+  {
+   "title": "中老铁路城市联盟新增3个成员 多项合作成果在昆明达成",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741171.shtml",
+   "pub": "2026-12-02 10:58",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "美国苹果公司执行董事长蒂姆·库克发文哀悼沃伦·巴菲特",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741172.shtml",
+   "pub": "2026-12-02 10:57",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "2026年“读懂中国”国际会议在广州举办 李书磊宣读习近平主席复信并发表主旨演讲",
+   "link": "https://news.cctv.com/2026/12/02/ARTIWVwclUUQ6S2aTUMpPjr4261202.shtml",
+   "pub": "2026-12-02 10:53",
+   "source": "央视网"
+  },
+  {
+   "title": "今年以来累计破获相关案件80余起 北京警方聚焦民生消费领域开展打击整治",
+   "link": "https://news.cctv.com/2026/12/02/ARTIGWScEAaZbryyyMQIWVO8261202.shtml",
+   "pub": "2026-12-02 10:52",
+   "source": "央视网"
+  },
+  {
+   "title": "白皮书：中国持续强化残疾人权益法治保障",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741165.shtml",
+   "pub": "2026-12-02 10:50",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "从APEC围巾，感悟传统产业“也能发展新质生产力”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741123.shtml",
+   "pub": "2026-12-02 10:47",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办强调“小三通”非所谓国际旅游线",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741163.shtml",
+   "pub": "2026-12-02 10:47",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "通山海、汇机遇、聚民心 中老铁路 “黄金大通道”效应持续放大",
+   "link": "https://news.cctv.com/2026/12/02/ARTIHOKdEejbooWutc5rsaRB261202.shtml",
+   "pub": "2026-12-02 10:47",
+   "source": "央视网"
+  },
+  {
+   "title": "国台办回应台湾蛋价创“缺蛋潮”新高",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741160.shtml",
+   "pub": "2026-12-02 10:45",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办：民进党对美国强征关税点头哈腰",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741159.shtml",
+   "pub": "2026-12-02 10:45",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办回应台陆委会涉张凌赫赴台言论：敦促顺应两岸同胞交流意愿 摒弃政治操弄",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741158.shtml",
+   "pub": "2026-12-02 10:44",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "台媒曝沈伯洋接受索罗斯巨额补助 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741157.shtml",
+   "pub": "2026-12-02 10:44",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办批民进党打压两岸教育交流",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741156.shtml",
+   "pub": "2026-12-02 10:43",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "台当局扬言张凌赫赴台已无可能 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741155.shtml",
+   "pub": "2026-12-02 10:42",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "事关“查扣冻”等 最高检、公安部发布意见",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741136.shtml",
+   "pub": "2026-12-02 10:40",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "最高人民法院发布破产审判领域典型案例",
+   "link": "https://www.chinanews.com.cn/fz/2026/12-02/10741132.shtml",
+   "pub": "2026-12-02 10:36",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "国台办：回应台湾业者期待 新一批台湾番荔枝果园完成注册",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741148.shtml",
+   "pub": "2026-12-02 10:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "多元服务点亮实体书店“灯火” 拓展公共阅读空间让书香触手可及",
+   "link": "https://news.cctv.com/2026/12/02/ARTII9u1ctT8clnXegWbQndv261202.shtml",
+   "pub": "2026-12-02 10:34",
+   "source": "央视网"
+  },
+  {
+   "title": "台胞期盼参与大陆载人航天工程 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741147.shtml",
+   "pub": "2026-12-02 10:33",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办：民进党当局持续“跪美卖台” 牺牲台产业利益",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741142.shtml",
+   "pub": "2026-12-02 10:29",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "习近平复信“读懂中国之友”",
+   "link": "https://news.cctv.com/2026/12/02/ARTIrW8N8D8q2MUGIu2P0izE261202.shtml",
+   "pub": "2026-12-02 10:28",
+   "source": "央视网"
+  },
+  {
+   "title": "比尔·盖茨、库克、纳德拉、所罗门等商界领袖悼念巴菲特",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741141.shtml",
+   "pub": "2026-12-02 10:26",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "20年间增长7倍多 残疾人家庭收入稳步提升",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741140.shtml",
+   "pub": "2026-12-02 10:26",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "国台办回应两岸短视频交流被污名化",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741139.shtml",
+   "pub": "2026-12-02 10:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办：民进党当局污蔑抹黑大陆 目的是阻挠两岸同胞走近走亲",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741137.shtml",
+   "pub": "2026-12-02 10:21",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "6600家、超1.2万亿元！我国人工智能产业规模迈上新台阶",
+   "link": "https://news.cctv.com/2026/12/02/ARTInxQpnsW3i68DFsTDeq3x261202.shtml",
+   "pub": "2026-12-02 10:18",
+   "source": "央视网"
+  },
+  {
+   "title": "黄仁勋接受超8小时质询 特朗普：应该让他回到正事上",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741133.shtml",
+   "pub": "2026-12-02 10:14",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "特朗普：美国无意寻求与伊朗达成协议",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741112.shtml",
+   "pub": "2026-12-02 10:12",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "美国著名投资人巴菲特去世 终年96岁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741103.shtml",
+   "pub": "2026-12-02 10:11",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "南非力争2030年实现艾滋、结核防治资金自主",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741069.shtml",
+   "pub": "2026-12-02 10:11",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "五大看点共赴花期—《平安行2026》12月2日晚间播出",
+   "link": "https://news.cctv.com/2026/12/02/ARTImXQItKQSMwLtLJLlnvL0261202.shtml",
+   "pub": "2026-12-02 10:08",
+   "source": "央视网"
+  },
+  {
+   "title": "最高法发布破产审判领域典型案例",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741129.shtml",
+   "pub": "2026-12-02 10:06",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书发布",
+   "link": "https://news.cctv.com/2026/12/02/ARTImJa8PnUOhWCOVJ0q4FbH261202.shtml",
+   "pub": "2026-12-02 10:01",
+   "source": "央视网"
+  },
+  {
+   "title": "我国规模最大高丰度镱-176同位素生产基地建成",
+   "link": "https://news.cctv.com/2026/12/02/ARTIvpmdJrFkpPCjOmyR4FSc261202.shtml",
+   "pub": "2026-12-02 10:00",
+   "source": "央视网"
+  },
+  {
+   "title": "北方气温波动南方暖热持续 后天起中东部大范围雨雪来袭",
+   "link": "https://news.cctv.com/2026/12/02/ARTITKuzj5nAikf20K9r61cV261202.shtml",
+   "pub": "2026-12-02 09:59",
+   "source": "央视网"
+  },
+  {
+   "title": "海南：中小学法治副校长配置全覆盖",
+   "link": "https://news.cctv.com/2026/12/02/ARTIMEeaLeaKc2TtnDryTgpz261202.shtml",
+   "pub": "2026-12-02 09:55",
+   "source": "央视网"
+  },
+  {
+   "title": "中国空间站第十一批科学实验样品顺利返回 将开展哪些研究？",
+   "link": "https://news.cctv.com/2026/12/02/ARTIij2cWvxGCjCXTlB36QrF261202.shtml",
+   "pub": "2026-12-02 09:48",
+   "source": "央视网"
+  },
+  {
+   "title": "遭遇气温“过山车”，越冬作物如何田管？农业专家来支招",
+   "link": "https://news.cctv.com/2026/12/02/ARTIgpVVJUfbvPkeMjjBj5CJ261202.shtml",
+   "pub": "2026-12-02 09:44",
+   "source": "央视网"
+  },
+  {
+   "title": "文博日历丨“中餐”申遗成功！在一餐一饭里感受跨越数千年的饮食智慧",
+   "link": "https://news.cctv.com/2026/12/02/ARTIEtgUTk9xRjpbSIbwuf3o261202.shtml",
+   "pub": "2026-12-02 09:39",
+   "source": "央视网"
+  },
+  {
+   "title": "财政部将于12月在香港发行90亿元人民币国债",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741099.shtml",
+   "pub": "2026-12-02 09:34",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "酒后骑电动车、驾驶证代办消分均属违法！这些交管规则要弄清",
+   "link": "https://news.cctv.com/2026/12/02/ARTIj8f7ICDcGNWwViQXlciG261202.shtml",
+   "pub": "2026-12-02 09:34",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平复信“读懂中国之友”",
+   "link": "https://news.cctv.com/2026/12/02/ARTI9k6x4Ity2DuIS1uyPtXM261202.shtml",
+   "pub": "2026-12-02 09:31",
+   "source": "央视网"
+  },
+  {
+   "title": "巴西延长中国公民赴巴短期免签政策至2028年底",
+   "link": "https://news.cctv.com/2026/12/02/ARTIYs0qcea02xlh7nYiTEiB261202.shtml",
+   "pub": "2026-12-02 09:27",
+   "source": "央视网"
+  },
+  {
+   "title": "中老铁路开通运营满五年 “黄金大通道”效应持续显现",
+   "link": "https://news.cctv.com/2026/12/02/ARTIH272rW5hgVKYUZWeKHzu261202.shtml",
+   "pub": "2026-12-02 09:27",
+   "source": "央视网"
+  },
+  {
+   "title": "经中央军委批准 中央军委办公厅印发《关于恢复和弘扬人民军队优良传统的意见》",
+   "link": "https://news.cctv.com/2026/12/02/ARTIliGRfMA00bUQy0Iy9hmd261202.shtml",
+   "pub": "2026-12-02 09:27",
+   "source": "央视网"
+  },
+  {
+   "title": "微短剧专项治理剑指“流量至上”",
+   "link": "https://news.cctv.com/2026/12/02/ARTIVY9y0bbw0goxZHKaPf6l261202.shtml",
+   "pub": "2026-12-02 09:27",
+   "source": "央视网"
+  },
+  {
+   "title": "国家物流枢纽资源集聚能力持续增强 新模式蓬勃发展",
+   "link": "https://news.cctv.com/2026/12/02/ARTIqZLscm7S579e6HtB4C26261202.shtml",
+   "pub": "2026-12-02 09:26",
+   "source": "央视网"
+  },
+  {
+   "title": "四川广汉通报异味扰民：纸业公司排放气体存在异味问题 已责令停产整改",
+   "link": "https://news.cctv.com/2026/12/02/ARTI3pdScv5950nSBKy6yRQo261202.shtml",
+   "pub": "2026-12-02 09:25",
+   "source": "央视网"
+  },
+  {
+   "title": "《食品委托生产监督管理办法》施行 坚决杜绝食品“贴牌代工”出事就“甩锅”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741098.shtml",
+   "pub": "2026-12-02 09:24",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "奥巴马发布合照哀悼巴菲特：财富之外，其品格更受敬重",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741097.shtml",
+   "pub": "2026-12-02 09:23",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "南方多地气温破12月纪录 新疆北部及东北有明显降雪",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741081.shtml",
+   "pub": "2026-12-02 09:20",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "94岁时公布后事安排 沃伦·巴菲特去世",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741088.shtml",
+   "pub": "2026-12-02 09:07",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "境外间谍情报机关大肆运用网络勾连手法窃密 国家安全部提醒",
+   "link": "https://news.cctv.com/2026/12/02/ARTIhxLOaHEWe0pr3eb4Kla1261202.shtml",
+   "pub": "2026-12-02 09:07",
+   "source": "央视网"
+  },
+  {
+   "title": "煮熟冷冻的土豆升糖更慢？先别急着替代主食",
+   "link": "https://news.cctv.com/2026/12/02/ARTI0gaTZR08FbX8Qn5IcoU0261202.shtml",
+   "pub": "2026-12-02 09:06",
+   "source": "央视网"
+  },
+  {
+   "title": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整改",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741080.shtml",
+   "pub": "2026-12-02 09:04",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "比尔·盖茨发文哀悼巴菲特：他的离世“让我心碎”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741086.shtml",
+   "pub": "2026-12-02 09:00",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "如何培养学生做AI的主人",
+   "link": "https://news.cctv.com/2026/12/02/ARTI6Pr6HXuSD53SgOjUWxg3261202.shtml",
+   "pub": "2026-12-02 08:59",
+   "source": "央视网"
+  },
+  {
+   "title": "从“人设”到“人格”：真人秀如何呈现立体的人",
+   "link": "https://news.cctv.com/2026/12/02/ARTIZtRMoUkKymbekfPO11Mc261202.shtml",
+   "pub": "2026-12-02 08:57",
+   "source": "央视网"
+  },
+  {
+   "title": "跟着习爷爷学在纪念馆｜第六集 七天七夜的渡江奇迹",
+   "link": "https://news.cctv.com/2026/12/02/ARTIfFffMuPWHmX283iCtlY9261202.shtml",
+   "pub": "2026-12-02 08:33",
+   "source": "央视网"
+  },
+  {
+   "title": "科技适老，如何更好满足老人所想所需",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741073.shtml",
+   "pub": "2026-12-02 08:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "AI走进日常生活 智能体应用拓展加速",
+   "link": "https://news.cctv.com/2026/12/02/ARTIVqsBia9asVTRG4rlBYkO261202.shtml",
+   "pub": "2026-12-02 08:07",
+   "source": "央视网"
+  },
+  {
+   "title": "我国人工智能核心产业规模超1.2万亿元",
+   "link": "https://news.cctv.com/2026/12/02/ARTIUIYRKPJimugbkTwEAV9Z261202.shtml",
+   "pub": "2026-12-02 07:54",
+   "source": "央视网"
+  },
+  {
+   "title": "南水北调中线工程启动2026—2027年度冰期输水",
+   "link": "https://news.cctv.com/2026/12/02/ARTIRAjf4oiL0DUFRFDJoM8N261202.shtml",
+   "pub": "2026-12-02 07:50",
+   "source": "央视网"
+  },
+  {
+   "title": "网络勾连窃密陷阱大起底之“间谍想要什么”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741070.shtml",
+   "pub": "2026-12-02 07:48",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "2027年征兵报名开始网上登记",
+   "link": "https://news.cctv.com/2026/12/02/ARTInmOybTIX91UtMotlwsLU261202.shtml",
+   "pub": "2026-12-02 07:46",
+   "source": "央视网"
+  },
+  {
+   "title": "遇到气温“过山车” 今冬如何田管？",
+   "link": "https://news.cctv.com/2026/12/02/ARTIiuRD7L6HmqSyBUZBD80l261202.shtml",
+   "pub": "2026-12-02 07:39",
+   "source": "央视网"
+  },
+  {
+   "title": "新版《食品召回管理办法》施行 进一步压实各方责任",
+   "link": "https://news.cctv.com/2026/12/02/ARTIViK21BkHkqZO2gUSuiBN261202.shtml",
+   "pub": "2026-12-02 07:36",
+   "source": "央视网"
+  },
+  {
+   "title": "我国物流园区建设成效显著 新模式蓬勃发展",
+   "link": "https://news.cctv.com/2026/12/02/ARTIlfNlcJobqMB5ZsiKMJOY261202.shtml",
+   "pub": "2026-12-02 07:36",
+   "source": "央视网"
+  },
+  {
+   "title": "今年前10个月 北京离境退税申请单同比增长近四倍",
+   "link": "https://news.cctv.com/2026/12/02/ARTIBJcomJkB6EXzV4sfRGaT261202.shtml",
+   "pub": "2026-12-02 07:31",
+   "source": "央视网"
+  },
+  {
+   "title": "加强干部管理监督（学习贯彻党的二十届五中全会精神）",
+   "link": "https://news.cctv.com/2026/12/02/ARTIs98tRvkfGGMNxvIMnYCy261202.shtml",
+   "pub": "2026-12-02 07:29",
+   "source": "央视网"
+  },
+  {
+   "title": "美媒：“股神”巴菲特去世 享年96岁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741065.shtml",
+   "pub": "2026-12-02 07:23",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "新疆旅游，玩法更多",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741064.shtml",
+   "pub": "2026-12-02 07:21",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "沃伦·巴菲特去世 终年96岁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741063.shtml",
+   "pub": "2026-12-02 07:14",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "14岁被父母订下婚约后逃离家庭，一张保护令兜住她的安全",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741061.shtml",
+   "pub": "2026-12-02 07:07",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "欧盟向海地追加450万欧元人道主义援助",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741055.shtml",
+   "pub": "2026-12-02 06:58",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "南非第三季度GDP环比增长0.4% 多家机构上调预期",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741054.shtml",
+   "pub": "2026-12-02 06:57",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "舒默连任美国国会参议院民主党领袖",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741053.shtml",
+   "pub": "2026-12-02 06:57",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "黎多地爆发抗议 反对将涉真主党案移交司法委员会",
+   "link": "https://news.cctv.com/2026/12/02/ARTI0N993ZMMzNZQfBkZMTw4261202.shtml",
+   "pub": "2026-12-02 06:57",
+   "source": "央视网"
+  },
+  {
+   "title": "业界人士：国际社会对柬埔寨旅游业信心逐渐增强",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741052.shtml",
+   "pub": "2026-12-02 06:56",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "英国一空军基地报告发现“可疑包裹”",
+   "link": "https://news.cctv.com/2026/12/02/ARTIjxIClDkbF5EC2T9Lj4dn261202.shtml",
+   "pub": "2026-12-02 06:54",
+   "source": "央视网"
+  },
+  {
+   "title": "美媒：查克·舒默连任美国参议院民主党领袖",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741059.shtml",
+   "pub": "2026-12-02 06:52",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中方敦促国际社会为实现巴以和平采取有力行动",
+   "link": "https://news.cctv.com/2026/12/02/ARTIvpdI9ZyaqNrls5MLRSs7261202.shtml",
+   "pub": "2026-12-02 06:49",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普：美国已无意与伊朗达成协议以结束冲突",
+   "link": "https://news.cctv.com/2026/12/02/ARTIg0tPpW0zkDYUunTB75Z7261202.shtml",
+   "pub": "2026-12-02 06:43",
+   "source": "央视网"
+  },
+  {
+   "title": "“巴铁”航天员是如何炼成的？考核项目揭秘",
+   "link": "https://news.cctv.com/2026/12/02/ARTIJCwqlcbjUyXHSIyHJvdo261202.shtml",
+   "pub": "2026-12-02 06:43",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普：美国无意与伊朗达成协议以结束冲突",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741057.shtml",
+   "pub": "2026-12-02 06:40",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "伊朗放话若再开战将瞄准美方经济目标 特朗普：已无意与伊达成协议",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741056.shtml",
+   "pub": "2026-12-02 06:36",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "古特雷斯称不会留任联合国秘书长",
+   "link": "https://news.cctv.com/2026/12/02/ARTITjWjzkwZUQgutl4EHEhu261202.shtml",
+   "pub": "2026-12-02 06:29",
+   "source": "央视网"
+  },
+  {
+   "title": "中餐申遗成功：一日三餐皆是非遗传承 | 文化中国行",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741050.shtml",
+   "pub": "2026-12-02 01:35",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "世界艾滋病日：织密“服务网”“关爱网”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741048.shtml",
+   "pub": "2026-12-02 01:31",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“不开票不用报税”“白条能抵成本”？别让这些“习惯性操作”变成偷税！",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741047.shtml",
+   "pub": "2026-12-02 01:18",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "如何一眼看清买的是不是“贴牌”食品？新规明确",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741046.shtml",
+   "pub": "2026-12-02 01:15",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中餐申遗成功！一餐通山海 看美食如何搭起文明交流之桥",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741043.shtml",
+   "pub": "2026-12-02 01:09",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "消息人士：日本政府考虑删除武器出口文件中核相关表述",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741040.shtml",
+   "pub": "2026-12-02 01:01",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“国际稳定部队”获准进入加沙 各方就其功能分歧难解",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741039.shtml",
+   "pub": "2026-12-02 01:00",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "定轴高光美瞳，是拍照神器还是伤眼隐患？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741038.shtml",
+   "pub": "2026-12-02 00:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“中餐”申遗成功！外媒：中餐早已融入世界",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741037.shtml",
+   "pub": "2026-12-02 00:44",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“承诺落地生根”中国—东盟自贸开启新篇章",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741036.shtml",
+   "pub": "2026-12-02 00:37",
+   "source": "中国新闻网·国际"
+  }
+ ],
+ "ai": []
+}
