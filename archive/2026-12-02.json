@@ -1,8 +1,44 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 13:35",
+ "fetched": "2026-12-02 14:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741288.shtml",
+   "pub": "2026-12-02 13:55",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "第十三届中国－中亚合作论坛在南京开幕",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741282.shtml",
+   "pub": "2026-12-02 13:55",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "这家博物馆收藏“旧”，更收藏“新”",
+   "link": "https://news.cctv.com/2026/12/02/ARTIREOZx5YJASkhgZF1sb3b261202.shtml",
+   "pub": "2026-12-02 13:52",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+   "link": "https://news.cctv.com/2026/12/02/ARTI0XvbGWaQLphKRdzGFhxd261202.shtml",
+   "pub": "2026-12-02 13:51",
+   "source": "央视网"
+  },
+  {
+   "title": "美国政商界人士缅怀“股神”巴菲特",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741279.shtml",
+   "pub": "2026-12-02 13:43",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "印尼盾对美元汇率触及18400关口　创历史新低",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741283.shtml",
+   "pub": "2026-12-02 13:43",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "台舆论怒斥日本长崎将把南京大屠杀改称“南京事件”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741276.shtml",
@@ -14,6 +50,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741281.shtml",
    "pub": "2026-12-02 13:32",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中东部大范围雨雪将至部分地区降水强度少见 南方将现冷暖大逆转",
+   "link": "https://news.cctv.com/2026/12/02/ARTIBQkktral00u7DA5jHHJl261202.shtml",
+   "pub": "2026-12-02 13:32",
+   "source": "央视网"
   },
   {
    "title": "警方提醒：身份证后4位千万别乱发！",
@@ -472,28 +514,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "国台办强调“小三通”非所谓国际旅游线",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741163.shtml",
-   "pub": "2026-12-02 10:47",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "通山海、汇机遇、聚民心 中老铁路 “黄金大通道”效应持续放大",
    "link": "https://news.cctv.com/2026/12/02/ARTIHOKdEejbooWutc5rsaRB261202.shtml",
    "pub": "2026-12-02 10:47",
    "source": "央视网"
-  },
-  {
-   "title": "国台办回应台湾蛋价创“缺蛋潮”新高",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741160.shtml",
-   "pub": "2026-12-02 10:45",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "国台办：民进党对美国强征关税点头哈腰",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741159.shtml",
-   "pub": "2026-12-02 10:45",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "最高人民法院发布破产审判领域典型案例",
@@ -934,22 +958,10 @@
    "source": "中国新闻网"
   },
   {
-   "title": "“国际稳定部队”获准进入加沙 各方就其功能分歧难解",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741039.shtml",
-   "pub": "2026-12-02 01:00",
-   "source": "中国新闻网"
-  },
-  {
    "title": "定轴高光美瞳，是拍照神器还是伤眼隐患？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741038.shtml",
    "pub": "2026-12-02 00:57",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "“中餐”申遗成功！外媒：中餐早已融入世界",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741037.shtml",
-   "pub": "2026-12-02 00:44",
-   "source": "中国新闻网·国际"
   }
  ],
  "ai": []
