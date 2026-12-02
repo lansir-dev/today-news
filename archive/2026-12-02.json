@@ -1,8 +1,14 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 18:35",
+ "fetched": "2026-12-02 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "美国务卿：美在欧军事部署审查报告将“很快”公布",
+   "link": "https://news.cctv.com/2026/12/02/ARTIVRdynGDgGtGi3GpBb3y5261202.shtml",
+   "pub": "2026-12-02 18:59",
+   "source": "央视网"
+  },
   {
    "title": "保障残疾人平等权益 促进残疾人融合发展",
    "link": "https://news.cctv.com/2026/12/02/ARTIBxRrdsY40Q50hsp5vufb261202.shtml",
