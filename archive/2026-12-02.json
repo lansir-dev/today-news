@@ -1,8 +1,20 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 11:59",
+ "fetched": "2026-12-02 12:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "第四次全国农业普查宣传月在北京启动 现场登记2027年1月1日全面开启",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741232.shtml",
+   "pub": "2026-12-02 12:03",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "北京三中院：涉隐私权及个人信息保护纠纷案件呈阶梯式增长",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741230.shtml",
+   "pub": "2026-12-02 12:00",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "文旅新探丨上山博物馆：一万年前“稻花香”",
    "link": "https://news.cctv.com/2026/12/02/ARTI4UcnGmdaouWBUyxDkS2C261202.shtml",
