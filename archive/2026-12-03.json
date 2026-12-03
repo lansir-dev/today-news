@@ -1,8 +1,20 @@
 {
  "day": "2026-12-03",
- "fetched": "2026-12-03 20:05",
+ "fetched": "2026-12-03 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "一见·“不朽之作”，总书记这样评价一篇新闻通讯",
+   "link": "https://news.cctv.com/2026/12/03/ARTIQL6s4obY14rDElUl1KvR261203.shtml",
+   "pub": "2026-12-03 20:29",
+   "source": "央视网"
+  },
+  {
+   "title": "《二十大以来重要文献选编》中册出版发行",
+   "link": "https://news.cctv.com/2026/12/03/ARTImGlLd8B0aHpe6CGr9Wbl261203.shtml",
+   "pub": "2026-12-03 20:16",
+   "source": "央视网"
+  },
   {
    "title": "携手推动构建人类命运共同体——习近平主席复信“读懂中国之友”引发与会嘉宾热烈反响",
    "link": "https://news.cctv.com/2026/12/03/ARTIv96YVg3F5KU7TkdgbjMG261203.shtml",
