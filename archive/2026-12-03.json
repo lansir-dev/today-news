@@ -1,8 +1,14 @@
 {
  "day": "2026-12-03",
- "fetched": "2026-12-03 21:05",
+ "fetched": "2026-12-03 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "焦点访谈｜钢铁动脉联通山海 中老铁路开通五周年交出亮眼答卷",
+   "link": "https://news.cctv.com/2026/12/03/ARTIcjOOdXDBhQlW56B31poP261203.shtml",
+   "pub": "2026-12-03 21:56",
+   "source": "央视网"
+  },
   {
    "title": "【讲习所·美美与共】习近平：非物质文化遗产是文明绵延赓续的重要见证",
    "link": "https://news.cctv.com/2026/12/03/ARTIP2Z5Cfpn0lOxTT47pR5j261203.shtml",
