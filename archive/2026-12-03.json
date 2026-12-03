@@ -1,8 +1,110 @@
 {
  "day": "2026-12-03",
- "fetched": "2026-12-03 15:05",
- "note": "今日抓取",
+ "fetched": "2026-12-03 15:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "学习·知行丨“只见公仆不见官”，总书记多次引用这句诗",
+   "link": "https://news.cctv.com/2026/12/03/ARTIXfz13avIHcGlPQkorSkB261203.shtml",
+   "pub": "2026-12-03 15:31",
+   "source": "央视网"
+  },
+  {
+   "title": "2026年“宪法宣传周”广东林业法治宣传活动启动",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741982.shtml",
+   "pub": "2026-12-03 15:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“输血兜底”转“造血赋能” 贵州脱贫人口务工就业达382.24万人",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741997.shtml",
+   "pub": "2026-12-03 15:29",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "毛宁：日方应立即停止一切侵权挑衅举动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742003.shtml",
+   "pub": "2026-12-03 15:26",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“天路”二十年：不同民族乘务员的坚守与接力",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741999.shtml",
+   "pub": "2026-12-03 15:26",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "前10月规上电子信息制造业营收同比增长21.4%",
+   "link": "https://news.cctv.com/2026/12/03/ARTIS77Quu0n9O8D291cbmwY261203.shtml",
+   "pub": "2026-12-03 15:26",
+   "source": "央视网"
+  },
+  {
+   "title": "外交部：对于美国对华出口芯片管制的立场是一贯的",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742001.shtml",
+   "pub": "2026-12-03 15:21",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "学校、社区为烟酒店开业悬挂横幅祝贺？四川巴中通报",
+   "link": "https://news.cctv.com/2026/12/03/ARTIkdSI7rWVog7Uupq8Ob5E261203.shtml",
+   "pub": "2026-12-03 15:21",
+   "source": "央视网"
+  },
+  {
+   "title": "外交部介绍金正恩访华情况：愿推动两国关系迈向更高水平",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742000.shtml",
+   "pub": "2026-12-03 15:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "外交部：日方应当深刻反思纠错，立即停止一切侵权挑衅举动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741998.shtml",
+   "pub": "2026-12-03 15:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "西藏自治区人民政府驻成都办事处主任权正秋接受审查调查",
+   "link": "https://news.cctv.com/2026/12/03/ARTIlCN69wTiXqUx1lDKLk8k261203.shtml",
+   "pub": "2026-12-03 15:18",
+   "source": "央视网"
+  },
+  {
+   "title": "云南西双版纳州景洪市发生3.0级地震 震源深度10千米",
+   "link": "https://news.cctv.com/2026/12/03/ARTIWxpySl6JBrq15BadEZi3261203.shtml",
+   "pub": "2026-12-03 15:15",
+   "source": "央视网"
+  },
+  {
+   "title": "几人小团队数天就能复刻 平替软件真能轻松“平替”吗？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741994.shtml",
+   "pub": "2026-12-03 15:11",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "近观世界｜绿电驰骋",
+   "link": "https://news.cctv.com/2026/12/03/ARTIeary6K28p3fYUk7htWwJ261203.shtml",
+   "pub": "2026-12-03 15:05",
+   "source": "央视网"
+  },
+  {
+   "title": "亚洲开发银行批准5220万美元贷款支持柬埔寨医疗服务",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741975.shtml",
+   "pub": "2026-12-03 15:01",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "从祖辈炕头到少年课堂：灵台留住黄土高原“老花样”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741978.shtml",
+   "pub": "2026-12-03 15:01",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "产业链凭何在县域落地生根 湖南南县“把门槛拆成台阶”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741977.shtml",
+   "pub": "2026-12-03 15:00",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "韩国前第一夫人金建希涉嫌“卖官鬻爵”案被判有期徒刑5年",
    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741938.shtml",
@@ -52,28 +154,22 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "法治在线丨一专盯酒驾设局碰瓷的黑恶团伙落网 警方拆解作案套路",
-   "link": "https://news.cctv.com/2026/12/03/ARTIzD9vJKFbh4OgjXUdlzso261203.shtml",
-   "pub": "2026-12-03 14:41",
-   "source": "央视网"
-  },
-  {
    "title": "11月中国平均气温较常年同期偏高0.8℃",
    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741967.shtml",
    "pub": "2026-12-03 14:41",
    "source": "中国新闻网·社会"
   },
   {
+   "title": "法治在线丨一专盯酒驾设局碰瓷的黑恶团伙落网 警方拆解作案套路",
+   "link": "https://news.cctv.com/2026/12/03/ARTIzD9vJKFbh4OgjXUdlzso261203.shtml",
+   "pub": "2026-12-03 14:41",
+   "source": "央视网"
+  },
+  {
    "title": "老年教育这张网，织进浙江老年人的日常",
    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741964.shtml",
    "pub": "2026-12-03 14:37",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "湿地修复引候鸟蹁跹 百姓在家门口吃上致富兴旺“生态饭”",
-   "link": "https://news.cctv.com/2026/12/03/ARTISNfWBradQ3ukpNB82KS5261203.shtml",
-   "pub": "2026-12-03 14:36",
-   "source": "央视网"
   },
   {
    "title": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津",
@@ -86,6 +182,12 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741943.shtml",
    "pub": "2026-12-03 14:36",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "湿地修复引候鸟蹁跹 百姓在家门口吃上致富兴旺“生态饭”",
+   "link": "https://news.cctv.com/2026/12/03/ARTISNfWBradQ3ukpNB82KS5261203.shtml",
+   "pub": "2026-12-03 14:36",
+   "source": "央视网"
   },
   {
    "title": "近期南方多地为何暖到“离谱”？中国气象局回应",
@@ -196,16 +298,16 @@
    "source": "央视网"
   },
   {
-   "title": "三种流感毒株同时活跃 专家教你这样应对",
-   "link": "https://news.cctv.com/2026/12/03/ARTI3bdhCxAQEY19PqZPxGoC261203.shtml",
-   "pub": "2026-12-03 13:38",
-   "source": "央视网"
-  },
-  {
    "title": "（乡村行·看振兴）1.5元早餐里，藏着盐都水乡养老密码",
    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741909.shtml",
    "pub": "2026-12-03 13:38",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "三种流感毒株同时活跃 专家教你这样应对",
+   "link": "https://news.cctv.com/2026/12/03/ARTI3bdhCxAQEY19PqZPxGoC261203.shtml",
+   "pub": "2026-12-03 13:38",
+   "source": "央视网"
   },
   {
    "title": "南方多地气温大回暖",
@@ -250,6 +352,18 @@
    "source": "中国新闻网"
   },
   {
+   "title": "权威报告显示，黄岩岛海域环境质量持续为优",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741902.shtml",
+   "pub": "2026-12-03 12:58",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“1+10”对话会举行 中国再释开放合作坚定决心",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741904.shtml",
+   "pub": "2026-12-03 12:58",
+   "source": "中国新闻网·国内"
+  },
+  {
    "title": "壹视界·知行记丨红树林赴约，深圳为何给候鸟留白？",
    "link": "https://news.cctv.com/2026/12/03/ARTIRNx2XgdBpzOLnttwSld9261203.shtml",
    "pub": "2026-12-03 12:58",
@@ -274,22 +388,16 @@
    "source": "央视网"
   },
   {
-   "title": "权威报告显示，黄岩岛海域环境质量持续为优",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741902.shtml",
-   "pub": "2026-12-03 12:58",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "“1+10”对话会举行 中国再释开放合作坚定决心",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741904.shtml",
-   "pub": "2026-12-03 12:58",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "北美观察丨美国推进重大审批制度改革 基建困局能否破解",
    "link": "https://news.cctv.com/2026/12/03/ARTIzM1HTe5XLzxPc4rSQGv4261203.shtml",
    "pub": "2026-12-03 12:23",
    "source": "央视网"
+  },
+  {
+   "title": "世界银行下调菲律宾2026年经济增长预期至2.5%",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741877.shtml",
+   "pub": "2026-12-03 12:22",
+   "source": "中国新闻网·国际"
   },
   {
    "title": "税收数据显示 1—10月长江中游城市群发展持续向好",
@@ -302,12 +410,6 @@
    "link": "https://news.cctv.com/2026/12/03/ARTIsbp5vuRsdWN7rqNEPJHk261203.shtml",
    "pub": "2026-12-03 12:22",
    "source": "央视网"
-  },
-  {
-   "title": "世界银行下调菲律宾2026年经济增长预期至2.5%",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741877.shtml",
-   "pub": "2026-12-03 12:22",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "鸟蛋“破壳而出”有何秘密？研究揭示具外壳坚硬与内膜弹性双重特性",
@@ -364,16 +466,16 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "两项集装箱运输电子数据交换相关国家标准发布",
-   "link": "https://news.cctv.com/2026/12/03/ARTI5K9d0EJ6xr7ucv2nexM8261203.shtml",
-   "pub": "2026-12-03 11:26",
-   "source": "央视网"
-  },
-  {
    "title": "违法违规收集使用个人信息 40款移动应用被点名",
    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
    "pub": "2026-12-03 11:26",
    "source": "中国新闻网"
+  },
+  {
+   "title": "两项集装箱运输电子数据交换相关国家标准发布",
+   "link": "https://news.cctv.com/2026/12/03/ARTI5K9d0EJ6xr7ucv2nexM8261203.shtml",
+   "pub": "2026-12-03 11:26",
+   "source": "央视网"
   },
   {
    "title": "云南为保护高原湖泊 立法管理农药兽药等的不合理使用",
@@ -382,28 +484,28 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "新时代基础教育怎样做？《意见》明确改革方向",
-   "link": "https://news.cctv.com/2026/12/03/ARTIo6uV80t4YgxCS6b4oqxg261203.shtml",
-   "pub": "2026-12-03 11:20",
-   "source": "央视网"
-  },
-  {
    "title": "国家税务总局：税收数据显示1-10月长江中游城市群发展持续向好",
    "link": "https://www.chinanews.com.cn/cj/2026/12-03/10741869.shtml",
    "pub": "2026-12-03 11:20",
    "source": "中国新闻网"
   },
   {
-   "title": "40款App被通报！均存在违法违规收集个人信息问题",
-   "link": "https://news.cctv.com/2026/12/03/ARTIxuhSiiNtfpkiBcZNgBf8261203.shtml",
-   "pub": "2026-12-03 11:19",
+   "title": "新时代基础教育怎样做？《意见》明确改革方向",
+   "link": "https://news.cctv.com/2026/12/03/ARTIo6uV80t4YgxCS6b4oqxg261203.shtml",
+   "pub": "2026-12-03 11:20",
    "source": "央视网"
   },
   {
    "title": "生态环境部：黄岩岛海域环境质量持续为优",
    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741859.shtml",
    "pub": "2026-12-03 11:19",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "40款App被通报！均存在违法违规收集个人信息问题",
+   "link": "https://news.cctv.com/2026/12/03/ARTIxuhSiiNtfpkiBcZNgBf8261203.shtml",
+   "pub": "2026-12-03 11:19",
+   "source": "央视网"
   },
   {
    "title": "“全球治理需要这样一次信心重建”——访尼泊尔前总统班达里",
@@ -475,7 +577,7 @@
    "title": "民政部：进一步做好岁末年初困难群众兜底保障工作",
    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741837.shtml",
    "pub": "2026-12-03 10:49",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "探访成都太升法庭：以穿透式审判助推金融市场有序发展",
@@ -544,16 +646,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "北京交通大学原党委副书记、校长余祖俊主动投案，接受审查调查",
-   "link": "https://news.cctv.com/2026/12/03/ARTIxWZUcvK8Xc5eRTztRSow261203.shtml",
-   "pub": "2026-12-03 10:39",
-   "source": "央视网"
-  },
-  {
    "title": "天天学习丨外交舞台上的“中国味道”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741801.shtml",
    "pub": "2026-12-03 10:39",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "北京交通大学原党委副书记、校长余祖俊主动投案，接受审查调查",
+   "link": "https://news.cctv.com/2026/12/03/ARTIxWZUcvK8Xc5eRTztRSow261203.shtml",
+   "pub": "2026-12-03 10:39",
+   "source": "央视网"
   },
   {
    "title": "特朗普获赠印有自己肖像的地毯，问阿塞拜疆总统“这能踩吗？”",
@@ -586,12 +688,6 @@
    "source": "央视网"
   },
   {
-   "title": "报告显示黄岩岛海域环境质量持续为优",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741811.shtml",
-   "pub": "2026-12-03 10:11",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "网购评价边界如何划定，恶意差评该怎样治理？",
    "link": "https://news.cctv.com/2026/12/03/ARTImagnjdKd5NnjNXNqmzc0261203.shtml",
    "pub": "2026-12-03 10:08",
@@ -604,21 +700,15 @@
    "source": "央视网"
   },
   {
-   "title": "重庆永川：加强数字化监管力度 持续优化营商环境 四川眉山：聚焦急难愁盼 提升为民服务水平",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741803.shtml",
-   "pub": "2026-12-03 10:06",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "北京交通大学原党委副书记、校长余祖俊接受审查调查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741806.shtml",
-   "pub": "2026-12-03 10:04",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "最高法等五部门联合发布安全生产刑事犯罪典型案例",
    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741809.shtml",
    "pub": "2026-12-03 10:03",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "50+影片集结贺岁档！“预约放映”解锁个性观影新体验",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-03/10741802.shtml",
+   "pub": "2026-12-03 09:54",
    "source": "中国新闻网"
   },
   {
@@ -628,22 +718,10 @@
    "source": "央视网"
   },
   {
-   "title": "50+影片集结贺岁档！“预约放映”解锁个性观影新体验",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-03/10741802.shtml",
-   "pub": "2026-12-03 09:54",
-   "source": "中国新闻网"
-  },
-  {
    "title": "第四次全国农业普查清查摸底工作完成",
    "link": "https://www.chinanews.com.cn/cj/2026/12-03/10741796.shtml",
    "pub": "2026-12-03 09:53",
    "source": "中国新闻网"
-  },
-  {
-   "title": "新疆兵团重点推进家庭医生签约服务和慢性病三色分级管理",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741788.shtml",
-   "pub": "2026-12-03 09:44",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "静电有可能诱发心血管疾病？冬天到底哪些因素会给心脏带来负担",
@@ -658,16 +736,16 @@
    "source": "央视网"
   },
   {
-   "title": "2026电影贺岁档票房超1.5亿元 题材百花齐放丰富岁末文化消费选择",
-   "link": "https://news.cctv.com/2026/12/03/ARTIPx7Qji2C2PHdWaBa9iHe261203.shtml",
-   "pub": "2026-12-03 09:39",
-   "source": "央视网"
-  },
-  {
    "title": "最高法明晰优先保障农民工工资等裁判规则",
    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741792.shtml",
    "pub": "2026-12-03 09:39",
    "source": "中国新闻网"
+  },
+  {
+   "title": "2026电影贺岁档票房超1.5亿元 题材百花齐放丰富岁末文化消费选择",
+   "link": "https://news.cctv.com/2026/12/03/ARTIPx7Qji2C2PHdWaBa9iHe261203.shtml",
+   "pub": "2026-12-03 09:39",
+   "source": "央视网"
   },
   {
    "title": "中消协等发布消费提示 上门维修应明码标价",
@@ -700,12 +778,6 @@
    "source": "央视网"
   },
   {
-   "title": "本周末南方多地暖热天气将达峰值 下周迎来大降温",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741775.shtml",
-   "pub": "2026-12-03 09:21",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "前10个月我国软件业务收入超13万亿元 利润总额增势平稳",
    "link": "https://news.cctv.com/2026/12/03/ARTIHHlm5rrUc5PkSLESAuyY261203.shtml",
    "pub": "2026-12-03 09:14",
@@ -724,15 +796,15 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "绳子崩断秒变“伤人利器” 千万别这样拖车",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741767.shtml",
-   "pub": "2026-12-03 08:32",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "甘肃张掖甘州区通报风电项目影响兔狲调查结果",
    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741761.shtml",
    "pub": "2026-12-03 08:31",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "4日起中东部将有大范围雨雪天气 苏皖川渝等地有大雾",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741755.shtml",
+   "pub": "2026-12-03 08:01",
    "source": "中国新闻网"
   },
   {
@@ -740,12 +812,6 @@
    "link": "https://news.cctv.com/2026/12/03/ARTIXs6ZWIcm84j9IGPwDum5261203.shtml",
    "pub": "2026-12-03 08:01",
    "source": "央视网"
-  },
-  {
-   "title": "4日起中东部将有大范围雨雪天气 苏皖川渝等地有大雾",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741755.shtml",
-   "pub": "2026-12-03 08:01",
-   "source": "中国新闻网"
   },
   {
    "title": "数字人民币薪资发放场景持续扩容——从“尝鲜”走向“常用”",
@@ -772,6 +838,12 @@
    "source": "中国新闻网"
   },
   {
+   "title": "美参议院通过法案 旨在要求公开更多爱泼斯坦相关档案",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741742.shtml",
+   "pub": "2026-12-03 06:58",
+   "source": "中国新闻网·国际"
+  },
+  {
    "title": "五中全会精神在基层丨浙江：守好群众“救命钱”，拧紧医保基金“安全阀”",
    "link": "https://news.cctv.com/2026/12/03/ARTIbPMtfADQ65SsiuoEKsdf261203.shtml",
    "pub": "2026-12-03 06:58",
@@ -782,12 +854,6 @@
    "link": "https://news.cctv.com/2026/12/03/ARTIROBHAZEruaHKHEPmun3U261203.shtml",
    "pub": "2026-12-03 06:58",
    "source": "央视网"
-  },
-  {
-   "title": "美参议院通过法案 旨在要求公开更多爱泼斯坦相关档案",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741742.shtml",
-   "pub": "2026-12-03 06:58",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "德国拟斥资67亿欧元加强太空军事能力",
