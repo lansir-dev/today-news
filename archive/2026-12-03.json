@@ -1,8 +1,38 @@
 {
  "day": "2026-12-03",
- "fetched": "2026-12-03 17:35",
+ "fetched": "2026-12-03 18:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "今年第三季度全国食品安全监督抽检合格率97.54%",
+   "link": "https://news.cctv.com/2026/12/03/ARTItP1FbKamxg8maR3kC4Kl261203.shtml",
+   "pub": "2026-12-03 18:04",
+   "source": "央视网"
+  },
+  {
+   "title": "美国驻菲律宾大使馆因“安全事件”短暂闭馆",
+   "link": "https://news.cctv.com/2026/12/03/ARTIkkXSWKRlO1xaVXequ4GG261203.shtml",
+   "pub": "2026-12-03 18:04",
+   "source": "央视网"
+  },
+  {
+   "title": "知情人士称霍尔木兹海峡冲突美军战损超出公开数据",
+   "link": "https://news.cctv.com/2026/12/03/ARTIZiH2pyIhXSkxrZ79JhWP261203.shtml",
+   "pub": "2026-12-03 18:04",
+   "source": "央视网"
+  },
+  {
+   "title": "出土遗存以仰韶文化中期为主 山西临汾高堆遗址发掘资料公布→",
+   "link": "https://news.cctv.com/2026/12/03/ARTI17JWaXRoz34MnM5V7RQE261203.shtml",
+   "pub": "2026-12-03 18:04",
+   "source": "央视网"
+  },
+  {
+   "title": "新能源汽车用户满意度80分持平 智能化体验需完善",
+   "link": "https://news.cctv.com/2026/12/03/ARTIMblNOxOEoALqGKMOqdFW261203.shtml",
+   "pub": "2026-12-03 18:04",
+   "source": "央视网"
+  },
   {
    "title": "在世界舞台展示中国非遗魅力 “中国时刻”展演亮相非遗大会",
    "link": "https://news.cctv.com/2026/12/03/ARTIdZ7uwSQXTaxa363vdyzB261203.shtml",
@@ -182,12 +212,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741994.shtml",
    "pub": "2026-12-03 15:11",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "近观世界｜绿电驰骋",
-   "link": "https://news.cctv.com/2026/12/03/ARTIeary6K28p3fYUk7htWwJ261203.shtml",
-   "pub": "2026-12-03 15:05",
-   "source": "央视网"
   },
   {
    "title": "亚洲开发银行批准5220万美元贷款支持柬埔寨医疗服务",
