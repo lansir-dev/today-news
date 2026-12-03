@@ -1,8 +1,38 @@
 {
  "day": "2026-12-03",
- "fetched": "2026-12-03 13:05",
+ "fetched": "2026-12-03 13:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "12月穿短袖！南方多地气温将暖破纪录 随后或遭断崖式降温",
+   "link": "https://news.cctv.com/2026/12/03/ARTI07bl8zWMtyk8vwtSSlia261203.shtml",
+   "pub": "2026-12-03 13:17",
+   "source": "央视网"
+  },
+  {
+   "title": "东西问丨“陆锁国”破局：中老铁路五年交出怎样的发展答卷？",
+   "link": "https://www.chinanews.com.cn/dxw/2026/12-03/10741899.shtml",
+   "pub": "2026-12-03 13:08",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "尼泊尔认定3915名泥石流灾害失踪人员遇难",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741903.shtml",
+   "pub": "2026-12-03 13:08",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "英国宣布制裁参与俄“黎明”卫星系统研发的企业",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741906.shtml",
+   "pub": "2026-12-03 13:03",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "小鼠再赴太空 中国民营飞船组合体成功发射",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741901.shtml",
+   "pub": "2026-12-03 13:00",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "壹视界·知行记丨红树林赴约，深圳为何给候鸟留白？",
    "link": "https://news.cctv.com/2026/12/03/ARTIRNx2XgdBpzOLnttwSld9261203.shtml",
@@ -106,10 +136,16 @@
    "source": "央视网"
   },
   {
+   "title": "A股午评：小惊喜日，超4100只个股飘红，三大指数集体收涨",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-03/10741889.shtml",
+   "pub": "2026-12-03 11:37",
+   "source": "中国新闻网"
+  },
+  {
    "title": "南京大屠杀幸存者阮定东去世 登记在册的在世幸存者还剩19位",
    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741885.shtml",
    "pub": "2026-12-03 11:29",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "从“针线活”到“数字岗” 秦岭腹地妇女解锁就业新边界",
@@ -373,7 +409,7 @@
    "title": "最高法等五部门联合发布安全生产刑事犯罪典型案例",
    "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741809.shtml",
    "pub": "2026-12-03 10:03",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "这些基层治理难题，多到法治里找答案",
@@ -631,13 +667,13 @@
    "title": "俄召见阿利两国大使就俄方船只遭袭提出抗议",
    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741738.shtml",
    "pub": "2026-12-03 06:20",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "欧盟称2027年将向也门提供9300万欧元人道主义援助",
    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741737.shtml",
    "pub": "2026-12-03 06:18",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "遇见你丨他没有亲人却有26个“家” 这顿热乎饭乡亲们做了21年",
