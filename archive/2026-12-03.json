@@ -1,8 +1,104 @@
 {
  "day": "2026-12-03",
- "fetched": "2026-12-03 11:05",
+ "fetched": "2026-12-03 11:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "从“针线活”到“数字岗” 秦岭腹地妇女解锁就业新边界",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741874.shtml",
+   "pub": "2026-12-03 11:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "两项集装箱运输电子数据交换相关国家标准发布",
+   "link": "https://news.cctv.com/2026/12/03/ARTI5K9d0EJ6xr7ucv2nexM8261203.shtml",
+   "pub": "2026-12-03 11:26",
+   "source": "央视网"
+  },
+  {
+   "title": "违法违规收集使用个人信息 40款移动应用被点名",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
+   "pub": "2026-12-03 11:26",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "国家网络安全通报中心通报40款App均存在违法违规收集个人信息问题",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
+   "pub": "2026-12-03 11:26",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "云南为保护高原湖泊 立法管理农药兽药等的不合理使用",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741872.shtml",
+   "pub": "2026-12-03 11:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新时代基础教育怎样做？《意见》明确改革方向",
+   "link": "https://news.cctv.com/2026/12/03/ARTIo6uV80t4YgxCS6b4oqxg261203.shtml",
+   "pub": "2026-12-03 11:20",
+   "source": "央视网"
+  },
+  {
+   "title": "国家税务总局：税收数据显示1-10月长江中游城市群发展持续向好",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-03/10741869.shtml",
+   "pub": "2026-12-03 11:20",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "40款App被通报！均存在违法违规收集个人信息问题",
+   "link": "https://news.cctv.com/2026/12/03/ARTIxuhSiiNtfpkiBcZNgBf8261203.shtml",
+   "pub": "2026-12-03 11:19",
+   "source": "央视网"
+  },
+  {
+   "title": "生态环境部：黄岩岛海域环境质量持续为优",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741859.shtml",
+   "pub": "2026-12-03 11:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“全球治理需要这样一次信心重建”——访尼泊尔前总统班达里",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741848.shtml",
+   "pub": "2026-12-03 11:17",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "同乘发展快车 共享发展机遇（和音）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741830.shtml",
+   "pub": "2026-12-03 11:16",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "小行星“贝努”上发现含磷化合物 最新研究揭示或是星体地质过程形成",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741835.shtml",
+   "pub": "2026-12-03 11:11",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "基础教育重磅意见发布 体育课、实践课有这些新变化",
+   "link": "https://www.chinanews.com.cn/edu/2026/12-03/10741865.shtml",
+   "pub": "2026-12-03 11:10",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "巴拉圭前第一夫人涉嫌参与非法敛财及洗钱遭法院软禁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741828.shtml",
+   "pub": "2026-12-03 11:09",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“车带蜂群”组合、无人战车 中国航展亮点抢先看",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-03/10741863.shtml",
+   "pub": "2026-12-03 11:07",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "保险出钱、交警出智 警保联动补齐农村道路安全短板",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741860.shtml",
+   "pub": "2026-12-03 11:04",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "生活服务台 | 警惕“大回暖”后“大降温” 南方多地下周迎来强降温",
    "link": "https://news.cctv.com/2026/12/03/ARTIqWNjxHfsL5Fc5n9AoY2V261203.shtml",
@@ -43,7 +139,7 @@
    "title": "猛升温后又狠降温 为何近期会出现“大回暖”？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741851.shtml",
    "pub": "2026-12-03 10:48",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "俄记者在华盛顿遭到扣押 俄驻美使馆要求立即释放",
@@ -118,16 +214,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "中国已建成202家技术与创新支持中心 全球数量规模最大",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-03/10741827.shtml",
+   "title": "特朗普获赠印有自己肖像的地毯，问阿塞拜疆总统“这能踩吗？”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741829.shtml",
    "pub": "2026-12-03 10:35",
    "source": "中国新闻网"
   },
   {
-   "title": "特朗普获赠印有自己肖像的地毯，问阿塞拜疆总统“这能踩吗？”",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741829.shtml",
+   "title": "中国已建成202家技术与创新支持中心 全球数量规模最大",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-03/10741827.shtml",
    "pub": "2026-12-03 10:35",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "尼泊尔宣布泥石流灾害中失踪的3915人全部遇难",
@@ -250,10 +346,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "AI数字人“卖惨”带货 精准“收割”中老年女性",
+   "title": "“低门槛兼职”来钱快？当心成为涉诈“帮凶”！",
+   "link": "https://www.chinanews.com.cn/fz/2026/12-03/10741780.shtml",
+   "pub": "2026-12-03 09:32",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "AI数字人“卖惨”带货，精准“收割”中老年女性",
    "link": "https://www.chinanews.com.cn/sh/2026/12-03/10741778.shtml",
    "pub": "2026-12-03 09:29",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "国家体育总局明确多元化国家队办队模式 “三大球”为何要单独改革？",
@@ -385,7 +487,7 @@
    "title": "美参议院通过法案 旨在要求公开更多爱泼斯坦相关档案",
    "link": "https://www.chinanews.com.cn/gj/2026/12-03/10741742.shtml",
    "pub": "2026-12-03 06:58",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "德国拟斥资67亿欧元加强太空军事能力",
