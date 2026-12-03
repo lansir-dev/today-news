@@ -1,8 +1,38 @@
 {
  "day": "2026-12-02",
- "fetched": "2026-12-02 22:05",
+ "fetched": "2026-12-03 08:20",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "俄表示将对爱沙尼亚关闭边境口岸采取反制措施",
+   "link": "https://news.cctv.com/2026/12/02/ARTII2b1olV7vrIH4zJvw6IE261202.shtml",
+   "pub": "2026-12-02 23:59",
+   "source": "央视网"
+  },
+  {
+   "title": "联合国粮农组织：全球农业生产率增速降至60年来最低水平",
+   "link": "https://news.cctv.com/2026/12/02/ARTIh7PGhormKdJDHpMlg7tF261202.shtml",
+   "pub": "2026-12-02 23:57",
+   "source": "央视网"
+  },
+  {
+   "title": "毛塔近海移民船遇险事故中有近200名塞移民死亡或失踪",
+   "link": "https://news.cctv.com/2026/12/02/ARTIJCTH8ip2BlGmAy5lvHej261202.shtml",
+   "pub": "2026-12-02 23:54",
+   "source": "央视网"
+  },
+  {
+   "title": "我国拟制定标准规范人形机器人伦理设计要求",
+   "link": "https://news.cctv.com/2026/12/02/ARTIhB2yi73lk5PT5SL8VjLS261202.shtml",
+   "pub": "2026-12-02 23:51",
+   "source": "央视网"
+  },
+  {
+   "title": "时政微观察丨法治建设，总书记这些用典意蕴深远",
+   "link": "https://news.cctv.com/2026/12/02/ARTI87wJeb1tKAkyEsifakc1261202.shtml",
+   "pub": "2026-12-02 22:34",
+   "source": "央视网"
+  },
   {
    "title": "海南离岛免税购物金额累计突破3000亿元",
    "link": "https://news.cctv.com/2026/12/02/ARTIr5hrXxtMfoVEduaYexal261202.shtml",
