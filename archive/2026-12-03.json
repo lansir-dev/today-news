@@ -1,8 +1,20 @@
 {
  "day": "2026-12-03",
- "fetched": "2026-12-03 17:05",
+ "fetched": "2026-12-03 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "在世界舞台展示中国非遗魅力 “中国时刻”展演亮相非遗大会",
+   "link": "https://news.cctv.com/2026/12/03/ARTIdZ7uwSQXTaxa363vdyzB261203.shtml",
+   "pub": "2026-12-03 17:21",
+   "source": "央视网"
+  },
+  {
+   "title": "我国牙膏行业有了新标准",
+   "link": "https://news.cctv.com/2026/12/03/ARTIAVX9D43opijpDBUF7Z6j261203.shtml",
+   "pub": "2026-12-03 17:04",
+   "source": "央视网"
+  },
   {
    "title": "两部门：进一步做好含替来他明兽药监管工作",
    "link": "https://news.cctv.com/2026/12/03/ARTI2qSLhrH9un5TvpiF0aaC261203.shtml",
