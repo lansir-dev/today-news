@@ -1,8 +1,38 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 13:05",
+ "fetched": "2026-12-04 13:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "护航冰雪旅游季 伊春消防开展滑雪救援专项训练",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742642.shtml",
+   "pub": "2026-12-04 13:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "今年前11个月检察机关办理生态环境检察公益诉讼案件3.9万件",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742635.shtml",
+   "pub": "2026-12-04 13:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "银川兴庆黄河滩涂珍稀鸟类频现 多种珍禽齐聚河岸",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742640.shtml",
+   "pub": "2026-12-04 13:18",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国最高法发布案例 明确权责维护正当物业秩序",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742628.shtml",
+   "pub": "2026-12-04 13:15",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "从中国味道到荷兰非遗 “火肉”何以征服异国舌尖",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742625.shtml",
+   "pub": "2026-12-04 13:08",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "街头巷尾，藏一方百味！中国人餐桌上承载着处世哲学与道德追求",
    "link": "https://news.cctv.com/2026/12/04/ARTIdvRyOsIGWXNcqXbLIV5Z261204.shtml",
@@ -49,7 +79,13 @@
    "title": "填补国内特种船的空白 全球首艘6风帆助力滚装船交付",
    "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742622.shtml",
    "pub": "2026-12-04 12:31",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
+  },
+  {
+   "title": "如何推进基础教育均衡发展？教育部：首先要在公平上下功夫",
+   "link": "https://www.chinanews.com.cn/edu/2026/12-04/10742618.shtml",
+   "pub": "2026-12-04 12:26",
+   "source": "中国新闻网"
   },
   {
    "title": "进一步明确禁止变相强制收费等 《涉企收费违法行为处理办法》公布",
@@ -79,13 +115,19 @@
    "title": "武契奇所属政党决定不参加本月举行的塞总统选举",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742593.shtml",
    "pub": "2026-12-04 11:49",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "中国第21批援乍得医疗队队员获颁乍得国家勋章",
    "link": "https://news.cctv.com/2026/12/04/ARTIAKjT45KlNfCzLlzjDRs1261204.shtml",
    "pub": "2026-12-04 11:41",
    "source": "央视网"
+  },
+  {
+   "title": "10万元起买 大额存单门槛减半 多家银行四季度集中上新",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742606.shtml",
+   "pub": "2026-12-04 11:27",
+   "source": "中国新闻网"
   },
   {
    "title": "最高检发布生物多样性保护检察公益诉讼典型案例",
@@ -331,7 +373,7 @@
    "title": "英国前王子安德鲁被剥夺伦敦金融城荣誉市民称号",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742478.shtml",
    "pub": "2026-12-04 10:31",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "英国投入资金安置街头露宿者",
@@ -530,12 +572,6 @@
    "link": "https://photo.cctv.com/2026/12/04/PHOAJ6vNPA96l2BhnLV9z7CK261204.shtml",
    "pub": "2026-12-04 09:35",
    "source": "央视网"
-  },
-  {
-   "title": "A股开盘：三大指数集体高开，超2800只个股飘红",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742468.shtml",
-   "pub": "2026-12-04 09:33",
-   "source": "中国新闻网"
   },
   {
    "title": "中外学者共议捍卫一个中国原则与维护台海和平稳定",
