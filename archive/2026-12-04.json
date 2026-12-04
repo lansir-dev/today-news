@@ -1,8 +1,50 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 14:05",
+ "fetched": "2026-12-04 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国务院食安办发布强化食品安全全链条监管创新案例（第五批）",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742667.shtml",
+   "pub": "2026-12-04 14:30",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "马斯克评价黄仁勋听证会：“只不过是政客们在找金句而已”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742672.shtml",
+   "pub": "2026-12-04 14:26",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“中餐”有多讲究？外媒：中国饮食文化搭建世界文明交流之桥",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742675.shtml",
+   "pub": "2026-12-04 14:25",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "涉案3865万元 成都警方破获特大保险诈骗案",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742671.shtml",
+   "pub": "2026-12-04 14:25",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中央精神文明建设办公室发布2026年第四批“中国好人榜”",
+   "link": "https://news.cctv.com/2026/12/04/ARTI3SgNYK1xeATkUFG4kJdA261204.shtml",
+   "pub": "2026-12-04 14:25",
+   "source": "央视网"
+  },
+  {
+   "title": "中国官方印发国家消防工作“十五五”规划 部署五方面重点任务",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742665.shtml",
+   "pub": "2026-12-04 14:13",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国务院食安办发布强化食品安全全链条监管创新案例",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742666.shtml",
+   "pub": "2026-12-04 14:11",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "苏丹西南部遭无人机袭击致8人死亡",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742619.shtml",
@@ -823,12 +865,6 @@
    "title": "【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧（视频）",
    "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742405.shtml",
    "pub": "2026-12-04 00:50",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742404.shtml",
-   "pub": "2026-12-04 00:49",
    "source": "中国新闻网·社会"
   },
   {
