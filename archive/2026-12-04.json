@@ -1,8 +1,44 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 13:35",
+ "fetched": "2026-12-04 14:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "苏丹西南部遭无人机袭击致8人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742619.shtml",
+   "pub": "2026-12-04 13:55",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "香港名媛蔡天凤碎尸案有新进展，法官：本案并非普通谋杀，而是屠杀",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742659.shtml",
+   "pub": "2026-12-04 13:53",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "填补国内特种船的空白 全球首艘6风帆助力滚装船交付",
+   "link": "https://news.cctv.com/2026/12/04/ARTInFFAnjduPDK0gHfmTBn5261204.shtml",
+   "pub": "2026-12-04 13:48",
+   "source": "央视网"
+  },
+  {
+   "title": "“爷爷手写退货申请书”卖惨博流量 如何应对假剧本套路？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742654.shtml",
+   "pub": "2026-12-04 13:42",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "法国时评人贝特朗：“这里是地球上被谣言抹黑最多的地方” | 真相",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742604.shtml",
+   "pub": "2026-12-04 13:40",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "2026年第四批“中国好人榜”发布",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742649.shtml",
+   "pub": "2026-12-04 13:39",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "护航冰雪旅游季 伊春消防开展滑雪救援专项训练",
    "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742642.shtml",
@@ -76,12 +112,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "填补国内特种船的空白 全球首艘6风帆助力滚装船交付",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742622.shtml",
-   "pub": "2026-12-04 12:31",
-   "source": "中国新闻网"
-  },
-  {
    "title": "如何推进基础教育均衡发展？教育部：首先要在公平上下功夫",
    "link": "https://www.chinanews.com.cn/edu/2026/12-04/10742618.shtml",
    "pub": "2026-12-04 12:26",
@@ -104,12 +134,6 @@
    "link": "https://news.cctv.com/2026/12/04/ARTIQ03OR9perl5NTCzrHKMn261204.shtml",
    "pub": "2026-12-04 12:08",
    "source": "央视网"
-  },
-  {
-   "title": "“爷爷手写退货申请书”卖惨博流量 如何应对假剧本套路？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742611.shtml",
-   "pub": "2026-12-04 11:54",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "武契奇所属政党决定不参加本月举行的塞总统选举",
@@ -181,7 +205,7 @@
    "title": "2026中国正能量网络精品征集展播活动今天启动",
    "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742601.shtml",
    "pub": "2026-12-04 11:20",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "日本与那国岛民众：决不能再发生战争",
