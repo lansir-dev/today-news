@@ -1,8 +1,32 @@
 {
  "day": "2026-12-03",
- "fetched": "2026-12-03 22:05",
+ "fetched": "2026-12-04 11:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "年度收官！今年最后一次金星伴月黎明上演",
+   "link": "https://news.cctv.com/2026/12/03/ARTIai4iVpMA7nOn8tf3q4oo261203.shtml",
+   "pub": "2026-12-03 23:15",
+   "source": "央视网"
+  },
+  {
+   "title": "流感病毒检测阳性率继续上升 转发收藏这份健康提示",
+   "link": "https://news.cctv.com/2026/12/03/ARTIA035Sf8uIX5JxeXrZjFZ261203.shtml",
+   "pub": "2026-12-03 22:51",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普否认考虑撤换美防长赫格塞思",
+   "link": "https://news.cctv.com/2026/12/03/ARTIHZAEu9GWjpBqDg9Bs6Ws261203.shtml",
+   "pub": "2026-12-03 22:43",
+   "source": "央视网"
+  },
+  {
+   "title": "沙特一海军营地发生事故 致数名来访叙利亚军官身亡",
+   "link": "https://news.cctv.com/2026/12/03/ARTIZqhSTTxwrYksUNeytRm0261203.shtml",
+   "pub": "2026-12-03 22:36",
+   "source": "央视网"
+  },
   {
    "title": "焦点访谈｜钢铁动脉联通山海 中老铁路开通五周年交出亮眼答卷",
    "link": "https://news.cctv.com/2026/12/03/ARTIcjOOdXDBhQlW56B31poP261203.shtml",
