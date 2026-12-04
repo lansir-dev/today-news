@@ -1,8 +1,14 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 19:05",
+ "fetched": "2026-12-04 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "山东临沂兰陵一中学多名学生殴打一男生，警方通报",
+   "link": "https://news.cctv.com/2026/12/04/ARTIr8tUAVYkiwy6AOQlIqfc261204.shtml",
+   "pub": "2026-12-04 19:29",
+   "source": "央视网"
+  },
   {
    "title": "经合组织上调2026年全球经济增速预期至3.2%",
    "link": "https://news.cctv.com/2026/12/04/ARTIfXxcvd3de0cFXDeugEAE261204.shtml",
