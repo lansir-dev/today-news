@@ -1,8 +1,44 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 21:05",
+ "fetched": "2026-12-04 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
+   "link": "https://news.cctv.com/2026/12/04/ARTINlWL5LnbptIF6lcYPpui261204.shtml",
+   "pub": "2026-12-04 21:22",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜从“执行得了”到“执行得好” 宪法精神在司法实践中丰富发展",
+   "link": "https://news.cctv.com/2026/12/04/ARTI85WPyVOT2e05T6AzxD5j261204.shtml",
+   "pub": "2026-12-04 21:20",
+   "source": "央视网"
+  },
+  {
+   "title": "网聚文明 辽韵焕新——辽宁网络文明建设的鲜活实践",
+   "link": "https://news.cctv.com/2026/12/04/ARTICfYziLq6dqo91n76BLn6261204.shtml",
+   "pub": "2026-12-04 21:16",
+   "source": "央视网"
+  },
+  {
+   "title": "烟火入名录 滋味连世界（记者手记）",
+   "link": "https://news.cctv.com/2026/12/04/ARTIP1ReJR5NJeHmTV7xh79n261204.shtml",
+   "pub": "2026-12-04 21:13",
+   "source": "央视网"
+  },
+  {
+   "title": "143条，刻进岁月山河！",
+   "link": "https://news.cctv.com/2026/12/04/ARTIR403a5gZhvQodzR2tzyS261204.shtml",
+   "pub": "2026-12-04 21:11",
+   "source": "央视网"
+  },
+  {
+   "title": "新疆克孜勒苏州乌恰县发生3.1级地震，震源深度17千米",
+   "link": "https://news.cctv.com/2026/12/04/ARTIJ0XX88wTUWJsBDVietCG261204.shtml",
+   "pub": "2026-12-04 21:08",
+   "source": "央视网"
+  },
   {
    "title": "【文化中国行】至味是中餐",
    "link": "https://news.cctv.com/2026/12/04/ARTIuZLOLvLo73Ic2uQizK60261204.shtml",
