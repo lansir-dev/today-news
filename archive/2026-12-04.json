@@ -1,8 +1,26 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 12:05",
+ "fetched": "2026-12-04 12:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "进一步明确禁止变相强制收费等 《涉企收费违法行为处理办法》公布",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742613.shtml",
+   "pub": "2026-12-04 12:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "市场监管总局、财政部有关司局负责人就《涉企收费违法行为处理办法》答记者问",
+   "link": "https://news.cctv.com/2026/12/04/ARTIQ6XYdk2eu0z1Usvv2o3r261204.shtml",
+   "pub": "2026-12-04 12:08",
+   "source": "央视网"
+  },
+  {
+   "title": "《涉企收费违法行为处理办法》公布 进一步明确禁止变相强制收费等",
+   "link": "https://news.cctv.com/2026/12/04/ARTIQ03OR9perl5NTCzrHKMn261204.shtml",
+   "pub": "2026-12-04 12:08",
+   "source": "央视网"
+  },
   {
    "title": "“爷爷手写退货申请书”卖惨博流量 如何应对假剧本套路？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742611.shtml",
