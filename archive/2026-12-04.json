@@ -1,8 +1,38 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 15:35",
+ "fetched": "2026-12-04 16:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "【讲习所·良法善治】中国为全球生态环境治理树立典范",
+   "link": "https://news.cctv.com/2026/12/04/ARTIY5B2pXXKWr71pStHC2Ig261204.shtml",
+   "pub": "2026-12-04 15:56",
+   "source": "央视网"
+  },
+  {
+   "title": "情暖大湾村",
+   "link": "https://news.cctv.com/2026/12/04/ARTI5v2Xvo4dSh9QdV67VuaX261204.shtml",
+   "pub": "2026-12-04 15:52",
+   "source": "央视网"
+  },
+  {
+   "title": "学习手记｜“超大规模创新试验场”里的新机遇",
+   "link": "https://news.cctv.com/2026/12/04/ARTIoqH2fyPLwih2L57tQ6Yb261204.shtml",
+   "pub": "2026-12-04 15:51",
+   "source": "央视网"
+  },
+  {
+   "title": "良法善治｜拾光纪·誓言铮铮！重温这神圣一刻",
+   "link": "https://news.cctv.com/2026/12/04/ARTIpQW9GNReRrSi5psjfJ1Q261204.shtml",
+   "pub": "2026-12-04 15:43",
+   "source": "央视网"
+  },
+  {
+   "title": "盐城市人大常委会党组副书记杨雪峰接受纪律审查和监察调查",
+   "link": "https://news.cctv.com/2026/12/04/ARTIiGIgVUpE3tZtBspuDT3a261204.shtml",
+   "pub": "2026-12-04 15:34",
+   "source": "央视网"
+  },
   {
    "title": "一条大河丨百川：人民福祉与文化共生",
    "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742646.shtml",
