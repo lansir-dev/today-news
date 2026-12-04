@@ -1,8 +1,26 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 11:35",
+ "fetched": "2026-12-04 12:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "“爷爷手写退货申请书”卖惨博流量 如何应对假剧本套路？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742611.shtml",
+   "pub": "2026-12-04 11:54",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "武契奇所属政党决定不参加本月举行的塞总统选举",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742593.shtml",
+   "pub": "2026-12-04 11:49",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国第21批援乍得医疗队队员获颁乍得国家勋章",
+   "link": "https://news.cctv.com/2026/12/04/ARTIAKjT45KlNfCzLlzjDRs1261204.shtml",
+   "pub": "2026-12-04 11:41",
+   "source": "央视网"
+  },
   {
    "title": "最高检发布生物多样性保护检察公益诉讼典型案例",
    "link": "https://news.cctv.com/2026/12/04/ARTIua2P25DC372qy1n9QODn261204.shtml",
