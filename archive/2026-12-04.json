@@ -1,8 +1,14 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 17:05",
+ "fetched": "2026-12-04 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "重大考古发现！中华海洋文化溯源至一万年前",
+   "link": "https://news.cctv.com/2026/12/04/ARTIOzszh4Gn5FAgjSt2ghE8261204.shtml",
+   "pub": "2026-12-04 17:21",
+   "source": "央视网"
+  },
   {
    "title": "存光阴，浸满温情！把“老吾老以及人之老”写进数字时代的互助契约",
    "link": "https://news.cctv.com/2026/12/04/ARTIS80d4kZ8lk3iOCzAnhJi261204.shtml",
