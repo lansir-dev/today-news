@@ -1,8 +1,56 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 12:35",
+ "fetched": "2026-12-04 13:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "街头巷尾，藏一方百味！中国人餐桌上承载着处世哲学与道德追求",
+   "link": "https://news.cctv.com/2026/12/04/ARTIdvRyOsIGWXNcqXbLIV5Z261204.shtml",
+   "pub": "2026-12-04 12:46",
+   "source": "央视网"
+  },
+  {
+   "title": "中国装备制造成为亮眼名片 为应对全球算力、电力需增长提供支撑",
+   "link": "https://news.cctv.com/2026/12/04/ARTIrb9yQ1X7j3gXhz3KWRoq261204.shtml",
+   "pub": "2026-12-04 12:45",
+   "source": "央视网"
+  },
+  {
+   "title": "淡季变旺季，百姓靠着一汪清水、一群飞鸟吃上热气腾腾“生态饭”",
+   "link": "https://news.cctv.com/2026/12/04/ARTIgsV9rkGCJZJcrupWq9PG261204.shtml",
+   "pub": "2026-12-04 12:45",
+   "source": "央视网"
+  },
+  {
+   "title": "声音 | 黄岩岛海域环境质量持续为优 珊瑚礁生态系统物种多样性丰富",
+   "link": "https://news.cctv.com/2026/12/04/ARTI1ngrFww7q121GXQENYYT261204.shtml",
+   "pub": "2026-12-04 12:45",
+   "source": "央视网"
+  },
+  {
+   "title": "《发展权的中国实践与全球愿景》智库报告",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742623.shtml",
+   "pub": "2026-12-04 12:44",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“新物种”机器人打开市场新增量 中国智能硬件迎来新一轮出海潮",
+   "link": "https://news.cctv.com/2026/12/04/ARTI9mmOX2lkniYg2gzLamxV261204.shtml",
+   "pub": "2026-12-04 12:44",
+   "source": "央视网"
+  },
+  {
+   "title": "中国人权发展基金会发布《发展权的中国实践与全球愿景》智库报告",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742617.shtml",
+   "pub": "2026-12-04 12:37",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "填补国内特种船的空白 全球首艘6风帆助力滚装船交付",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742622.shtml",
+   "pub": "2026-12-04 12:31",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "进一步明确禁止变相强制收费等 《涉企收费违法行为处理办法》公布",
    "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742613.shtml",
