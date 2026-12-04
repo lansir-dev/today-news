@@ -1,13 +1,181 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 16:05",
+ "fetched": "2026-12-04 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "新华视点·关注秸秆利用丨“秸”尽其用，如何让农民更受益",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742827.shtml",
+   "pub": "2026-12-04 16:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "存服务时长，老了兑换照料 “时间银行”探索养老新路径",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742830.shtml",
+   "pub": "2026-12-04 16:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "湖南长沙一店铺被指虐杀犬只 官方通报：已暂停营业",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742777.shtml",
+   "pub": "2026-12-04 16:30",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "年接待游客超1000万人次 贵州“村超”激活榕江一城烟火",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742819.shtml",
+   "pub": "2026-12-04 16:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "侵华日军南京大屠杀遇难同胞纪念馆藏品总量达10.7万余件（套）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742821.shtml",
+   "pub": "2026-12-04 16:29",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "青藏集团公司力保电煤高效运输 累计发运煤炭超400万吨",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742815.shtml",
+   "pub": "2026-12-04 16:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从中国航展30年看人民军队跨越发展",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742808.shtml",
+   "pub": "2026-12-04 16:24",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "借力《新花路放》综艺热度 新疆兵团白沙湖景区进京推介",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742809.shtml",
+   "pub": "2026-12-04 16:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "湖南长沙一饭店被指“当街火烧小狗”，官方通报",
+   "link": "https://news.cctv.com/2026/12/04/ARTIpItL9momTg0WvyMxv9Yk261204.shtml",
+   "pub": "2026-12-04 16:21",
+   "source": "央视网"
+  },
+  {
+   "title": "涉朝鲜无人机事件，韩国前总统尹锡悦二审被判有期徒刑23年",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742814.shtml",
+   "pub": "2026-12-04 16:20",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "守护万物共生的雨林秘境",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742804.shtml",
+   "pub": "2026-12-04 16:18",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "市场监管总局：已有1.69万商家入驻全国放心消费平台",
+   "link": "https://news.cctv.com/2026/12/04/ARTIEXCPbqREX3JH8Fw09vYq261204.shtml",
+   "pub": "2026-12-04 16:17",
+   "source": "央视网"
+  },
+  {
+   "title": "“山河同证——大韩民国临时政府在中国的岁月”主题图片展在韩国首尔举办",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742756.shtml",
+   "pub": "2026-12-04 16:16",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“中国味道”中餐推广活动在曼谷举办",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742706.shtml",
+   "pub": "2026-12-04 16:15",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "我国新增16个国家先进制造业集群",
+   "link": "https://news.cctv.com/2026/12/04/ARTIyI5RB5vNdOI4WvKQ1mS4261204.shtml",
+   "pub": "2026-12-04 16:12",
+   "source": "央视网"
+  },
+  {
+   "title": "海南港航控股有限公司原总经理司迺超接受审查调查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742787.shtml",
+   "pub": "2026-12-04 16:07",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "川渝职业院校在渝共话文旅人才培养机制",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742791.shtml",
+   "pub": "2026-12-04 16:06",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "第九届大学生绿色会展创新创意挑战赛举行 育才赋能产业发展",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742784.shtml",
+   "pub": "2026-12-04 16:05",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "外交部：相信中印尼有关海上合作将直接惠及两国和两国人民",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742790.shtml",
+   "pub": "2026-12-04 16:04",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“中国休闲食品之都”河南临颍借工厂游解锁消费新潜力",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742761.shtml",
+   "pub": "2026-12-04 16:03",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国教育部：推动均衡发展从义务教育延伸到基础教育全学段",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742762.shtml",
+   "pub": "2026-12-04 16:01",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "刷单返利、虚假投资、代取名表 警方拆穿最新电诈骗局",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742785.shtml",
+   "pub": "2026-12-04 16:01",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "16个！2026年国家先进制造业集群名单公布",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742773.shtml",
+   "pub": "2026-12-04 16:00",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "北京举办第41个国际志愿者日主题活动",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742769.shtml",
+   "pub": "2026-12-04 15:59",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "周峰：历史定论不容歪曲   以史料守护南京大屠杀历史真相",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742763.shtml",
+   "pub": "2026-12-04 15:58",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "聚焦火锅食材等五大重点领域 重庆严查危害食品安全违法犯罪",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742775.shtml",
+   "pub": "2026-12-04 15:58",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "【讲习所·良法善治】中国为全球生态环境治理树立典范",
    "link": "https://news.cctv.com/2026/12/04/ARTIY5B2pXXKWr71pStHC2Ig261204.shtml",
    "pub": "2026-12-04 15:56",
    "source": "央视网"
+  },
+  {
+   "title": "“画地为牢”等为何没能入选“十大流行语”？",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-04/10742768.shtml",
+   "pub": "2026-12-04 15:53",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "教会机器人干活有多难？走进具身机器人训练场",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742713.shtml",
+   "pub": "2026-12-04 15:52",
+   "source": "中国新闻网"
   },
   {
    "title": "情暖大湾村",
@@ -16,10 +184,40 @@
    "source": "央视网"
   },
   {
+   "title": "印尼总统称希望打造“印尼的深圳” 外交部回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742770.shtml",
+   "pub": "2026-12-04 15:51",
+   "source": "中国新闻网·国内"
+  },
+  {
    "title": "学习手记｜“超大规模创新试验场”里的新机遇",
    "link": "https://news.cctv.com/2026/12/04/ARTIoqH2fyPLwih2L57tQ6Yb261204.shtml",
    "pub": "2026-12-04 15:51",
    "source": "央视网"
+  },
+  {
+   "title": "中方：欢迎联合国大会第四次通过“在国际安全领域促进和平利用国际合作”决议",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742764.shtml",
+   "pub": "2026-12-04 15:50",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "AI产业竞赛导致用电量狂飙 虚拟电厂商业价值面临重估",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742705.shtml",
+   "pub": "2026-12-04 15:47",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "存在违规收集个人信息等行为 工信部通报34款App及SDK",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742748.shtml",
+   "pub": "2026-12-04 15:46",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "2026年“人人都是陕西文旅好形象”文旅宣传志愿服务示范活动举行",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742753.shtml",
+   "pub": "2026-12-04 15:44",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "良法善治｜拾光纪·誓言铮铮！重温这神圣一刻",
@@ -28,10 +226,40 @@
    "source": "央视网"
   },
   {
+   "title": "安徽打造科漂服务体系 面向全球招引科创人才",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742747.shtml",
+   "pub": "2026-12-04 15:39",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "外交部：中方一贯尊重联合国秘书长选举地区轮任原则",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742746.shtml",
+   "pub": "2026-12-04 15:36",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "从远古粟谷到太行烟火 看河北武安如何激活文旅“双密码”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742742.shtml",
+   "pub": "2026-12-04 15:35",
+   "source": "中国新闻网·社会"
+  },
+  {
    "title": "盐城市人大常委会党组副书记杨雪峰接受纪律审查和监察调查",
    "link": "https://news.cctv.com/2026/12/04/ARTIiGIgVUpE3tZtBspuDT3a261204.shtml",
    "pub": "2026-12-04 15:34",
    "source": "央视网"
+  },
+  {
+   "title": "闽南文化国际研讨会在福建漳州举办",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742740.shtml",
+   "pub": "2026-12-04 15:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "外交部谈对联合国秘书长选举的期待",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742741.shtml",
+   "pub": "2026-12-04 15:32",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "一条大河丨百川：人民福祉与文化共生",
@@ -328,12 +556,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "香港名媛蔡天凤碎尸案有新进展，法官：本案并非普通谋杀，而是屠杀",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742659.shtml",
-   "pub": "2026-12-04 13:53",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "填补国内特种船的空白 全球首艘6风帆助力滚装船交付",
    "link": "https://news.cctv.com/2026/12/04/ARTInFFAnjduPDK0gHfmTBn5261204.shtml",
    "pub": "2026-12-04 13:48",
@@ -355,13 +577,7 @@
    "title": "2026年第四批“中国好人榜”发布",
    "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742649.shtml",
    "pub": "2026-12-04 13:39",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "护航冰雪旅游季 伊春消防开展滑雪救援专项训练",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742642.shtml",
-   "pub": "2026-12-04 13:22",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "今年前11个月检察机关办理生态环境检察公益诉讼案件3.9万件",
@@ -370,22 +586,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "银川兴庆黄河滩涂珍稀鸟类频现 多种珍禽齐聚河岸",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742640.shtml",
-   "pub": "2026-12-04 13:18",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "中国最高法发布案例 明确权责维护正当物业秩序",
    "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742628.shtml",
    "pub": "2026-12-04 13:15",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "从中国味道到荷兰非遗 “火肉”何以征服异国舌尖",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742625.shtml",
-   "pub": "2026-12-04 13:08",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "街头巷尾，藏一方百味！中国人餐桌上承载着处世哲学与道德追求",
@@ -436,12 +640,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "进一步明确禁止变相强制收费等 《涉企收费违法行为处理办法》公布",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742613.shtml",
-   "pub": "2026-12-04 12:19",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "市场监管总局、财政部有关司局负责人就《涉企收费违法行为处理办法》答记者问",
    "link": "https://news.cctv.com/2026/12/04/ARTIQ6XYdk2eu0z1Usvv2o3r261204.shtml",
    "pub": "2026-12-04 12:08",
@@ -478,12 +676,6 @@
    "source": "央视网"
   },
   {
-   "title": "科技保险撑起创新风险防护伞",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742582.shtml",
-   "pub": "2026-12-04 11:25",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "快自查！这34款APP及SDK存在违规收集个人信息等行为",
    "link": "https://news.cctv.com/2026/12/04/ARTIYw1rj119H2vxsaPnIqPz261204.shtml",
    "pub": "2026-12-04 11:25",
@@ -514,12 +706,6 @@
    "source": "央视网"
   },
   {
-   "title": "冬游有新意 文旅添活力",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742605.shtml",
-   "pub": "2026-12-04 11:23",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "2026中国正能量网络精品征集展播活动今天启动",
    "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742601.shtml",
    "pub": "2026-12-04 11:20",
@@ -536,12 +722,6 @@
    "link": "https://news.cctv.com/2026/12/04/ARTIMBfns5JoQiTnPPI4cUNF261204.shtml",
    "pub": "2026-12-04 11:17",
    "source": "央视网"
-  },
-  {
-   "title": "青海共和盆地发现完整头骨 南方猛犸象迁徙补上关键“东方证据”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742565.shtml",
-   "pub": "2026-12-04 11:16",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "诵读法条、趣味普法 各地开展形式多样宪法宣传活动",
@@ -562,18 +742,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "低空经济加速“起飞”，百万人才缺口如何补",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742549.shtml",
-   "pub": "2026-12-04 11:09",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "薪配车为饵，合同条款下套 “注定违约”骗局坑害121名货运司机",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742591.shtml",
-   "pub": "2026-12-04 11:07",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "外语院系迎来“重组潮”：“外语+”不能只做表面文章",
    "link": "https://www.chinanews.com.cn/edu/2026/12-04/10742541.shtml",
    "pub": "2026-12-04 11:04",
@@ -592,46 +760,16 @@
    "source": "央视网"
   },
   {
-   "title": "第二十八届哈尔滨冰雪大世界门票“不加价”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742559.shtml",
-   "pub": "2026-12-04 10:51",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "【学习贯彻党的二十届五中全会精神】坚持在实践中锤炼党性",
    "link": "https://news.cctv.com/2026/12/04/ARTI6CNV4XhWXXWcFwelWEZa261204.shtml",
    "pub": "2026-12-04 10:51",
    "source": "央视网"
   },
   {
-   "title": "从冰上龙舟到雪屋暖锅 伊春汤旺推出特色“冬游菜单”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742557.shtml",
-   "pub": "2026-12-04 10:50",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "一泓清水润城乡 湖南长沙县系统治水逐梦“幸福河湖”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742560.shtml",
-   "pub": "2026-12-04 10:49",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "黑龙江多地迎降雪降温天气",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742554.shtml",
-   "pub": "2026-12-04 10:48",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "最新研究称，2026年夏季极端天气或致欧洲经济损失逾千亿欧元",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742506.shtml",
    "pub": "2026-12-04 10:47",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "物业服务人单方面提高物业费有效力吗？法院这样判",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742543.shtml",
-   "pub": "2026-12-04 10:47",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "欧盟称2027年将向叙利亚提供1.75亿欧元人道主义援助",
@@ -656,24 +794,6 @@
    "link": "https://news.cctv.com/2026/12/04/ARTI2PmYMNMm0fRjXJEAwHVJ261204.shtml",
    "pub": "2026-12-04 10:45",
    "source": "央视网"
-  },
-  {
-   "title": "携手推动构建人类命运共同体——习近平主席复信“读懂中国之友”引发与会嘉宾热烈反响",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742504.shtml",
-   "pub": "2026-12-04 10:37",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "天天学习｜这条跨国铁路 习主席为何如此关注",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742486.shtml",
-   "pub": "2026-12-04 10:37",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "时政微纪录丨让中朝传统友好“百尺竿头更进一步”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742464.shtml",
-   "pub": "2026-12-04 10:36",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "翻开医疗“大账本” 读懂这张越织越密、层层托底医疗保障网如何守护百姓健康",
@@ -940,12 +1060,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "高校给师生发“Token”，会改变什么",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
-   "pub": "2026-12-04 07:17",
-   "source": "中国新闻网"
-  },
-  {
    "title": "多款三四百元的羽绒服卖断货 平价羽绒服热销，质价比靠啥托底？",
    "link": "https://news.cctv.com/2026/12/04/ARTIM6mqTeylSeE5fvbchFec261204.shtml",
    "pub": "2026-12-04 07:17",
@@ -955,13 +1069,7 @@
    "title": "英国将禁止公共部门支付勒索软件赎金",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml",
    "pub": "2026-12-04 07:09",
-   "source": "中国新闻网"
-  },
-  {
-   "title": "北京短池世锦赛：中国选手唐钱婷、张展硕摘金",
-   "link": "https://www.chinanews.com.cn/ty/2026/12-04/10742417.shtml",
-   "pub": "2026-12-04 07:09",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "第十一届尼泊尔国际贸易博览会开幕",
@@ -973,7 +1081,7 @@
    "title": "美国驻菲律宾大使馆因“可疑包裹”短暂闭馆后恢复正常",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742413.shtml",
    "pub": "2026-12-04 07:07",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "法国官方预测2026年是法国有记录以来最热的一年",
@@ -985,18 +1093,12 @@
    "title": "俄外交部：若美方不立即释放被扣记者俄将对等反制",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742411.shtml",
    "pub": "2026-12-04 07:06",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "埃塞俄比亚修宪 现任总理将出任总统",
    "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742410.shtml",
    "pub": "2026-12-04 07:06",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "黄仁勋出席美国参议院听证会",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742418.shtml",
-   "pub": "2026-12-04 07:04",
    "source": "中国新闻网·国际"
   },
   {
@@ -1010,18 +1112,6 @@
    "link": "https://news.cctv.com/2026/12/04/ARTI8KQTooz4bcdD3M9X3Vjo261204.shtml",
    "pub": "2026-12-04 06:52",
    "source": "央视网"
-  },
-  {
-   "title": "大额存单上新了 多家银行官宣开售",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742409.shtml",
-   "pub": "2026-12-04 06:49",
-   "source": "中国新闻网"
-  },
-  {
-   "title": "特朗普否认考虑撤换防长：“假报道，毫无根据”",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742408.shtml",
-   "pub": "2026-12-04 06:42",
-   "source": "中国新闻网"
   },
   {
    "title": "中国电力装备提质出海 特种变压器海外订单迎来井喷增长",
@@ -1070,12 +1160,6 @@
    "link": "https://news.cctv.com/2026/12/04/ARTIr8jWnBE8QyHLsGvvlb38261204.shtml",
    "pub": "2026-12-04 02:45",
    "source": "央视网"
-  },
-  {
-   "title": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742403.shtml",
-   "pub": "2026-12-04 00:47",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "俄外交部就网络流传的通话记录召见英法两国大使",
