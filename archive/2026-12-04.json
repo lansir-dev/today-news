@@ -1,8 +1,32 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 19:35",
+ "fetched": "2026-12-04 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "前10个月我国服务贸易保持较快增长",
+   "link": "https://news.cctv.com/2026/12/04/ARTI1keYZ1BbOQ6FBwXzxuOu261204.shtml",
+   "pub": "2026-12-04 19:58",
+   "source": "央视网"
+  },
+  {
+   "title": "【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化",
+   "link": "https://news.cctv.com/2026/12/04/ARTIBfddUdSBqPEh7UbX8kdI261204.shtml",
+   "pub": "2026-12-04 19:52",
+   "source": "央视网"
+  },
+  {
+   "title": "河北邢台市宁晋县发生2.6级地震，震源深度23千米",
+   "link": "https://news.cctv.com/2026/12/04/ARTIP5XZ29KmrD6O4B47wVi5261204.shtml",
+   "pub": "2026-12-04 19:39",
+   "source": "央视网"
+  },
+  {
+   "title": "杭州发生一起交通事故 造成处理另一起交通事故的警员受伤",
+   "link": "https://news.cctv.com/2026/12/04/ARTI8xwi00N4Cv2c6mHmcNBM261204.shtml",
+   "pub": "2026-12-04 19:37",
+   "source": "央视网"
+  },
   {
    "title": "山东临沂兰陵一中学多名学生殴打一男生，警方通报",
    "link": "https://news.cctv.com/2026/12/04/ARTIr8tUAVYkiwy6AOQlIqfc261204.shtml",
