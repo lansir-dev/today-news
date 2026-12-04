@@ -1,8 +1,26 @@
 {
  "day": "2026-12-04",
- "fetched": "2026-12-04 20:05",
+ "fetched": "2026-12-04 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "关注秸秆利用丨“秸”尽其用，如何让农民更受益",
+   "link": "https://news.cctv.com/2026/12/04/ARTIPNKhS19NlJULmh8W5Vwf261204.shtml",
+   "pub": "2026-12-04 20:18",
+   "source": "央视网"
+  },
+  {
+   "title": "五味调和，中餐里的中国世界观",
+   "link": "https://news.cctv.com/2026/12/04/ARTIwvsTAJa1R1EuByESm7sW261204.shtml",
+   "pub": "2026-12-04 20:15",
+   "source": "央视网"
+  },
+  {
+   "title": "守护万物共生的雨林秘境（美丽中国行·探访海南热带雨林国家公园）",
+   "link": "https://news.cctv.com/2026/12/04/ARTI3ZVZswIzRKaYaCYKTo1e261204.shtml",
+   "pub": "2026-12-04 20:08",
+   "source": "央视网"
+  },
   {
    "title": "前10个月我国服务贸易保持较快增长",
    "link": "https://news.cctv.com/2026/12/04/ARTI1keYZ1BbOQ6FBwXzxuOu261204.shtml",
