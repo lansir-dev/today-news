@@ -1,8 +1,14 @@
 {
  "day": "2026-12-05",
- "fetched": "2026-12-05 19:35",
+ "fetched": "2026-12-05 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进",
+   "link": "https://news.cctv.com/2026/12/05/ARTIpimTBXwv0zQFaIW1bh0g261205.shtml",
+   "pub": "2026-12-05 19:56",
+   "source": "央视网"
+  },
   {
    "title": "国内航线燃油附加费今起上调",
    "link": "https://news.cctv.com/2026/12/05/ARTIQMrd6cPh1wOorRF7ZKEL261205.shtml",
