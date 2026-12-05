@@ -1,8 +1,32 @@
 {
  "day": "2026-12-05",
- "fetched": "2026-12-05 20:35",
+ "fetched": "2026-12-05 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "本味、人情味、文化味，外国人士眼里的中国味道",
+   "link": "https://news.cctv.com/2026/12/05/ARTIpag8rRZE5UVcFtxYISnU261205.shtml",
+   "pub": "2026-12-05 21:33",
+   "source": "央视网"
+  },
+  {
+   "title": "参考消息特稿｜海南实践为国外雨林保护提供启示",
+   "link": "https://news.cctv.com/2026/12/05/ARTIQ8NDruVFfIrSNBFc2wg7261205.shtml",
+   "pub": "2026-12-05 21:31",
+   "source": "央视网"
+  },
+  {
+   "title": "一习话·良法善治｜“树立宪法法律至上、法律面前人人平等的法治理念”",
+   "link": "https://news.cctv.com/2026/12/05/ARTIuPo2poO1ggvuv7n4apkQ261205.shtml",
+   "pub": "2026-12-05 21:08",
+   "source": "央视网"
+  },
+  {
+   "title": "学习新语｜坚定维护宪法权威和尊严",
+   "link": "https://news.cctv.com/2026/12/05/ARTIFEIcRCXtw0BlnCc3mpjp261205.shtml",
+   "pub": "2026-12-05 21:06",
+   "source": "央视网"
+  },
   {
    "title": "北方多地积极应对雨雪降温天气",
    "link": "https://news.cctv.com/2026/12/05/ARTIGHyXFeEvcVv7D5Vmg0p6261205.shtml",
