@@ -1,8 +1,26 @@
 {
  "day": "2026-12-05",
- "fetched": "2026-12-05 18:05",
+ "fetched": "2026-12-05 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国内航线燃油附加费今起上调",
+   "link": "https://news.cctv.com/2026/12/05/ARTIQMrd6cPh1wOorRF7ZKEL261205.shtml",
+   "pub": "2026-12-05 19:15",
+   "source": "央视网"
+  },
+  {
+   "title": "中国海警局新闻发言人就菲蓄意干扰我海洋调查作业发表谈话",
+   "link": "https://news.cctv.com/2026/12/05/ARTIfnSwptAMnYFDj1yotqs2261205.shtml",
+   "pub": "2026-12-05 19:08",
+   "source": "央视网"
+  },
+  {
+   "title": "大雾、暴雪、寒潮、强对流天气四预警齐发 请注意防范",
+   "link": "https://news.cctv.com/2026/12/05/ARTI31S7SSqI7D9Ycw231kpi261205.shtml",
+   "pub": "2026-12-05 19:07",
+   "source": "央视网"
+  },
   {
    "title": "上调4℃，供热提质不提价！配套工程“组合拳”为稳定供热提供支撑",
    "link": "https://news.cctv.com/2026/12/05/ARTIYf5ouGnJGCsS6xpD94H3261205.shtml",
