@@ -1,8 +1,32 @@
 {
  "day": "2026-12-05",
- "fetched": "2026-12-05 13:05",
+ "fetched": "2026-12-05 13:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "前三季度清洁能源发展量质齐升 光伏发电装机超过煤电",
+   "link": "https://news.cctv.com/2026/12/05/ARTIp9vmMTtkXvyc6Qqy5yK7261205.shtml",
+   "pub": "2026-12-05 13:33",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普宣布：美国常驻联合国代表将出任白宫新闻秘书",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743273.shtml",
+   "pub": "2026-12-05 13:28",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743229.shtml",
+   "pub": "2026-12-05 13:25",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "沈海高速福鼎隧道事故目前有10人正在救治",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743270.shtml",
+   "pub": "2026-12-05 13:12",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "不看不知道，珠海航展国产无人机已进化到“科幻成真”",
    "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743264.shtml",
