@@ -1,8 +1,56 @@
 {
  "day": "2026-12-05",
- "fetched": "2026-12-05 20:05",
+ "fetched": "2026-12-05 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "北方多地积极应对雨雪降温天气",
+   "link": "https://news.cctv.com/2026/12/05/ARTIGHyXFeEvcVv7D5Vmg0p6261205.shtml",
+   "pub": "2026-12-05 20:26",
+   "source": "央视网"
+  },
+  {
+   "title": "国务院安委会对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办",
+   "link": "https://news.cctv.com/2026/12/05/ARTIKUWPMxr1FsF36zTOBrmb261205.shtml",
+   "pub": "2026-12-05 20:26",
+   "source": "央视网"
+  },
+  {
+   "title": "各地开展志愿服务活动 弘扬志愿精神",
+   "link": "https://news.cctv.com/2026/12/05/ARTI1tJ6yxsfXnZk5uy3cJuD261205.shtml",
+   "pub": "2026-12-05 20:26",
+   "source": "央视网"
+  },
+  {
+   "title": "CR450动车组完成设计定型 主要技术指标国际领先",
+   "link": "https://news.cctv.com/2026/12/05/ARTIL0XIM7aDf5eNGbKfFLDt261205.shtml",
+   "pub": "2026-12-05 20:25",
+   "source": "央视网"
+  },
+  {
+   "title": "天问二号探测器首次成功开展小行星采样",
+   "link": "https://news.cctv.com/2026/12/05/ARTICrT2eLABWz3yKrKrjyHz261205.shtml",
+   "pub": "2026-12-05 20:25",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平总书记同文艺工作者的故事",
+   "link": "https://news.cctv.com/2026/12/05/ARTI4Bm3xkwA4JOVZOCRZQed261205.shtml",
+   "pub": "2026-12-05 20:24",
+   "source": "央视网"
+  },
+  {
+   "title": "【学习贯彻五中全会精神在基层】江西南昌、内蒙古包头回应群众急难愁盼 持续提升为民服务水平",
+   "link": "https://news.cctv.com/2026/12/05/ARTIiyJsmGKjCpavy8O1Gs5B261205.shtml",
+   "pub": "2026-12-05 20:19",
+   "source": "央视网"
+  },
+  {
+   "title": "夯实粮食丰产基础 高标准农田加紧建设",
+   "link": "https://news.cctv.com/2026/12/05/ARTIhqIZ6J3zvz2cxwMRd7fs261205.shtml",
+   "pub": "2026-12-05 20:19",
+   "source": "央视网"
+  },
   {
    "title": "【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进",
    "link": "https://news.cctv.com/2026/12/05/ARTIpimTBXwv0zQFaIW1bh0g261205.shtml",
