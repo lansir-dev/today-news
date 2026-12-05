@@ -1,8 +1,38 @@
 {
  "day": "2026-12-05",
- "fetched": "2026-12-05 14:05",
+ "fetched": "2026-12-05 14:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "第三届宋韵艺术美学国际学术讲坛暨第十一届两宋讲坛系列学术活动开幕",
+   "link": "https://news.cctv.com/2026/12/05/ARTISdyNY88ncZ7yxUXvjMsQ261205.shtml",
+   "pub": "2026-12-05 14:31",
+   "source": "央视网"
+  },
+  {
+   "title": "国际志愿者日 | “顺手公益”“顺路志愿” 志愿者与城市温暖同行",
+   "link": "https://news.cctv.com/2026/12/05/ARTISVz0LpeetlHq7Q1HC0PJ261205.shtml",
+   "pub": "2026-12-05 14:24",
+   "source": "央视网"
+  },
+  {
+   "title": "赛事赋能“冰雪+” 冬奥沉淀“冷资源”持续带火富民兴区“热经济”",
+   "link": "https://news.cctv.com/2026/12/05/ARTI1iJUYz416kHfGl93ZhtS261205.shtml",
+   "pub": "2026-12-05 14:22",
+   "source": "央视网"
+  },
+  {
+   "title": "抢到单、接得住、交得掉！企业手握“资源+政策+服务”抱团出海底气足",
+   "link": "https://news.cctv.com/2026/12/05/ARTIE8d6IAYXVcDnQL9Q7SRg261205.shtml",
+   "pub": "2026-12-05 14:22",
+   "source": "央视网"
+  },
+  {
+   "title": "国务院安委会决定对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743280.shtml",
+   "pub": "2026-12-05 14:09",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "沈海高速大量车辆滞留隧道内 事故路段仍封闭",
    "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743278.shtml",
@@ -782,12 +812,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743132.shtml",
    "pub": "2026-12-05 06:32",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743128.shtml",
-   "pub": "2026-12-05 00:08",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "蓝天之约｜震撼出场！八一飞行表演队全流程演练 看点十足",
