@@ -1,8 +1,68 @@
 {
  "day": "2026-12-05",
- "fetched": "2026-12-05 16:35",
- "note": "今日抓取",
+ "fetched": "2026-12-05 17:05",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "沈海高速福鼎隧道着火事故：大巴司机被警方控制",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743359.shtml",
+   "pub": "2026-12-05 16:59",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从万鸥齐飞到静谧邂逅 打开“鸥”遇云南越冬地图读懂多样生态表情",
+   "link": "https://news.cctv.com/2026/12/05/ARTIm4ggrQlYjcyvXGnN3Jlc261205.shtml",
+   "pub": "2026-12-05 16:58",
+   "source": "央视网"
+  },
+  {
+   "title": "链条全、交付快、柔性生产……企业凭借多重优势接住储能产品海外热销潮",
+   "link": "https://news.cctv.com/2026/12/05/ARTISWiZYAH9TG3ReBACcii8261205.shtml",
+   "pub": "2026-12-05 16:58",
+   "source": "央视网"
+  },
+  {
+   "title": "境外资本持续加码中国创新企业 “金融活水”高效浇灌新质生产力重点领域",
+   "link": "https://news.cctv.com/2026/12/05/ARTIFYGofd558wEm8rLII7ez261205.shtml",
+   "pub": "2026-12-05 16:56",
+   "source": "央视网"
+  },
+  {
+   "title": "温情守护，生态理念生生不息！以青春创意活化独属春城的温暖IP",
+   "link": "https://news.cctv.com/2026/12/05/ARTIBlVptniwr33lZQ7nO7Cl261205.shtml",
+   "pub": "2026-12-05 16:56",
+   "source": "央视网"
+  },
+  {
+   "title": "沈海高速吉坑隧道口滞留车辆已疏散完毕",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743356.shtml",
+   "pub": "2026-12-05 16:53",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "三大中医药基地在海南定安揭牌 借力自贸港打造传承康养新平台",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743349.shtml",
+   "pub": "2026-12-05 16:45",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "第35个国际残疾人日广西主题活动在南宁举办",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743351.shtml",
+   "pub": "2026-12-05 16:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "两岸各界在安徽绩溪纪念刘铭传诞辰190周年",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743347.shtml",
+   "pub": "2026-12-05 16:41",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "长三角多地暖意“爆棚” 民众短袖“返场”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743345.shtml",
+   "pub": "2026-12-05 16:39",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "天问二号探测器首次成功开展小行星采样",
    "link": "https://news.cctv.com/2026/12/05/ARTI8Rxl4OpFtDIbVqhVg0gi261205.shtml",
@@ -232,12 +292,6 @@
    "source": "央视网"
   },
   {
-   "title": "前三季度清洁能源发展量质齐升 光伏发电装机超过煤电",
-   "link": "https://news.cctv.com/2026/12/05/ARTIp9vmMTtkXvyc6Qqy5yK7261205.shtml",
-   "pub": "2026-12-05 13:33",
-   "source": "央视网"
-  },
-  {
    "title": "中俄学者合作编纂《丹尼索瓦人：起源、物质及精神》专刊",
    "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743262.shtml",
    "pub": "2026-12-05 13:33",
@@ -248,6 +302,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743246.shtml",
    "pub": "2026-12-05 13:33",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "前三季度清洁能源发展量质齐升 光伏发电装机超过煤电",
+   "link": "https://news.cctv.com/2026/12/05/ARTIp9vmMTtkXvyc6Qqy5yK7261205.shtml",
+   "pub": "2026-12-05 13:33",
+   "source": "央视网"
   },
   {
    "title": "新万吨大驱183舰亮相！专家解读",
@@ -328,6 +388,12 @@
    "source": "央视网"
   },
   {
+   "title": "沈海高速起火货车司机已被控制",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743253.shtml",
+   "pub": "2026-12-05 12:26",
+   "source": "中国新闻网·社会"
+  },
+  {
    "title": "深港通开通十周年 | 两地资金双向流动日趋活跃 市场影响日益扩大",
    "link": "https://news.cctv.com/2026/12/05/ARTIsm4yxn4xZrSO67R38jtL261205.shtml",
    "pub": "2026-12-05 12:26",
@@ -344,12 +410,6 @@
    "link": "https://news.cctv.com/2026/12/05/ARTI7VHsPDpiq5KUV5nrP1YV261205.shtml",
    "pub": "2026-12-05 12:26",
    "source": "央视网"
-  },
-  {
-   "title": "沈海高速起火货车司机已被控制",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743253.shtml",
-   "pub": "2026-12-05 12:26",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "英烈模样重现！2400多公里，一场跨越75年的“重逢”！",
@@ -448,6 +508,12 @@
    "source": "中国新闻网·社会"
   },
   {
+   "title": "中东部大范围雨雪来袭 中国气象局启动暴雪寒潮强对流四级应急响应",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743215.shtml",
+   "pub": "2026-12-05 11:33",
+   "source": "中国新闻网·社会"
+  },
+  {
    "title": "新疆克孜勒苏州阿克陶县发生3.2级地震，震源深度28千米",
    "link": "https://news.cctv.com/2026/12/05/ARTIRuXk8vWJQhFZmz0TcWaR261205.shtml",
    "pub": "2026-12-05 11:33",
@@ -458,12 +524,6 @@
    "link": "https://news.cctv.com/2026/12/05/ARTIwefMYuXGhwY9g68HVd9H261205.shtml",
    "pub": "2026-12-05 11:33",
    "source": "央视网"
-  },
-  {
-   "title": "中东部大范围雨雪来袭 中国气象局启动暴雪寒潮强对流四级应急响应",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743215.shtml",
-   "pub": "2026-12-05 11:33",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "日本民众发声反战反扩军 高市政府防卫费计划引争议",
@@ -536,12 +596,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743165.shtml",
    "pub": "2026-12-05 10:54",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "强对流天气蓝色预警：河南安徽江苏湖北等局地有雷暴大风或冰雹",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743204.shtml",
-   "pub": "2026-12-05 10:51",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "8.7%、50.9%、13.4%，跃动向上！“数”说经济稳中有进、动能向新",
@@ -628,12 +682,6 @@
    "source": "央视网"
   },
   {
-   "title": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743191.shtml",
-   "pub": "2026-12-05 10:18",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "学而时习之｜加强宪法实施和监督",
    "link": "https://news.cctv.com/2026/12/05/ARTIhAPyNJYXwaQfXgbWMNNi261205.shtml",
    "pub": "2026-12-05 10:10",
@@ -688,12 +736,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "冰川消融 我们怎样“跑赢”灾害链",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743173.shtml",
-   "pub": "2026-12-05 09:58",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "美国得州发生枪击事件致8人受伤 嫌疑人死亡",
    "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743172.shtml",
    "pub": "2026-12-05 09:57",
@@ -704,12 +746,6 @@
    "link": "https://photo.cctv.com/2026/12/05/PHOAvqMhBmlUavT9BouAUTIA261205.shtml",
    "pub": "2026-12-05 09:47",
    "source": "央视网"
-  },
-  {
-   "title": "石头做衣服，看懂玄武岩“变身记”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743168.shtml",
-   "pub": "2026-12-05 09:47",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "税务部门明确：个人折价出售闲置物品无需缴纳个税",
@@ -766,22 +802,10 @@
    "source": "央视网"
   },
   {
-   "title": "重庆银行股份有限公司原行长冉海陵被开除党籍",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743148.shtml",
-   "pub": "2026-12-05 08:40",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "花开早了 会对果树生长有影响吗？",
    "link": "https://news.cctv.com/2026/12/05/ARTI7BnSOXXDLoQwn3Tx1TNo261205.shtml",
    "pub": "2026-12-05 08:33",
    "source": "央视网"
-  },
-  {
-   "title": "海军参加第十六届中国航展舰艇编队抵达珠海",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743152.shtml",
-   "pub": "2026-12-05 08:33",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "解码6G技术：面向万物互联 未来生活更智能",
