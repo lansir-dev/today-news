@@ -1,8 +1,26 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 13:05",
+ "fetched": "2026-12-06 13:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "理政纪丨人民文艺为人民",
+   "link": "https://news.cctv.com/2026/12/06/ARTI1JLbDVP8viKciADHF8wy261206.shtml",
+   "pub": "2026-12-06 13:26",
+   "source": "央视网"
+  },
+  {
+   "title": "习言道｜把人民满意不满意作为检验艺术的最高标准",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743644.shtml",
+   "pub": "2026-12-06 13:09",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中方：坚决反对美国伙同个别国家发表涉华人权错误言论",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743630.shtml",
+   "pub": "2026-12-06 12:59",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "云南文山怎么做到“亦工亦农”激活发展新活力？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743646.shtml",
