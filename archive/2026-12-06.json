@@ -1,13 +1,127 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 19:05",
+ "fetched": "2026-12-06 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "这群年轻人扎根新疆大地，在创新智造中施展才干，在产业一线追逐梦想",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743857.shtml",
+   "pub": "2026-12-06 19:56",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "莫斯科文化节在深圳收官 “莫斯科之冬”渲染鹏城",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743843.shtml",
+   "pub": "2026-12-06 19:53",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "长出“新颜值”，守住“老味道”",
+   "link": "https://news.cctv.com/2026/12/06/ARTIMsh8ELCltD80ku9ieyg0261206.shtml",
+   "pub": "2026-12-06 19:53",
+   "source": "央视网"
+  },
+  {
+   "title": "蓝天上的答卷",
+   "link": "https://news.cctv.com/2026/12/06/ARTI9zlCDcbpUqAapRcW1uUH261206.shtml",
+   "pub": "2026-12-06 19:53",
+   "source": "央视网"
+  },
+  {
+   "title": "多角度感知中国活力：交通提速、外贸跑出订单“加速度”、科技赋能新农景",
+   "link": "https://news.cctv.com/2026/12/06/ARTIYy6Pk9pl3N0ARzVrjMls261206.shtml",
+   "pub": "2026-12-06 19:53",
+   "source": "央视网"
+  },
+  {
+   "title": "学习贯彻五中全会精神在基层丨回应群众急难愁盼 提升为民服务水平",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743846.shtml",
+   "pub": "2026-12-06 19:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "毛纳村，与雨林共生",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743845.shtml",
+   "pub": "2026-12-06 19:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+   "link": "https://news.cctv.com/2026/12/06/ARTIJUDpBbzeuhDSDRVrIV1X261206.shtml",
+   "pub": "2026-12-06 19:40",
+   "source": "央视网"
+  },
+  {
+   "title": "证监会：今年累计督促37家公司大股东归还占用资金超196亿元",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743811.shtml",
+   "pub": "2026-12-06 19:36",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "各地开展志愿服务活动 弘扬志愿精神",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743837.shtml",
+   "pub": "2026-12-06 19:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“海马”号水下机器人完成1000潜次作业任务",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743835.shtml",
+   "pub": "2026-12-06 19:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "广南联络线西塱隧道首个盾构贯通段无砟轨道施工完成",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743833.shtml",
+   "pub": "2026-12-06 19:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "（经济观察）中国中小银行自营理财渐次谢幕",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743823.shtml",
+   "pub": "2026-12-06 19:22",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中国海军：新055型驱逐舰命名为珠海舰 四川舰即将入列",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743829.shtml",
+   "pub": "2026-12-06 19:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "短保现制零食走俏 中国“新鲜经济”升温",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743820.shtml",
+   "pub": "2026-12-06 19:17",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "第十六届中国航展海军专场新闻发布会在珠海举行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743826.shtml",
+   "pub": "2026-12-06 19:13",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "这些年他的手机从不关机，半夜来电也接……背后原因太暖了！",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743815.shtml",
+   "pub": "2026-12-06 18:52",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "证监会就公司治理专项行动进展情况答记者问",
    "link": "https://news.cctv.com/2026/12/06/ARTIt9nbQXiWtr20YGrs2zks261206.shtml",
    "pub": "2026-12-06 18:48",
    "source": "央视网"
+  },
+  {
+   "title": "美丽中国行丨“雨林美食家”海南长臂猿 原来也“挑食”？",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743810.shtml",
+   "pub": "2026-12-06 18:41",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国驻菲使馆就美驻菲使馆涉南海错误言论表明立场",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743804.shtml",
+   "pub": "2026-12-06 18:33",
+   "source": "中国新闻网"
   },
   {
    "title": "武荆宜高速汉江特大桥完成荷载试验",
@@ -43,13 +157,13 @@
    "title": "中国公安部原副部长孟庆丰被查",
    "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743782.shtml",
    "pub": "2026-12-06 18:03",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "长三角多城接连刷新12月最高气温纪录",
    "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743780.shtml",
    "pub": "2026-12-06 18:02",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "日本北海道民众集会反对部署长射程导弹：漠视宪法 强烈愤怒",
@@ -139,7 +253,7 @@
    "title": "华人厨师纽约地铁遇袭身亡：公众集会要求正义 马斯克、纽约市长发声",
    "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743763.shtml",
    "pub": "2026-12-06 17:31",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "从田埂到直播间 河北唐山巾帼力量搭起“乡土销售桥”",
@@ -586,12 +700,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "开局之年看规划落实进度条｜新质生产力加速发展",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743620.shtml",
-   "pub": "2026-12-06 11:21",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "《跨境赌博防治条例》为“跨境赌博”划线 构建跨部门协同防控体系 一起了解↓",
    "link": "https://news.cctv.com/2026/12/06/ARTIY5MpG0sn4uSyzd6G95Ga261206.shtml",
    "pub": "2026-12-06 11:19",
@@ -640,12 +748,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "云南旅居与医康养产业如何发展？专家学者在腾冲建言",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743611.shtml",
-   "pub": "2026-12-06 10:30",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "出行注意！北京发布暴雪、道路结冰双预警",
    "link": "https://news.cctv.com/2026/12/06/ARTIhOgpvLNEUgSizuLSnRfv261206.shtml",
    "pub": "2026-12-06 10:29",
@@ -658,22 +760,10 @@
    "source": "央视网"
   },
   {
-   "title": "起底速成“疗愈师”的生意经",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743608.shtml",
-   "pub": "2026-12-06 10:16",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "美国费城发生枪击致10岁儿童身亡 疑似死者15岁哥哥开枪",
    "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743607.shtml",
    "pub": "2026-12-06 10:13",
    "source": "中国新闻网"
-  },
-  {
-   "title": "为何说近期升温是“坏回暖”？该如何应对？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743606.shtml",
-   "pub": "2026-12-06 10:13",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "各地各部门积极应对暴雪寒潮强对流天气 “多点发力”织密织牢民生保障网",
@@ -686,12 +776,6 @@
    "link": "https://news.cctv.com/2026/12/06/ARTI8xXeSrKn2g2LBaWvxZL4261206.shtml",
    "pub": "2026-12-06 10:03",
    "source": "央视网"
-  },
-  {
-   "title": "西工大牵头研制全无线脑机接口“霄遥” 随“小鼠航天员”开展在轨脑科学实验",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743601.shtml",
-   "pub": "2026-12-06 10:01",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "开局之年看规划落实进度条 | 新质生产力加速发展",
@@ -736,34 +820,10 @@
    "source": "央视网"
   },
   {
-   "title": "海外短剧市场规模一年翻倍，但头部赚钱“更难了”？",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743599.shtml",
-   "pub": "2026-12-06 09:46",
-   "source": "中国新闻网"
-  },
-  {
-   "title": "第十一届三亚文博会开幕 助力海南迈向“文化新高地”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743592.shtml",
-   "pub": "2026-12-06 09:42",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "北京发布暴雪蓝色预警：大部将有降雪 平原地区积雪深度3厘米左右",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743596.shtml",
-   "pub": "2026-12-06 09:38",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "第十六届中国航展｜陆海空三军参展装备同框“看点+亮点”多 值得期待！",
    "link": "https://military.cctv.com/2026/12/06/ARTIRNNgDpfqMSEXx8PznpWA261206.shtml",
    "pub": "2026-12-06 09:35",
    "source": "央视网"
-  },
-  {
-   "title": "中国首台自研4500米级深海遥控潜水器“海马”号完成1000潜次作业任务",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743585.shtml",
-   "pub": "2026-12-06 09:27",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "日本民众举行抗议活动 反对政府部署远程导弹",
