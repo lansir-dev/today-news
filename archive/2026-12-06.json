@@ -1,8 +1,98 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 17:35",
+ "fetched": "2026-12-06 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "哈马斯证实军事负责人萨比赫身亡",
+   "link": "https://news.cctv.com/2026/12/06/ARTIYvKjBKkTvZPQ98mI8rcj261206.shtml",
+   "pub": "2026-12-06 18:00",
+   "source": "央视网"
+  },
+  {
+   "title": "最高法：物业不作为不敢为将承担法律责任",
+   "link": "https://news.cctv.com/2026/12/06/ARTIm6kWDuVrR5MGSG2o3J5p261206.shtml",
+   "pub": "2026-12-06 17:59",
+   "source": "央视网"
+  },
+  {
+   "title": "我国中部地区持之以恒推进全面从严治党观察",
+   "link": "https://news.cctv.com/2026/12/06/ARTIfQKhqkTHqryreQdflXMh261206.shtml",
+   "pub": "2026-12-06 17:53",
+   "source": "央视网"
+  },
+  {
+   "title": "重大工程项目茁壮生长（开局之年看规划落实进度条）",
+   "link": "https://news.cctv.com/2026/12/06/ARTISc1ziauOTxGIdxHn6fKC261206.shtml",
+   "pub": "2026-12-06 17:53",
+   "source": "央视网"
+  },
+  {
+   "title": "持续提升！较快增长！“数”看中国经济活力",
+   "link": "https://news.cctv.com/2026/12/06/ARTI8kjQ59RBlrLLvVgL1lO8261206.shtml",
+   "pub": "2026-12-06 17:52",
+   "source": "央视网"
+  },
+  {
+   "title": "“人民城市人民建、人民城市为人民”——APEC会议背后的深圳城市文明建设故事",
+   "link": "https://news.cctv.com/2026/12/06/ARTIZdXWgJpCqaTFHWSSUydE261206.shtml",
+   "pub": "2026-12-06 17:52",
+   "source": "央视网"
+  },
+  {
+   "title": "扎根生活沃土 谱写时代华章",
+   "link": "https://news.cctv.com/2026/12/06/ARTIDdjPgWRuvHe7X5CmKvlm261206.shtml",
+   "pub": "2026-12-06 17:52",
+   "source": "央视网"
+  },
+  {
+   "title": "一批航空航天前沿创新成果将集中迎来首秀",
+   "link": "https://news.cctv.com/2026/12/06/ARTIUrttxs6liBi6Mhy2IRu0261206.shtml",
+   "pub": "2026-12-06 17:51",
+   "source": "央视网"
+  },
+  {
+   "title": "北京推出已故人士资产负债“一站式”查询服务",
+   "link": "https://news.cctv.com/2026/12/06/ARTINeuHBGEBqT7g2spBfs6E261206.shtml",
+   "pub": "2026-12-06 17:51",
+   "source": "央视网"
+  },
+  {
+   "title": "专家分析：本轮雨雪为何范围广 持续时间长？",
+   "link": "https://news.cctv.com/2026/12/06/ARTIw5gNq1sttlk8LzISxzqw261206.shtml",
+   "pub": "2026-12-06 17:51",
+   "source": "央视网"
+  },
+  {
+   "title": "不会等太久！四川舰即将加入人民海军战斗序列",
+   "link": "https://military.cctv.com/2026/12/06/ARTIoyTckGY7SsQoGvy56v11261206.shtml",
+   "pub": "2026-12-06 17:44",
+   "source": "央视网"
+  },
+  {
+   "title": "我国发布首个重复使用运载火箭标准体系",
+   "link": "https://news.cctv.com/2026/12/06/ARTIq9jCKN5oHEKYnG97AQrm261206.shtml",
+   "pub": "2026-12-06 17:41",
+   "source": "央视网"
+  },
+  {
+   "title": "本轮雨雪为何范围广 持续时间长？三方面因素叠加",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743768.shtml",
+   "pub": "2026-12-06 17:35",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "华人厨师纽约地铁遇袭身亡：公众集会要求正义 马斯克、纽约市长发声",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743763.shtml",
+   "pub": "2026-12-06 17:31",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "从田埂到直播间 河北唐山巾帼力量搭起“乡土销售桥”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743760.shtml",
+   "pub": "2026-12-06 17:31",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "雪原骑马带火乡村游 文旅消费新场景让“冷资源”持续释放“热效益”",
    "link": "https://news.cctv.com/2026/12/06/ARTID7paTgCA5yZLRHCETU0y261206.shtml",
@@ -28,6 +118,12 @@
    "source": "中国新闻网·国内"
   },
   {
+   "title": "50名留学生逛沈阳农民画大集 学剪纸扭秧歌体验中国传统文化魅力",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743743.shtml",
+   "pub": "2026-12-06 17:04",
+   "source": "中国新闻网·社会"
+  },
+  {
    "title": "我国海上风电装机容量突破5000万千瓦 向深远海迈进按下“加速键”",
    "link": "https://news.cctv.com/2026/12/06/ARTI9DYCK9Xo3Ff3kRdb5pE7261206.shtml",
    "pub": "2026-12-06 17:03",
@@ -44,6 +140,12 @@
    "link": "https://news.cctv.com/2026/12/06/ARTIEyCQg4dHk2SA9sL1NAPC261206.shtml",
    "pub": "2026-12-06 16:56",
    "source": "央视网"
+  },
+  {
+   "title": "侨胞“寻宝”浙江义乌乡村：保留“泥土味”亦有“新潮感”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743735.shtml",
+   "pub": "2026-12-06 16:45",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "中国海警依法驱离日非法进入中国钓鱼岛领海船只",
@@ -670,12 +772,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "哪些情形算跨境赌博？新防治条例明确了→",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743574.shtml",
-   "pub": "2026-12-06 08:31",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "【8点见】国务院安委会挂牌督办福鼎隧道事故",
    "link": "https://news.cctv.com/2026/12/06/ARTICeIDpsnvG8dCApFETdRS261206.shtml",
    "pub": "2026-12-06 08:00",
@@ -814,16 +910,16 @@
    "source": "中国新闻网·国际"
   },
   {
+   "title": "国产储能产品走俏海外 订单按小时调度发货",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743555.shtml",
+   "pub": "2026-12-06 06:46",
+   "source": "中国新闻网"
+  },
+  {
    "title": "德国天然气储备率跌破50% 明显低于往年同期水平",
    "link": "https://news.cctv.com/2026/12/06/ARTItno3fpZnT7ZSsmQbjkhu261206.shtml",
    "pub": "2026-12-06 06:45",
    "source": "央视网"
-  },
-  {
-   "title": "纯玩团变购物团，网络平台“低价游”套路重重",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743554.shtml",
-   "pub": "2026-12-06 06:42",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "美国胡德堡枪击案凶手已被执行死刑",
