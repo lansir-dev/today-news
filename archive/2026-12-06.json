@@ -1,8 +1,14 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 18:35",
+ "fetched": "2026-12-06 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "证监会就公司治理专项行动进展情况答记者问",
+   "link": "https://news.cctv.com/2026/12/06/ARTIt9nbQXiWtr20YGrs2zks261206.shtml",
+   "pub": "2026-12-06 18:48",
+   "source": "央视网"
+  },
   {
    "title": "武荆宜高速汉江特大桥完成荷载试验",
    "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743793.shtml",
