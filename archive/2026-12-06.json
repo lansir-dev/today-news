@@ -1,8 +1,80 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 14:05",
+ "fetched": "2026-12-06 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "日本民间团体举办演讲会 揭露日军二战罪行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743678.shtml",
+   "pub": "2026-12-06 14:30",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "北京，迎来今冬初雪",
+   "link": "https://photo.cctv.com/2026/12/06/PHOAbRGAoTvUtwjNObJKSuGk261206.shtml",
+   "pub": "2026-12-06 14:28",
+   "source": "央视网"
+  },
+  {
+   "title": "中央气象台四预警齐发 多地多部门众志成城保通保畅保安全",
+   "link": "https://news.cctv.com/2026/12/06/ARTIWIU8QkFHrtcS0R81uoAl261206.shtml",
+   "pub": "2026-12-06 14:26",
+   "source": "央视网"
+  },
+  {
+   "title": "矿产资源转化提高 药物筛选效率提升……人工智能助力多产业提质升级",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743674.shtml",
+   "pub": "2026-12-06 14:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "驻冲绳美军士兵涉嫌酒驾被捕",
+   "link": "https://news.cctv.com/2026/12/06/ARTIwUflWvAAaTi216YYjVa5261206.shtml",
+   "pub": "2026-12-06 14:17",
+   "source": "央视网"
+  },
+  {
+   "title": "万吨大驱183舰正式命名为 “珠海舰”",
+   "link": "https://military.cctv.com/2026/12/06/ARTIuJJxk082EsJPAFWGUAFU261206.shtml",
+   "pub": "2026-12-06 14:16",
+   "source": "央视网"
+  },
+  {
+   "title": "知情人士：初步迹象显示美军误击己方F-16战机",
+   "link": "https://news.cctv.com/2026/12/06/ARTIRJvGEumUS6NVcXtTRL7g261206.shtml",
+   "pub": "2026-12-06 14:16",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗警告：伊美局势“随时可能失控”",
+   "link": "https://news.cctv.com/2026/12/06/ARTIvv1VzIffx8XWZm2ywheg261206.shtml",
+   "pub": "2026-12-06 14:16",
+   "source": "央视网"
+  },
+  {
+   "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈",
+   "link": "https://news.cctv.com/2026/12/06/ARTI9v2t4gsmlG8Xf8FPkpiD261206.shtml",
+   "pub": "2026-12-06 14:16",
+   "source": "央视网"
+  },
+  {
+   "title": "首秀、首发，集中亮相！透过“关键词”看中国航展规模大、维度广、展品新",
+   "link": "https://news.cctv.com/2026/12/06/ARTIO4p1TXMfJ73bAFpZV4Cd261206.shtml",
+   "pub": "2026-12-06 14:13",
+   "source": "央视网"
+  },
+  {
+   "title": "北国冬韵 雾凇美妆",
+   "link": "https://photo.cctv.com/2026/12/06/PHOANxzDY1GKUflwOwdMFmHL261206.shtml",
+   "pub": "2026-12-06 14:13",
+   "source": "央视网"
+  },
+  {
+   "title": "70个国家站雨量破纪录 ！12月少见强对流天气来袭 专家解读成因",
+   "link": "https://news.cctv.com/2026/12/06/ARTIpdZGRDzZGM2vNPBAT0Qf261206.shtml",
+   "pub": "2026-12-06 14:05",
+   "source": "央视网"
+  },
   {
    "title": "中国航展三十年的变与不变",
    "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743664.shtml",
@@ -56,12 +128,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743646.shtml",
    "pub": "2026-12-06 12:46",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743654.shtml",
-   "pub": "2026-12-06 12:42",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "学习手记｜维护宪法权威弘扬宪法精神",
