@@ -1,8 +1,68 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 20:35",
+ "fetched": "2026-12-06 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "河北秦皇岛市昌黎县发生3.3级地震 震源深度10千米",
+   "link": "https://news.cctv.com/2026/12/06/ARTIvPBVjEuaHud3s9UAO0Is261206.shtml",
+   "pub": "2026-12-06 20:52",
+   "source": "央视网"
+  },
+  {
+   "title": "中国常驻联合国代表团发言人就美国等国发表涉华人权错误言论发表谈话",
+   "link": "https://news.cctv.com/2026/12/06/ARTIHvxnBudmyexyOfQJ7Dhn261206.shtml",
+   "pub": "2026-12-06 20:45",
+   "source": "央视网"
+  },
+  {
+   "title": "藏在城市中央的温润“绿心”（美丽中国行）",
+   "link": "https://news.cctv.com/2026/12/06/ARTIWcoUNbfNWtaUpOT7TeZV261206.shtml",
+   "pub": "2026-12-06 20:45",
+   "source": "央视网"
+  },
+  {
+   "title": "梅德韦杰夫再次当选统一俄罗斯党主席",
+   "link": "https://news.cctv.com/2026/12/06/ARTIruDk2wkFCQU2n2SOkt0U261206.shtml",
+   "pub": "2026-12-06 20:39",
+   "source": "央视网"
+  },
+  {
+   "title": "李在明夫妇正式入住青瓦台总统官邸",
+   "link": "https://news.cctv.com/2026/12/06/ARTIztS4NAA3gKUq2BLq2Dxx261206.shtml",
+   "pub": "2026-12-06 20:38",
+   "source": "央视网"
+  },
+  {
+   "title": "“短距离没事”？ 酒驾被查！北京交管持续严打冬季突出交通违法",
+   "link": "https://news.cctv.com/2026/12/06/ARTINpu63zhUWzuA7K0V1nh2261206.shtml",
+   "pub": "2026-12-06 20:38",
+   "source": "央视网"
+  },
+  {
+   "title": "大范围雨雪天气来袭 各地多举措防范",
+   "link": "https://news.cctv.com/2026/12/06/ARTI6m6iS977A7wkhhsccXdM261206.shtml",
+   "pub": "2026-12-06 20:35",
+   "source": "央视网"
+  },
+  {
+   "title": "【一线调研】一场航展如何带动一条产业链",
+   "link": "https://news.cctv.com/2026/12/06/ARTI9KyXjA0kuotXctESvPOJ261206.shtml",
+   "pub": "2026-12-06 20:35",
+   "source": "央视网"
+  },
+  {
+   "title": "抢抓工期 多个重大水利工程迎来新节点",
+   "link": "https://news.cctv.com/2026/12/06/ARTISqS35lPlEpb8DeKipCcR261206.shtml",
+   "pub": "2026-12-06 20:34",
+   "source": "央视网"
+  },
+  {
+   "title": "【铸牢共同体 中华一家亲】云南：心手相牵绘就幸福新画卷",
+   "link": "https://news.cctv.com/2026/12/06/ARTIe5IcwHr9oBTUVgoJhmFf261206.shtml",
+   "pub": "2026-12-06 20:34",
+   "source": "央视网"
+  },
   {
    "title": "我国电力装备出口结构持续优化",
    "link": "https://news.cctv.com/2026/12/06/ARTIBIokA2x0ghjFfyQpUcTC261206.shtml",
