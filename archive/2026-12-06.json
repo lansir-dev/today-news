@@ -1,8 +1,56 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 12:05",
+ "fetched": "2026-12-06 13:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "云南文山怎么做到“亦工亦农”激活发展新活力？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743646.shtml",
+   "pub": "2026-12-06 12:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743654.shtml",
+   "pub": "2026-12-06 12:42",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "学习手记｜维护宪法权威弘扬宪法精神",
+   "link": "https://news.cctv.com/2026/12/06/ARTI9kK9A8bYyh4PG3KDF0Fb261206.shtml",
+   "pub": "2026-12-06 12:40",
+   "source": "央视网"
+  },
+  {
+   "title": "习言道｜推动建设更高水平的社会主义法治国家",
+   "link": "https://news.cctv.com/2026/12/06/ARTIINp1JmBBKHR6CtaJuTTG261206.shtml",
+   "pub": "2026-12-06 12:40",
+   "source": "央视网"
+  },
+  {
+   "title": "美丽中国行｜新物种频现 海南热带雨林国家公园迎来更多“惊喜”",
+   "link": "https://news.cctv.com/2026/12/06/ARTIbxt5Lyrow0FFQPS4FbSR261206.shtml",
+   "pub": "2026-12-06 12:37",
+   "source": "央视网"
+  },
+  {
+   "title": "北京林业大学与中国新闻社签署战略合作协议",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743650.shtml",
+   "pub": "2026-12-06 12:31",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "探访海南热带雨林国家公园看海南坡鹿迁地保护成效 稳定繁育印证了什么？",
+   "link": "https://news.cctv.com/2026/12/06/ARTIEF6EVUmx0RP3WDwuB5SV261206.shtml",
+   "pub": "2026-12-06 12:17",
+   "source": "央视网"
+  },
+  {
+   "title": "中央气象台升级发布暴雪黄色预警 内蒙古河北等7省区市局地有暴雪",
+   "link": "https://news.cctv.com/2026/12/06/ARTIJjtKcVtVXc7vtevvnb6g261206.shtml",
+   "pub": "2026-12-06 12:11",
+   "source": "央视网"
+  },
   {
    "title": "税务部门明确个人折价出售闲置物品无需缴纳个税 这两种情况“不一样”",
    "link": "https://news.cctv.com/2026/12/06/ARTIxMy81wc7hTO9KmsvrD1r261206.shtml",
@@ -20,12 +68,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743625.shtml",
    "pub": "2026-12-06 11:24",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "学习手记｜维护宪法权威弘扬宪法精神",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743621.shtml",
-   "pub": "2026-12-06 11:22",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "开局之年看规划落实进度条｜新质生产力加速发展",
