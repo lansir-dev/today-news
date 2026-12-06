@@ -1,8 +1,14 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 21:05",
+ "fetched": "2026-12-06 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "焦点访谈｜多地探索城市公交新模式 更好满足人们的出行需求",
+   "link": "https://news.cctv.com/2026/12/06/ARTIRaPgHx1z7EaijLJf9gyK261206.shtml",
+   "pub": "2026-12-06 21:25",
+   "source": "央视网"
+  },
   {
    "title": "河北秦皇岛市昌黎县发生3.3级地震 震源深度10千米",
    "link": "https://news.cctv.com/2026/12/06/ARTIvPBVjEuaHud3s9UAO0Is261206.shtml",
