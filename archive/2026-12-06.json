@@ -1,8 +1,38 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 13:35",
+ "fetched": "2026-12-06 14:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国航展三十年的变与不变",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743664.shtml",
+   "pub": "2026-12-06 14:00",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "财政资金为“六张网”建设加快推进注入“源头活水” 经济效益、社会效益显著",
+   "link": "https://news.cctv.com/2026/12/06/ARTI0KnyLd4qYKmy7zx1Jag9261206.shtml",
+   "pub": "2026-12-06 13:59",
+   "source": "央视网"
+  },
+  {
+   "title": "12月全国自然灾害风险形势发布 部分地区雪灾风险高",
+   "link": "https://news.cctv.com/2026/12/06/ARTIgK5q75NbEDuoyHevRNxk261206.shtml",
+   "pub": "2026-12-06 13:57",
+   "source": "央视网"
+  },
+  {
+   "title": "巴西首届华人电商生态展开幕 中巴共享数字经贸发展新机遇",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743649.shtml",
+   "pub": "2026-12-06 13:49",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "明天，世界目光聚焦珠海！",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743667.shtml",
+   "pub": "2026-12-06 13:47",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "理政纪丨人民文艺为人民",
    "link": "https://news.cctv.com/2026/12/06/ARTI1JLbDVP8viKciADHF8wy261206.shtml",
