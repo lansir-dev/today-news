@@ -1,8 +1,26 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 10:35",
+ "fetched": "2026-12-06 11:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "从“市场+产品+模式”透视我国机械工业出口量质双升 向新向绿向智成为新引擎",
+   "link": "https://news.cctv.com/2026/12/06/ARTIJpgI22loN4dH5PWBoxwW261206.shtml",
+   "pub": "2026-12-06 10:44",
+   "source": "央视网"
+  },
+  {
+   "title": "（文化新纪行）慢酿缸香凝腐乳：上海人的怀旧早餐必备品",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-06/10743615.shtml",
+   "pub": "2026-12-06 10:39",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "从“算力网”到“裁判舞” 年度学科热词里的时代镜像",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743614.shtml",
+   "pub": "2026-12-06 10:35",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "云南旅居与医康养产业如何发展？专家学者在腾冲建言",
    "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743611.shtml",
@@ -50,6 +68,12 @@
    "link": "https://news.cctv.com/2026/12/06/ARTI8xXeSrKn2g2LBaWvxZL4261206.shtml",
    "pub": "2026-12-06 10:03",
    "source": "央视网"
+  },
+  {
+   "title": "西工大牵头研制全无线脑机接口“霄遥” 随“小鼠航天员”开展在轨脑科学实验",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743601.shtml",
+   "pub": "2026-12-06 10:01",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "开局之年看规划落实进度条 | 新质生产力加速发展",
