@@ -1,8 +1,32 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 15:05",
+ "fetched": "2026-12-06 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "大雪节气前京城飘雪 本月或有多次雨雪",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743683.shtml",
+   "pub": "2026-12-06 15:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国“北极”漠河迎冰雪旅游热",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743670.shtml",
+   "pub": "2026-12-06 15:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新055大驱为何以珠海命名？海军发言人回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743696.shtml",
+   "pub": "2026-12-06 15:10",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "冰雪运动热度持续攀升上演“速度与激情” 新玩法、新服务解锁冬游新场景",
+   "link": "https://news.cctv.com/2026/12/06/ARTIWeeezrba4IiP4xfaBc6x261206.shtml",
+   "pub": "2026-12-06 15:10",
+   "source": "央视网"
+  },
   {
    "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只",
    "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743692.shtml",
@@ -37,7 +61,7 @@
    "title": "中国海军055型驱逐舰183舰名称为珠海舰",
    "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743680.shtml",
    "pub": "2026-12-06 14:37",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国内"
   },
   {
    "title": "湖北恩施：清江河雾缥缈 漫作水墨长卷",
@@ -68,12 +92,6 @@
    "link": "https://news.cctv.com/2026/12/06/ARTIWIU8QkFHrtcS0R81uoAl261206.shtml",
    "pub": "2026-12-06 14:26",
    "source": "央视网"
-  },
-  {
-   "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743676.shtml",
-   "pub": "2026-12-06 14:23",
-   "source": "中国新闻网"
   },
   {
    "title": "矿产资源转化提高 药物筛选效率提升……人工智能助力多产业提质升级",
@@ -122,6 +140,18 @@
    "link": "https://photo.cctv.com/2026/12/06/PHOANxzDY1GKUflwOwdMFmHL261206.shtml",
    "pub": "2026-12-06 14:13",
    "source": "央视网"
+  },
+  {
+   "title": "两岸美食飘香福建沙县 第三十届沙县小吃旅游文化节美食嘉年华启幕",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743661.shtml",
+   "pub": "2026-12-06 14:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2026年越南青年来华研学营在广东举办",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743660.shtml",
+   "pub": "2026-12-06 14:08",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "70个国家站雨量破纪录 ！12月少见强对流天气来袭 专家解读成因",
@@ -176,6 +206,18 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743630.shtml",
    "pub": "2026-12-06 12:59",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "2026年广州市志愿者上岗逾125万人次",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743652.shtml",
+   "pub": "2026-12-06 12:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "萌宠牵两岸 沈台共拓“它经济”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743651.shtml",
+   "pub": "2026-12-06 12:46",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "云南文山怎么做到“亦工亦农”激活发展新活力？",
