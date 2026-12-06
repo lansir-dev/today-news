@@ -1,8 +1,38 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 16:35",
+ "fetched": "2026-12-06 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "我国海上风电装机容量突破5000万千瓦 向深远海迈进按下“加速键”",
+   "link": "https://news.cctv.com/2026/12/06/ARTI9DYCK9Xo3Ff3kRdb5pE7261206.shtml",
+   "pub": "2026-12-06 17:03",
+   "source": "央视网"
+  },
+  {
+   "title": "未来已来！太空人工智能系统航展首秀 一起体验太空智能如何人人可用",
+   "link": "https://news.cctv.com/2026/12/06/ARTIEyCQg4dHk2SA9sL1NAPC261206.shtml",
+   "pub": "2026-12-06 16:56",
+   "source": "央视网"
+  },
+  {
+   "title": "中国海警依法驱离日非法进入中国钓鱼岛领海船只",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743728.shtml",
+   "pub": "2026-12-06 16:33",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "内蒙古“伊德喜”冬储肉大集吸引数万游客打卡",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743729.shtml",
+   "pub": "2026-12-06 16:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "（经济观察）中国利用外资“含新量”持续提升",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743731.shtml",
+   "pub": "2026-12-06 16:31",
+   "source": "中国新闻网"
+  },
   {
    "title": "新疆巴音郭楞州且末县发生3.2级地震 震源深度10千米",
    "link": "https://news.cctv.com/2026/12/06/ARTISV7zMkuHEc1V9JJxvp1d261206.shtml",
