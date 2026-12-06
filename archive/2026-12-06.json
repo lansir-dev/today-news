@@ -1,8 +1,26 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 20:05",
+ "fetched": "2026-12-06 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "我国电力装备出口结构持续优化",
+   "link": "https://news.cctv.com/2026/12/06/ARTIBIokA2x0ghjFfyQpUcTC261206.shtml",
+   "pub": "2026-12-06 20:33",
+   "source": "央视网"
+  },
+  {
+   "title": "【勇毅前行开新局——2026年中国经济回望】服务业扩能提质 拓展经济增长新空间",
+   "link": "https://news.cctv.com/2026/12/06/ARTIINgJ74m7ud2Y4tMi5rE6261206.shtml",
+   "pub": "2026-12-06 20:06",
+   "source": "央视网"
+  },
+  {
+   "title": "【新思想引领新征程】担负起新的文化使命 谱写文艺事业繁荣发展新篇章",
+   "link": "https://news.cctv.com/2026/12/06/ARTINR2L3nEhgOTtuxxM0Jy1261206.shtml",
+   "pub": "2026-12-06 20:05",
+   "source": "央视网"
+  },
   {
    "title": "这群年轻人扎根新疆大地，在创新智造中施展才干，在产业一线追逐梦想",
    "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743857.shtml",
