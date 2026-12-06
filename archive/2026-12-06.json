@@ -1,8 +1,56 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 14:35",
+ "fetched": "2026-12-06 15:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743692.shtml",
+   "pub": "2026-12-06 14:57",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中东部多种天气预警叠加 交通部门多措并举保障路网“平稳+有序”",
+   "link": "https://news.cctv.com/2026/12/06/ARTI76NtmYcYEqL0CtwFvwyL261206.shtml",
+   "pub": "2026-12-06 14:51",
+   "source": "央视网"
+  },
+  {
+   "title": "076型两栖攻击舰四川舰即将入列",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743686.shtml",
+   "pub": "2026-12-06 14:45",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "183舰为何命名珠海舰？海军发言人回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743682.shtml",
+   "pub": "2026-12-06 14:42",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "共同营造清朗涉军网络生态",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743681.shtml",
+   "pub": "2026-12-06 14:38",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国海军055型驱逐舰183舰名称为珠海舰",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743680.shtml",
+   "pub": "2026-12-06 14:37",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "湖北恩施：清江河雾缥缈 漫作水墨长卷",
+   "link": "https://photo.cctv.com/2026/12/06/PHOAuGL53HujARndvKkCJiwS261206.shtml",
+   "pub": "2026-12-06 14:36",
+   "source": "央视网"
+  },
+  {
+   "title": "我国专精特新“小巨人”企业超1.9万家",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743679.shtml",
+   "pub": "2026-12-06 14:34",
+   "source": "中国新闻网"
+  },
   {
    "title": "日本民间团体举办演讲会 揭露日军二战罪行",
    "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743678.shtml",
@@ -20,6 +68,12 @@
    "link": "https://news.cctv.com/2026/12/06/ARTIWIU8QkFHrtcS0R81uoAl261206.shtml",
    "pub": "2026-12-06 14:26",
    "source": "央视网"
+  },
+  {
+   "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743676.shtml",
+   "pub": "2026-12-06 14:23",
+   "source": "中国新闻网"
   },
   {
    "title": "矿产资源转化提高 药物筛选效率提升……人工智能助力多产业提质升级",
