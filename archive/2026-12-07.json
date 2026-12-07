@@ -1,8 +1,86 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 09:35",
+ "fetched": "2026-12-07 10:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "上海检察机关依法对张世平涉嫌受贿、利用影响力受贿案提起公诉",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744018.shtml",
+   "pub": "2026-12-07 10:01",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
+   "link": "https://news.cctv.com/2026/12/07/ARTIPHFgMq4nG4WTRtoSRmQp261207.shtml",
+   "pub": "2026-12-07 09:55",
+   "source": "央视网"
+  },
+  {
+   "title": "寒潮携雨雪继续影响我国 江南等地将现剧烈冷暖转换",
+   "link": "https://news.cctv.com/2026/12/07/ARTIZ8X66Y6oiISbvOSZcUxm261207.shtml",
+   "pub": "2026-12-07 09:48",
+   "source": "央视网"
+  },
+  {
+   "title": "新疆吐鲁番市鄯善县发生3.1级地震 震源深度20千米",
+   "link": "https://news.cctv.com/2026/12/07/ARTIuWIU4iq0Frd2FGX7sQx6261207.shtml",
+   "pub": "2026-12-07 09:46",
+   "source": "央视网"
+  },
+  {
+   "title": "南方破纪录暖热 寒潮雨雪即将上线",
+   "link": "https://news.cctv.com/2026/12/07/ARTIt59QQ4JMA58PlwjaOYFL261207.shtml",
+   "pub": "2026-12-07 09:45",
+   "source": "央视网"
+  },
+  {
+   "title": "押金显示“退款成功”，为何钱没回自己的账户",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744006.shtml",
+   "pub": "2026-12-07 09:45",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新的一周 北方降温、降雪会继续吗？南方会不会由暖转冷？一文了解↓",
+   "link": "https://news.cctv.com/2026/12/07/ARTIocberEoVROHmOEj59BFM261207.shtml",
+   "pub": "2026-12-07 09:44",
+   "source": "央视网"
+  },
+  {
+   "title": "北京铁警全力应对风雪天气保障旅客出行",
+   "link": "https://news.cctv.com/2026/12/07/ARTIXMeYb796GnU3BOBrV5zn261207.shtml",
+   "pub": "2026-12-07 09:43",
+   "source": "央视网"
+  },
+  {
+   "title": "（寻味中华｜节令）蜀地大雪：阿坝冰雪游蓄势待发 攀西暖阳生花",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744001.shtml",
+   "pub": "2026-12-07 09:41",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "马来西亚重启寻找MH370航班的搜索行动",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744002.shtml",
+   "pub": "2026-12-07 09:38",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "雪天出行车辆容易打滑 怎样才能避免意外发生？这份驾驶提示请收好↓",
+   "link": "https://news.cctv.com/2026/12/07/ARTItrHW1OfAhxLXIJoydcEP261207.shtml",
+   "pub": "2026-12-07 09:36",
+   "source": "央视网"
+  },
+  {
+   "title": "错峰休假，公益托管……“雪假”这样放 家长更踏实",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744000.shtml",
+   "pub": "2026-12-07 09:36",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "以色列政坛深夜“变天”！前总参谋长宣布组阁成功，内塔尼亚胡急了",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-07/10743997.shtml",
+   "pub": "2026-12-07 09:32",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "“幽灵药房”秒开处方药，线上售药乱象惹人忧",
    "link": "https://www.chinanews.com.cn/sh/2026/12-07/10743995.shtml",
@@ -82,12 +160,6 @@
    "source": "央视网"
   },
   {
-   "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-07/10743978.shtml",
-   "pub": "2026-12-07 08:12",
-   "source": "中国新闻网"
-  },
-  {
    "title": "【8点见】力克日本 国乒四连冠",
    "link": "https://news.cctv.com/2026/12/07/ARTIFDB8HRY0O2U0ADngzGb0261207.shtml",
    "pub": "2026-12-07 08:01",
@@ -133,12 +205,6 @@
    "title": "多地最低工资标准再上调，哪类劳动者最受益？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-07/10743969.shtml",
    "pub": "2026-12-07 07:52",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "错峰休假，公益托管……“雪假”这样放 家长更踏实",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10743966.shtml",
-   "pub": "2026-12-07 07:48",
    "source": "中国新闻网·社会"
   },
   {
