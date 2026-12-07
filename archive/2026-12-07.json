@@ -1,8 +1,32 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 20:05",
+ "fetched": "2026-12-07 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "冷热饮水机新国标发布 性能、安全等体验升级",
+   "link": "https://news.cctv.com/2026/12/07/ARTIY83dqULQaULaYghxfukD261207.shtml",
+   "pub": "2026-12-07 20:24",
+   "source": "央视网"
+  },
+  {
+   "title": "各地多举措应对大范围寒潮",
+   "link": "https://news.cctv.com/2026/12/07/ARTIYZH2kf6as6vE1xAYJXQs261207.shtml",
+   "pub": "2026-12-07 20:11",
+   "source": "央视网"
+  },
+  {
+   "title": "第十六届中国航展12月7日开幕 参展阵容焕新升级",
+   "link": "https://news.cctv.com/2026/12/07/ARTIiQwhbS0T6ktSoB1XGf7h261207.shtml",
+   "pub": "2026-12-07 20:07",
+   "source": "央视网"
+  },
+  {
+   "title": "【勇毅前行开新局——2026年中国经济回望】特色筑根基 新质育未来",
+   "link": "https://jingji.cctv.com/2026/12/07/ARTIOyPOtvFZsyfuc4CWmNc9261207.shtml",
+   "pub": "2026-12-07 20:04",
+   "source": "央视网"
+  },
   {
    "title": "四项石油天然气开采领域强制性国家标准发布",
    "link": "https://news.cctv.com/2026/12/07/ARTIlQ5N1tQYcB4Xxoq3tnZg261207.shtml",
