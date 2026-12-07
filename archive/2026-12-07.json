@@ -1,8 +1,26 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 14:35",
+ "fetched": "2026-12-07 15:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "全国天气复杂多样影响出行 交通部门全力做好安全保障筑牢民生防线",
+   "link": "https://news.cctv.com/2026/12/07/ARTI558lhZMUKR6uvFldqY7z261207.shtml",
+   "pub": "2026-12-07 14:57",
+   "source": "央视网"
+  },
+  {
+   "title": "江西萍乡芦溪县发生爆燃事故 造成1人重伤1人轻伤",
+   "link": "https://news.cctv.com/2026/12/07/ARTImtPOn3lt2b703YHj7PTq261207.shtml",
+   "pub": "2026-12-07 14:46",
+   "source": "央视网"
+  },
+  {
+   "title": "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话",
+   "link": "https://news.cctv.com/2026/12/07/ARTIVQW8ozyYmFpk7ivtafT1261207.shtml",
+   "pub": "2026-12-07 14:39",
+   "source": "央视网"
+  },
   {
    "title": "多地中小学生迎来“雪假” 冰雪运动活力四射让“冷资源”释放“热动能”",
    "link": "https://news.cctv.com/2026/12/07/ARTI3TqOdYfrex5h04ecDnzm261207.shtml",
