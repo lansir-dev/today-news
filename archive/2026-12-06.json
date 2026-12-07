@@ -1,8 +1,14 @@
 {
  "day": "2026-12-06",
- "fetched": "2026-12-06 22:05",
+ "fetched": "2026-12-07 08:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "印尼警方称巴布亚局势趋稳 5人因传播虚假信息被捕",
+   "link": "https://news.cctv.com/2026/12/06/ARTImhCs0G7db4ZnBWCBhA2V261206.shtml",
+   "pub": "2026-12-06 23:06",
+   "source": "央视网"
+  },
   {
    "title": "死灰复燃 日本自民党“黑金”丑闻议员筹款派对激增",
    "link": "https://news.cctv.com/2026/12/06/ARTInjACyuevpHUVwLzfyZzd261206.shtml",
