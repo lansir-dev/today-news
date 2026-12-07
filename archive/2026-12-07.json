@@ -1,8 +1,26 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 20:35",
+ "fetched": "2026-12-07 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "我国标准物质总量突破2万项",
+   "link": "https://news.cctv.com/2026/12/07/ARTIfHr9krRE02Oz83xtoWb7261207.shtml",
+   "pub": "2026-12-07 20:52",
+   "source": "央视网"
+  },
+  {
+   "title": "安徽省人大常委会原党组成员、秘书长杜延安被“双开”",
+   "link": "https://news.cctv.com/2026/12/07/ARTIH5GtJIZO5Rqc8VUbiuKT261207.shtml",
+   "pub": "2026-12-07 20:50",
+   "source": "央视网"
+  },
+  {
+   "title": "中国科学院发布关于网传“中国天眼”付费参观的情况通报",
+   "link": "https://news.cctv.com/2026/12/07/ARTIWAQ1KoAAvfxTMwBI6F1h261207.shtml",
+   "pub": "2026-12-07 20:34",
+   "source": "央视网"
+  },
   {
    "title": "冷热饮水机新国标发布 性能、安全等体验升级",
    "link": "https://news.cctv.com/2026/12/07/ARTIY83dqULQaULaYghxfukD261207.shtml",
