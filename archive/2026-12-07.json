@@ -1,8 +1,50 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 08:35",
+ "fetched": "2026-12-07 09:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "中央气象台：中东部有大范围雨雪和强降温天气 江南东部等地有大雾天气",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10743989.shtml",
+   "pub": "2026-12-07 08:47",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "总台报道有反馈丨陕西西安已责令暂停涉“疗愈”乱象企业相关经营活动 正在依法开展查处",
+   "link": "https://news.cctv.com/2026/12/07/ARTIrFxrtll2LXYFncFhG41h261207.shtml",
+   "pub": "2026-12-07 08:38",
+   "source": "央视网"
+  },
+  {
+   "title": "时政微观察丨为人民抒怀 为时代放歌",
+   "link": "https://news.cctv.com/2026/12/07/ARTIMZw0PBkdZl7zFaSGTVrh261207.shtml",
+   "pub": "2026-12-07 08:36",
+   "source": "央视网"
+  },
+  {
+   "title": "看图学习丨讴歌时代精神 抒发人民心声 总书记对文艺工作者提出这些希望",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-07/10743965.shtml",
+   "pub": "2026-12-07 08:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "时习之丨弘扬奉献、友爱、互助、进步的志愿精神",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-07/10743964.shtml",
+   "pub": "2026-12-07 08:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "理政纪丨人民文艺为人民",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-07/10743963.shtml",
+   "pub": "2026-12-07 08:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "东北全面振兴十年 累计进出口近12万亿元",
+   "link": "https://news.cctv.com/2026/12/07/ARTICuQWTjZhI4mht0ThdZ6d261207.shtml",
+   "pub": "2026-12-07 08:33",
+   "source": "央视网"
+  },
   {
    "title": "完善党的各级组织贯通机制（学习贯彻党的二十届五中全会精神）",
    "link": "https://news.cctv.com/2026/12/07/ARTIv3TW2Yh6CQJrFEfImdp0261207.shtml",
@@ -61,7 +103,7 @@
    "title": "寒潮+强对流+暴雪+大雾 中央气象台四预警齐发",
    "link": "https://www.chinanews.com.cn/sh/2026/12-07/10743967.shtml",
    "pub": "2026-12-07 07:59",
-   "source": "中国新闻网"
+   "source": "中国新闻网·社会"
   },
   {
    "title": "对准市场需求 两款国产民机新品将在中国航展首发",
