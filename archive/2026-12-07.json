@@ -1,8 +1,104 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 14:05",
+ "fetched": "2026-12-07 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "多地中小学生迎来“雪假” 冰雪运动活力四射让“冷资源”释放“热动能”",
+   "link": "https://news.cctv.com/2026/12/07/ARTI3TqOdYfrex5h04ecDnzm261207.shtml",
+   "pub": "2026-12-07 14:33",
+   "source": "央视网"
+  },
+  {
+   "title": "建设一个智慧校园，到底要几个App？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744199.shtml",
+   "pub": "2026-12-07 14:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "让人工智能素养随青少年一同“长大”",
+   "link": "https://news.cctv.com/2026/12/07/ARTIf6Y3DN9ANo6MfpbRd1EB261207.shtml",
+   "pub": "2026-12-07 14:20",
+   "source": "央视网"
+  },
+  {
+   "title": "战鹰成群 后继有人！致敬歼-15舰载机研制现场总指挥罗阳",
+   "link": "https://news.cctv.com/2026/12/07/ARTIuyfdcXPQh0GbwKacgDG2261207.shtml",
+   "pub": "2026-12-07 14:18",
+   "source": "央视网"
+  },
+  {
+   "title": "中国驻纽约总领馆：望美方公正处理中国公民遇袭身亡案",
+   "link": "https://news.cctv.com/2026/12/07/ARTIbbRic0lWw7oSxW6VQmLA261207.shtml",
+   "pub": "2026-12-07 14:16",
+   "source": "央视网"
+  },
+  {
+   "title": "泰国下议院启动对总理及17名部长的不信任动议辩论",
+   "link": "https://news.cctv.com/2026/12/07/ARTIOWAcybQhyOsZLVHyetrb261207.shtml",
+   "pub": "2026-12-07 14:16",
+   "source": "央视网"
+  },
+  {
+   "title": "非法采矿损毁山体植被，反向镇政府要千万元补偿？法院判了",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744162.shtml",
+   "pub": "2026-12-07 14:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "医保钱包2.0上线新功能 全面支持跨省使用",
+   "link": "https://news.cctv.com/2026/12/07/ARTIhXuA9eOugeAnXdkMTIzl261207.shtml",
+   "pub": "2026-12-07 14:15",
+   "source": "央视网"
+  },
+  {
+   "title": "世界第一跨钢拱桥——凤来大溪河特大桥主体完工",
+   "link": "https://news.cctv.com/2026/12/07/ARTIAvyT6CF5ZAIzZGlq27f4261207.shtml",
+   "pub": "2026-12-07 14:15",
+   "source": "央视网"
+  },
+  {
+   "title": "医保个人账户跨省共济全面支持跨省就医购药使用",
+   "link": "https://news.cctv.com/2026/12/07/ARTIIo2DAMpiZoP2scxBQ5EP261207.shtml",
+   "pub": "2026-12-07 14:12",
+   "source": "央视网"
+  },
+  {
+   "title": "广西阳朔漓江渔火节启幕 文体旅融合促消费",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744159.shtml",
+   "pub": "2026-12-07 14:11",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议",
+   "link": "https://news.cctv.com/2026/12/07/ARTIqUjt58qaTZq6SHUWV9gG261207.shtml",
+   "pub": "2026-12-07 14:11",
+   "source": "央视网"
+  },
+  {
+   "title": "收购上千万元盗掘文物不交代下落，一古玩店主获刑",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744171.shtml",
+   "pub": "2026-12-07 14:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "大雪节气中国多地遇大雪 部分地区景区关闭学校停课",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744179.shtml",
+   "pub": "2026-12-07 14:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2026年海峡两岸街舞大赛在福建平潭落幕",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744180.shtml",
+   "pub": "2026-12-07 14:05",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "沙特利雅得地标性建筑遭也门胡塞武装无人机袭击",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744177.shtml",
+   "pub": "2026-12-07 14:02",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "第十六届中国航展开幕｜参展规模再创新高 参展阵容焕新升级",
    "link": "https://news.cctv.com/2026/12/07/ARTIhqGZ94ClHxXnUpn1wH9r261207.shtml",
@@ -100,12 +196,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "医保个人账户跨省共济全面支持跨省就医购药使用",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744120.shtml",
-   "pub": "2026-12-07 12:37",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "江西芦溪一花炮企业发生爆燃事故 两人受伤",
    "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744130.shtml",
    "pub": "2026-12-07 12:36",
@@ -118,12 +208,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "中国驻纽约总领馆：望美方公正处理中国公民遇袭身亡案",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744124.shtml",
-   "pub": "2026-12-07 12:14",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "国际机构人士高度赞赏中国积极开展国际航天合作",
    "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744116.shtml",
    "pub": "2026-12-07 12:07",
@@ -134,12 +218,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744107.shtml",
    "pub": "2026-12-07 12:04",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "医保钱包2.0上线新功能 全面支持跨省使用",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744112.shtml",
-   "pub": "2026-12-07 12:04",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "能源“稳”、开放“兴”、交通“畅”……中国经济向“新”而行 提“质”而上",
@@ -640,34 +718,16 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "购物小票会致癌？这些常识你需要了解",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10743973.shtml",
-   "pub": "2026-12-07 08:00",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "《首善答卷·展翼十年∣落笔千年》",
    "link": "https://news.cctv.com/2026/12/07/ARTICiPhh0TX70UAVh0n9Ahi261207.shtml",
    "pub": "2026-12-07 08:00",
    "source": "央视网"
   },
   {
-   "title": "寒潮+强对流+暴雪+大雾 中央气象台四预警齐发",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10743967.shtml",
-   "pub": "2026-12-07 07:59",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "对准市场需求 两款国产民机新品将在中国航展首发",
    "link": "https://www.chinanews.com.cn/gn/2026/12-07/10743971.shtml",
    "pub": "2026-12-07 07:57",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "多地最低工资标准再上调，哪类劳动者最受益？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10743969.shtml",
-   "pub": "2026-12-07 07:52",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "大范围雨雪降温 北方降雪进入最强时段",
@@ -776,6 +836,12 @@
    "link": "https://news.cctv.com/2026/12/07/ARTIqqaNc2KVTVaoRw2A2lk1261207.shtml",
    "pub": "2026-12-07 06:24",
    "source": "央视网"
+  },
+  {
+   "title": "普京：统俄党应坚持务实发展道路",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-07/10743956.shtml",
+   "pub": "2026-12-07 06:03",
+   "source": "中国新闻网·国际"
   },
   {
    "title": "国乒11战全胜收获混团世界杯四连冠",
