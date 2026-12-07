@@ -1,8 +1,20 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 21:05",
+ "fetched": "2026-12-07 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国家发展改革委：强化2027年春运运力安排等准备工作",
+   "link": "https://news.cctv.com/2026/12/07/ARTIyRzcyziCXQM3DQ3YbZwu261207.shtml",
+   "pub": "2026-12-07 21:28",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜瞄准产业前沿 校企打通就业“最后一公里”",
+   "link": "https://news.cctv.com/2026/12/07/ARTIlJCXKYCpSD3ctYbI17Cj261207.shtml",
+   "pub": "2026-12-07 21:15",
+   "source": "央视网"
+  },
   {
    "title": "我国标准物质总量突破2万项",
    "link": "https://news.cctv.com/2026/12/07/ARTIfHr9krRE02Oz83xtoWb7261207.shtml",
