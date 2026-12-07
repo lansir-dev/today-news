@@ -1,8 +1,26 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 17:05",
+ "fetched": "2026-12-07 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "流感季孩子高烧不退，怎么办",
+   "link": "https://news.cctv.com/2026/12/07/ARTIkgjobRbRxcb3pt9Xd7qK261207.shtml",
+   "pub": "2026-12-07 17:28",
+   "source": "央视网"
+  },
+  {
+   "title": "国家海洋预报台发布海浪黄色警报",
+   "link": "https://news.cctv.com/2026/12/07/ARTINngX4edAQqkGEehjliqI261207.shtml",
+   "pub": "2026-12-07 17:25",
+   "source": "央视网"
+  },
+  {
+   "title": "《机动车出厂合格证》强制性国家标准发布",
+   "link": "https://news.cctv.com/2026/12/07/ARTIbxSljD5lFOqBZNGqvyPu261207.shtml",
+   "pub": "2026-12-07 17:10",
+   "source": "央视网"
+  },
   {
    "title": "今夜至明天浙江多地有大到暴雨 明后两天大部地区迎冷暖大逆转",
    "link": "https://news.cctv.com/2026/12/07/ARTIsSFOxmSfdoGsxhi5sl2C261207.shtml",
