@@ -1,13 +1,91 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 10:05",
+ "fetched": "2026-12-07 10:35",
  "note": "今日抓取",
  "items": [
   {
-   "title": "上海检察机关依法对张世平涉嫌受贿、利用影响力受贿案提起公诉",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744018.shtml",
-   "pub": "2026-12-07 10:01",
+   "title": "海军现役主战舰艇亮相极具看点 055型万吨大驱“珠海舰”首次对公众开放",
+   "link": "https://news.cctv.com/2026/12/07/ARTIn4K50PyPdWbIam0HRHI4261207.shtml",
+   "pub": "2026-12-07 10:31",
+   "source": "央视网"
+  },
+  {
+   "title": "合力共护“校园餐”安全（贯彻五中全会精神一线见闻）",
+   "link": "https://news.cctv.com/2026/12/07/ARTIJJI3I8Ys6qBOipepQrpf261207.shtml",
+   "pub": "2026-12-07 10:28",
+   "source": "央视网"
+  },
+  {
+   "title": "华人厨师于纽约地铁遇袭身亡，特朗普发声",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744031.shtml",
+   "pub": "2026-12-07 10:24",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "空军参展主战装备规模创历届之“最” 都有哪些看点？听听专家怎么说↓",
+   "link": "https://news.cctv.com/2026/12/07/ARTInP8cYixQ3hj6VWQQoTuU261207.shtml",
+   "pub": "2026-12-07 10:22",
+   "source": "央视网"
+  },
+  {
+   "title": "最高法发布司法服务黄河流域生态保护和高质量发展典型案例",
+   "link": "https://news.cctv.com/2026/12/07/ARTIHVAQrRuYanSHx8EYp0hl261207.shtml",
+   "pub": "2026-12-07 10:17",
+   "source": "央视网"
+  },
+  {
+   "title": "唐山针对“小黑渣”问题已成立联合调查组",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744011.shtml",
+   "pub": "2026-12-07 10:17",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "年底收官需要把好保密关，国家安全部提醒",
+   "link": "https://news.cctv.com/2026/12/07/ARTIobIlLtEv2RacwCdCBOBD261207.shtml",
+   "pub": "2026-12-07 10:14",
+   "source": "央视网"
+  },
+  {
+   "title": "检察机关依法对张世平涉嫌受贿、利用影响力受贿案提起公诉",
+   "link": "https://news.cctv.com/2026/12/07/ARTIyWFnZPxNIIpJt8jn3Z6o261207.shtml",
+   "pub": "2026-12-07 10:13",
+   "source": "央视网"
+  },
+  {
+   "title": "马航370航班客机残骸搜寻重启",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744009.shtml",
+   "pub": "2026-12-07 10:12",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "美国证券交易所开启“23/5”交易模式",
+   "link": "https://news.cctv.com/2026/12/07/ARTISyX3E4KRsTuIJgn3mS3q261207.shtml",
+   "pub": "2026-12-07 10:07",
+   "source": "央视网"
+  },
+  {
+   "title": "第十六届中国国际航空航天博览会在广东珠海开幕",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744020.shtml",
+   "pub": "2026-12-07 10:06",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
+   "link": "https://news.cctv.com/2026/12/07/ARTIEnN5IuPoVIvNEOo74263261207.shtml",
+   "pub": "2026-12-07 10:05",
+   "source": "央视网"
+  },
+  {
+   "title": "各地各部门以“雪”为令、闻“雪”而动 多措并举保供暖保安全保出行",
+   "link": "https://news.cctv.com/2026/12/07/ARTIDMXJLrpG104JXpXs2a1M261207.shtml",
+   "pub": "2026-12-07 10:04",
+   "source": "央视网"
+  },
+  {
+   "title": "总台曝光后，湖南、山西、河北成立联合调查组",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744019.shtml",
+   "pub": "2026-12-07 10:02",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
@@ -61,7 +139,7 @@
    "title": "马来西亚重启寻找MH370航班的搜索行动",
    "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744002.shtml",
    "pub": "2026-12-07 09:38",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "雪天出行车辆容易打滑 怎样才能避免意外发生？这份驾驶提示请收好↓",
