@@ -1,8 +1,20 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 18:05",
+ "fetched": "2026-12-07 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "一只圆滚滚的“老虎”藏着古人冬日取暖智慧？一起欣赏春秋时期器物之美↓",
+   "link": "https://news.cctv.com/2026/12/07/ARTIbOrUJMMf9Bl62MhNXkM0261207.shtml",
+   "pub": "2026-12-07 18:59",
+   "source": "央视网"
+  },
+  {
+   "title": "大雪至寒意浓 仲冬启幕 “冰雪游”潜能持续释放澎湃城市新活力",
+   "link": "https://news.cctv.com/2026/12/07/ARTINNqLvnqettX9fkuy5LrZ261207.shtml",
+   "pub": "2026-12-07 18:53",
+   "source": "央视网"
+  },
   {
    "title": "中央气象台四预警齐发 多部门迅速出击全力保通保畅护出行",
    "link": "https://news.cctv.com/2026/12/07/ARTIQYi3CQRPwPsrOvA3zyLj261207.shtml",
