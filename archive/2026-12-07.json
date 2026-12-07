@@ -1,13 +1,37 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 13:05",
+ "fetched": "2026-12-07 13:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "纽约市长称与特朗普通话：已批准为梁杰财家人发放签证",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744152.shtml",
+   "pub": "2026-12-07 13:27",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中国最高法发布案例 坚持最严法治筑牢黄河生态屏障",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744143.shtml",
+   "pub": "2026-12-07 13:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "暴雪蓝色预警：山西河南等5省区局地有暴雪",
+   "link": "https://news.cctv.com/2026/12/07/ARTIDGTYX4CSb9nK70fW7D4r261207.shtml",
+   "pub": "2026-12-07 13:15",
+   "source": "央视网"
+  },
+  {
+   "title": "寒潮黄色预警：吉林江西等4省局地降温幅度可达18℃以上",
+   "link": "https://news.cctv.com/2026/12/07/ARTITO7Nd1fSnkC7YwSTMpLR261207.shtml",
+   "pub": "2026-12-07 13:10",
+   "source": "央视网"
+  },
   {
    "title": "美股开启23小时交易制",
    "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744128.shtml",
    "pub": "2026-12-07 12:38",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "医保个人账户跨省共济全面支持跨省就医购药使用",
@@ -151,7 +175,7 @@
    "title": "“绝不能动摇！”日本多个地方议会要求坚持“无核三原则”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744097.shtml",
    "pub": "2026-12-07 11:23",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "“南菜北运”启动，今冬买菜贵不贵？",
