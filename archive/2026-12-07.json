@@ -1,8 +1,14 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 15:05",
+ "fetched": "2026-12-07 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "前推2000年！在宁波找到万年海洋文化源头",
+   "link": "https://news.cctv.com/2026/12/07/ARTIju9EkVvVnIUSKlA4U8F2261207.shtml",
+   "pub": "2026-12-07 15:02",
+   "source": "央视网"
+  },
   {
    "title": "全国天气复杂多样影响出行 交通部门全力做好安全保障筑牢民生防线",
    "link": "https://news.cctv.com/2026/12/07/ARTI558lhZMUKR6uvFldqY7z261207.shtml",
