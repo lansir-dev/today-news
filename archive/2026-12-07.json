@@ -1,8 +1,68 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 16:35",
+ "fetched": "2026-12-07 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "今夜至明天浙江多地有大到暴雨 明后两天大部地区迎冷暖大逆转",
+   "link": "https://news.cctv.com/2026/12/07/ARTIsSFOxmSfdoGsxhi5sl2C261207.shtml",
+   "pub": "2026-12-07 16:51",
+   "source": "央视网"
+  },
+  {
+   "title": "美参院民主党领袖不寻求连任 或引发党内激烈角逐",
+   "link": "https://news.cctv.com/2026/12/07/ARTI6LogP372UFXLn4sJ99yn261207.shtml",
+   "pub": "2026-12-07 16:45",
+   "source": "央视网"
+  },
+  {
+   "title": "中国科学院半导体研究所原副所长陈弘达被开除党籍",
+   "link": "https://news.cctv.com/2026/12/07/ARTIuOMed4Ei1gDmIe2bawKQ261207.shtml",
+   "pub": "2026-12-07 16:41",
+   "source": "央视网"
+  },
+  {
+   "title": "11月末我国外汇储备规模为33841亿美元",
+   "link": "https://news.cctv.com/2026/12/07/ARTIZL8o2BCanXNzhVFvOCiA261207.shtml",
+   "pub": "2026-12-07 16:41",
+   "source": "央视网"
+  },
+  {
+   "title": "外交部：一如既往坚定支持巴基斯坦打击恐怖主义 保护民众安全",
+   "link": "https://news.cctv.com/2026/12/07/ARTIVFF52oqnJIZL5g5p40Db261207.shtml",
+   "pub": "2026-12-07 16:37",
+   "source": "央视网"
+  },
+  {
+   "title": "菲律宾海警船蓄意抵近中方船只 外交部：菲方应立即停止挑衅滋扰 恶意炒作",
+   "link": "https://news.cctv.com/2026/12/07/ARTI7PnClhLVqH5wcYUe6HWW261207.shtml",
+   "pub": "2026-12-07 16:35",
+   "source": "央视网"
+  },
+  {
+   "title": "“十五五”开局之年恢宏起笔（财经深一度）",
+   "link": "https://news.cctv.com/2026/12/07/ARTI1m50yzMGwXNApuCl5aEP261207.shtml",
+   "pub": "2026-12-07 16:34",
+   "source": "央视网"
+  },
+  {
+   "title": "中国是全球南方工业化的“搭梯者”",
+   "link": "https://news.cctv.com/2026/12/07/ARTIN6cFLNtzanOEkHisaSWs261207.shtml",
+   "pub": "2026-12-07 16:34",
+   "source": "央视网"
+  },
+  {
+   "title": "东盟加快数字经济一体化建设（国际视点）",
+   "link": "https://news.cctv.com/2026/12/07/ARTIMMMezQZSCPTaVf0Y5n9J261207.shtml",
+   "pub": "2026-12-07 16:34",
+   "source": "央视网"
+  },
+  {
+   "title": "专访丨期待与中国深化合作 携手推动全球南方发展——访联合国工发组织总干事",
+   "link": "https://news.cctv.com/2026/12/07/ARTIhyY46DTChyJPkgEGoCk2261207.shtml",
+   "pub": "2026-12-07 16:34",
+   "source": "央视网"
+  },
   {
    "title": "我国多地强雨雪打破同期纪录 今明天主要降水区域向东向南转移",
    "link": "https://news.cctv.com/2026/12/07/ARTIVhWs6FQvOE2J0eWkQYVi261207.shtml",
