@@ -1,8 +1,32 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 17:35",
+ "fetched": "2026-12-07 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中央气象台四预警齐发 多部门迅速出击全力保通保畅护出行",
+   "link": "https://news.cctv.com/2026/12/07/ARTIQYi3CQRPwPsrOvA3zyLj261207.shtml",
+   "pub": "2026-12-07 17:51",
+   "source": "央视网"
+  },
+  {
+   "title": "兰州理工大学党委书记赵立香接受审查调查",
+   "link": "https://news.cctv.com/2026/12/07/ARTI1siyTaqdheAYaVY4tL2W261207.shtml",
+   "pub": "2026-12-07 17:47",
+   "source": "央视网"
+  },
+  {
+   "title": "乘客求帮忙 司机多亏留了个心眼 6.6万元保住了",
+   "link": "https://news.cctv.com/2026/12/07/ARTIfeVdVj6mPv7MraKYb0mS261207.shtml",
+   "pub": "2026-12-07 17:43",
+   "source": "央视网"
+  },
+  {
+   "title": "一把螺丝刀 锁定21年前命案真相",
+   "link": "https://news.cctv.com/2026/12/07/ARTI99Ax6dSxXjyBfCGREnKS261207.shtml",
+   "pub": "2026-12-07 17:43",
+   "source": "央视网"
+  },
   {
    "title": "流感季孩子高烧不退，怎么办",
    "link": "https://news.cctv.com/2026/12/07/ARTIkgjobRbRxcb3pt9Xd7qK261207.shtml",
