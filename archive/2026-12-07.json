@@ -1,8 +1,14 @@
 {
  "day": "2026-12-07",
- "fetched": "2026-12-07 21:35",
+ "fetched": "2026-12-07 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "索马里南部城市拜多阿发生战斗 至少40人死亡",
+   "link": "https://news.cctv.com/2026/12/07/ARTIh5XYJVWUCdUzI3Ox6TNm261207.shtml",
+   "pub": "2026-12-07 21:36",
+   "source": "央视网"
+  },
   {
    "title": "国家发展改革委：强化2027年春运运力安排等准备工作",
    "link": "https://news.cctv.com/2026/12/07/ARTIyRzcyziCXQM3DQ3YbZwu261207.shtml",
