@@ -1,8 +1,122 @@
 {
  "day": "2026-12-08",
- "fetched": "2026-12-08 11:05",
+ "fetched": "2026-12-08 11:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "国家发展改革委组织召开2027年春运工作预备会议",
+   "link": "https://news.cctv.com/2026/12/08/ARTIY7dxiAwGzr2teK5FRqhF261208.shtml",
+   "pub": "2026-12-08 11:33",
+   "source": "央视网"
+  },
+  {
+   "title": "就黄仁勋复职 英伟达股东起诉董事会",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744729.shtml",
+   "pub": "2026-12-08 11:33",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "我国开展综合医院中西医协同能力提升行动",
+   "link": "https://news.cctv.com/2026/12/08/ARTIGCYQJPXxc79MiQZQ7Krl261208.shtml",
+   "pub": "2026-12-08 11:30",
+   "source": "央视网"
+  },
+  {
+   "title": "“明厨亮灶”怎样更好守护舌尖上的安全？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744725.shtml",
+   "pub": "2026-12-08 11:29",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "上万元的“求职陪跑”：导师身份成谜、钱款转入私户、服务名不副实",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744722.shtml",
+   "pub": "2026-12-08 11:24",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "跨越城乡，绘就健康中国长卷",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744684.shtml",
+   "pub": "2026-12-08 11:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "寒江不冻游船启 吉林开通松花江雾凇观光新航线",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744716.shtml",
+   "pub": "2026-12-08 11:18",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "有人动辄聊几小时 AI聊天搭子靠谱吗？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744681.shtml",
+   "pub": "2026-12-08 11:16",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "《自然》2026年度十大人物揭晓 中国粒子物理学家黄燕萍入选",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744715.shtml",
+   "pub": "2026-12-08 11:16",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "二〇二六中国经济高频词",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744714.shtml",
+   "pub": "2026-12-08 11:14",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "诈骗团伙按剧本“速攻” 七日织就网恋骗局",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744678.shtml",
+   "pub": "2026-12-08 11:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“一人参赛、全家出游、多日停留” 海外选手透过赛场深度体验中国",
+   "link": "https://news.cctv.com/2026/12/08/ARTIqZ77aJ2cKvELQ39bfE1Z261208.shtml",
+   "pub": "2026-12-08 11:12",
+   "source": "央视网"
+  },
+  {
+   "title": "年宵花、年夜饭“抢跑”，年味悄然升温！非遗“中餐”热度飙升",
+   "link": "https://news.cctv.com/2026/12/08/ARTIsrlopZBoFaGldhntCrpq261208.shtml",
+   "pub": "2026-12-08 11:11",
+   "source": "央视网"
+  },
+  {
+   "title": "中老警方成功捣毁老挝14处电诈窝点 抓获226名犯罪嫌疑人",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744704.shtml",
+   "pub": "2026-12-08 11:10",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "万斯回应美军机坠毁：美国尚未进入大规模作战行动阶段",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744712.shtml",
+   "pub": "2026-12-08 11:09",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "《人民币存贷款利率管理规定》明年施行 有哪些变化",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744710.shtml",
+   "pub": "2026-12-08 11:08",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "百年变局中，“稳”是一种“硬通货”——中国稳定发展为全球注入确定性",
+   "link": "https://news.cctv.com/2026/12/08/ARTIO0l5kunJUCWpKvBEDf4h261208.shtml",
+   "pub": "2026-12-08 11:07",
+   "source": "央视网"
+  },
+  {
+   "title": "合力共护“校园餐”安全（贯彻五中全会精神一线见闻）",
+   "link": "https://news.cctv.com/2026/12/08/ARTIYAE8YrpMw3vb21Nb1FWH261208.shtml",
+   "pub": "2026-12-08 11:06",
+   "source": "央视网"
+  },
+  {
+   "title": "促消费要有全链条思维（评论员观察）",
+   "link": "https://news.cctv.com/2026/12/08/ARTIW3Ty6I7OArmMlHbA4BMg261208.shtml",
+   "pub": "2026-12-08 11:04",
+   "source": "央视网"
+  },
   {
    "title": "国际随笔丨回望珍珠港，警惕日本“新的战前状态”",
    "link": "https://news.cctv.com/2026/12/08/ARTIrFwSCGmnhr8PYv9W2lCv261208.shtml",
@@ -20,6 +134,12 @@
    "link": "https://news.cctv.com/2026/12/08/ARTIBYIlTzXQejkFNeIWhprf261208.shtml",
    "pub": "2026-12-08 10:59",
    "source": "央视网"
+  },
+  {
+   "title": "2026年“中华文化大乐园”印度尼西亚泗水园开幕",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744699.shtml",
+   "pub": "2026-12-08 10:59",
+   "source": "中国新闻网·国际"
   },
   {
    "title": "中国德国商会报告：在华德企“在中国，为全球”战略重要性持续上升",
