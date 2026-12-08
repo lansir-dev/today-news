@@ -1,13 +1,55 @@
 {
  "day": "2026-12-08",
- "fetched": "2026-12-08 14:05",
+ "fetched": "2026-12-08 14:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "全球首艘！“沪荣”轮交付，一次可载7800辆车",
+   "link": "https://news.cctv.com/2026/12/08/ARTITZIQI5y2L11nC8TDBadk261208.shtml",
+   "pub": "2026-12-08 14:28",
+   "source": "央视网"
+  },
+  {
+   "title": "太空“盐值”担当亮相中国航展  三大法宝“品尝”海的味道",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744791.shtml",
+   "pub": "2026-12-08 14:28",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "包装上信息不详 货架上小字难辨 新鲜零食标签信息隐身为哪般？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744797.shtml",
+   "pub": "2026-12-08 14:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电",
+   "link": "https://news.cctv.com/2026/12/08/ARTI8SzV4w0Qf2RwwVgMhSeM261208.shtml",
+   "pub": "2026-12-08 14:25",
+   "source": "央视网"
+  },
+  {
+   "title": "尼日利亚宣布本轮埃博拉疫情结束",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744780.shtml",
+   "pub": "2026-12-08 14:21",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "AI聊天搭子,靠谱吗？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744793.shtml",
+   "pub": "2026-12-08 14:18",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "突破3亿！手机地震预警构筑全民“随身防线”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744772.shtml",
+   "pub": "2026-12-08 14:00",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "梁杰财遇袭身亡案12岁嫌疑人前科较多 特朗普：绝不能放任其恶行",
    "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744781.shtml",
    "pub": "2026-12-08 13:59",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "《人民币存贷款利率管理规定》明年起施行 有啥变化",
@@ -85,7 +127,7 @@
    "title": "中国冰岛建交55周年：两张合影见证中冰民间友谊",
    "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744738.shtml",
    "pub": "2026-12-08 12:13",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "“六张网”协同实现“1+1＞2” 让各方尝到“甜头”织出效能倍增大网",
