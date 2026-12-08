@@ -1,8 +1,32 @@
 {
  "day": "2026-12-08",
- "fetched": "2026-12-08 17:05",
+ "fetched": "2026-12-08 17:45",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国公民横滨遇袭 驻日本大使馆再次提醒在日中国公民注意人身安全",
+   "link": "https://news.cctv.com/2026/12/08/ARTIvwSy0bqilARPe8ONlahI261208.shtml",
+   "pub": "2026-12-08 17:39",
+   "source": "央视网"
+  },
+  {
+   "title": "受权发布丨习近平：在中国文联十二大、中国作协十一大开幕式上的讲话",
+   "link": "https://news.cctv.com/2026/12/08/ARTI0OzizJ0Uyi9Tfwv6g0EP261208.shtml",
+   "pub": "2026-12-08 17:31",
+   "source": "央视网"
+  },
+  {
+   "title": "最高检挂牌督办福建宁德吉坑隧道火灾事故案",
+   "link": "https://news.cctv.com/2026/12/08/ARTItPBJrrUcKBhFDyKZxMPE261208.shtml",
+   "pub": "2026-12-08 17:31",
+   "source": "央视网"
+  },
+  {
+   "title": "一中国公民在日本横滨遇袭，中使馆再次提醒在日中国公民注意人身安全",
+   "link": "https://news.cctv.com/2026/12/08/ARTIrBPgxWVZM5HQIMAMDM3o261208.shtml",
+   "pub": "2026-12-08 17:30",
+   "source": "央视网"
+  },
   {
    "title": "习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
    "link": "https://news.cctv.com/2026/12/08/ARTIZEHMonhnzR4ULLMRgQKG261208.shtml",
