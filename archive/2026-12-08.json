@@ -1,8 +1,14 @@
 {
  "day": "2026-12-08",
- "fetched": "2026-12-08 18:35",
+ "fetched": "2026-12-08 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "2026年度全国基本医保参保人数13.31亿，连续两年增长",
+   "link": "https://news.cctv.com/2026/12/08/ARTIY2PEH0FHgKEzExggjkIo261208.shtml",
+   "pub": "2026-12-08 18:35",
+   "source": "央视网"
+  },
   {
    "title": "习近平会见波兰总理图斯克",
    "link": "https://news.cctv.com/2026/12/08/ARTITsp5mEG1jZ1KGx6RNfgZ261208.shtml",
