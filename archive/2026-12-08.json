@@ -1,8 +1,104 @@
 {
  "day": "2026-12-08",
- "fetched": "2026-12-08 15:05",
+ "fetched": "2026-12-08 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "49.8万亿元，已超2025年全年！外贸优异“成绩单”背后藏着新亮点",
+   "link": "https://news.cctv.com/2026/12/08/ARTIXKRhfRRy9F8kJr9h8DXE261208.shtml",
+   "pub": "2026-12-08 15:29",
+   "source": "央视网"
+  },
+  {
+   "title": "回程超去程！中欧班列从“把中国商品运出去”跑向“进出口双向畅通”",
+   "link": "https://news.cctv.com/2026/12/08/ARTIZmebcqjq8XpcTTLYOJ9p261208.shtml",
+   "pub": "2026-12-08 15:28",
+   "source": "央视网"
+  },
+  {
+   "title": "新版消防产品CCC认证实施规则来了 实现全品类统一管理",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744867.shtml",
+   "pub": "2026-12-08 15:27",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中方：核裁军进程不能脱离国际安全现实，须循序渐进加以推进",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744871.shtml",
+   "pub": "2026-12-08 15:26",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国军队多型装备全域联动亮相中国航展",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744853.shtml",
+   "pub": "2026-12-08 15:17",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "广西优质食材产销对接活动走进广州 拓展湾区市场",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744858.shtml",
+   "pub": "2026-12-08 15:16",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "国防部：美方应慎之又慎处理台湾问题",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744856.shtml",
+   "pub": "2026-12-08 15:15",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "合肥民警张伟抓了“派出所所长张伟”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744845.shtml",
+   "pub": "2026-12-08 15:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "16部门：培育更多生产性服务业高质量就业岗位",
+   "link": "https://news.cctv.com/2026/12/08/ARTIf07gXhlrKcPSl05STxFU261208.shtml",
+   "pub": "2026-12-08 15:15",
+   "source": "央视网"
+  },
+  {
+   "title": "四川简阳一茶楼发生一起持刀伤人案致2死4伤 警方通报",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744843.shtml",
+   "pub": "2026-12-08 15:13",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "国防部：公理昭彰容不得日方狡辩抵赖",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744850.shtml",
+   "pub": "2026-12-08 15:09",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国防部：反对任何无端渲染所谓“中国太空威胁”的行为",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744847.shtml",
+   "pub": "2026-12-08 15:08",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "A股收评：三大指数集体涨超1%，超5200只个股飘红",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744846.shtml",
+   "pub": "2026-12-08 15:06",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "聚焦人工智能赋能高质量发展 第三届“京沪论坛”在京举办",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744832.shtml",
+   "pub": "2026-12-08 15:04",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "山东长岛南北长山旅游景区获评国家5A级旅游景区",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744828.shtml",
+   "pub": "2026-12-08 15:02",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "最强厄尔尼诺来了，今年是个暖冬，冬天就不会冷了？真相来了！丨中新真探",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744829.shtml",
+   "pub": "2026-12-08 15:00",
+   "source": "中国新闻网"
+  },
   {
    "title": "@求职者 服务业就业机会等着你",
    "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744824.shtml",
@@ -19,12 +115,6 @@
    "title": "占全球六成！我国变压器产能全球第一",
    "link": "https://news.cctv.com/2026/12/08/ARTIArpkEazpC6INhbLzrR2Q261208.shtml",
    "pub": "2026-12-08 14:58",
-   "source": "央视网"
-  },
-  {
-   "title": "四川简阳一茶楼发生一起持刀伤人案致2死4伤 警方通报",
-   "link": "https://news.cctv.com/2026/12/08/ARTIutGUCELtKqUQu1PAo2ws261208.shtml",
-   "pub": "2026-12-08 14:57",
    "source": "央视网"
   },
   {
@@ -502,12 +592,6 @@
    "source": "央视网"
   },
   {
-   "title": "A股三大指数集体翻红，超4400只个股上涨",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744688.shtml",
-   "pub": "2026-12-08 10:32",
-   "source": "中国新闻网"
-  },
-  {
    "title": "中老警方取得联合打击电诈新战果",
    "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744687.shtml",
    "pub": "2026-12-08 10:31",
@@ -566,12 +650,6 @@
    "link": "https://photo.cctv.com/2026/12/08/PHOAXZhrUP2lfCNv36jPMkrC261208.shtml",
    "pub": "2026-12-08 09:59",
    "source": "央视网"
-  },
-  {
-   "title": "《首善答卷·展翼十年∣落笔千年》",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744641.shtml",
-   "pub": "2026-12-08 09:58",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "河南济源：雪润王屋山",
@@ -676,12 +754,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "中国代表：医务人员和设施不能成为军事行动的目标",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744618.shtml",
-   "pub": "2026-12-08 08:22",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
    "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744613.shtml",
    "pub": "2026-12-08 08:14",
@@ -706,12 +778,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "中央气象台发布暴雪、寒潮蓝色预警",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744610.shtml",
-   "pub": "2026-12-08 08:03",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "【8点见】重大考古成果发布",
    "link": "https://news.cctv.com/2026/12/08/ARTIAnUrJ36c1fOavkWp8xsU261208.shtml",
    "pub": "2026-12-08 08:01",
@@ -730,22 +796,10 @@
    "source": "央视网"
   },
   {
-   "title": "最低一条一百元 AI仿冒名人带货视频可批量定制",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744606.shtml",
-   "pub": "2026-12-08 07:34",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "推进作风建设常态化长效化（学习贯彻党的二十届五中全会精神）",
    "link": "https://news.cctv.com/2026/12/08/ARTI5zPBjvQfbrvWn1yPO50n261208.shtml",
    "pub": "2026-12-08 07:32",
    "source": "央视网"
-  },
-  {
-   "title": "“中式DNA觉醒”，是审美认同更是情绪共鸣",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744604.shtml",
-   "pub": "2026-12-08 07:29",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "3.8万余份孕妇血样被非法走私出境 国家安全部最新提示",
@@ -992,12 +1046,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744585.shtml",
    "pub": "2026-12-08 00:20",
    "source": "中国新闻网"
-  },
-  {
-   "title": "中俄将举行第二十一轮战略安全磋商、执法安全合作机制第十一次会议",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744586.shtml",
-   "pub": "2026-12-08 00:20",
-   "source": "中国新闻网·国内"
   }
  ],
  "ai": []
