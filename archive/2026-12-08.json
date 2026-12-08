@@ -1,8 +1,20 @@
 {
  "day": "2026-12-08",
- "fetched": "2026-12-08 20:35",
+ "fetched": "2026-12-08 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "今年前11个月我国货物贸易进出口49.8万亿元",
+   "link": "https://news.cctv.com/2026/12/08/ARTIyrU6Ta1Y2kjZMXQJEK9O261208.shtml",
+   "pub": "2026-12-08 20:48",
+   "source": "央视网"
+  },
+  {
+   "title": "【勇毅前行开新局——2026年中国经济回望】我国持续推进高水平对外开放",
+   "link": "https://news.cctv.com/2026/12/08/ARTIpuvdQ3Va3ZVmI0DLEo2d261208.shtml",
+   "pub": "2026-12-08 20:38",
+   "source": "央视网"
+  },
   {
    "title": "独家视频丨波兰总理图斯克：波中关系具有深厚外交基础和人文情感纽带",
    "link": "https://news.cctv.com/2026/12/08/ARTIm6WJfrFocdWyAgyvzczz261208.shtml",
