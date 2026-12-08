@@ -1,19 +1,109 @@
 {
  "day": "2026-12-08",
- "fetched": "2026-12-08 14:35",
- "note": "今日抓取",
+ "fetched": "2026-12-08 15:05",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
   {
-   "title": "全球首艘！“沪荣”轮交付，一次可载7800辆车",
-   "link": "https://news.cctv.com/2026/12/08/ARTITZIQI5y2L11nC8TDBadk261208.shtml",
-   "pub": "2026-12-08 14:28",
+   "title": "@求职者 服务业就业机会等着你",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744824.shtml",
+   "pub": "2026-12-08 14:59",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电",
+   "link": "https://news.cctv.com/2026/12/08/ARTI8lLQklabt74fLmEyRZbR261208.shtml",
+   "pub": "2026-12-08 14:59",
    "source": "央视网"
+  },
+  {
+   "title": "占全球六成！我国变压器产能全球第一",
+   "link": "https://news.cctv.com/2026/12/08/ARTIArpkEazpC6INhbLzrR2Q261208.shtml",
+   "pub": "2026-12-08 14:58",
+   "source": "央视网"
+  },
+  {
+   "title": "四川简阳一茶楼发生一起持刀伤人案致2死4伤 警方通报",
+   "link": "https://news.cctv.com/2026/12/08/ARTIutGUCELtKqUQu1PAo2ws261208.shtml",
+   "pub": "2026-12-08 14:57",
+   "source": "央视网"
+  },
+  {
+   "title": "四川简阳一茶楼发生一起持刀伤人案致2死4伤，警方通报",
+   "link": "https://news.cctv.com/2026/12/08/ARTIqIh73ATYtWZan7V8YeXQ261208.shtml",
+   "pub": "2026-12-08 14:56",
+   "source": "央视网"
+  },
+  {
+   "title": "银行计息每年将多出5天，“含金量”高在哪？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744808.shtml",
+   "pub": "2026-12-08 14:52",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "贲德院士寄语年轻一代科研人员：以笨功夫、硬骨头、大视野促成长",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744820.shtml",
+   "pub": "2026-12-08 14:51",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "成都：常态化整治群众身边不正之风和腐败问题",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744813.shtml",
+   "pub": "2026-12-08 14:47",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "直达航展中心！坐动车观展的出行攻略来了！",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744816.shtml",
+   "pub": "2026-12-08 14:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从“小切口”破题打破制度壁垒 让企业站在“同一起跑线”出发竞争",
+   "link": "https://news.cctv.com/2026/12/08/ARTIdJyX2l9lD6IxKvhDC93Z261208.shtml",
+   "pub": "2026-12-08 14:41",
+   "source": "央视网"
+  },
+  {
+   "title": "社保基金不能只求“不亏” 要“跑赢”市场捕捉更广泛收益来源",
+   "link": "https://news.cctv.com/2026/12/08/ARTIeYJcXydNaEE2qXPSNlE5261208.shtml",
+   "pub": "2026-12-08 14:40",
+   "source": "央视网"
+  },
+  {
+   "title": "从“产品”到“技术”再到“价值” 中国科技出海迈向高专业门槛领域",
+   "link": "https://news.cctv.com/2026/12/08/ARTI6p1gWcixroDFRGU5m7uT261208.shtml",
+   "pub": "2026-12-08 14:40",
+   "source": "央视网"
+  },
+  {
+   "title": "充电宝“防爆袋”火了，真能防爆吗？",
+   "link": "https://www.chinanews.com.cn/life/2026/12-08/10744762.shtml",
+   "pub": "2026-12-08 14:38",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中非媒体人士在南非探讨全球南方国际传播",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744790.shtml",
+   "pub": "2026-12-08 14:38",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "AI面试：冰冷机器OR效率神器？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744757.shtml",
+   "pub": "2026-12-08 14:37",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "太空“盐值”担当亮相中国航展  三大法宝“品尝”海的味道",
    "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744791.shtml",
    "pub": "2026-12-08 14:28",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "全球首艘！“沪荣”轮交付，一次可载7800辆车",
+   "link": "https://news.cctv.com/2026/12/08/ARTITZIQI5y2L11nC8TDBadk261208.shtml",
+   "pub": "2026-12-08 14:28",
+   "source": "央视网"
   },
   {
    "title": "包装上信息不详 货架上小字难辨 新鲜零食标签信息隐身为哪般？",
@@ -38,6 +128,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744793.shtml",
    "pub": "2026-12-08 14:18",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "商务部专家：中国服务贸易发展大致经历四次形态跃迁",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744776.shtml",
+   "pub": "2026-12-08 14:00",
+   "source": "中国新闻网"
   },
   {
    "title": "突破3亿！手机地震预警构筑全民“随身防线”",
@@ -172,16 +268,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "国家发展改革委组织召开2027年春运工作预备会议",
-   "link": "https://news.cctv.com/2026/12/08/ARTIY7dxiAwGzr2teK5FRqhF261208.shtml",
-   "pub": "2026-12-08 11:33",
-   "source": "央视网"
-  },
-  {
    "title": "就黄仁勋复职 英伟达股东起诉董事会",
    "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744729.shtml",
    "pub": "2026-12-08 11:33",
    "source": "中国新闻网"
+  },
+  {
+   "title": "国家发展改革委组织召开2027年春运工作预备会议",
+   "link": "https://news.cctv.com/2026/12/08/ARTIY7dxiAwGzr2teK5FRqhF261208.shtml",
+   "pub": "2026-12-08 11:33",
+   "source": "央视网"
   },
   {
    "title": "以党的组织优势提升高校人才链韧性",
@@ -310,12 +406,6 @@
    "source": "央视网"
   },
   {
-   "title": "抓获226名犯罪嫌疑人 中老警方取得联合打击电诈新战果",
-   "link": "https://news.cctv.com/2026/12/08/ARTIBYIlTzXQejkFNeIWhprf261208.shtml",
-   "pub": "2026-12-08 10:59",
-   "source": "央视网"
-  },
-  {
    "title": "2026年“中华文化大乐园”印度尼西亚泗水园开幕",
    "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744699.shtml",
    "pub": "2026-12-08 10:59",
@@ -326,6 +416,12 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744692.shtml",
    "pub": "2026-12-08 10:59",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "抓获226名犯罪嫌疑人 中老警方取得联合打击电诈新战果",
+   "link": "https://news.cctv.com/2026/12/08/ARTIBYIlTzXQejkFNeIWhprf261208.shtml",
+   "pub": "2026-12-08 10:59",
+   "source": "央视网"
   },
   {
    "title": "法国央行行长呼吁议会能够通过削减赤字的预算法案",
@@ -796,16 +892,16 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "联合国机构：也门粮食危机加剧 8月初以来近40万人流离失所",
-   "link": "https://news.cctv.com/2026/12/08/ARTIYilD7B03IUmRlNkoHOdx261208.shtml",
-   "pub": "2026-12-08 05:53",
-   "source": "央视网"
-  },
-  {
    "title": "英国军营现可疑包裹 反恐警方介入调查",
    "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744591.shtml",
    "pub": "2026-12-08 05:53",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "联合国机构：也门粮食危机加剧 8月初以来近40万人流离失所",
+   "link": "https://news.cctv.com/2026/12/08/ARTIYilD7B03IUmRlNkoHOdx261208.shtml",
+   "pub": "2026-12-08 05:53",
+   "source": "央视网"
   },
   {
    "title": "2027年韩国经济增长率预计达3.9%",
