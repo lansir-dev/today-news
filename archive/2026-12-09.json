@@ -1,8 +1,74 @@
 {
  "day": "2026-12-09",
- "fetched": "2026-12-09 16:35",
+ "fetched": "2026-12-09 17:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "陶喆发文悼念梁杰财，自述曾在美国亲历种族歧视",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745625.shtml",
+   "pub": "2026-12-09 17:01",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "碰撞后60分钟电池不起火不爆炸 电动汽车碰撞安全新国标征意见",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745614.shtml",
+   "pub": "2026-12-09 16:57",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "官方通报“学校被指强制订阅周报”：某班班主任与家长沟通欠妥，引发误解",
+   "link": "https://news.cctv.com/2026/12/09/ARTIIPeLobCTFeR2IT9EnaJk261209.shtml",
+   "pub": "2026-12-09 16:51",
+   "source": "央视网"
+  },
+  {
+   "title": "外媒关注波兰总理访华 双边经贸合作成焦点",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745588.shtml",
+   "pub": "2026-12-09 16:50",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "报告称中国农食产业进展显著 建言企业实现长期稳健增长",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745598.shtml",
+   "pub": "2026-12-09 16:43",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "受厄尔尼诺影响 厄瓜多尔多地遭遇强降雨",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745606.shtml",
+   "pub": "2026-12-09 16:43",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国植入式言语脑机接口进入注册临床阶段",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745601.shtml",
+   "pub": "2026-12-09 16:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "虚拟空间先“试手” 沈阳以仿真技术赋能装备产业",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745596.shtml",
+   "pub": "2026-12-09 16:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "北京市气象台发布道路结冰黄色预警信号",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745584.shtml",
+   "pub": "2026-12-09 16:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "向“新”转型，为世界提供发展新范式——中国创新为全球拓展增长空间",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745569.shtml",
+   "pub": "2026-12-09 16:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "（乡村行·看振兴）索伦牧场“90后”养鹅姑娘：致富“向天歌”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745585.shtml",
+   "pub": "2026-12-09 16:30",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "全国铁路12月28日起实行新的列车运行图",
    "link": "https://news.cctv.com/2026/12/09/ARTI6dCeBLUjCAJyiPrF1R2A261209.shtml",
@@ -272,18 +338,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745497.shtml",
    "pub": "2026-12-09 14:57",
    "source": "中国新闻网"
-  },
-  {
-   "title": "中国科技馆2026年已累计组织志愿者超1.1万人次 服务时长超9万小时",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745491.shtml",
-   "pub": "2026-12-09 14:50",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "直播海报：国新办就中国加入世贸组织25周年有关情况举行新闻发布会",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745495.shtml",
-   "pub": "2026-12-09 14:48",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "以笔刻史：南京大屠杀幸存者后人著书创作绘本接续历史记忆",
@@ -736,12 +790,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "今明两天雨雪天气有所减弱 广东福建等地降雨明显",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745268.shtml",
-   "pub": "2026-12-09 09:41",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "国家统计局：11月份工业生产者出厂价格同比上涨5.3%，环比下降0.3%",
    "link": "https://jingji.cctv.com/2026/12/09/ARTIuJwt95qZD8o6CcjWKQGI261209.shtml",
    "pub": "2026-12-09 09:37",
@@ -752,12 +800,6 @@
    "link": "https://jingji.cctv.com/2026/12/09/ARTIhutZgKWWCZEwHxsQO5Zz261209.shtml",
    "pub": "2026-12-09 09:35",
    "source": "央视网"
-  },
-  {
-   "title": "珠海航展重要提醒：雨势较大，适当调整参展参观安排",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745286.shtml",
-   "pub": "2026-12-09 09:35",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "国家统计局：11月份居民消费价格同比上涨0.6%",
@@ -1033,24 +1075,6 @@
    "title": "哈萨克斯坦批准《联合国打击网络犯罪公约》",
    "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745229.shtml",
    "pub": "2026-12-09 05:53",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "美国纽约加强地铁安保部署 增派警员和国民警卫队",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745228.shtml",
-   "pub": "2026-12-09 05:52",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "美众议员奥卡西奥－科尔特斯宣布2028年将竞选参议员接替舒默",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745227.shtml",
-   "pub": "2026-12-09 05:49",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "中国驻慕尼黑总领事：中国与德国巴伐利亚州各层级各领域交往密切",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745226.shtml",
-   "pub": "2026-12-09 05:49",
    "source": "中国新闻网·国际"
   }
  ],
