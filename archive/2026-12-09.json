@@ -1,8 +1,50 @@
 {
  "day": "2026-12-09",
- "fetched": "2026-12-09 17:05",
- "note": "今日抓取",
+ "fetched": "2026-12-09 17:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国台办：阻挠两岸旅游交流只会错失大陆客源红利",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745619.shtml",
+   "pub": "2026-12-09 17:08",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "（经济观察）封关一年，海南与东盟经贸合作之路越走越宽",
+   "link": "https://www.chinanews.com.cn/aseaninfo/2026/12-09/10745620.shtml",
+   "pub": "2026-12-09 17:05",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“玩家”凭本事同台竞技！政府的尺子统一 更好释放市场活力",
+   "link": "https://news.cctv.com/2026/12/09/ARTIVmOn6GWTICInjjuec06L261209.shtml",
+   "pub": "2026-12-09 17:05",
+   "source": "央视网"
+  },
+  {
+   "title": "农业防寒防冻管护有序推进 保障冬季设施农业生产",
+   "link": "https://news.cctv.com/2026/12/09/ARTIF1J1BzywGBsdE7WRTUwK261209.shtml",
+   "pub": "2026-12-09 17:04",
+   "source": "央视网"
+  },
+  {
+   "title": "科技赋能为年宵花市增添亮色 “鲜花经济”撬动节前火热消费",
+   "link": "https://news.cctv.com/2026/12/09/ARTIds6YidNvVXxmrMbfh2Lw261209.shtml",
+   "pub": "2026-12-09 17:04",
+   "source": "央视网"
+  },
+  {
+   "title": "从“快闪测试”到“长驻孵化” “青春小店”为城市消费注入持久跃动活力",
+   "link": "https://news.cctv.com/2026/12/09/ARTITrkKv6qMrGC7DiKSfczj261209.shtml",
+   "pub": "2026-12-09 17:04",
+   "source": "央视网"
+  },
+  {
+   "title": "涉案金额超22亿 南京经济技术开发区管委会原常务副主任杨有林被执行死刑",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745622.shtml",
+   "pub": "2026-12-09 17:01",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "陶喆发文悼念梁杰财，自述曾在美国亲历种族歧视",
    "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745625.shtml",
@@ -16,6 +58,12 @@
    "source": "中国新闻网·国内"
   },
   {
+   "title": "学习时节｜卅载长空展风华 海陆空天砺重器",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745583.shtml",
+   "pub": "2026-12-09 16:52",
+   "source": "中国新闻网·国内"
+  },
+  {
    "title": "官方通报“学校被指强制订阅周报”：某班班主任与家长沟通欠妥，引发误解",
    "link": "https://news.cctv.com/2026/12/09/ARTIIPeLobCTFeR2IT9EnaJk261209.shtml",
    "pub": "2026-12-09 16:51",
@@ -26,6 +74,12 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745588.shtml",
    "pub": "2026-12-09 16:50",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745555.shtml",
+   "pub": "2026-12-09 16:46",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "报告称中国农食产业进展显著 建言企业实现长期稳健增长",
@@ -44,6 +98,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745601.shtml",
    "pub": "2026-12-09 16:43",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "我眼中的习主席｜伟大国家的伟大领导人",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745561.shtml",
+   "pub": "2026-12-09 16:41",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "虚拟空间先“试手” 沈阳以仿真技术赋能装备产业",
@@ -238,12 +298,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "外交部：南非将台湾地区标注为“中国台湾”完全正确",
-   "link": "https://news.cctv.com/2026/12/09/ARTI3zcmBJ25MwXC9D85imOU261209.shtml",
-   "pub": "2026-12-09 15:29",
-   "source": "央视网"
-  },
-  {
    "title": "脉冲流强世界最高 中国强流重离子加速器装置通过国家验收正式运行",
    "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745522.shtml",
    "pub": "2026-12-09 15:29",
@@ -254,6 +308,12 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745537.shtml",
    "pub": "2026-12-09 15:29",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "外交部：南非将台湾地区标注为“中国台湾”完全正确",
+   "link": "https://news.cctv.com/2026/12/09/ARTI3zcmBJ25MwXC9D85imOU261209.shtml",
+   "pub": "2026-12-09 15:29",
+   "source": "央视网"
   },
   {
    "title": "国铁武汉局积极应对寒潮雨雪天 护航旅客出行安全",
@@ -286,18 +346,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "国台办：欢迎更多台湾文艺工作者、作家加入大陆文艺社团",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745511.shtml",
-   "pub": "2026-12-09 15:19",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "国台办：“地狱景象”言论暴露美方一些势力险恶用心",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745510.shtml",
-   "pub": "2026-12-09 15:18",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "强冷空气携强降雨袭粤 珠海多地停课",
    "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745509.shtml",
    "pub": "2026-12-09 15:18",
@@ -308,24 +356,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745508.shtml",
    "pub": "2026-12-09 15:16",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "港澳青年参观中国航展：激励自身为国家科技创新贡献力量",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745507.shtml",
-   "pub": "2026-12-09 15:15",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "报告聚焦“长期主义与文化根基” 为企业“走出去”提供参考样本",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745500.shtml",
-   "pub": "2026-12-09 15:14",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "国台办：沈伯洋是伪君子",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745506.shtml",
-   "pub": "2026-12-09 15:10",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "内蒙古林草碳普惠交易服务平台上线",
@@ -460,16 +490,16 @@
    "source": "央视网"
   },
   {
-   "title": "沈海高速福鼎段隧道事故3名重症伤员全部转入普通病房",
-   "link": "https://news.cctv.com/2026/12/09/ARTIrUIAOd7O36lrFpP3ptOL261209.shtml",
-   "pub": "2026-12-09 13:16",
-   "source": "央视网"
-  },
-  {
    "title": "寒江起琼花 吉林迎来今冬首场“五星级”雾凇",
    "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745432.shtml",
    "pub": "2026-12-09 13:16",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "沈海高速福鼎段隧道事故3名重症伤员全部转入普通病房",
+   "link": "https://news.cctv.com/2026/12/09/ARTIrUIAOd7O36lrFpP3ptOL261209.shtml",
+   "pub": "2026-12-09 13:16",
+   "source": "央视网"
   },
   {
    "title": "白宫通讯主任张振熙宣布将离职",
@@ -688,16 +718,16 @@
    "source": "央视网"
   },
   {
-   "title": "云南澜沧：景迈山日出云海风光",
-   "link": "https://photo.cctv.com/2026/12/09/PHOAaEYCjJdKEul70jVJdfx3261209.shtml",
-   "pub": "2026-12-09 10:16",
-   "source": "央视网"
-  },
-  {
    "title": "外贸连续9月超过4万亿元，中国制造惠及世界",
    "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745333.shtml",
    "pub": "2026-12-09 10:16",
    "source": "中国新闻网"
+  },
+  {
+   "title": "云南澜沧：景迈山日出云海风光",
+   "link": "https://photo.cctv.com/2026/12/09/PHOAaEYCjJdKEul70jVJdfx3261209.shtml",
+   "pub": "2026-12-09 10:16",
+   "source": "央视网"
   },
   {
    "title": "精准惩治新型隐性腐败，最高检发布金融领域职务犯罪典型案例",
@@ -706,16 +736,22 @@
    "source": "央视网"
   },
   {
+   "title": "国家统计局：11月工业生产者出厂价格同比上涨5.3%",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745304.shtml",
+   "pub": "2026-12-09 10:11",
+   "source": "中国新闻网"
+  },
+  {
    "title": "沈阳：北陵松鼠雪后撒欢成灵动风光",
    "link": "https://photo.cctv.com/2026/12/09/PHOARwi9VrgSvS1opwl25rCA261209.shtml",
    "pub": "2026-12-09 10:11",
    "source": "央视网"
   },
   {
-   "title": "国家统计局：11月工业生产者出厂价格同比上涨5.3%",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745304.shtml",
-   "pub": "2026-12-09 10:11",
-   "source": "中国新闻网"
+   "title": "女子谎称“产后大出血”伪造病历逃避刑罚 法院：不再适用认罪认罚从宽制度",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745327.shtml",
+   "pub": "2026-12-09 10:10",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "清洁产品穿上“食品外衣”？中消协：警惕商品包装陷阱",
@@ -728,12 +764,6 @@
    "link": "https://photo.cctv.com/2026/12/09/PHOAK5yoSlj1venMSqHNaKLR261209.shtml",
    "pub": "2026-12-09 10:10",
    "source": "央视网"
-  },
-  {
-   "title": "女子谎称“产后大出血”伪造病历逃避刑罚 法院：不再适用认罪认罚从宽制度",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745327.shtml",
-   "pub": "2026-12-09 10:10",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "精准惩治新型隐性腐败 最高检发布金融领域职务犯罪典型案例",
@@ -778,16 +808,16 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "2026年1至11月医保基金预付927亿元",
-   "link": "https://news.cctv.com/2026/12/09/ARTIevInxszMRNphiCZLhbhJ261209.shtml",
-   "pub": "2026-12-09 09:44",
-   "source": "央视网"
-  },
-  {
    "title": "“2026上海台北城市论坛”将于12月16日举行",
    "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745298.shtml",
    "pub": "2026-12-09 09:44",
    "source": "中国新闻网"
+  },
+  {
+   "title": "2026年1至11月医保基金预付927亿元",
+   "link": "https://news.cctv.com/2026/12/09/ARTIevInxszMRNphiCZLhbhJ261209.shtml",
+   "pub": "2026-12-09 09:44",
+   "source": "央视网"
   },
   {
    "title": "国家统计局：11月份工业生产者出厂价格同比上涨5.3%，环比下降0.3%",
@@ -1048,16 +1078,22 @@
    "source": "央视网"
   },
   {
+   "title": "阿富汗国防部：对巴基斯坦境内目标发动报复性空袭",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745234.shtml",
+   "pub": "2026-12-09 06:31",
+   "source": "中国新闻网"
+  },
+  {
    "title": "美国俄亥俄州一小学附近发生枪击案 2名未成年人死亡",
    "link": "https://news.cctv.com/2026/12/09/ARTIMr1iwrSUWb8zysfvFV7g261209.shtml",
    "pub": "2026-12-09 06:31",
    "source": "央视网"
   },
   {
-   "title": "阿富汗国防部：对巴基斯坦境内目标发动报复性空袭",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745234.shtml",
-   "pub": "2026-12-09 06:31",
-   "source": "中国新闻网"
+   "title": "美国俄亥俄州一小学附近发生枪击案 2名未成年人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745233.shtml",
+   "pub": "2026-12-09 06:29",
+   "source": "中国新闻网·国际"
   },
   {
    "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦",
