@@ -1,13 +1,79 @@
 {
  "day": "2026-12-09",
- "fetched": "2026-12-09 15:35",
+ "fetched": "2026-12-09 16:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "外交部：对于美国输华芯片问题，中方立场是一贯的",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745553.shtml",
+   "pub": "2026-12-09 15:53",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新能源与传统能源协同发力 解锁中国能源保供密码",
+   "link": "https://news.cctv.com/2026/12/09/ARTI3IMr8Ijk7M7YXAjwiSh2261209.shtml",
+   "pub": "2026-12-09 15:48",
+   "source": "央视网"
+  },
+  {
+   "title": "第八届长春冰雪新天地正式开工建设",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745547.shtml",
+   "pub": "2026-12-09 15:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“华东师范大学台胞抗日史研究中心”揭牌成立",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745545.shtml",
+   "pub": "2026-12-09 15:43",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "采油现场产出“风光能”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745544.shtml",
+   "pub": "2026-12-09 15:42",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "外交部：中国军队例行性军事训练活动符合国际法和国际惯例",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745549.shtml",
+   "pub": "2026-12-09 15:41",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国人类发展指数首次迈入“极高人类发展水平”行列 外交部：体现了中国式现代化的成果",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745542.shtml",
+   "pub": "2026-12-09 15:32",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "云南勐腊县多方联动，救助一只被困中华鬣羚",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745525.shtml",
+   "pub": "2026-12-09 15:32",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "《辽宁省“十五五”气象发展规划》发布",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745523.shtml",
+   "pub": "2026-12-09 15:30",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中方：坚决反对美国国会借国防授权法案夹带涉华消极内容",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745538.shtml",
+   "pub": "2026-12-09 15:30",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "外交部：南非将台湾地区标注为“中国台湾”完全正确",
    "link": "https://news.cctv.com/2026/12/09/ARTI3zcmBJ25MwXC9D85imOU261209.shtml",
    "pub": "2026-12-09 15:29",
    "source": "央视网"
+  },
+  {
+   "title": "脉冲流强世界最高 中国强流重离子加速器装置通过国家验收正式运行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745522.shtml",
+   "pub": "2026-12-09 15:29",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "外交部：南非将台湾地区标注为中国台湾完全正确",
@@ -202,22 +268,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "深刻把握习近平党建思想的根本立场",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745421.shtml",
-   "pub": "2026-12-09 14:01",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "韩国执政党等四党提交最高法院院长弹劾动议案",
    "link": "https://news.cctv.com/2026/12/09/ARTITlyYhRejMUbzCxt8AE32261209.shtml",
    "pub": "2026-12-09 14:00",
    "source": "央视网"
-  },
-  {
-   "title": "月亮被“创”飞的那一小块？中国探测器可能逮到它了",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745449.shtml",
-   "pub": "2026-12-09 13:52",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "长护险覆盖超3.4亿人 累计超460万人享受待遇",
@@ -259,7 +313,7 @@
    "title": "东西问丨与特朗普相伴近10年，白宫通讯主任张振熙宣布将离职",
    "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745441.shtml",
    "pub": "2026-12-09 13:38",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "内蒙古赤峰：雪原林海雾凇风光",
@@ -310,12 +364,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "韩正会见英国伦敦金融城市长马博睿",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745424.shtml",
-   "pub": "2026-12-09 13:13",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "阿富汗称对巴基斯坦发动报复性空袭已致24人伤亡",
    "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml",
    "pub": "2026-12-09 12:59",
@@ -332,24 +380,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745265.shtml",
    "pub": "2026-12-09 12:58",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "国台办驳斥所谓“未统先治”论调",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745416.shtml",
-   "pub": "2026-12-09 12:30",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "国台办批民进党操弄所谓“反渗透法”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745414.shtml",
-   "pub": "2026-12-09 12:16",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "国台办称陈玉珍来大陆交流光明正大",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745413.shtml",
-   "pub": "2026-12-09 12:12",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "XXXXL月亮要来了 这份观测指南请收好",
@@ -382,12 +412,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "两岸近300名武者福建漳州同台切磋武艺",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745403.shtml",
-   "pub": "2026-12-09 11:48",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "福建明溪：4只小天鹅现身库湾 见证生态持续向好",
    "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745402.shtml",
    "pub": "2026-12-09 11:45",
@@ -398,12 +422,6 @@
    "link": "https://news.cctv.com/2026/12/09/ARTIgLMVpAUDWxo9Foni9ZHR261209.shtml",
    "pub": "2026-12-09 11:44",
    "source": "央视网"
-  },
-  {
-   "title": "习近平总书记引领社会主义文艺繁荣发展纪实",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745331.shtml",
-   "pub": "2026-12-09 11:39",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "逛航天零部件“超市”挑选拳头产品 解锁商业航天产业链模式新变化",
@@ -760,12 +778,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "一加热就起火！这些东西千万别放进微波炉",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745260.shtml",
-   "pub": "2026-12-09 08:42",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "中央气象台：华南等地有较强降雨 新一轮冷空气将影响北方地区",
    "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745258.shtml",
    "pub": "2026-12-09 08:39",
@@ -829,7 +841,7 @@
    "title": "为特朗普效力十年 白宫通讯主任宣布将离职",
    "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745248.shtml",
    "pub": "2026-12-09 07:52",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "全国踏雪寻冬地图发布！哪里初见积雪？",
