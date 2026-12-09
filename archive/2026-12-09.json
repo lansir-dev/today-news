@@ -1,8 +1,26 @@
 {
  "day": "2026-12-09",
- "fetched": "2026-12-09 18:35",
+ "fetched": "2026-12-09 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
+   "link": "https://news.cctv.com/2026/12/09/ARTI73xGtF2c5OJ8tQYyGqc0261209.shtml",
+   "pub": "2026-12-09 19:22",
+   "source": "央视网"
+  },
+  {
+   "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
+   "link": "https://news.cctv.com/2026/12/09/ARTI3WhFlEYE7HsiqIDiESPH261209.shtml",
+   "pub": "2026-12-09 19:22",
+   "source": "央视网"
+  },
+  {
+   "title": "北京警方全力打击整治涉医“黄牛” 今年以来共打击处理违法犯罪人员285人",
+   "link": "https://news.cctv.com/2026/12/09/ARTI8KrDRXF2Jgwesu57Gbtj261209.shtml",
+   "pub": "2026-12-09 19:11",
+   "source": "央视网"
+  },
   {
    "title": "全国生育保险参保达2.6亿人，216个统筹区灵活就业人员纳入生育保险",
    "link": "https://news.cctv.com/2026/12/09/ARTIJA1vVoBcKL3aSPMkqZso261209.shtml",
