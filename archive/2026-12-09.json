@@ -1,8 +1,20 @@
 {
  "day": "2026-12-09",
- "fetched": "2026-12-09 17:35",
+ "fetched": "2026-12-09 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "南京经济技术开发区管委会原常务副主任杨有林被执行死刑",
+   "link": "https://news.cctv.com/2026/12/09/ARTIpGPnjKmEzyPSH1TdVFY6261209.shtml",
+   "pub": "2026-12-09 18:03",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
+   "link": "https://news.cctv.com/2026/12/09/ARTIu0U2WTz5CyKblkE89PGQ261209.shtml",
+   "pub": "2026-12-09 18:00",
+   "source": "央视网"
+  },
   {
    "title": "国台办：阻挠两岸旅游交流只会错失大陆客源红利",
    "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745619.shtml",
