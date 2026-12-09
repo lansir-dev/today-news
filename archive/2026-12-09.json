@@ -1,8 +1,56 @@
 {
  "day": "2026-12-09",
- "fetched": "2026-12-09 13:05",
+ "fetched": "2026-12-09 13:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "国际金融协会：全球债务规模持续攀升 多重风险凸显",
+   "link": "https://news.cctv.com/2026/12/09/ARTIjc9XGAfhU1oi4I30usWk261209.shtml",
+   "pub": "2026-12-09 13:24",
+   "source": "央视网"
+  },
+  {
+   "title": "梁杰财原定本月回国探母，前同事落泪讲述：“他是好人，什么都没做错，就这样被活活打死”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745437.shtml",
+   "pub": "2026-12-09 13:19",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "美国“战争部”更名条款，删了",
+   "link": "https://news.cctv.com/2026/12/09/ARTIH7YU9OqF1WKv82VKzwi0261209.shtml",
+   "pub": "2026-12-09 13:18",
+   "source": "央视网"
+  },
+  {
+   "title": "国家移民管理局：明起恢复签发前往西藏自治区日喀则市电子边境管理区通行证",
+   "link": "https://news.cctv.com/2026/12/09/ARTIJ06Cb7jrOlG7h3sC8XPB261209.shtml",
+   "pub": "2026-12-09 13:17",
+   "source": "央视网"
+  },
+  {
+   "title": "沈海高速福鼎段隧道事故3名重症伤员全部转入普通病房",
+   "link": "https://news.cctv.com/2026/12/09/ARTIrUIAOd7O36lrFpP3ptOL261209.shtml",
+   "pub": "2026-12-09 13:16",
+   "source": "央视网"
+  },
+  {
+   "title": "寒江起琼花 吉林迎来今冬首场“五星级”雾凇",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745432.shtml",
+   "pub": "2026-12-09 13:16",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "白宫通讯主任张振熙宣布将离职",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745431.shtml",
+   "pub": "2026-12-09 13:14",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "韩正会见英国伦敦金融城市长马博睿",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745424.shtml",
+   "pub": "2026-12-09 13:13",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "阿富汗称对巴基斯坦发动报复性空袭已致24人伤亡",
    "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml",
@@ -28,10 +76,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "沈海高速福鼎段隧道事故3名重症伤员全部转入普通病房",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745422.shtml",
-   "pub": "2026-12-09 12:39",
-   "source": "中国新闻网·社会"
+   "title": "长护险覆盖超3.4亿人 累计超460万人享受待遇",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745423.shtml",
+   "pub": "2026-12-09 12:47",
+   "source": "中国新闻网"
   },
   {
    "title": "国台办驳斥所谓“未统先治”论调",
@@ -55,7 +103,7 @@
    "title": "XXXXL月亮要来了 这份观测指南请收好",
    "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745412.shtml",
    "pub": "2026-12-09 12:09",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "一团面的远行：山东栖霞“00后”把花饽饽带进首尔课堂",
@@ -416,12 +464,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745323.shtml",
    "pub": "2026-12-09 10:06",
    "source": "中国新闻网"
-  },
-  {
-   "title": "广州市委全会：以深度融合推动产业科技互促双强",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745315.shtml",
-   "pub": "2026-12-09 10:06",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "浙川协作三十载：山海携手探寻区域协同共赢之路",
@@ -829,12 +871,6 @@
    "title": "“露天电影院”续写中柬光影之约",
    "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745225.shtml",
    "pub": "2026-12-09 00:38",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "德国选出二战后首名极右翼政党州长",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745224.shtml",
-   "pub": "2026-12-09 00:09",
    "source": "中国新闻网·国际"
   }
  ],
