@@ -1,8 +1,38 @@
 {
  "day": "2026-12-09",
- "fetched": "2026-12-09 19:35",
+ "fetched": "2026-12-09 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国务院新闻办举行“新征程上的奋斗者”中外记者见面会",
+   "link": "https://news.cctv.com/2026/12/09/ARTIY2zbvYJ2UlmyDQ7x53aI261209.shtml",
+   "pub": "2026-12-09 20:29",
+   "source": "央视网"
+  },
+  {
+   "title": "11月份全国居民消费价格指数温和上涨",
+   "link": "https://news.cctv.com/2026/12/09/ARTIKLLI0zU913kbK21BDxRU261209.shtml",
+   "pub": "2026-12-09 20:29",
+   "source": "央视网"
+  },
+  {
+   "title": "以奋进姿态和扎实工作不断开创文艺事业繁荣发展新局面——习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话引发热烈反响",
+   "link": "https://news.cctv.com/2026/12/09/ARTIKp8mGgHGVsYUFTtb8rs0261209.shtml",
+   "pub": "2026-12-09 20:17",
+   "source": "央视网"
+  },
+  {
+   "title": "【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前",
+   "link": "https://news.cctv.com/2026/12/09/ARTIClH4mukowOPZlfTuETzp261209.shtml",
+   "pub": "2026-12-09 20:13",
+   "source": "央视网"
+  },
+  {
+   "title": "嫦娥六号月壤样本研究发现月球液态水活动痕迹",
+   "link": "https://news.cctv.com/2026/12/09/ARTIKHzgCGformMK4eHNb2I0261209.shtml",
+   "pub": "2026-12-09 20:09",
+   "source": "央视网"
+  },
   {
    "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
    "link": "https://news.cctv.com/2026/12/09/ARTI73xGtF2c5OJ8tQYyGqc0261209.shtml",
