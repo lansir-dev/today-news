@@ -1,8 +1,26 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 21:05",
+ "fetched": "2026-12-10 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国赋能全球发展的共赢之道",
+   "link": "https://news.cctv.com/2026/12/10/ARTIWG4RBKqrWakLfHwFcMPA261210.shtml",
+   "pub": "2026-12-10 21:19",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜政策举措落地显效 消费扩容提质激发内需潜力",
+   "link": "https://news.cctv.com/2026/12/10/ARTIopieLQcd9BXq1ttnq88N261210.shtml",
+   "pub": "2026-12-10 21:18",
+   "source": "央视网"
+  },
+  {
+   "title": "纪录片《同心而行丨生意与情义》",
+   "link": "https://news.cctv.com/2026/12/10/ARTIdUCixMlBSzaCKeqblTBB261210.shtml",
+   "pub": "2026-12-10 21:17",
+   "source": "央视网"
+  },
   {
    "title": "我眼中的习主席｜富有远见的领导人",
    "link": "https://news.cctv.com/2026/12/10/ARTIgPtqXeSmun8U4YHP0Xqu261210.shtml",
