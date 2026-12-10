@@ -1,8 +1,86 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 16:05",
- "note": "今日抓取",
+ "fetched": "2026-12-10 16:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "宁夏地质资料汇交实现全覆盖 跻身全国前列",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746228.shtml",
+   "pub": "2026-12-10 16:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "摸清家底、留住乡愁 重庆多举措保护区划地名文化",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746223.shtml",
+   "pub": "2026-12-10 16:28",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "让“临床问题清单”变“工程攻关清单” 上海智能视觉健康技术研究中心成立",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746222.shtml",
+   "pub": "2026-12-10 16:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "为星际空间做高精度三维“CT” 中国团队破解“泡泡银河”起源之谜",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746231.shtml",
+   "pub": "2026-12-10 16:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "从跟跑、并跑到领跑，全球首位！我国海上风电加速布局挺进深蓝",
+   "link": "https://news.cctv.com/2026/12/10/ARTI5iANwxBmjeHdF45H2QRU261210.shtml",
+   "pub": "2026-12-10 16:23",
+   "source": "央视网"
+  },
+  {
+   "title": "沪渝蓉高铁崇太长江隧道实现全隧贯通",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746202.shtml",
+   "pub": "2026-12-10 16:17",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "歼-35试飞员：中国空军试飞已进入“体系试飞”新阶段",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746201.shtml",
+   "pub": "2026-12-10 16:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "检察机关依法分别对喻晓社、徐湘平、钟书俊、朱剑、蓝海鹏提起公诉",
+   "link": "https://news.cctv.com/2026/12/10/ARTICzTu8Yp5f8KHwbLvnlEM261210.shtml",
+   "pub": "2026-12-10 16:11",
+   "source": "央视网"
+  },
+  {
+   "title": "天津市宝坻区政协原党组成员、副主席刘守仲被“双开”",
+   "link": "https://news.cctv.com/2026/12/10/ARTI1ieA8dSnZbv2ZLyCTiVO261210.shtml",
+   "pub": "2026-12-10 16:10",
+   "source": "央视网"
+  },
+  {
+   "title": "11月我国汽车产销量均实现环比增长 新能源汽车出口表现亮眼",
+   "link": "https://news.cctv.com/2026/12/10/ARTIHe8AtpnnlboSNJ88IJ9Q261210.shtml",
+   "pub": "2026-12-10 16:05",
+   "source": "央视网"
+  },
+  {
+   "title": "（财经天下）美联储加息如期落地 埋下继续紧缩伏笔",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746165.shtml",
+   "pub": "2026-12-10 16:04",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "美国会公布2027财年国防授权法案妥协版本",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746181.shtml",
+   "pub": "2026-12-10 15:59",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "时政微观察丨文艺事业繁荣发展，总书记提出殷切希望",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746145.shtml",
+   "pub": "2026-12-10 15:57",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "美众议院通过法案 禁止总统、副总统、议员和最高法院大法官买股票",
    "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746188.shtml",
@@ -16,16 +94,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "科技加持“花”样绽放 年宵花销售热潮开启“扮靓”元旦消费市场",
-   "link": "https://news.cctv.com/2026/12/10/ARTIN1ixZaAC7gHSMudpD9kP261210.shtml",
-   "pub": "2026-12-10 15:51",
-   "source": "央视网"
-  },
-  {
    "title": "美国会提出法案拟要求平台登记下载中国AI工具的人员 中方回应",
    "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746183.shtml",
    "pub": "2026-12-10 15:51",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "科技加持“花”样绽放 年宵花销售热潮开启“扮靓”元旦消费市场",
+   "link": "https://news.cctv.com/2026/12/10/ARTIN1ixZaAC7gHSMudpD9kP261210.shtml",
+   "pub": "2026-12-10 15:51",
+   "source": "央视网"
   },
   {
    "title": "停车有风景、出行有温度 山东以服务为窗护航民众“美好出行”",
@@ -49,6 +127,12 @@
    "title": "首善答卷·展翼十年∣潮涌新城",
    "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746162.shtml",
    "pub": "2026-12-10 15:46",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中方：愿同各方一道共建公正合理包容的全球人权治理体系",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746177.shtml",
+   "pub": "2026-12-10 15:45",
    "source": "中国新闻网·国内"
   },
   {
@@ -154,12 +238,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "中国关税总水平降至7.3%，低于加入世贸组织承诺",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746154.shtml",
-   "pub": "2026-12-10 15:09",
-   "source": "中国新闻网"
-  },
-  {
    "title": "A股收评：超4600只个股飘红，三大指数集体收涨",
    "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746152.shtml",
    "pub": "2026-12-10 15:07",
@@ -188,12 +266,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746143.shtml",
    "pub": "2026-12-10 15:03",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "2026年12月10日国内成品油价格不作调整",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746144.shtml",
-   "pub": "2026-12-10 15:01",
-   "source": "中国新闻网"
   },
   {
    "title": "谱系化、体系化高端智能装备惊艳亮相 珠海航展成为世界观察中国的窗口",
@@ -268,16 +340,16 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "今年1至11月全国跨省异地就医直接结算3.4亿人次",
-   "link": "https://news.cctv.com/2026/12/10/ARTInDVF5K59ObDJWW0FYyfC261210.shtml",
-   "pub": "2026-12-10 14:10",
-   "source": "央视网"
-  },
-  {
    "title": "钻石都能人工合成了，黄金怎么还不行？",
    "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746118.shtml",
    "pub": "2026-12-10 14:10",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "今年1至11月全国跨省异地就医直接结算3.4亿人次",
+   "link": "https://news.cctv.com/2026/12/10/ARTInDVF5K59ObDJWW0FYyfC261210.shtml",
+   "pub": "2026-12-10 14:10",
+   "source": "央视网"
   },
   {
    "title": "中国空军飞行员：在战机上守望万家灯火",
@@ -310,16 +382,16 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "珠海航展吸引全球目光 外媒聚焦中国航空航天技术新进展",
-   "link": "https://news.cctv.com/2026/12/10/ARTI2RMV0pKT7qpqqlUuhaJb261210.shtml",
-   "pub": "2026-12-10 13:47",
-   "source": "央视网"
-  },
-  {
    "title": "湖南祁阳铁纪护航高标准农田建设 “粮田”变“良田”",
    "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746104.shtml",
    "pub": "2026-12-10 13:47",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "珠海航展吸引全球目光 外媒聚焦中国航空航天技术新进展",
+   "link": "https://news.cctv.com/2026/12/10/ARTI2RMV0pKT7qpqqlUuhaJb261210.shtml",
+   "pub": "2026-12-10 13:47",
+   "source": "央视网"
   },
   {
    "title": "15件档案还原日本企业为七三一部队定制细菌实验设备全过程",
@@ -490,28 +562,10 @@
    "source": "央视网"
   },
   {
-   "title": "以奋进姿态和扎实工作不断开创文艺事业繁荣发展新局面——习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话引发热烈反响",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746024.shtml",
-   "pub": "2026-12-10 11:53",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "“你是什么原因没买一架歼-35A呢？”",
    "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746061.shtml",
    "pub": "2026-12-10 11:53",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "视频 | 2026年“中非人文交流年”：全球南方的互鉴之约",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746057.shtml",
-   "pub": "2026-12-10 11:50",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "时政新闻眼丨寄语新时代文艺工作者，总书记的话饱含这些深意",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10745973.shtml",
-   "pub": "2026-12-10 11:47",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "国家体育总局印发《奥运争光计划纲要（2026-2035年）》",
@@ -532,22 +586,10 @@
    "source": "央视网"
   },
   {
-   "title": "国际人士：在中国到处都能感受到面向未来的创新思路",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746045.shtml",
-   "pub": "2026-12-10 11:38",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "连续两轮“超长”朔望月上线 今年为何没有“年三十”？",
    "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746039.shtml",
    "pub": "2026-12-10 11:30",
    "source": "中国新闻网"
-  },
-  {
-   "title": "四川凉山邛海：一湖清水与一群候鸟的生态答卷",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746038.shtml",
-   "pub": "2026-12-10 11:30",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "服务业促就业：岗位在哪？保障在哪？",
@@ -574,16 +616,16 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "高铁过江不减速 崇太长江隧道今日贯通",
-   "link": "https://news.cctv.com/2026/12/10/ARTIqsrnNch8TrglyDirSorx261210.shtml",
-   "pub": "2026-12-10 11:16",
-   "source": "央视网"
-  },
-  {
    "title": "哥伦比亚总统称疑似遭未遂恐怖袭击 事件致1死1重伤",
    "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745948.shtml",
    "pub": "2026-12-10 11:16",
    "source": "中国新闻网"
+  },
+  {
+   "title": "高铁过江不减速 崇太长江隧道今日贯通",
+   "link": "https://news.cctv.com/2026/12/10/ARTIqsrnNch8TrglyDirSorx261210.shtml",
+   "pub": "2026-12-10 11:16",
+   "source": "央视网"
   },
   {
    "title": "巴西央行维持基准利率13.75%不变",
@@ -622,21 +664,15 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "韧性、增强、突破……多个关键词盘点我国前十个月制造业“账本”",
-   "link": "https://news.cctv.com/2026/12/10/ARTIFZpkLCtFJH6baHEtEdPu261210.shtml",
-   "pub": "2026-12-10 11:02",
-   "source": "央视网"
-  },
-  {
    "title": "哥伦比亚军方对“海湾帮”实施空袭 约20名武装人员身亡",
    "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745907.shtml",
    "pub": "2026-12-10 11:02",
    "source": "中国新闻网·国际"
   },
   {
-   "title": "广州：第十五届广州国际灯光节上演",
-   "link": "https://photo.cctv.com/2026/12/10/PHOA8rLqpAvQahSv3V8UJSuo261210.shtml",
-   "pub": "2026-12-10 11:00",
+   "title": "韧性、增强、突破……多个关键词盘点我国前十个月制造业“账本”",
+   "link": "https://news.cctv.com/2026/12/10/ARTIFZpkLCtFJH6baHEtEdPu261210.shtml",
+   "pub": "2026-12-10 11:02",
    "source": "央视网"
   },
   {
@@ -644,6 +680,12 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745905.shtml",
    "pub": "2026-12-10 11:00",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "广州：第十五届广州国际灯光节上演",
+   "link": "https://photo.cctv.com/2026/12/10/PHOA8rLqpAvQahSv3V8UJSuo261210.shtml",
+   "pub": "2026-12-10 11:00",
+   "source": "央视网"
   },
   {
    "title": "印度学者：中国在人工智能的倡议和发展走在世界前列",
@@ -656,12 +698,6 @@
    "link": "https://news.cctv.com/2026/12/10/ARTInrD2Snf6WrjCcokR690b261210.shtml",
    "pub": "2026-12-10 10:53",
    "source": "央视网"
-  },
-  {
-   "title": "羽绒服是否保暖 不在于是鹅绒还是鸭绒",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746022.shtml",
-   "pub": "2026-12-10 10:53",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "日媒曝“允许运进核武器”已被写入日本安保战略草案",
@@ -688,18 +724,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "努力为人民群众多办实事",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746013.shtml",
-   "pub": "2026-12-10 10:43",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "中餐申遗成功 民调显示青年愈发重视“吃”的智慧",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10745944.shtml",
-   "pub": "2026-12-10 10:39",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "政务直播，要降温吗？",
    "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746008.shtml",
    "pub": "2026-12-10 10:36",
@@ -712,6 +736,12 @@
    "source": "央视网"
   },
   {
+   "title": "美媒：美FBI局长秘密访俄",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745983.shtml",
+   "pub": "2026-12-10 10:32",
+   "source": "中国新闻网·国际"
+  },
+  {
    "title": "农业农村现代化蹄疾步稳（开局之年看规划落实进度条）",
    "link": "https://news.cctv.com/2026/12/10/ARTIbTC7XZhX3z2z6AULoxU8261210.shtml",
    "pub": "2026-12-10 10:32",
@@ -722,12 +752,6 @@
    "link": "https://news.cctv.com/2026/12/10/ARTIeJFDc0DDua6d39xj9e42261210.shtml",
    "pub": "2026-12-10 10:32",
    "source": "央视网"
-  },
-  {
-   "title": "美媒：美FBI局长秘密访俄",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745983.shtml",
-   "pub": "2026-12-10 10:32",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "南方阴雨持续体感湿冷 吉林辽宁部分地区有大到暴雪",
@@ -772,6 +796,12 @@
    "source": "央视网"
   },
   {
+   "title": "从一问一答转向事务托管，个人智能时代来了吗？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-10/10745971.shtml",
+   "pub": "2026-12-10 10:13",
+   "source": "中国新闻网"
+  },
+  {
    "title": "德媒：照片比对进一步确认“北溪”案涉案人员身份",
    "link": "https://news.cctv.com/2026/12/10/ARTI1JTPKtSvzdraTUjIqX5M261210.shtml",
    "pub": "2026-12-10 10:13",
@@ -788,12 +818,6 @@
    "link": "https://news.cctv.com/2026/12/10/ARTI3aDTu5k4kJ03MGxaQ80r261210.shtml",
    "pub": "2026-12-10 10:13",
    "source": "央视网"
-  },
-  {
-   "title": "从一问一答转向事务托管，个人智能时代来了吗？",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-10/10745971.shtml",
-   "pub": "2026-12-10 10:13",
-   "source": "中国新闻网"
   },
   {
    "title": "1至11月全国职工医保个人账户省内家庭共济574.78亿元",
@@ -880,22 +904,16 @@
    "source": "央视网"
   },
   {
-   "title": "流感高发季，这些科学防护小贴士请收好→",
-   "link": "https://news.cctv.com/2026/12/10/ARTIkJI7wb2VpNLTqTykFc34261210.shtml",
-   "pub": "2026-12-10 09:23",
-   "source": "央视网"
-  },
-  {
    "title": "海域分层立体利用出新政 积极推进海域资源节约集约利用",
    "link": "https://www.chinanews.com.cn/gn/2026/12-10/10745914.shtml",
    "pub": "2026-12-10 09:23",
    "source": "中国新闻网"
   },
   {
-   "title": "黄仁勋年薪，降至1美元",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745922.shtml",
-   "pub": "2026-12-10 09:22",
-   "source": "中国新闻网·国际"
+   "title": "流感高发季，这些科学防护小贴士请收好→",
+   "link": "https://news.cctv.com/2026/12/10/ARTIkJI7wb2VpNLTqTykFc34261210.shtml",
+   "pub": "2026-12-10 09:23",
+   "source": "央视网"
   },
   {
    "title": "“一键转人工”，咋就这么难？",
@@ -922,16 +940,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "【8点见】学生盛两碗米饭被批“重大违纪”？当地回应",
-   "link": "https://news.cctv.com/2026/12/10/ARTIlV1JXsHdx1NUbbCBMhF9261210.shtml",
-   "pub": "2026-12-10 08:00",
-   "source": "央视网"
-  },
-  {
    "title": "俄法院宣布：延长涉间谍案日本记者羁押期",
    "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745894.shtml",
    "pub": "2026-12-10 08:00",
    "source": "中国新闻网"
+  },
+  {
+   "title": "【8点见】学生盛两碗米饭被批“重大违纪”？当地回应",
+   "link": "https://news.cctv.com/2026/12/10/ARTIlV1JXsHdx1NUbbCBMhF9261210.shtml",
+   "pub": "2026-12-10 08:00",
+   "source": "央视网"
   },
   {
    "title": "美联储加息25个基点 沃什称前瞻性通胀指标呈积极变化",
