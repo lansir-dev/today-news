@@ -1,8 +1,20 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 17:05",
+ "fetched": "2026-12-10 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "河南宁陵警方辟谣“逻岗镇英雄救人出意外壮烈牺牲”",
+   "link": "https://news.cctv.com/2026/12/10/ARTIlrzipKFy3ZZrsgt78vf0261210.shtml",
+   "pub": "2026-12-10 17:20",
+   "source": "央视网"
+  },
+  {
+   "title": "刀尖起舞、为国试剑！他们用生命托举大国重器",
+   "link": "https://news.cctv.com/2026/12/10/ARTIRfNrkP4OgIBvO5rAh7Bs261210.shtml",
+   "pub": "2026-12-10 17:12",
+   "source": "央视网"
+  },
   {
    "title": "计划闭店的成都小店，因外国食客打卡意外走红",
    "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746287.shtml",
