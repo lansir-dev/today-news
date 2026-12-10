@@ -1,8 +1,14 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 18:05",
+ "fetched": "2026-12-10 18:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+   "link": "https://news.cctv.com/2026/12/10/ARTIXI9MIBDJl0kCqlFGBjG5261210.shtml",
+   "pub": "2026-12-10 18:09",
+   "source": "央视网"
+  },
   {
    "title": "从试营业到留下来 特色“青春小店”变身城市烟火的新入口",
    "link": "https://news.cctv.com/2026/12/10/ARTI8WII1PnWZX1ELSKk52o9261210.shtml",
