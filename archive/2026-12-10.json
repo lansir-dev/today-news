@@ -1,8 +1,32 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 19:05",
+ "fetched": "2026-12-10 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+   "link": "https://news.cctv.com/2026/12/10/ARTISX3IQ3xbVU5WVk7dobhD261210.shtml",
+   "pub": "2026-12-10 19:30",
+   "source": "央视网"
+  },
+  {
+   "title": "12月中旬中东部地区将有持续性低温雨雪冰冻天气",
+   "link": "https://news.cctv.com/2026/12/10/ARTIeDVXXj4cgt6N12oVIsn0261210.shtml",
+   "pub": "2026-12-10 19:28",
+   "source": "央视网"
+  },
+  {
+   "title": "北京交通部门指导网约车平台开展车内“异味”治理",
+   "link": "https://news.cctv.com/2026/12/10/ARTIO4W2oXOCzMMcK19cSWW7261210.shtml",
+   "pub": "2026-12-10 19:28",
+   "source": "央视网"
+  },
+  {
+   "title": "嫦娥六号月壤样本发现月球液态水活动痕迹",
+   "link": "https://news.cctv.com/2026/12/10/ARTIt1eZkzzZ7IQnInGS2zSu261210.shtml",
+   "pub": "2026-12-10 19:08",
+   "source": "央视网"
+  },
   {
    "title": "普京：俄军完全掌握着战略主动 进攻速度正在加快",
    "link": "https://news.cctv.com/2026/12/10/ARTITE4DxB5kI4DzWbq6CkQx261210.shtml",
