@@ -1,8 +1,20 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 18:35",
+ "fetched": "2026-12-10 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "普京：俄军完全掌握着战略主动 进攻速度正在加快",
+   "link": "https://news.cctv.com/2026/12/10/ARTITE4DxB5kI4DzWbq6CkQx261210.shtml",
+   "pub": "2026-12-10 18:41",
+   "source": "央视网"
+  },
+  {
+   "title": "周末大范围低温雨雪冰冻上线！雪线将跨过长江，南北方多地冷如三九",
+   "link": "https://news.cctv.com/2026/12/10/ARTIhufjySQwXxmgBDDj76AP261210.shtml",
+   "pub": "2026-12-10 18:35",
+   "source": "央视网"
+  },
   {
    "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
    "link": "https://news.cctv.com/2026/12/10/ARTIXI9MIBDJl0kCqlFGBjG5261210.shtml",
