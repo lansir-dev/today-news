@@ -1,8 +1,26 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 20:35",
+ "fetched": "2026-12-10 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "我眼中的习主席｜富有远见的领导人",
+   "link": "https://news.cctv.com/2026/12/10/ARTIgPtqXeSmun8U4YHP0Xqu261210.shtml",
+   "pub": "2026-12-10 20:53",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平总书记重要讲话为我国文艺事业繁荣发展指明方向",
+   "link": "https://news.cctv.com/2026/12/10/ARTI6cg1pMpautEljzpZUwAn261210.shtml",
+   "pub": "2026-12-10 20:48",
+   "source": "央视网"
+  },
+  {
+   "title": "百色市水利局：网传 “中铁五局中标百色红水河南盘江灌区19.63亿项目”为不实信息",
+   "link": "https://news.cctv.com/2026/12/10/ARTIxmY7Zr6I7f10gPygqbtT261210.shtml",
+   "pub": "2026-12-10 20:39",
+   "source": "央视网"
+  },
   {
    "title": "今年贺岁档题材丰富多元 年末电影消费势能持续释放",
    "link": "https://news.cctv.com/2026/12/10/ARTITLKKytGslNdEMohs03y4261210.shtml",
