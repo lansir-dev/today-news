@@ -1,8 +1,98 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 11:05",
+ "fetched": "2026-12-10 11:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "服务业促就业：岗位在哪？保障在哪？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746036.shtml",
+   "pub": "2026-12-10 11:25",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从两张报表到两张名片——统筹发展和安全的实践思考",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10745970.shtml",
+   "pub": "2026-12-10 11:23",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "风浪再大，以“和”为舟就能靠岸——中国开放为全球提供增长红利",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10745961.shtml",
+   "pub": "2026-12-10 11:21",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "一见·读懂开局之年的“稳”与“进”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10745991.shtml",
+   "pub": "2026-12-10 11:20",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中巴高等教育交流共话大学发展与教育创新",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746034.shtml",
+   "pub": "2026-12-10 11:20",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "一线调研丨拆掉旧门槛 立起新规则 浙江26把锁的“破”与“立”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746033.shtml",
+   "pub": "2026-12-10 11:20",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "巴拉圭遭强风暴袭击造成至少11人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745999.shtml",
+   "pub": "2026-12-10 11:17",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "高铁过江不减速 崇太长江隧道今日贯通",
+   "link": "https://news.cctv.com/2026/12/10/ARTIqsrnNch8TrglyDirSorx261210.shtml",
+   "pub": "2026-12-10 11:16",
+   "source": "央视网"
+  },
+  {
+   "title": "哥伦比亚总统称疑似遭未遂恐怖袭击 事件致1死1重伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745948.shtml",
+   "pub": "2026-12-10 11:16",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "巴西央行维持基准利率13.75%不变",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745945.shtml",
+   "pub": "2026-12-10 11:13",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国驻美国使馆参加2026年“冬日国际”大使馆展会活动",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745938.shtml",
+   "pub": "2026-12-10 11:12",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "学做AI短剧包就业月入可观？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746030.shtml",
+   "pub": "2026-12-10 11:12",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "法国天然气储备率最近一个月明显下降",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745932.shtml",
+   "pub": "2026-12-10 11:11",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "香港警方查获今年最大宗大麻种植场案，1男1女被捕",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746026.shtml",
+   "pub": "2026-12-10 11:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "德国联邦国防军未来三年拟增设约150个部队单位和机构",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745930.shtml",
+   "pub": "2026-12-10 11:04",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "韧性、增强、突破……多个关键词盘点我国前十个月制造业“账本”",
    "link": "https://news.cctv.com/2026/12/10/ARTIFZpkLCtFJH6baHEtEdPu261210.shtml",
@@ -325,7 +415,7 @@
    "title": "“一键转人工”，咋就这么难？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-10/10745915.shtml",
    "pub": "2026-12-10 09:08",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "从中国航展看强军之路",
@@ -586,34 +676,10 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "亚洲开发银行批准3000万美元贷款支持柬埔寨公路建设",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745870.shtml",
-   "pub": "2026-12-10 05:53",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "尼泊尔一校车坠崖致3人遇难40余人受伤",
    "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745869.shtml",
    "pub": "2026-12-10 05:52",
    "source": "中国新闻网"
-  },
-  {
-   "title": "涉外交人员监视指控 英国召见伊朗驻英大使",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745868.shtml",
-   "pub": "2026-12-10 05:52",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "尼泊尔推介约250亿美元基础设施项目",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745867.shtml",
-   "pub": "2026-12-10 05:51",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "泰国2026年水果推广活动带动贸易额逾110亿泰铢",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745865.shtml",
-   "pub": "2026-12-10 05:49",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "从26套系统到1个平台 经济大省为何拆“一堵墙”？",
