@@ -1,8 +1,176 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 16:35",
+ "fetched": "2026-12-10 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "计划闭店的成都小店，因外国食客打卡意外走红",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746287.shtml",
+   "pub": "2026-12-10 16:58",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "报告显示2026年初德国无家可归者逾52万",
+   "link": "https://news.cctv.com/2026/12/10/ARTINZvt48or3FboiH3md6Iu261210.shtml",
+   "pub": "2026-12-10 16:56",
+   "source": "央视网"
+  },
+  {
+   "title": "连跨两个万亿级台阶 苏州外贸首破4万亿元",
+   "link": "https://news.cctv.com/2026/12/10/ARTIBpVMcxAVsCkwzvgfmwUX261210.shtml",
+   "pub": "2026-12-10 16:56",
+   "source": "央视网"
+  },
+  {
+   "title": "哥伦比亚总统险遭无人机暗杀",
+   "link": "https://news.cctv.com/2026/12/10/ARTIQ6K01W3nbAz5HsZylo8d261210.shtml",
+   "pub": "2026-12-10 16:56",
+   "source": "央视网"
+  },
+  {
+   "title": "北海道民众：反对日本进入“战时体制”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746286.shtml",
+   "pub": "2026-12-10 16:55",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "国际航协称伊朗战事致各航司累计多飞7330万公里",
+   "link": "https://news.cctv.com/2026/12/10/ARTI9PO5K3K3swoovs2ZWq3h261210.shtml",
+   "pub": "2026-12-10 16:55",
+   "source": "央视网"
+  },
+  {
+   "title": "外交部回应日本提出所谓“拒止能力”：必须高度警惕，坚决遏制",
+   "link": "https://news.cctv.com/2026/12/10/ARTISlCCQJaXqsylgsRdwEXq261210.shtml",
+   "pub": "2026-12-10 16:55",
+   "source": "央视网"
+  },
+  {
+   "title": "第十四届洞庭湖国际观鸟节12月18日开幕 持续1个月",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746271.shtml",
+   "pub": "2026-12-10 16:51",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "非洲多国人士：非中合作成果丰硕 期待谱写共同发展新篇章",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746281.shtml",
+   "pub": "2026-12-10 16:50",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "一条暗管唤醒良田 宁夏平罗47万亩盐碱地实现“破碱重生”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746269.shtml",
+   "pub": "2026-12-10 16:50",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "运-20机长谭红梅：运-20B开放货舱彰显中国空军自信姿态",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746265.shtml",
+   "pub": "2026-12-10 16:49",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "月壤研究新成果：西大团队揭示小行星撞击向月背输水的矿物学证据",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746266.shtml",
+   "pub": "2026-12-10 16:49",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "两股冷空气接踵而来 降温有多强？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746275.shtml",
+   "pub": "2026-12-10 16:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "重庆将实施农村公路新改建工程3000公里",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746263.shtml",
+   "pub": "2026-12-10 16:47",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国积极推进海域分层立体利用 持续释放蓝色国土空间价值",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746257.shtml",
+   "pub": "2026-12-10 16:44",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "山西连续3年推进上消化道癌筛查 用筛查“小切口”破解防治“大难题”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746256.shtml",
+   "pub": "2026-12-10 16:44",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "第三期经济、社会及文化权利人才研修班在北京开班",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746255.shtml",
+   "pub": "2026-12-10 16:43",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "皖企出海，法律护航从何而来？安徽织密涉外法律服务网",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746249.shtml",
+   "pub": "2026-12-10 16:41",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "以声传史：南京大屠杀幸存者后人世代接力宣讲历史",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746248.shtml",
+   "pub": "2026-12-10 16:40",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "专家解析三艘军舰参加中国航展：展示远海作战体系",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746246.shtml",
+   "pub": "2026-12-10 16:40",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“两马”客运航线将双向停航",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746245.shtml",
+   "pub": "2026-12-10 16:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "宁夏育成“宁科1号”紫花苜蓿 实现该院国审牧草品种零的突破",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746243.shtml",
+   "pub": "2026-12-10 16:39",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "以“景”为媒推动农文旅融合 多元新业态让乡村“好颜值”变身振兴“好价值”",
+   "link": "https://news.cctv.com/2026/12/10/ARTITttDZYRtvsx05fYtan3r261210.shtml",
+   "pub": "2026-12-10 16:37",
+   "source": "央视网"
+  },
+  {
+   "title": "台湾65岁及以上人口占比升至20.88%",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746242.shtml",
+   "pub": "2026-12-10 16:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "西部陆海新通道航运安全发展联盟成员达成多项合作",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746236.shtml",
+   "pub": "2026-12-10 16:33",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "15家境外媒体走进广西融安 共书“中国金桔之乡”发展变迁",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746234.shtml",
+   "pub": "2026-12-10 16:33",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "抽离北上广，数字游民连接远方",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746151.shtml",
+   "pub": "2026-12-10 16:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "前11月中国汽车出口量突破1000万辆",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746232.shtml",
+   "pub": "2026-12-10 16:32",
+   "source": "中国新闻网"
+  },
   {
    "title": "宁夏地质资料汇交实现全覆盖 跻身全国前列",
    "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746228.shtml",
@@ -34,10 +202,22 @@
    "source": "央视网"
   },
   {
+   "title": "李成钢：中国是“超级买家” 愿与贸易伙伴共同做大蛋糕",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746212.shtml",
+   "pub": "2026-12-10 16:22",
+   "source": "中国新闻网"
+  },
+  {
    "title": "沪渝蓉高铁崇太长江隧道实现全隧贯通",
    "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746202.shtml",
    "pub": "2026-12-10 16:17",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "从“飞得起”到“飞得稳” 中国低空经济加速迈向体系化",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746197.shtml",
+   "pub": "2026-12-10 16:14",
+   "source": "中国新闻网"
   },
   {
    "title": "歼-35试飞员：中国空军试飞已进入“体系试飞”新阶段",
@@ -136,6 +316,12 @@
    "source": "中国新闻网·国内"
   },
   {
+   "title": "中国关税总水平降至7.3%，低于加入世贸组织承诺",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746167.shtml",
+   "pub": "2026-12-10 15:44",
+   "source": "中国新闻网"
+  },
+  {
    "title": "四川近5万名幼儿“当月申请、次月入园” 超3.7万名学生实现“长幼随学”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746172.shtml",
    "pub": "2026-12-10 15:43",
@@ -181,12 +367,6 @@
    "title": "美国众议院通过对中国汽车禁令 中方：保护主义措施损害的是美国消费者利益",
    "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746163.shtml",
    "pub": "2026-12-10 15:23",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "外交部回应日本提出所谓“拒止能力”：必须高度警惕，坚决遏制",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746161.shtml",
-   "pub": "2026-12-10 15:22",
    "source": "中国新闻网·国内"
   },
   {
@@ -412,18 +592,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "天津生物制造中试观察：一台反应器如何架桥“最后一公里”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746093.shtml",
-   "pub": "2026-12-10 13:34",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "总书记引领中国经济巨轮行稳致远",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10745994.shtml",
-   "pub": "2026-12-10 13:31",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "（走进中国乡村）浙江四百年畲乡古村：老屋新生 山野开课",
    "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746086.shtml",
    "pub": "2026-12-10 13:30",
@@ -434,12 +602,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746064.shtml",
    "pub": "2026-12-10 13:26",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "轰-6K飞行员穆特发·艾利：装备不等人 飞行员要适应新变化",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746083.shtml",
-   "pub": "2026-12-10 13:25",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "英国起诉一名涉嫌为伊朗情报机构从事间谍活动的男子",
@@ -472,12 +634,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "欢迎订阅《习近平经济思想研究》期刊",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746078.shtml",
-   "pub": "2026-12-10 12:55",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "哥伦比亚发生疑似针对总统的恐怖袭击 致一死一重伤",
    "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746075.shtml",
    "pub": "2026-12-10 12:55",
@@ -508,64 +664,16 @@
    "source": "央视网"
   },
   {
-   "title": "来南沙，DIY一杯特别“土咖啡”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746025.shtml",
-   "pub": "2026-12-10 12:24",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "年终经济观察 | 外贸逆势增长的底气从何而来？一线见闻中找到答案",
    "link": "https://news.cctv.com/2026/12/10/ARTIxlsbt9Zu1sFVwujRa4um261210.shtml",
    "pub": "2026-12-10 12:19",
    "source": "央视网"
   },
   {
-   "title": "吃个饭健个身，咋就成了“免费群演”？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10745942.shtml",
-   "pub": "2026-12-10 12:06",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "号称“零本万利”的副业培训瞄准银发群体 专家提醒",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10745988.shtml",
-   "pub": "2026-12-10 12:04",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "湖南江永马蹄喜丰收 冬闲田变瑶乡“增收田”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746043.shtml",
-   "pub": "2026-12-10 12:04",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "玩乡村版rap火了！新疆兵团“村官”花式说唱助农",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746042.shtml",
-   "pub": "2026-12-10 12:03",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "携手合作，共赴第三个“金色十年”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10745977.shtml",
-   "pub": "2026-12-10 12:02",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "国潮进景区 超九成受访青年认为对文旅有带动作用",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10745969.shtml",
-   "pub": "2026-12-10 12:00",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "12日起中东部大范围雨雪冰冻上线 雪线或将跨过长江抵达湖南",
    "link": "https://news.cctv.com/2026/12/10/ARTIQ4uEgm38U7f3TJkmKAaB261210.shtml",
    "pub": "2026-12-10 11:59",
    "source": "央视网"
-  },
-  {
-   "title": "“你是什么原因没买一架歼-35A呢？”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746061.shtml",
-   "pub": "2026-12-10 11:53",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "国家体育总局印发《奥运争光计划纲要（2026-2035年）》",
@@ -592,22 +700,10 @@
    "source": "中国新闻网"
   },
   {
-   "title": "服务业促就业：岗位在哪？保障在哪？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746036.shtml",
-   "pub": "2026-12-10 11:25",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "中巴高等教育交流共话大学发展与教育创新",
    "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746034.shtml",
    "pub": "2026-12-10 11:20",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "一线调研丨拆掉旧门槛 立起新规则 浙江26把锁的“破”与“立”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746033.shtml",
-   "pub": "2026-12-10 11:20",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "巴拉圭遭强风暴袭击造成至少11人死亡",
@@ -640,22 +736,10 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "学做AI短剧包就业月入可观？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746030.shtml",
-   "pub": "2026-12-10 11:12",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "法国天然气储备率最近一个月明显下降",
    "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745932.shtml",
    "pub": "2026-12-10 11:11",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "香港警方查获今年最大宗大麻种植场案，1男1女被捕",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746026.shtml",
-   "pub": "2026-12-10 11:08",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "德国联邦国防军未来三年拟增设约150个部队单位和机构",
@@ -734,12 +818,6 @@
    "link": "https://news.cctv.com/2026/12/10/ARTIUQlfbU4O2s89Z3tY9GO4261210.shtml",
    "pub": "2026-12-10 10:33",
    "source": "央视网"
-  },
-  {
-   "title": "美媒：美FBI局长秘密访俄",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10745983.shtml",
-   "pub": "2026-12-10 10:32",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "农业农村现代化蹄疾步稳（开局之年看规划落实进度条）",
@@ -937,6 +1015,12 @@
    "title": "中央气象台：广东福建等地有较强降雨 12日起中东部将有低温雨雪冰冻天气",
    "link": "https://www.chinanews.com.cn/sh/2026/12-10/10745904.shtml",
    "pub": "2026-12-10 08:43",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "我国成功发射遥感五十六号22-27星",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-10/10745897.shtml",
+   "pub": "2026-12-10 08:06",
    "source": "中国新闻网"
   },
   {
