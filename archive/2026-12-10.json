@@ -1,8 +1,26 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 17:35",
+ "fetched": "2026-12-10 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "从试营业到留下来 特色“青春小店”变身城市烟火的新入口",
+   "link": "https://news.cctv.com/2026/12/10/ARTI8WII1PnWZX1ELSKk52o9261210.shtml",
+   "pub": "2026-12-10 17:47",
+   "source": "央视网"
+  },
+  {
+   "title": "仅约15株 云南富宁发现极危新物种",
+   "link": "https://news.cctv.com/2026/12/10/ARTInTziV3JqXFUPSDt2Pe68261210.shtml",
+   "pub": "2026-12-10 17:39",
+   "source": "央视网"
+  },
+  {
+   "title": "国家海洋预报台发布海浪蓝色警报",
+   "link": "https://news.cctv.com/2026/12/10/ARTIl94crgs3A5JsyY13eal7261210.shtml",
+   "pub": "2026-12-10 17:34",
+   "source": "央视网"
+  },
   {
    "title": "河南宁陵警方辟谣“逻岗镇英雄救人出意外壮烈牺牲”",
    "link": "https://news.cctv.com/2026/12/10/ARTIlrzipKFy3ZZrsgt78vf0261210.shtml",
