@@ -1,8 +1,38 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 21:35",
+ "fetched": "2026-12-10 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "欧盟推迟下一轮多年期预算谈判至2027年1月",
+   "link": "https://news.cctv.com/2026/12/10/ARTIqiggln4MwA8XXeZw9jbs261210.shtml",
+   "pub": "2026-12-10 21:51",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年经济工作怎么干？透过三个关键词划重点",
+   "link": "https://news.cctv.com/2026/12/10/ARTIK5wtBtQMM9XjowCnKAY6261210.shtml",
+   "pub": "2026-12-10 21:49",
+   "source": "央视网"
+  },
+  {
+   "title": "海南万宁市发布暴雨红色预警",
+   "link": "https://news.cctv.com/2026/12/10/ARTIdqFqpX6NB86SZZ4J7jGL261210.shtml",
+   "pub": "2026-12-10 21:49",
+   "source": "央视网"
+  },
+  {
+   "title": "商务部就欧盟发布“多元化欧盟”一揽子方案答记者问",
+   "link": "https://news.cctv.com/2026/12/10/ARTIvYfOA1MX5yv2j2JzZUNl261210.shtml",
+   "pub": "2026-12-10 21:42",
+   "source": "央视网"
+  },
+  {
+   "title": "印尼今年前11个月野火过火面积超350万公顷",
+   "link": "https://news.cctv.com/2026/12/10/ARTI0sBvpdKxxGG86mJyBmSd261210.shtml",
+   "pub": "2026-12-10 21:36",
+   "source": "央视网"
+  },
   {
    "title": "中国赋能全球发展的共赢之道",
    "link": "https://news.cctv.com/2026/12/10/ARTIWG4RBKqrWakLfHwFcMPA261210.shtml",
