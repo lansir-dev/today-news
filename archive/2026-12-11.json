@@ -1,8 +1,44 @@
 {
  "day": "2026-12-11",
- "fetched": "2026-12-11 17:35",
+ "fetched": "2026-12-11 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "读懂中央经济工作会议释放出的重磅信号",
+   "link": "https://news.cctv.com/2026/12/11/ARTIoWNicW5lg1TbxmDXCttO261211.shtml",
+   "pub": "2026-12-11 18:01",
+   "source": "央视网"
+  },
+  {
+   "title": "2026年全国粮食单产首次突破400公斤",
+   "link": "https://news.cctv.com/2026/12/11/ARTI3ME8tnQjXJaBpLL1gc25261211.shtml",
+   "pub": "2026-12-11 17:56",
+   "source": "央视网"
+  },
+  {
+   "title": "以开放作答 与世界共赢",
+   "link": "https://news.cctv.com/2026/12/11/ARTI915CryK8vkGcGNoTtbF4261211.shtml",
+   "pub": "2026-12-11 17:55",
+   "source": "央视网"
+  },
+  {
+   "title": "一曲黄梅香四海",
+   "link": "https://news.cctv.com/2026/12/11/ARTIqMLw8mhGASDDixJ3mRwA261211.shtml",
+   "pub": "2026-12-11 17:54",
+   "source": "央视网"
+  },
+  {
+   "title": "从卖鲜果到卖品牌 看乐山如何把柑橘果变成“黄金果”",
+   "link": "https://news.cctv.com/2026/12/11/ARTICJiWIgA0CSgy2hMVKPUn261211.shtml",
+   "pub": "2026-12-11 17:49",
+   "source": "央视网"
+  },
+  {
+   "title": "从看剧到入戏，外国游客用“落地签”打开中国故事",
+   "link": "https://jingji.cctv.com/2026/12/11/ARTIuohcFd6ZvvN06tb17TqU261211.shtml",
+   "pub": "2026-12-11 17:48",
+   "source": "央视网"
+  },
   {
    "title": "读懂重磅会议与你我有关的三点 一文梳理→",
    "link": "https://news.cctv.com/2026/12/11/ARTI7bRYiKhjLxT0kPKUfwVa261211.shtml",
