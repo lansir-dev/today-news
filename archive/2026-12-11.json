@@ -1,8 +1,14 @@
 {
  "day": "2026-12-11",
- "fetched": "2026-12-11 16:35",
+ "fetched": "2026-12-11 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "读懂重磅会议与你我有关的三点 一文梳理→",
+   "link": "https://news.cctv.com/2026/12/11/ARTI7bRYiKhjLxT0kPKUfwVa261211.shtml",
+   "pub": "2026-12-11 17:24",
+   "source": "央视网"
+  },
   {
    "title": "从字里行间读懂中国经济运行逻辑",
    "link": "https://news.cctv.com/2026/12/11/ARTIeS2Kshh5H1cu93QcHG2k261211.shtml",
