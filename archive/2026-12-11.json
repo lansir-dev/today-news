@@ -1,8 +1,26 @@
 {
  "day": "2026-12-11",
- "fetched": "2026-12-11 18:05",
+ "fetched": "2026-12-11 18:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国人民银行定于2027年1月5日发行2027年贺岁普通纪念币和纪念钞",
+   "link": "https://news.cctv.com/2026/12/11/ARTI9WYCmLD1ZldQU0whEEX5261211.shtml",
+   "pub": "2026-12-11 18:33",
+   "source": "央视网"
+  },
+  {
+   "title": "交通运输部：11月城市轨道交通日均客运量环比增长2.8%",
+   "link": "https://news.cctv.com/2026/12/11/ARTI9IgogvDLwxxsTfifAMUq261211.shtml",
+   "pub": "2026-12-11 18:09",
+   "source": "央视网"
+  },
+  {
+   "title": "水利部：加快构建洪水控制、洪水利用、洪水塑造体系",
+   "link": "https://news.cctv.com/2026/12/11/ARTI9l1P9apro0OBqLS4m7A4261211.shtml",
+   "pub": "2026-12-11 18:08",
+   "source": "央视网"
+  },
   {
    "title": "读懂中央经济工作会议释放出的重磅信号",
    "link": "https://news.cctv.com/2026/12/11/ARTIoWNicW5lg1TbxmDXCttO261211.shtml",
