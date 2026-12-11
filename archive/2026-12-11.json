@@ -1,8 +1,26 @@
 {
  "day": "2026-12-11",
- "fetched": "2026-12-11 20:05",
+ "fetched": "2026-12-11 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "“雪假+场景上新”点燃冰雪旅游“热消费” 冰雪运动“南展”玩出新花样",
+   "link": "https://news.cctv.com/2026/12/11/ARTIT0qWM7HWoYbcDG0fATyf261211.shtml",
+   "pub": "2026-12-11 20:18",
+   "source": "央视网"
+  },
+  {
+   "title": "国家防减救灾委办公室、应急管理部组织多部门会商调度低温雨雪冰冻灾害防范应对工作",
+   "link": "https://news.cctv.com/2026/12/11/ARTIkaztdgJlJx1TL6RCvUpC261211.shtml",
+   "pub": "2026-12-11 20:10",
+   "source": "央视网"
+  },
+  {
+   "title": "我国已有超半数矿山建成绿色矿山",
+   "link": "https://news.cctv.com/2026/12/11/ARTIVuOKCVg3M7b11l1FlBG5261211.shtml",
+   "pub": "2026-12-11 20:02",
+   "source": "央视网"
+  },
   {
    "title": "我国风电产业加快向深远海挺进",
    "link": "https://news.cctv.com/2026/12/11/ARTIHvLJjruMTfQsk4VSaJO8261211.shtml",
