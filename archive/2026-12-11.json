@@ -1,8 +1,86 @@
 {
  "day": "2026-12-11",
- "fetched": "2026-12-11 14:05",
+ "fetched": "2026-12-11 14:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "从太空归来到田埂“阅卷”：四川凉山土地里的科技密码",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746846.shtml",
+   "pub": "2026-12-11 14:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新一轮雨雪冰冻天气即将开启，交通运输部启动低温雨雪冰冻四级防御响应",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746850.shtml",
+   "pub": "2026-12-11 14:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "乌克兰央行行长向泽连斯基递交辞呈",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746812.shtml",
+   "pub": "2026-12-11 14:29",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "入选“最佳旅游乡村”，杭州余杭径山村靠什么？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746845.shtml",
+   "pub": "2026-12-11 14:29",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从“看海”到“看中医”：三亚撬动国际中医康养新版图",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746841.shtml",
+   "pub": "2026-12-11 14:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "拉美首笔主权熊猫债成功发行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746796.shtml",
+   "pub": "2026-12-11 14:22",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "特朗普签署行政令加强暴力犯罪打击力度",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746759.shtml",
+   "pub": "2026-12-11 14:21",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "日本正式在北海道部署远程导弹",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746758.shtml",
+   "pub": "2026-12-11 14:21",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "新一轮雨雪冰冻天气即将开启 交通运输部启动低温雨雪冰冻四级防御响应",
+   "link": "https://news.cctv.com/2026/12/11/ARTIQGifhWCIQ6M15o3yTE04261211.shtml",
+   "pub": "2026-12-11 14:17",
+   "source": "央视网"
+  },
+  {
+   "title": "“小托育”关乎“大民生” 各地探索多元模式托举“小小孩”幸福童年",
+   "link": "https://news.cctv.com/2026/12/11/ARTIMMU2zTf3NK5NTEfBRnuk261211.shtml",
+   "pub": "2026-12-11 14:16",
+   "source": "央视网"
+  },
+  {
+   "title": "厨房小家电忙升级，老人用着方便吗？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746838.shtml",
+   "pub": "2026-12-11 14:16",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从首届航展到三十载蓝天：试飞员赵士兵的记忆与传承",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746831.shtml",
+   "pub": "2026-12-11 14:15",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "电视运营新规施行半月效果如何？落地仍有几道坎",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746834.shtml",
+   "pub": "2026-12-11 14:11",
+   "source": "中国新闻网"
+  },
   {
    "title": "保研辅导机构乱象调查",
    "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746823.shtml",
@@ -20,6 +98,18 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746814.shtml",
    "pub": "2026-12-11 13:58",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从《我爱我家》到《爱情公寓》，律师解读AI续写经典剧集的法律边界",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-11/10746813.shtml",
+   "pub": "2026-12-11 13:55",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“开盒”、裸聊威胁……起底网络恶势力“蝎门”黑恶敛财链",
+   "link": "https://www.chinanews.com.cn/fz/2026/12-11/10746818.shtml",
+   "pub": "2026-12-11 13:54",
+   "source": "中国新闻网"
   },
   {
    "title": "新疆铁路年疆煤外运量首次突破1亿吨",
@@ -67,13 +157,13 @@
    "title": "（走进中国乡村）“最佳旅游乡村”安徽西溪南：湿地会轮休 流量能共享",
    "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746788.shtml",
    "pub": "2026-12-11 12:48",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "浙江宁波一厂房火灾致3死33伤 企业涉事人员被控制",
    "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746789.shtml",
    "pub": "2026-12-11 12:39",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "中国科研团队探索塑料“负碳”回收新路径",
@@ -128,12 +218,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746776.shtml",
    "pub": "2026-12-11 11:41",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "日本正式在北海道部署远程导弹",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746775.shtml",
-   "pub": "2026-12-11 11:41",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "我国成功发射高分七号02星",
@@ -712,12 +796,6 @@
    "source": "央视网"
   },
   {
-   "title": "试飞前写下遗书、“升空不久意外就发生了”......空军试飞员亮相中国航展分享背后故事",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746617.shtml",
-   "pub": "2026-12-11 06:53",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "我国首个饮用水水源地水质国标发布",
    "link": "https://news.cctv.com/2026/12/11/ARTIgNkArsmhbpSTjpc91PWW261211.shtml",
    "pub": "2026-12-11 06:51",
@@ -758,12 +836,6 @@
    "link": "https://jingji.cctv.com/2026/12/11/ARTIjpEbUgk9gKf2n9m4MMSH261211.shtml",
    "pub": "2026-12-11 05:58",
    "source": "央视网"
-  },
-  {
-   "title": "西藏阿里地区改则县发生3.9级地震 震源深度10千米",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746612.shtml",
-   "pub": "2026-12-11 05:55",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "以色列新一届政府宣誓就职 埃森科特出任总理",
