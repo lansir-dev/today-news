@@ -1,8 +1,44 @@
 {
  "day": "2026-12-11",
- "fetched": "2026-12-11 18:35",
+ "fetched": "2026-12-11 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "新增及修改23项！新一批食品安全国标发布",
+   "link": "https://news.cctv.com/2026/12/11/ARTIVuelLkUVr9b7MAm7vKzO261211.shtml",
+   "pub": "2026-12-11 18:56",
+   "source": "央视网"
+  },
+  {
+   "title": "土方称美国积极回应解决F-35战机项目问题",
+   "link": "https://news.cctv.com/2026/12/11/ARTIR4RTzM9yfNBPd19vwpbF261211.shtml",
+   "pub": "2026-12-11 18:55",
+   "source": "央视网"
+  },
+  {
+   "title": "国产大飞机C919载客突破1000万人次",
+   "link": "https://news.cctv.com/2026/12/11/ARTIseiQ1YfvSszDuHDH1xeJ261211.shtml",
+   "pub": "2026-12-11 18:55",
+   "source": "央视网"
+  },
+  {
+   "title": "公安部应邀赴柬，与柬警方共同踏勘13个电诈园区",
+   "link": "https://news.cctv.com/2026/12/11/ARTIgUhmmSyXY2rtggYLVF1b261211.shtml",
+   "pub": "2026-12-11 18:46",
+   "source": "央视网"
+  },
+  {
+   "title": "十四届全国政协原常委、农业和农村委员会原副主任王晓东严重违纪违法被开除党籍和公职",
+   "link": "https://news.cctv.com/2026/12/11/ARTILf11PbaxXwFpFWCqlKjD261211.shtml",
+   "pub": "2026-12-11 18:45",
+   "source": "央视网"
+  },
+  {
+   "title": "新疆维吾尔自治区政府原党组成员、副主席朱昌杰严重违纪违法被开除党籍",
+   "link": "https://news.cctv.com/2026/12/11/ARTI4gX6Z31mMPd71Mz9kHBl261211.shtml",
+   "pub": "2026-12-11 18:45",
+   "source": "央视网"
+  },
   {
    "title": "中国人民银行定于2027年1月5日发行2027年贺岁普通纪念币和纪念钞",
    "link": "https://news.cctv.com/2026/12/11/ARTI9WYCmLD1ZldQU0whEEX5261211.shtml",
