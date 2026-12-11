@@ -1,13 +1,79 @@
 {
  "day": "2026-12-11",
- "fetched": "2026-12-11 15:05",
- "note": "今日抓取",
+ "fetched": "2026-12-11 15:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "外交部谈欧洲多国政要相继来华：中欧关系的主流是合作",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746879.shtml",
+   "pub": "2026-12-11 15:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "壹视界·微视频丨总书记关心的“六张网”，如何连接美好生活？",
+   "link": "https://news.cctv.com/2026/12/11/ARTIRJH8JtEGzR47Gh48ZEnx261211.shtml",
+   "pub": "2026-12-11 15:25",
+   "source": "央视网"
+  },
+  {
+   "title": "中方对以色列新政府表示祝贺",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746876.shtml",
+   "pub": "2026-12-11 15:24",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "外交部：中方对以色列新政府表示祝贺",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746873.shtml",
+   "pub": "2026-12-11 15:22",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "外交部：南京大屠杀是日本军国主义犯下的严重反人类罪行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746872.shtml",
+   "pub": "2026-12-11 15:20",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "罚没金额1.99亿元 市场监管总局公布13件民生领域违法广告典型案例",
+   "link": "https://www.chinanews.com.cn/fz/2026/12-11/10746867.shtml",
+   "pub": "2026-12-11 15:18",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "市场监管总局公布一批民生领域违法广告典型案例",
+   "link": "https://news.cctv.com/2026/12/11/ARTIz4XOAorAuqeJHrZUBx3Q261211.shtml",
+   "pub": "2026-12-11 15:13",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平将赴美国出席二十国集团领导人峰会",
+   "link": "https://news.cctv.com/2026/12/11/ARTIQCefMLxelL2XbA091fTI261211.shtml",
+   "pub": "2026-12-11 15:09",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平将赴美国出席二十国集团领导人峰会",
+   "link": "https://news.cctv.com/2026/12/11/ARTI9GnNfxvJdpaf5TNrFrtE261211.shtml",
+   "pub": "2026-12-11 15:09",
+   "source": "央视网"
+  },
   {
    "title": "4个乡村上榜“最佳旅游乡村” 古村落有“颜”有“值”焕新韵",
    "link": "https://news.cctv.com/2026/12/11/ARTI4OIoq7g3COuhsHErPmzf261211.shtml",
    "pub": "2026-12-11 14:59",
    "source": "央视网"
+  },
+  {
+   "title": "习近平《建设亚太共同体，续写“亚太奇迹”新篇章——在亚太经合组织第三十三次领导人非正式会议上的讲话》单行本出版",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746859.shtml",
+   "pub": "2026-12-11 14:55",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "习近平《坚定信心，勇毅前行 共创亚太光明未来——在亚太经合组织工商领导人峰会上的主旨演讲》单行本出版",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746858.shtml",
+   "pub": "2026-12-11 14:54",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "人这一辈子，一定要去一趟“最佳旅游乡村”西溪南！",
@@ -100,16 +166,16 @@
    "source": "央视网"
   },
   {
-   "title": "“小托育”关乎“大民生” 各地探索多元模式托举“小小孩”幸福童年",
-   "link": "https://news.cctv.com/2026/12/11/ARTIMMU2zTf3NK5NTEfBRnuk261211.shtml",
-   "pub": "2026-12-11 14:16",
-   "source": "央视网"
-  },
-  {
    "title": "厨房小家电忙升级，老人用着方便吗？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746838.shtml",
    "pub": "2026-12-11 14:16",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“小托育”关乎“大民生” 各地探索多元模式托举“小小孩”幸福童年",
+   "link": "https://news.cctv.com/2026/12/11/ARTIMMU2zTf3NK5NTEfBRnuk261211.shtml",
+   "pub": "2026-12-11 14:16",
+   "source": "央视网"
   },
   {
    "title": "从首届航展到三十载蓝天：试飞员赵士兵的记忆与传承",
@@ -199,7 +265,7 @@
    "title": "（走进中国乡村）“最佳旅游乡村”安徽西溪南：湿地会轮休 流量能共享",
    "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746788.shtml",
    "pub": "2026-12-11 12:48",
-   "source": "中国新闻网"
+   "source": "中国新闻网·社会"
   },
   {
    "title": "中国科研团队探索塑料“负碳”回收新路径",
@@ -220,16 +286,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "事关携带宠物出境！海关总署发布公告",
-   "link": "https://news.cctv.com/2026/12/11/ARTIxEo420qyBU2foL9I9MGT261211.shtml",
-   "pub": "2026-12-11 12:11",
-   "source": "央视网"
-  },
-  {
    "title": "15岁小将周苡竹单板U池世界杯首秀即夺冠",
    "link": "https://www.chinanews.com.cn/ty/2026/12-11/10746783.shtml",
    "pub": "2026-12-11 12:11",
    "source": "中国新闻网"
+  },
+  {
+   "title": "事关携带宠物出境！海关总署发布公告",
+   "link": "https://news.cctv.com/2026/12/11/ARTIxEo420qyBU2foL9I9MGT261211.shtml",
+   "pub": "2026-12-11 12:11",
+   "source": "央视网"
   },
   {
    "title": "1分钟跨江、双层桥面“快慢分离” 这座大桥的建设“不走寻常路”",
@@ -400,16 +466,16 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "习语丨“锐始者必图其终，成功者先计于始”",
-   "link": "https://news.cctv.com/2026/12/11/ARTI5VWVj8rcYV87yqhw7XkD261211.shtml",
-   "pub": "2026-12-11 10:42",
-   "source": "央视网"
-  },
-  {
    "title": "你的工作，也是宏观经济的大事",
    "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746735.shtml",
    "pub": "2026-12-11 10:42",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "习语丨“锐始者必图其终，成功者先计于始”",
+   "link": "https://news.cctv.com/2026/12/11/ARTI5VWVj8rcYV87yqhw7XkD261211.shtml",
+   "pub": "2026-12-11 10:42",
+   "source": "央视网"
   },
   {
    "title": "为自证清白，老师含泪写下3万字材料",
@@ -430,16 +496,16 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "“疆煤入晋”拓宽跨区域能源供给渠道 迎峰度冬煤炭供应有保障",
-   "link": "https://news.cctv.com/2026/12/11/ARTIDBd1Bz9X0OMgO2v341ij261211.shtml",
-   "pub": "2026-12-11 10:39",
-   "source": "央视网"
-  },
-  {
    "title": "司法部印发《行政执法案卷评查办法》",
    "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746725.shtml",
    "pub": "2026-12-11 10:39",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“疆煤入晋”拓宽跨区域能源供给渠道 迎峰度冬煤炭供应有保障",
+   "link": "https://news.cctv.com/2026/12/11/ARTIDBd1Bz9X0OMgO2v341ij261211.shtml",
+   "pub": "2026-12-11 10:39",
+   "source": "央视网"
   },
   {
    "title": "南京大屠杀幸存者后人夏媛：外婆的八十九年",
@@ -544,16 +610,16 @@
    "source": "央视网"
   },
   {
-   "title": "巴勒斯坦：期待以色列出现“真正的伙伴”",
-   "link": "https://news.cctv.com/2026/12/11/ARTIZvJj7zsY8ReVWnbPe0Ui261211.shtml",
-   "pub": "2026-12-11 10:03",
-   "source": "央视网"
-  },
-  {
    "title": "科技部新质生产力促进中心副主任刘志春接受审查调查",
    "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746686.shtml",
    "pub": "2026-12-11 10:03",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "巴勒斯坦：期待以色列出现“真正的伙伴”",
+   "link": "https://news.cctv.com/2026/12/11/ARTIZvJj7zsY8ReVWnbPe0Ui261211.shtml",
+   "pub": "2026-12-11 10:03",
+   "source": "央视网"
   },
   {
    "title": "利用黑客技术窃取公民个人信息 公安网安部门打掉犯罪团伙",
@@ -622,16 +688,16 @@
    "source": "央视网"
   },
   {
-   "title": "山西吉县：黄河壶口瀑布水量增大吸引游客",
-   "link": "https://photo.cctv.com/2026/12/11/PHOASa6l22ZxfoMCFW3HDxKl261211.shtml",
-   "pub": "2026-12-11 09:37",
-   "source": "央视网"
-  },
-  {
    "title": "日本民众反对政府部署远程导弹：“煽动对立”“脱离理性轨道”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746667.shtml",
    "pub": "2026-12-11 09:37",
    "source": "中国新闻网"
+  },
+  {
+   "title": "山西吉县：黄河壶口瀑布水量增大吸引游客",
+   "link": "https://photo.cctv.com/2026/12/11/PHOASa6l22ZxfoMCFW3HDxKl261211.shtml",
+   "pub": "2026-12-11 09:37",
+   "source": "央视网"
   },
   {
    "title": "洞庭湖畔天鹅舞",
@@ -670,22 +736,16 @@
    "source": "央视网"
   },
   {
-   "title": "中国航展 翼绘长空",
-   "link": "https://photo.cctv.com/2026/12/11/PHOAXWpgZVgICUSvgdyPMvPL261211.shtml",
-   "pub": "2026-12-11 09:14",
-   "source": "央视网"
-  },
-  {
    "title": "广东海南岛等地降雨较强 雨雪冰冻天气即将开启",
    "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746651.shtml",
    "pub": "2026-12-11 09:14",
    "source": "中国新闻网·社会"
   },
   {
-   "title": "我国新增4个联合国旅游组织“最佳旅游乡村”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746648.shtml",
-   "pub": "2026-12-11 09:07",
-   "source": "中国新闻网·国内"
+   "title": "中国航展 翼绘长空",
+   "link": "https://photo.cctv.com/2026/12/11/PHOAXWpgZVgICUSvgdyPMvPL261211.shtml",
+   "pub": "2026-12-11 09:14",
+   "source": "央视网"
   },
   {
    "title": "微短剧防沉迷应踩好提醒“刹车”，管好推送“油门”",
@@ -730,12 +790,6 @@
    "source": "央视网"
   },
   {
-   "title": "网传“无人机打药坑害百姓”，是谣言！",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746629.shtml",
-   "pub": "2026-12-11 07:51",
-   "source": "中国新闻网"
-  },
-  {
    "title": "内塔尼亚胡，下台！艾森科特，任新总理；以色列政坛“一夜变天”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746627.shtml",
    "pub": "2026-12-11 07:44",
@@ -766,16 +820,16 @@
    "source": "央视网"
   },
   {
-   "title": "一把剪刀传三代 傣族剪纸剪出新风采",
-   "link": "https://news.cctv.com/2026/12/11/ARTI64TzlHgnhg9oh441HqQq261211.shtml",
-   "pub": "2026-12-11 07:23",
-   "source": "央视网"
-  },
-  {
    "title": "特朗普签行政令：再提梁杰财遇害案，拟对严重暴力罪行未成年嫌犯按成人起诉",
    "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746622.shtml",
    "pub": "2026-12-11 07:23",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "一把剪刀传三代 傣族剪纸剪出新风采",
+   "link": "https://news.cctv.com/2026/12/11/ARTI64TzlHgnhg9oh441HqQq261211.shtml",
+   "pub": "2026-12-11 07:23",
+   "source": "央视网"
   },
   {
    "title": "新疆克孜勒苏州阿克陶县发生3.8级地震",
@@ -802,16 +856,16 @@
    "source": "央视网"
   },
   {
-   "title": "中国研究团队揭示阿尔茨海默病“认知韧性”关键线索",
-   "link": "https://news.cctv.com/2026/12/11/ARTI8kgR301TFR3vuxznd4BS261211.shtml",
-   "pub": "2026-12-11 07:00",
-   "source": "央视网"
-  },
-  {
    "title": "近300名美国师生在纽约参加“青春遇见中国”开放日活动",
    "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746618.shtml",
    "pub": "2026-12-11 07:00",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国研究团队揭示阿尔茨海默病“认知韧性”关键线索",
+   "link": "https://news.cctv.com/2026/12/11/ARTI8kgR301TFR3vuxznd4BS261211.shtml",
+   "pub": "2026-12-11 07:00",
+   "source": "央视网"
   },
   {
    "title": "光通信有了通用底座",
@@ -940,12 +994,6 @@
    "source": "央视网"
   },
   {
-   "title": "王毅同法国外长巴罗会谈",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746607.shtml",
-   "pub": "2026-12-11 01:05",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "埃森科特承诺扩大以军征兵规模 设立“10·7”事件国家调查委员会",
    "link": "https://news.cctv.com/2026/12/11/ARTIQfEvEHLKHHzGhdOIBNYB261211.shtml",
    "pub": "2026-12-11 00:59",
@@ -962,12 +1010,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746606.shtml",
    "pub": "2026-12-11 00:26",
    "source": "中国新闻网"
-  },
-  {
-   "title": "王毅会见慕尼黑安全会议主席伊辛格",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746605.shtml",
-   "pub": "2026-12-11 00:26",
-   "source": "中国新闻网·国内"
   }
  ],
  "ai": []
