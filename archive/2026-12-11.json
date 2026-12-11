@@ -1,8 +1,14 @@
 {
  "day": "2026-12-11",
- "fetched": "2026-12-11 21:35",
+ "fetched": "2026-12-11 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "从中央经济工作会议看2027年经济工作如何发力",
+   "link": "https://news.cctv.com/2026/12/11/ARTIIhCgHZDQripxU7aBB5Mu261211.shtml",
+   "pub": "2026-12-11 21:46",
+   "source": "央视网"
+  },
   {
    "title": "焦点访谈｜把握好六个重大问题 中央经济工作会议释放重磅政策信号",
    "link": "https://news.cctv.com/2026/12/11/ARTIXR3EgHIwtaASa0HCmPl1261211.shtml",
@@ -925,6 +931,12 @@
    "title": "定调2027，中国经济这样干！",
    "link": "https://news.cctv.com/2026/12/11/ARTIgIXEDcrQtWlPFvah3ehM261211.shtml",
    "pub": "2026-12-11 09:53",
+   "source": "央视网"
+  },
+  {
+   "title": "国家统计局：2026年全国粮食实现增产丰收 连续三年稳定在1.4万亿斤以上",
+   "link": "https://news.cctv.com/2026/12/11/ARTItKvk2nVy2D5mMxn59jPE261211.shtml",
+   "pub": "2026-12-11 09:46",
    "source": "央视网"
   },
   {
