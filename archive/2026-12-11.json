@@ -1,8 +1,20 @@
 {
  "day": "2026-12-11",
- "fetched": "2026-12-11 16:05",
+ "fetched": "2026-12-11 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "从字里行间读懂中国经济运行逻辑",
+   "link": "https://news.cctv.com/2026/12/11/ARTIeS2Kshh5H1cu93QcHG2k261211.shtml",
+   "pub": "2026-12-11 16:26",
+   "source": "央视网"
+  },
+  {
+   "title": "中美举行第20次国防部工作会晤",
+   "link": "https://news.cctv.com/2026/12/11/ARTIXAw9z1MuPas0feVu8rB3261211.shtml",
+   "pub": "2026-12-11 16:25",
+   "source": "央视网"
+  },
   {
    "title": "中航集团下属中国国际货运航空股份有限公司副总裁王洪岩接受审查调查",
    "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746891.shtml",
