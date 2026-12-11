@@ -1,8 +1,38 @@
 {
  "day": "2026-12-11",
- "fetched": "2026-12-11 19:35",
+ "fetched": "2026-12-11 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "我国风电产业加快向深远海挺进",
+   "link": "https://news.cctv.com/2026/12/11/ARTIHvLJjruMTfQsk4VSaJO8261211.shtml",
+   "pub": "2026-12-11 19:59",
+   "source": "央视网"
+  },
+  {
+   "title": "我国粮食再获丰收 连续三年产量超过1.4万亿斤",
+   "link": "https://news.cctv.com/2026/12/11/ARTIhmjTTedVAtTKITe0kARo261211.shtml",
+   "pub": "2026-12-11 19:57",
+   "source": "央视网"
+  },
+  {
+   "title": "官方通报云南砚山一中学生校内猝死",
+   "link": "https://news.cctv.com/2026/12/11/ARTIOjTbmU5PDcnXGLWXQGZf261211.shtml",
+   "pub": "2026-12-11 19:54",
+   "source": "央视网"
+  },
+  {
+   "title": "勠力同心、奋发进取 推动高质量发展行稳致远",
+   "link": "https://news.cctv.com/2026/12/11/ARTI2F8YwinRMkTG3z7EdDyk261211.shtml",
+   "pub": "2026-12-11 19:42",
+   "source": "央视网"
+  },
+  {
+   "title": "大道行丨以桥为喻 读懂G20",
+   "link": "https://news.cctv.com/2026/12/11/ARTIZepEWZUSKLXWwLBtkaWR261211.shtml",
+   "pub": "2026-12-11 19:42",
+   "source": "央视网"
+  },
   {
    "title": "习近平将赴美国出席二十国集团领导人峰会",
    "link": "https://news.cctv.com/2026/12/11/ARTIHqrTQH2JWTos4xdabGmX261211.shtml",
