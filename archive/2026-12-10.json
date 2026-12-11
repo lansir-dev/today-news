@@ -1,8 +1,62 @@
 {
  "day": "2026-12-10",
- "fetched": "2026-12-10 22:05",
+ "fetched": "2026-12-11 11:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "蓄水量超千亿立方米 长江流域水工程联合调度成效显著",
+   "link": "https://news.cctv.com/2026/12/10/ARTI96elPe5qbvFEiKRjGbjh261210.shtml",
+   "pub": "2026-12-10 23:45",
+   "source": "央视网"
+  },
+  {
+   "title": "以色列议会召开特别全体会议 对新政府举行信任投票",
+   "link": "https://news.cctv.com/2026/12/10/ARTIKzGE5SiMT5vcryoFMt5I261210.shtml",
+   "pub": "2026-12-10 23:42",
+   "source": "央视网"
+  },
+  {
+   "title": "流感病毒检测阳性率低于去年同期 全国未发现新发传染病",
+   "link": "https://news.cctv.com/2026/12/10/ARTIIDF4cCfyvpATomZ1uvyW261210.shtml",
+   "pub": "2026-12-10 23:39",
+   "source": "央视网"
+  },
+  {
+   "title": "联合国贸发会议：霍尔木兹海峡航运受阻推高粮食进口国成本",
+   "link": "https://news.cctv.com/2026/12/10/ARTIminymtP6WmTJrOn4uU2b261210.shtml",
+   "pub": "2026-12-10 22:47",
+   "source": "央视网"
+  },
+  {
+   "title": "普京：发展对华关系是俄外交优先方向",
+   "link": "https://news.cctv.com/2026/12/10/ARTIF0nNVCxZN6dSk4HqWgV8261210.shtml",
+   "pub": "2026-12-10 22:42",
+   "source": "央视网"
+  },
+  {
+   "title": "欧盟能源专员：今年已多花1600亿欧元进口能源",
+   "link": "https://news.cctv.com/2026/12/10/ARTIPE5LdiRpQSNngoWgiPn7261210.shtml",
+   "pub": "2026-12-10 22:40",
+   "source": "央视网"
+  },
+  {
+   "title": "欧盟欲打造“军事申根” 为跨境军事调动提速",
+   "link": "https://news.cctv.com/2026/12/10/ARTIxvYB2EuVEBCUrjzz1P2B261210.shtml",
+   "pub": "2026-12-10 22:38",
+   "source": "央视网"
+  },
+  {
+   "title": "英国气象局预测2027年或成有记录以来最热年份",
+   "link": "https://news.cctv.com/2026/12/10/ARTI5fklNqKBvMlptkqp8IdQ261210.shtml",
+   "pub": "2026-12-10 22:36",
+   "source": "央视网"
+  },
+  {
+   "title": "乌克兰议会通过2027年国家预算 国防相关资金占GDP达43.5%",
+   "link": "https://news.cctv.com/2026/12/10/ARTIbn1PzMms0If1QxyTTz2m261210.shtml",
+   "pub": "2026-12-10 22:34",
+   "source": "央视网"
+  },
   {
    "title": "欧盟推迟下一轮多年期预算谈判至2027年1月",
    "link": "https://news.cctv.com/2026/12/10/ARTIqiggln4MwA8XXeZw9jbs261210.shtml",
