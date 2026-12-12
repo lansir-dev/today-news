@@ -1,8 +1,56 @@
 {
  "day": "2026-12-12",
- "fetched": "2026-12-12 12:35",
+ "fetched": "2026-12-12 13:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "安徽创新“产业链+涉外法律服务”模式 为皖企出海护航",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747361.shtml",
+   "pub": "2026-12-12 12:55",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "美国会参议院通过短期政府支出法案",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747364.shtml",
+   "pub": "2026-12-12 12:54",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "哈尔滨通报“企业宰销濒死猪肉”：已控制相关责任人",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747353.shtml",
+   "pub": "2026-12-12 12:53",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "专访赖冠霖：从“前偶像”到“准导演”，重新认识生活",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747357.shtml",
+   "pub": "2026-12-12 12:52",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“老手艺”从“被看见”到“被使用” 传统技艺“眼前一亮”走进百姓日常",
+   "link": "https://news.cctv.com/2026/12/12/ARTIuoFfC39LFeRgrhzZteHw261212.shtml",
+   "pub": "2026-12-12 12:43",
+   "source": "央视网"
+  },
+  {
+   "title": "为企业废水录入“指纹”让超标排放无处遁形 守护群众身边水体安全",
+   "link": "https://news.cctv.com/2026/12/12/ARTIxAS6O9f70BwowX1NDlV1261212.shtml",
+   "pub": "2026-12-12 12:43",
+   "source": "央视网"
+  },
+  {
+   "title": "这座桥，不按常规来！让高度、跨距离的背后凸显中国桥梁建造智慧",
+   "link": "https://news.cctv.com/2026/12/12/ARTI16dDRBMIAYRC2q8kDqMB261212.shtml",
+   "pub": "2026-12-12 12:42",
+   "source": "央视网"
+  },
+  {
+   "title": "“不以利益为重，大家才会把你当家人”一对父子村医守了乡邻一辈子",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747350.shtml",
+   "pub": "2026-12-12 12:32",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "闪评｜日本安保经费拟翻倍 军事扩张野心挤压民生",
    "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747344.shtml",
