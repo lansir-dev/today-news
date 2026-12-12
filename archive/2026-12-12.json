@@ -1,8 +1,74 @@
 {
  "day": "2026-12-12",
- "fetched": "2026-12-12 13:05",
+ "fetched": "2026-12-12 13:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "广珠（澳）高铁鹤洲至横琴段正式开工 加速澳门接入全国高铁网络",
+   "link": "https://news.cctv.com/2026/12/12/ARTI4haqz01t4jqreX4rz5iW261212.shtml",
+   "pub": "2026-12-12 13:33",
+   "source": "央视网"
+  },
+  {
+   "title": "交通运输部启动低温雨雪冰冻三级防御响应",
+   "link": "https://news.cctv.com/2026/12/12/ARTIJ0nczHVuqGu004AIaHP8261212.shtml",
+   "pub": "2026-12-12 13:31",
+   "source": "央视网"
+  },
+  {
+   "title": "中国慈善机构向柬埔寨捐赠医疗急救设备",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747370.shtml",
+   "pub": "2026-12-12 13:25",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“长江之约·文明对话——长江遇见亚马孙”文明对话会在巴西开幕",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747367.shtml",
+   "pub": "2026-12-12 13:24",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "2026中欧年度演讲大会在巴黎联合国教科文组织总部举行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747362.shtml",
+   "pub": "2026-12-12 13:23",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国驻英大使郑泽光会见大曼彻斯特副市长兼索尔福德市长丹尼特",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747356.shtml",
+   "pub": "2026-12-12 13:23",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "六重胜境赏琼花 “雾凇之都”吉林市升级赏凇体验迎客",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747379.shtml",
+   "pub": "2026-12-12 13:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "天津铁路运输法院发布白皮书 实质化解环保行政争议",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747378.shtml",
+   "pub": "2026-12-12 13:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "冀鄂两省公安侦破4起涉敏感化学品案件 嫌疑人向境外销售兴奋剂",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747374.shtml",
+   "pub": "2026-12-12 13:10",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "第五届链博会在巴西推介 巴企冀对华产业链合作",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747354.shtml",
+   "pub": "2026-12-12 13:07",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "法国政府与巴黎机场集团签署82亿欧元投资合同",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747336.shtml",
+   "pub": "2026-12-12 13:07",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "安徽创新“产业链+涉外法律服务”模式 为皖企出海护航",
    "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747361.shtml",
