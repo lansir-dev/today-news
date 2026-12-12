@@ -1,8 +1,32 @@
 {
  "day": "2026-12-12",
- "fetched": "2026-12-12 14:05",
+ "fetched": "2026-12-12 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "北海道政界人士：日本政府在北海道部署导弹加剧紧张局势",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747406.shtml",
+   "pub": "2026-12-12 14:25",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "防卫预算创新高 远程导弹进驻 日本“再军事化”步伐加快",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747404.shtml",
+   "pub": "2026-12-12 14:22",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "美军“乔治·华盛顿”号航母据称停靠日本横须贺基地",
+   "link": "https://news.cctv.com/2026/12/12/ARTIh1OzpO1KiESZcic1QCqf261212.shtml",
+   "pub": "2026-12-12 14:17",
+   "source": "央视网"
+  },
+  {
+   "title": "西藏阿里发布公告：严禁非法穿越羌塘国家级自然保护区",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747359.shtml",
+   "pub": "2026-12-12 14:14",
+   "source": "中国新闻网"
+  },
   {
    "title": "一见·“两个超大规模”，中国经济里的世界机遇",
    "link": "https://news.cctv.com/2026/12/12/ARTIIazQYxyapAIAXjFNXo60261212.shtml",
@@ -684,12 +708,6 @@
   {
    "title": "报告显示在欧中企对欧盟营商环境评价连续7年下降",
    "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747273.shtml",
-   "pub": "2026-12-12 06:33",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "德国大众汽车将自主研发芯片",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747272.shtml",
    "pub": "2026-12-12 06:33",
    "source": "中国新闻网·国际"
   },
