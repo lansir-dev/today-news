@@ -1,8 +1,26 @@
 {
  "day": "2026-12-12",
- "fetched": "2026-12-12 16:35",
+ "fetched": "2026-12-12 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "2026年中央经济工作会议侧记",
+   "link": "https://news.cctv.com/2026/12/12/ARTIiLsIYtlYhUBXDkOqe7Qs261212.shtml",
+   "pub": "2026-12-12 16:54",
+   "source": "央视网"
+  },
+  {
+   "title": "琼州海峡渔船遇险7名渔民被困 南海救助局成功营救",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747455.shtml",
+   "pub": "2026-12-12 16:35",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“海南岛旅游护照”首发 入境游客可“一本畅游全岛”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747453.shtml",
+   "pub": "2026-12-12 16:34",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "美参议院通过临时预算案以避免联邦政府“停摆”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747432.shtml",
