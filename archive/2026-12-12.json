@@ -1,8 +1,44 @@
 {
  "day": "2026-12-12",
- "fetched": "2026-12-12 14:35",
+ "fetched": "2026-12-12 15:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "2026年“悦动银川”冬季体育赛事促消费系列活动举办",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747419.shtml",
+   "pub": "2026-12-12 14:52",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "山东省招考院回应艺考生睫毛被剪：相关人员受到严肃批评教育",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747415.shtml",
+   "pub": "2026-12-12 14:51",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "立体交通从概念变现实 低空新装备“百花齐放”未来出行触手可及",
+   "link": "https://news.cctv.com/2026/12/12/ARTIPMLMp7UnbhT3bAz19cOR261212.shtml",
+   "pub": "2026-12-12 14:42",
+   "source": "央视网"
+  },
+  {
+   "title": "种粮人捧得住产量，鼓得起腰包，丰收的分量落到农民心坎上！",
+   "link": "https://news.cctv.com/2026/12/12/ARTILLyvosQMY4oXTNLh1nra261212.shtml",
+   "pub": "2026-12-12 14:42",
+   "source": "央视网"
+  },
+  {
+   "title": "你我的工作，既是经济发展结果 也是经济向前的力量",
+   "link": "https://news.cctv.com/2026/12/12/ARTIoUoYFJWcw6LfvggpXsvf261212.shtml",
+   "pub": "2026-12-12 14:41",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普的“私人度假村”，何以成为G20峰会主会场？",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747409.shtml",
+   "pub": "2026-12-12 14:30",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "北海道政界人士：日本政府在北海道部署导弹加剧紧张局势",
    "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747406.shtml",
@@ -26,6 +62,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747359.shtml",
    "pub": "2026-12-12 14:14",
    "source": "中国新闻网"
+  },
+  {
+   "title": "时习之丨嘱托文艺工作者，总书记强调“人民”二字",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747381.shtml",
+   "pub": "2026-12-12 13:53",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "一见·“两个超大规模”，中国经济里的世界机遇",
@@ -702,12 +744,6 @@
   {
    "title": "德国前三季度企业破产申请数量同比增长7.3%",
    "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747274.shtml",
-   "pub": "2026-12-12 06:33",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "报告显示在欧中企对欧盟营商环境评价连续7年下降",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747273.shtml",
    "pub": "2026-12-12 06:33",
    "source": "中国新闻网·国际"
   },
