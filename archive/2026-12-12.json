@@ -1,13 +1,49 @@
 {
  "day": "2026-12-12",
- "fetched": "2026-12-12 13:35",
+ "fetched": "2026-12-12 14:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "一见·“两个超大规模”，中国经济里的世界机遇",
+   "link": "https://news.cctv.com/2026/12/12/ARTIIazQYxyapAIAXjFNXo60261212.shtml",
+   "pub": "2026-12-12 13:53",
+   "source": "央视网"
+  },
+  {
+   "title": "临床试验乱象背后：谁来为受试者的安全“兜底”？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747394.shtml",
+   "pub": "2026-12-12 13:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "错峰“雪假”释放消费红利 冰雪产业链多点受益",
+   "link": "https://news.cctv.com/2026/12/12/ARTI3DbFIAFRnzOXMs1FBDPF261212.shtml",
+   "pub": "2026-12-12 13:39",
+   "source": "央视网"
+  },
+  {
+   "title": "国际全民健康覆盖日 | 服务下沉“一老一小”都得顾上",
+   "link": "https://news.cctv.com/2026/12/12/ARTIn68W7HZo6aHPVfzD9UkV261212.shtml",
+   "pub": "2026-12-12 13:39",
+   "source": "央视网"
+  },
+  {
+   "title": "微短剧专项治理新规落地 平台内容推荐发生了什么变化？",
+   "link": "https://news.cctv.com/2026/12/12/ARTIDrnD6TMFlRxRnZqAOMkM261212.shtml",
+   "pub": "2026-12-12 13:36",
+   "source": "央视网"
+  },
   {
    "title": "广珠（澳）高铁鹤洲至横琴段正式开工 加速澳门接入全国高铁网络",
    "link": "https://news.cctv.com/2026/12/12/ARTI4haqz01t4jqreX4rz5iW261212.shtml",
    "pub": "2026-12-12 13:33",
    "source": "央视网"
+  },
+  {
+   "title": "武汉科研团队发现植物新种粉花石莲",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747386.shtml",
+   "pub": "2026-12-12 13:31",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "交通运输部启动低温雨雪冰冻三级防御响应",
