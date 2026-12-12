@@ -1,8 +1,38 @@
 {
  "day": "2026-12-12",
- "fetched": "2026-12-12 16:05",
+ "fetched": "2026-12-12 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "美参议院通过临时预算案以避免联邦政府“停摆”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747432.shtml",
+   "pub": "2026-12-12 16:28",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“风景与记忆——第三届中澳对话展”在悉尼举行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747442.shtml",
+   "pub": "2026-12-12 16:28",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "外媒：塞尔维亚首都郊区爆炸致约700人受伤 部分人员死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747451.shtml",
+   "pub": "2026-12-12 16:25",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "全力守护群众冬日安宁 北京警方织密岁末社会治安防控网",
+   "link": "https://news.cctv.com/2026/12/12/ARTIbr2BgdjhUqUywLqPfb6n261212.shtml",
+   "pub": "2026-12-12 16:21",
+   "source": "央视网"
+  },
+  {
+   "title": "塞尔维亚一军工企业发生爆炸 至少600人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747445.shtml",
+   "pub": "2026-12-12 16:04",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "长江国家文化公园建设保护交流展示活动启幕",
    "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747434.shtml",
@@ -742,28 +772,10 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "俄美总统通电话 普京提议俄乌“节日停火”并大规模换俘",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747277.shtml",
-   "pub": "2026-12-12 06:35",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "巴西一渔船沉没致15人失联10人获救",
    "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747275.shtml",
    "pub": "2026-12-12 06:34",
    "source": "中国新闻网"
-  },
-  {
-   "title": "英国10月经济增长停滞",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747276.shtml",
-   "pub": "2026-12-12 06:34",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "德国前三季度企业破产申请数量同比增长7.3%",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747274.shtml",
-   "pub": "2026-12-12 06:33",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "斩断盗版“黑手”",
