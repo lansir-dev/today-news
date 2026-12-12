@@ -1,8 +1,20 @@
 {
  "day": "2026-12-12",
- "fetched": "2026-12-12 20:35",
+ "fetched": "2026-12-12 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "三个视角看一点四四万亿斤",
+   "link": "https://news.cctv.com/2026/12/12/ARTINhCrGrlxaEEl9EUwUIwd261212.shtml",
+   "pub": "2026-12-12 21:48",
+   "source": "央视网"
+  },
+  {
+   "title": "2026年中央经济工作会议侧记",
+   "link": "https://news.cctv.com/2026/12/12/ARTIdRyTUpTZC3xn7HijEcom261212.shtml",
+   "pub": "2026-12-12 21:48",
+   "source": "央视网"
+  },
   {
    "title": "【活力中国调研行】因地制宜 拓展文旅新空间",
    "link": "https://news.cctv.com/2026/12/12/ARTIzJALHjOOSAOwALVTBgEa261212.shtml",
