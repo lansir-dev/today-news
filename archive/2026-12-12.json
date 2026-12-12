@@ -1,8 +1,62 @@
 {
  "day": "2026-12-12",
- "fetched": "2026-12-12 17:05",
+ "fetched": "2026-12-12 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "生态好不好，“客人”最有发言权！万鸟翩跹，守护永不停歇",
+   "link": "https://news.cctv.com/2026/12/12/ARTI3l7ClXfXNoGuHm0uhMBa261212.shtml",
+   "pub": "2026-12-12 17:33",
+   "source": "央视网"
+  },
+  {
+   "title": "哈尔滨冰雪大世界与迪士尼中国联名推出“冰雪奇缘”主题雪糕",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747477.shtml",
+   "pub": "2026-12-12 17:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "湖北遭强低温雨雪冰冻天气 多部门出台应急措施",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747465.shtml",
+   "pub": "2026-12-12 17:28",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "雄安“未来农业”的三块试验田：让“会种地”变“慧种地”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747463.shtml",
+   "pub": "2026-12-12 17:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国科研团队发现油菜多性状协同改良新路径",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747462.shtml",
+   "pub": "2026-12-12 17:26",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "江西省委原常委、宣传部原部长卢小青接受审查调查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747472.shtml",
+   "pub": "2026-12-12 17:18",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "（走进中国乡村）乡村游成新风尚 长沙望城为民众带来新体验",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747460.shtml",
+   "pub": "2026-12-12 17:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "记者手记：在迈阿密，走进百年“中国村”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747458.shtml",
+   "pub": "2026-12-12 17:11",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "江西省委原常委、宣传部原部长卢小青被查",
+   "link": "https://news.cctv.com/2026/12/12/ARTIhC7BWzeE5HfUp0Bt1c9f261212.shtml",
+   "pub": "2026-12-12 17:08",
+   "source": "央视网"
+  },
   {
    "title": "2026年中央经济工作会议侧记",
    "link": "https://news.cctv.com/2026/12/12/ARTIiLsIYtlYhUBXDkOqe7Qs261212.shtml",
