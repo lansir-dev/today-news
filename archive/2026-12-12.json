@@ -1,8 +1,32 @@
 {
  "day": "2026-12-12",
- "fetched": "2026-12-12 20:05",
+ "fetched": "2026-12-12 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "【活力中国调研行】因地制宜 拓展文旅新空间",
+   "link": "https://news.cctv.com/2026/12/12/ARTIzJALHjOOSAOwALVTBgEa261212.shtml",
+   "pub": "2026-12-12 20:12",
+   "source": "央视网"
+  },
+  {
+   "title": "14名中国公民受塞尔维亚军工厂爆炸波及留院治疗",
+   "link": "https://news.cctv.com/2026/12/12/ARTIunYr9QjyR3I2ucLwHpHy261212.shtml",
+   "pub": "2026-12-12 20:03",
+   "source": "央视网"
+  },
+  {
+   "title": "医保惠民举措叠加发力 持续减轻百姓医药负担",
+   "link": "https://news.cctv.com/2026/12/12/ARTI8WZIz6v7EzWcoOIuwSqZ261212.shtml",
+   "pub": "2026-12-12 20:03",
+   "source": "央视网"
+  },
+  {
+   "title": "我国北斗产业应用规模持续拓展",
+   "link": "https://news.cctv.com/2026/12/12/ARTIly1cxF06CuWEf4yqRpUm261212.shtml",
+   "pub": "2026-12-12 20:03",
+   "source": "央视网"
+  },
   {
    "title": "各地重大工程扎实推进",
    "link": "https://news.cctv.com/2026/12/12/ARTIZkvOjt0iBh4hclXewfIw261212.shtml",
