@@ -1,8 +1,26 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 18:35",
+ "fetched": "2026-12-13 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "多部门会商调度重点地区重点领域低温雨雪冰冻灾害防范应对工作",
+   "link": "https://news.cctv.com/2026/12/13/ARTIBj2Kx8y680JDh1xpQQ5V261213.shtml",
+   "pub": "2026-12-13 18:47",
+   "source": "央视网"
+  },
+  {
+   "title": "低温蓝色预警：7省区部分地区日平均气温较历史同期偏低7℃以上",
+   "link": "https://news.cctv.com/2026/12/13/ARTI8OhFaqm6smWAMOREIbbX261213.shtml",
+   "pub": "2026-12-13 18:45",
+   "source": "央视网"
+  },
+  {
+   "title": "暴雪蓝色预警：8省区部分地区有大到暴雪 西藏云南局地有大暴雪",
+   "link": "https://news.cctv.com/2026/12/13/ARTIv8rhhBxtwfG4zXBkrg7e261213.shtml",
+   "pub": "2026-12-13 18:43",
+   "source": "央视网"
+  },
   {
    "title": "好一朵山茶花！一部“村剧”让“老手艺”重新被看见",
    "link": "https://news.cctv.com/2026/12/13/ARTInSUYWRNQVEUl3JtNoECd261213.shtml",
@@ -446,12 +464,6 @@
    "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747715.shtml",
    "pub": "2026-12-13 12:53",
    "source": "中国新闻网"
-  },
-  {
-   "title": "“为世界共同繁荣注入更多正能量”——访非盟委员会前副主席姆温查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747701.shtml",
-   "pub": "2026-12-13 12:53",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "北京专项整治网约车“臭车” 从只罚到奖惩并举 能否破解老难题？",
