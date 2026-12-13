@@ -1,8 +1,32 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 16:05",
+ "fetched": "2026-12-13 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "日作家：日本应正视侵略历史 承担责任",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747868.shtml",
+   "pub": "2026-12-13 16:24",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "聚焦G20之约：中国务实方案回应全球南方发展关切",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747866.shtml",
+   "pub": "2026-12-13 16:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "联合国前副秘书长：期待G20峰会推动合作共赢 中国绿色发展理念值得借鉴",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747862.shtml",
+   "pub": "2026-12-13 16:13",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "东北烈士纪念馆举行国家公祭日主题纪念活动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747837.shtml",
+   "pub": "2026-12-13 16:01",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "重庆两江新区：从“管理”走向“治理”，一字之差带来一城之变",
    "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747843.shtml",
@@ -484,12 +508,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "寻碑 守证",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747671.shtml",
-   "pub": "2026-12-13 11:06",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "一字之差，优惠力度更大！福建平潭主岛实施货物“一线”放开“二线”管住",
    "link": "https://news.cctv.com/2026/12/13/ARTIWO78awUWBVYEoQBDoUId261213.shtml",
    "pub": "2026-12-13 11:03",
@@ -524,12 +542,6 @@
    "link": "https://news.cctv.com/2026/12/13/ARTIh1MGNKRNmEKQZdLyRh2f261213.shtml",
    "pub": "2026-12-13 10:57",
    "source": "央视网"
-  },
-  {
-   "title": "写在第十三个国家公祭日到来之际",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747716.shtml",
-   "pub": "2026-12-13 10:56",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "军费五年大增54%还要减税？高市政权藏不住的功利算计",
