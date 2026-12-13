@@ -1,8 +1,68 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 20:35",
+ "fetched": "2026-12-13 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "提质增效，明年乡村特色产业将迎新发展",
+   "link": "https://news.cctv.com/2026/12/13/ARTI29Mm5l5xO8Vva8iUl7PM261213.shtml",
+   "pub": "2026-12-13 20:56",
+   "source": "央视网"
+  },
+  {
+   "title": "把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇",
+   "link": "https://news.cctv.com/2026/12/13/ARTIJ8gG5l5ktaTGxAQ7oMuR261213.shtml",
+   "pub": "2026-12-13 20:56",
+   "source": "央视网"
+  },
+  {
+   "title": "凝聚精神力量 奋进复兴征程——各地深入开展“强国复兴有我”群众性主题宣传教育活动",
+   "link": "https://news.cctv.com/2026/12/13/ARTIpLi06bxPxyqtgYnBCf9v261213.shtml",
+   "pub": "2026-12-13 20:55",
+   "source": "央视网"
+  },
+  {
+   "title": "六道白烟寄哀思 战鹰奋飞慰忠魂",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747990.shtml",
+   "pub": "2026-12-13 20:54",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "两岸音乐人聚首福州百年古厝共谱“海峡和鸣”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747987.shtml",
+   "pub": "2026-12-13 20:54",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "着力推动经济转型发展——论学习贯彻中央经济工作会议精神",
+   "link": "https://news.cctv.com/2026/12/13/ARTIvjFolk1QTbWA0g73BCrh261213.shtml",
+   "pub": "2026-12-13 20:54",
+   "source": "央视网"
+  },
+  {
+   "title": "湖南桃江“爱心奶奶”助学传暖 寒门学子有希望",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747985.shtml",
+   "pub": "2026-12-13 20:53",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "抬头看飞机，低头淘文创成第十六届中国航展“标准动作”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747979.shtml",
+   "pub": "2026-12-13 20:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "全国近500名植物爱好者齐聚广东丹霞山比拼野生植物辨认",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747982.shtml",
+   "pub": "2026-12-13 20:38",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "钟声：以真相守护历史，以正义捍卫和平",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747975.shtml",
+   "pub": "2026-12-13 20:35",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "南昌新四军军部旧址陈列馆开展国家公祭日悼念活动",
    "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747966.shtml",
@@ -538,12 +598,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "（乡村行·看振兴）福建沙县：“一院三堂”让留守老人暖胃又暖心",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747773.shtml",
-   "pub": "2026-12-13 13:14",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "中新网评：证人垂暮，记忆永存",
    "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747766.shtml",
    "pub": "2026-12-13 13:12",
@@ -556,34 +610,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "山海无界，爱意相通：中外新人广州南沙共赴水乡婚礼",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747758.shtml",
-   "pub": "2026-12-13 13:04",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "“维爱同行”公益行云南站：优质医疗资源下沉惠及当地群众",
    "link": "https://news.cctv.com/2026/12/13/ARTIGgdVqVaTNWBBXXfIpPlt261213.shtml",
    "pub": "2026-12-13 13:02",
    "source": "央视网"
-  },
-  {
-   "title": "广东森林防火线扎在基层 守好1.55亿亩林海",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747753.shtml",
-   "pub": "2026-12-13 13:00",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "安徽滁州打造阳明文化城市文旅IP",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747754.shtml",
-   "pub": "2026-12-13 13:00",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "寰宇平：锚定合作初心 笃行多边主义",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747717.shtml",
-   "pub": "2026-12-13 12:54",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "谋篇布局明年经济工作 领会这“六个重大问题”",
@@ -668,6 +698,12 @@
    "link": "https://news.cctv.com/2026/12/13/ARTIJmpvxA2nlU9tNczH4sQo261213.shtml",
    "pub": "2026-12-13 11:48",
    "source": "央视网"
+  },
+  {
+   "title": "从“蓝魔”到G20：多拉尔球场，将迎来“大场面”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747740.shtml",
+   "pub": "2026-12-13 11:46",
+   "source": "中国新闻网"
   },
   {
    "title": "“为世界共同繁荣注入更多正能量”",
@@ -847,7 +883,7 @@
    "title": "朝鲜官员严厉谴责日本扩军活动：冲击地区安全形势",
    "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747673.shtml",
    "pub": "2026-12-13 09:23",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "中东部将有大范围雨雪 贵州湖南等地有冻雨",
