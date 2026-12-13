@@ -1,8 +1,86 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 15:35",
+ "fetched": "2026-12-13 16:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "重庆两江新区：从“管理”走向“治理”，一字之差带来一城之变",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747843.shtml",
+   "pub": "2026-12-13 16:00",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "米其林入选餐厅主理人：冬蚝上市正当时，一口鲜达大湾区",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747846.shtml",
+   "pub": "2026-12-13 15:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "河南将连迎三轮雨雪天气 1.36万名应急力量严阵以待除雪保通",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747834.shtml",
+   "pub": "2026-12-13 15:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "黄河进入封河关键期",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747847.shtml",
+   "pub": "2026-12-13 15:56",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "封关近一年，境外旅客热“游”海南这片海",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747823.shtml",
+   "pub": "2026-12-13 15:46",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "G20峰会在即，世界期待中国声音",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747669.shtml",
+   "pub": "2026-12-13 15:45",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“洋创客”AI在中国",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747674.shtml",
+   "pub": "2026-12-13 15:45",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "让群众能就近看得上病、看得好病",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747668.shtml",
+   "pub": "2026-12-13 15:45",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "沈阳“九·一八”历史博物馆公祭悼念南京大屠杀死难者",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747819.shtml",
+   "pub": "2026-12-13 15:45",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "今年我国粮食再次实现高位增产 三个视角看一点四四万亿斤",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747666.shtml",
+   "pub": "2026-12-13 15:44",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "不止代步 中国新能源汽车拓展多元生活场景",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747820.shtml",
+   "pub": "2026-12-13 15:33",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "塞军工厂爆炸已致11死  20余名中方伤者无生命危险",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747822.shtml",
+   "pub": "2026-12-13 15:31",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“全美梁杰财纪念日”活动在美国约100个城市举行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747764.shtml",
+   "pub": "2026-12-13 15:29",
+   "source": "中国新闻网"
+  },
   {
    "title": "关于1937，两份独家“祭”忆",
    "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747821.shtml",
@@ -494,18 +572,6 @@
    "link": "https://news.cctv.com/2026/12/13/ARTIomzO36HOWwkdfVF0DE3H261213.shtml",
    "pub": "2026-12-13 10:16",
    "source": "央视网"
-  },
-  {
-   "title": "G20峰会举行在即，美国民众期待中美加强合作",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747672.shtml",
-   "pub": "2026-12-13 10:12",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "联！联！联！“鲲鹏”翼下话联合",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747667.shtml",
-   "pub": "2026-12-13 10:11",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "特朗普：梁杰财家属已抵美，将于18日参加葬礼",
