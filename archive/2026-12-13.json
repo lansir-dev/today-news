@@ -1,13 +1,67 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 19:35",
+ "fetched": "2026-12-13 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "全球网络安全事件频发 AI推高网络攻击风险",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747940.shtml",
+   "pub": "2026-12-13 19:55",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "把握主动 实干担当 奋力开创高质量发展新局面——中央经济工作会议精神引发热烈反响",
+   "link": "https://news.cctv.com/2026/12/13/ARTItmyrbQKKFLOuXKzqXRm4261213.shtml",
+   "pub": "2026-12-13 19:55",
+   "source": "央视网"
+  },
+  {
+   "title": "【新思想引领新征程】笃行多边主义 建设共同发展的公正世界",
+   "link": "https://news.cctv.com/2026/12/13/ARTIbaKdmX7XnDthspYJiXAQ261213.shtml",
+   "pub": "2026-12-13 19:49",
+   "source": "央视网"
+  },
+  {
+   "title": "三十而立的中国航展：展现体系格局 敞开合作大门",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747933.shtml",
+   "pub": "2026-12-13 19:42",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "（走进中国乡村）“中国鹤湖”畔空心村：候鸟衔来“生态饭碗”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747931.shtml",
+   "pub": "2026-12-13 19:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中广核浙江三澳核电项目2号机组首次并网发电",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747929.shtml",
+   "pub": "2026-12-13 19:37",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "莫言对谈刘震云、东西：在AI时代，作家应保留“人味”",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-13/10747926.shtml",
+   "pub": "2026-12-13 19:35",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“过日子课”缘何“圈粉”大学生",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747925.shtml",
+   "pub": "2026-12-13 19:31",
+   "source": "中国新闻网"
+  },
   {
    "title": "“四级翻译”热搜第一！月老牵红线、中国算盘等翻译，亮了",
    "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747924.shtml",
    "pub": "2026-12-13 19:28",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
+  },
+  {
+   "title": "乳制品、糕点面包、食用盐有新标准了，选购要点→",
+   "link": "https://www.chinanews.com.cn/life/2026/12-13/10747923.shtml",
+   "pub": "2026-12-13 19:24",
+   "source": "中国新闻网"
   },
   {
    "title": "两轮低温雨雪冰冻天气接连来袭，下周开启“冰冻周”！",
@@ -484,12 +538,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "（近观中国）从深圳到迈阿密，习近平再启多边之行",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747745.shtml",
-   "pub": "2026-12-13 12:54",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "谋篇布局明年经济工作 领会这“六个重大问题”",
    "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747715.shtml",
    "pub": "2026-12-13 12:53",
@@ -628,12 +676,6 @@
    "source": "央视网"
   },
   {
-   "title": "两岸电影交流“年终复盘”：台片引进大陆数量回升",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747719.shtml",
-   "pub": "2026-12-13 11:07",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "一字之差，优惠力度更大！福建平潭主岛实施货物“一线”放开“二线”管住",
    "link": "https://news.cctv.com/2026/12/13/ARTIWO78awUWBVYEoQBDoUId261213.shtml",
    "pub": "2026-12-13 11:03",
@@ -764,18 +806,6 @@
    "link": "https://news.cctv.com/2026/12/13/ARTI5RjXkjOKbxhm6GvYED2v261213.shtml",
    "pub": "2026-12-13 09:43",
    "source": "央视网"
-  },
-  {
-   "title": "加号有“渠道”，考证有“套路”？陪诊市场乱象仍存",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747679.shtml",
-   "pub": "2026-12-13 09:42",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "中东部雨雪冰冻天气持续影响 12月中旬大部气温将处于偏低状态",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747677.shtml",
-   "pub": "2026-12-13 09:31",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "朝鲜官员严厉谴责日本扩军活动：冲击地区安全形势",
