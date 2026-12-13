@@ -1,8 +1,50 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 14:35",
+ "fetched": "2026-12-13 15:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "天冷骑乘电动车 别让棉帽“顶替”头盔",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747804.shtml",
+   "pub": "2026-12-13 14:56",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "河北唐山市路北区发生2.2级地震，震源深度13千米",
+   "link": "https://news.cctv.com/2026/12/13/ARTIPzDiNiWw0mGnhCdZybPf261213.shtml",
+   "pub": "2026-12-13 14:53",
+   "source": "央视网"
+  },
+  {
+   "title": "航展“搭台”消费“唱戏” 展会流量就地转化成消费热潮",
+   "link": "https://news.cctv.com/2026/12/13/ARTIlVCRHm5tUCsZGc9GNAZY261213.shtml",
+   "pub": "2026-12-13 14:34",
+   "source": "央视网"
+  },
+  {
+   "title": "把握好“度”与“应对节奏” 农技人员支招科学管护蔬果防寒潮",
+   "link": "https://news.cctv.com/2026/12/13/ARTIm1NMqQqgu3h4QZqZQpwZ261213.shtml",
+   "pub": "2026-12-13 14:33",
+   "source": "央视网"
+  },
+  {
+   "title": "美丽中国行 | 一片片“海上森林”守着堤岸，护着鱼虾，也等着“远客”！",
+   "link": "https://news.cctv.com/2026/12/13/ARTIzRbF5WjL9dSPyLkWvf9a261213.shtml",
+   "pub": "2026-12-13 14:33",
+   "source": "央视网"
+  },
+  {
+   "title": "“六张网”，26万亿元！看懂，找到属于自己的机会！",
+   "link": "https://news.cctv.com/2026/12/13/ARTIpc4vJpioX6n1jJNW2MZ9261213.shtml",
+   "pub": "2026-12-13 14:33",
+   "source": "央视网"
+  },
+  {
+   "title": "多重确定性撑起能源保供底气 人民群众温暖过冬基础扎实",
+   "link": "https://news.cctv.com/2026/12/13/ARTITHnM6F9liEkDfcX6zs9B261213.shtml",
+   "pub": "2026-12-13 14:33",
+   "source": "央视网"
+  },
   {
    "title": "宁夏固原发布餐饮公共品牌IP 解锁六盘山地道风味",
    "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747798.shtml",
@@ -67,7 +109,7 @@
    "title": "美媒：特朗普称普京将线上参加G20峰会",
    "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747784.shtml",
    "pub": "2026-12-13 13:28",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "湖南芷江受降地获捐日军侵华铁证史料",
@@ -140,6 +182,12 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747745.shtml",
    "pub": "2026-12-13 12:54",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "谋篇布局明年经济工作 领会这“六个重大问题”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747715.shtml",
+   "pub": "2026-12-13 12:53",
+   "source": "中国新闻网"
   },
   {
    "title": "“为世界共同繁荣注入更多正能量”——访非盟委员会前副主席姆温查",
@@ -472,12 +520,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "国际社会热切期待习近平主席出席二十国集团领导人第二十一次峰会",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747659.shtml",
-   "pub": "2026-12-13 09:58",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "湖北房县：雪落火棘染冬韵",
    "link": "https://photo.cctv.com/2026/12/13/PHOA1EeM6cHluiIgc0oKscQJ261213.shtml",
    "pub": "2026-12-13 09:52",
@@ -488,6 +530,12 @@
    "link": "https://photo.cctv.com/2026/12/13/PHOAEYFS7Qq0yxXTjcLF80It261213.shtml",
    "pub": "2026-12-13 09:51",
    "source": "央视网"
+  },
+  {
+   "title": "（寻味中华丨技艺）千年窑火续“新柴”　淄博琉璃潮出圈",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-13/10747680.shtml",
+   "pub": "2026-12-13 09:45",
+   "source": "中国新闻网"
   },
   {
    "title": "扎龙雪地观鹤",
@@ -661,7 +709,7 @@
    "title": "全球有记录在世最长寿老人卡特哈姆离世 享年117岁",
    "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747648.shtml",
    "pub": "2026-12-13 05:58",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "2026年泰国登革热病例累计逾4万例 年末疫情防控压力持续",
