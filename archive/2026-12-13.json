@@ -1,8 +1,56 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 14:05",
- "note": "今日抓取",
+ "fetched": "2026-12-13 14:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "宁夏固原发布餐饮公共品牌IP 解锁六盘山地道风味",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747798.shtml",
+   "pub": "2026-12-13 14:23",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从“台前”到“幕后”，一位草原“90后”居委会主任的日常",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747794.shtml",
+   "pub": "2026-12-13 14:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "一趟慢火车“串起”十省份中华美味",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747792.shtml",
+   "pub": "2026-12-13 14:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "台青参加南京大屠杀死难者国家公祭仪式：为积攒和平力量不断“加一”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747791.shtml",
+   "pub": "2026-12-13 14:20",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "评论：操弄“脱钩断链”难阻两岸工商界合作",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747789.shtml",
+   "pub": "2026-12-13 14:19",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "梁杰财家属获募款已达1233万美元 募款网站捐助暂停",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747793.shtml",
+   "pub": "2026-12-13 14:14",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "菲律宾发生运钞车劫案",
+   "link": "https://news.cctv.com/2026/12/13/ARTI73eQyDzUcnVhZ247pbEQ261213.shtml",
+   "pub": "2026-12-13 14:06",
+   "source": "央视网"
+  },
+  {
+   "title": "狮子洋通道主桥猫道完成架设",
+   "link": "https://news.cctv.com/2026/12/13/ARTI6HYcYlSdI6mtasQCDCvW261213.shtml",
+   "pub": "2026-12-13 14:04",
+   "source": "央视网"
+  },
   {
    "title": "三部门调拨1.5万件中央救灾物资支持豫鄂湘低温雨雪冰冻救灾救助",
    "link": "https://news.cctv.com/2026/12/13/ARTI8wiVsrHCmsXRrrbLzAi5261213.shtml",
@@ -202,6 +250,12 @@
    "source": "央视网"
   },
   {
+   "title": "从“蓝魔”到G20：多拉尔球场，将迎来“大场面”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747740.shtml",
+   "pub": "2026-12-13 11:46",
+   "source": "中国新闻网·国内"
+  },
+  {
    "title": "“为世界共同繁荣注入更多正能量”",
    "link": "https://news.cctv.com/2026/12/13/ARTIMQOwXWqIHLwKou34OGdv261213.shtml",
    "pub": "2026-12-13 11:46",
@@ -212,12 +266,6 @@
    "link": "https://news.cctv.com/2026/12/13/ARTIbviiZrs1PzMVTkTGRJoR261213.shtml",
    "pub": "2026-12-13 11:46",
    "source": "央视网"
-  },
-  {
-   "title": "从“蓝魔”到G20：多拉尔球场，将迎来“大场面”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747740.shtml",
-   "pub": "2026-12-13 11:46",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "从深圳APEC到迈阿密G20：一朵三角梅的“双城记”",
@@ -262,16 +310,16 @@
    "source": "央视网"
   },
   {
-   "title": "从“练得好”到“教得好”，这场研修全面赋能！",
-   "link": "https://news.cctv.com/2026/12/13/ARTIrh6aEf59gnhYHwRfpIFo261213.shtml",
-   "pub": "2026-12-13 11:09",
-   "source": "央视网"
-  },
-  {
    "title": "罗伟章谈《四千里》：记住，是为了不让悲剧重演",
    "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747720.shtml",
    "pub": "2026-12-13 11:09",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从“练得好”到“教得好”，这场研修全面赋能！",
+   "link": "https://news.cctv.com/2026/12/13/ARTIrh6aEf59gnhYHwRfpIFo261213.shtml",
+   "pub": "2026-12-13 11:09",
+   "source": "央视网"
   },
   {
    "title": "两岸电影交流“年终复盘”：台片引进大陆数量回升",
