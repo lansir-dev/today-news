@@ -1,8 +1,26 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 13:35",
+ "fetched": "2026-12-13 14:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "三部门调拨1.5万件中央救灾物资支持豫鄂湘低温雨雪冰冻救灾救助",
+   "link": "https://news.cctv.com/2026/12/13/ARTI8wiVsrHCmsXRrrbLzAi5261213.shtml",
+   "pub": "2026-12-13 13:57",
+   "source": "央视网"
+  },
+  {
+   "title": "两部门继续联合发布设施农业雪灾和油菜冻害风险预警",
+   "link": "https://news.cctv.com/2026/12/13/ARTIu4dgPtn8qfwmLUK3tkj8261213.shtml",
+   "pub": "2026-12-13 13:34",
+   "source": "央视网"
+  },
+  {
+   "title": "美媒：特朗普称普京将线上参加G20峰会",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747784.shtml",
+   "pub": "2026-12-13 13:28",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "湖南芷江受降地获捐日军侵华铁证史料",
    "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747780.shtml",
@@ -452,12 +470,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747673.shtml",
    "pub": "2026-12-13 09:23",
    "source": "中国新闻网"
-  },
-  {
-   "title": "习言道｜G20峰会上，习近平曾提及这些关键词",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747654.shtml",
-   "pub": "2026-12-13 09:03",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "中东部将有大范围雨雪 贵州湖南等地有冻雨",
