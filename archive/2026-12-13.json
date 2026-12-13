@@ -1,8 +1,26 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 19:05",
+ "fetched": "2026-12-13 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "“四级翻译”热搜第一！月老牵红线、中国算盘等翻译，亮了",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747924.shtml",
+   "pub": "2026-12-13 19:28",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "两轮低温雨雪冰冻天气接连来袭，下周开启“冰冻周”！",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747922.shtml",
+   "pub": "2026-12-13 19:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
+   "link": "https://news.cctv.com/2026/12/13/ARTIFxSIg1iseIzrYplDCO6n261213.shtml",
+   "pub": "2026-12-13 19:14",
+   "source": "央视网"
+  },
   {
    "title": "多部门会商调度重点地区重点领域低温雨雪冰冻灾害防范应对工作",
    "link": "https://news.cctv.com/2026/12/13/ARTIBj2Kx8y680JDh1xpQQ5V261213.shtml",
@@ -31,7 +49,7 @@
    "title": "普京宣布：最新“萨尔马特”导弹已投入战斗值班",
    "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747908.shtml",
    "pub": "2026-12-13 18:17",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "中国“入世”25周年 | 跨越山海的不只货物 还有开放的中国与世界同行的承诺",
@@ -238,6 +256,12 @@
    "source": "中国新闻网·国内"
   },
   {
+   "title": "数字贸易国际合作城市法律服务平台在天津签约",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747828.shtml",
+   "pub": "2026-12-13 15:43",
+   "source": "中国新闻网"
+  },
+  {
    "title": "不止代步 中国新能源汽车拓展多元生活场景",
    "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747820.shtml",
    "pub": "2026-12-13 15:33",
@@ -283,6 +307,12 @@
    "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军",
    "link": "https://www.chinanews.com.cn/ty/2026/12-13/10747808.shtml",
    "pub": "2026-12-13 15:06",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "26万亿资金流向“六张网” 你的机会在哪里？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747807.shtml",
+   "pub": "2026-12-13 15:04",
    "source": "中国新闻网"
   },
   {
