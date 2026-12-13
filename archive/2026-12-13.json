@@ -1,8 +1,32 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 17:05",
+ "fetched": "2026-12-13 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "“南京大屠杀”正在日本消失",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747867.shtml",
+   "pub": "2026-12-13 17:22",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "湖北武汉：应对低温雨雪冰冻 学校实行弹性上下学必要时可停课",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747875.shtml",
+   "pub": "2026-12-13 17:18",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "回收废鹅毛自制羽绒服！医生：警惕“鹦鹉热”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747876.shtml",
+   "pub": "2026-12-13 17:10",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "台湾“九合一”选举花莲、云林验票结束",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747869.shtml",
+   "pub": "2026-12-13 16:56",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "从宁波到迈阿密：一个集装箱的跨洋之旅，藏着中美的“大生意”",
    "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747871.shtml",
@@ -475,12 +499,6 @@
    "title": "没有平原的贵州，为何遍地是“坝”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747728.shtml",
    "pub": "2026-12-13 11:29",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "医保惠民举措叠加发力 持续减轻百姓医药负担",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747725.shtml",
-   "pub": "2026-12-13 11:21",
    "source": "中国新闻网·国内"
   },
   {
