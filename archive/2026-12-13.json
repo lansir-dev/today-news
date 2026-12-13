@@ -1,8 +1,38 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 15:05",
+ "fetched": "2026-12-13 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "关于1937，两份独家“祭”忆",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747821.shtml",
+   "pub": "2026-12-13 15:24",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "北京西城：党建引领 靠前服务 助力经济高质量发展",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747816.shtml",
+   "pub": "2026-12-13 15:20",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "稳就业就是稳岗位、稳收入、稳预期",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747814.shtml",
+   "pub": "2026-12-13 15:15",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "各地重大工程扎实推进",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747810.shtml",
+   "pub": "2026-12-13 15:08",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军",
+   "link": "https://www.chinanews.com.cn/ty/2026/12-13/10747808.shtml",
+   "pub": "2026-12-13 15:06",
+   "source": "中国新闻网"
+  },
   {
    "title": "天冷骑乘电动车 别让棉帽“顶替”头盔",
    "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747804.shtml",
@@ -478,12 +508,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "南京大屠杀死难者国家公祭日：升国旗、下半旗仪式举行",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747689.shtml",
-   "pub": "2026-12-13 10:10",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "特朗普：梁杰财家属已抵美，将于18日参加葬礼",
    "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747686.shtml",
    "pub": "2026-12-13 10:03",
@@ -502,22 +526,10 @@
    "source": "央视网"
   },
   {
-   "title": "学习新语｜共创发展繁荣的美好未来",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747661.shtml",
-   "pub": "2026-12-13 09:59",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "塞尔维亚全国哀悼三天 军工厂爆炸事故已致11死1772伤",
    "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747683.shtml",
    "pub": "2026-12-13 09:59",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "天天学习｜国家公祭日：总书记这些话，字字千钧",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-13/10747662.shtml",
-   "pub": "2026-12-13 09:58",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "湖北房县：雪落火棘染冬韵",
