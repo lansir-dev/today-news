@@ -1,8 +1,56 @@
 {
  "day": "2026-12-13",
- "fetched": "2026-12-13 20:05",
+ "fetched": "2026-12-13 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "南昌新四军军部旧址陈列馆开展国家公祭日悼念活动",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747966.shtml",
+   "pub": "2026-12-13 20:19",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "侨乡腾冲市举行南京大屠杀死难者国家公祭日悼念活动",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747956.shtml",
+   "pub": "2026-12-13 20:18",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "干旱城市如何变绿？兰州探索从“增量”向“提质”转型",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747948.shtml",
+   "pub": "2026-12-13 20:14",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "设施农业助力冬季农产品稳产保供",
+   "link": "https://news.cctv.com/2026/12/13/ARTI4Fv0YnvU0ltgJiSmh6CV261213.shtml",
+   "pub": "2026-12-13 20:10",
+   "source": "央视网"
+  },
+  {
+   "title": "第十六届中国航展闭幕",
+   "link": "https://news.cctv.com/2026/12/13/ARTIQWLCJxRDxPdRJQDRArUB261213.shtml",
+   "pub": "2026-12-13 20:10",
+   "source": "央视网"
+  },
+  {
+   "title": "各地举行国家公祭日悼念活动",
+   "link": "https://news.cctv.com/2026/12/13/ARTItYnxiZVtWSeXttT1cpJv261213.shtml",
+   "pub": "2026-12-13 20:09",
+   "source": "央视网"
+  },
+  {
+   "title": "菲律宾坎拉翁火山连续发生两次喷发",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747937.shtml",
+   "pub": "2026-12-13 20:01",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "菲律宾发生2亿比索运钞车劫案 警方调查是否涉内部串通",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747932.shtml",
+   "pub": "2026-12-13 20:00",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "全球网络安全事件频发 AI推高网络攻击风险",
    "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747940.shtml",
@@ -610,12 +658,6 @@
    "source": "央视网"
   },
   {
-   "title": "降温雨雪频繁 田间作物如何科学管护？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747742.shtml",
-   "pub": "2026-12-13 11:54",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "国际人士瞩目中央经济工作会议为世界发展注入稳定性",
    "link": "https://news.cctv.com/2026/12/13/ARTIqtHFYozwllV0meIpm1T7261213.shtml",
    "pub": "2026-12-13 11:49",
@@ -662,12 +704,6 @@
    "link": "https://news.cctv.com/2026/12/13/ARTIB85bzIoXah1gj0P5gS00261213.shtml",
    "pub": "2026-12-13 11:14",
    "source": "央视网"
-  },
-  {
-   "title": "罗伟章谈《四千里》：记住，是为了不让悲剧重演",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747720.shtml",
-   "pub": "2026-12-13 11:09",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "从“练得好”到“教得好”，这场研修全面赋能！",
