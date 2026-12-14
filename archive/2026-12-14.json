@@ -1,8 +1,20 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 16:35",
+ "fetched": "2026-12-14 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国家安全生产应急救援中心调派队伍参与甘肃会宁5.8级地震抗震救灾工作",
+   "link": "https://news.cctv.com/2026/12/14/ARTIAVZwqo75G758Ov6iIVv8261214.shtml",
+   "pub": "2026-12-14 17:01",
+   "source": "央视网"
+  },
+  {
+   "title": "各地打好供电服务“组合拳” 迎“寒”而上守护群众用电可靠",
+   "link": "https://news.cctv.com/2026/12/14/ARTI2xWM7S9c65CXNc1DUT0u261214.shtml",
+   "pub": "2026-12-14 16:57",
+   "source": "央视网"
+  },
   {
    "title": "生活服务台 | 冬季雨雪天气行车 牢记安全行车六字诀",
    "link": "https://news.cctv.com/2026/12/14/ARTImSRLekUBUoyz19R8NvaT261214.shtml",
@@ -872,6 +884,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748068.shtml",
    "pub": "2026-12-14 07:50",
    "source": "中国新闻网"
+  },
+  {
+   "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+   "link": "https://news.cctv.com/2026/12/14/ARTI3QpcpCwwJHJrx2DcYuvi261214.shtml",
+   "pub": "2026-12-14 07:46",
+   "source": "央视网"
   },
   {
    "title": "特稿｜从APEC到G20，中国方案汇聚发展合力",
