@@ -1,8 +1,44 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 20:35",
+ "fetched": "2026-12-14 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "世界第一高坝！大渡河双江口水电站全容量投产",
+   "link": "https://news.cctv.com/2026/12/14/ARTIIPUVbmTuof166R9FPTEM261214.shtml",
+   "pub": "2026-12-14 21:32",
+   "source": "央视网"
+  },
+  {
+   "title": "中国证监会：全力守护资本市场安全稳定大局",
+   "link": "https://jingji.cctv.com/2026/12/14/ARTISoAa5krthipPWn7kcNmE261214.shtml",
+   "pub": "2026-12-14 21:25",
+   "source": "央视网"
+  },
+  {
+   "title": "商务部发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+   "link": "https://jingji.cctv.com/2026/12/14/ARTIQsxQCf9jNN9JSFWw27ch261214.shtml",
+   "pub": "2026-12-14 21:24",
+   "source": "央视网"
+  },
+  {
+   "title": "法国限制15岁以下未成年人使用社交媒体计划获欧委会放行",
+   "link": "https://news.cctv.com/2026/12/14/ARTI9jJQTY9fkdXYN45ypSqy261214.shtml",
+   "pub": "2026-12-14 21:19",
+   "source": "央视网"
+  },
+  {
+   "title": "泽连斯基称防空拦截弹供应再延迟 敦促美方兑现承诺",
+   "link": "https://news.cctv.com/2026/12/14/ARTIcbD7p5itTqFnVbtjVDdW261214.shtml",
+   "pub": "2026-12-14 21:17",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜打破边界、全链增值，读懂先进制造业的融合密码",
+   "link": "https://news.cctv.com/2026/12/14/ARTIUTsb4FWCLo53yv9SHMmb261214.shtml",
+   "pub": "2026-12-14 21:07",
+   "source": "央视网"
+  },
   {
    "title": "国家能源局协调指导开展甘肃会宁县5.8级地震抢修复电和供电保障工作",
    "link": "https://news.cctv.com/2026/12/14/ARTIqb5Xg8Qh4gTPwRZ8yOe1261214.shtml",
