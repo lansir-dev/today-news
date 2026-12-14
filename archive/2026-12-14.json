@@ -1,8 +1,74 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 14:35",
+ "fetched": "2026-12-14 15:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "我国载人深潜取得新突破",
+   "link": "https://news.cctv.com/2026/12/14/ARTIJaOJG8A005XhIQDqq443261214.shtml",
+   "pub": "2026-12-14 15:01",
+   "source": "央视网"
+  },
+  {
+   "title": "科斯塔、冯德莱恩发帖：很高兴同习近平主席会面，欧中保持持续对话至关重要",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748310.shtml",
+   "pub": "2026-12-14 14:56",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "河南发布社会治理蓝皮书 聚焦省域社会治理现代化",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748279.shtml",
+   "pub": "2026-12-14 14:55",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "习近平致电祝贺巴罗当选连任冈比亚总统",
+   "link": "https://news.cctv.com/2026/12/14/ARTIJNczmB2ZhkeAqqhUYHmh261214.shtml",
+   "pub": "2026-12-14 14:52",
+   "source": "央视网"
+  },
+  {
+   "title": "时政新闻眼丨G20迈阿密峰会外交启幕，习近平首日会晤三位欧洲政要",
+   "link": "https://news.cctv.com/2026/12/14/ARTIyJr5gMZUj19MKfYMvCNx261214.shtml",
+   "pub": "2026-12-14 14:51",
+   "source": "央视网"
+  },
+  {
+   "title": "国资委公布3户中央企业外部董事职务变动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748293.shtml",
+   "pub": "2026-12-14 14:50",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "19.5米高 哈尔滨音乐公园“网红大雪人”温暖回归",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748282.shtml",
+   "pub": "2026-12-14 14:45",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "大范围雨雪冰冻天气来袭 各地各部门以“动”制“冻”全力保通保供",
+   "link": "https://news.cctv.com/2026/12/14/ARTIOt83ksBLVSCVmgLam9FD261214.shtml",
+   "pub": "2026-12-14 14:45",
+   "source": "央视网"
+  },
+  {
+   "title": "哈尔滨：网红大雪人回归 游客扎堆打卡",
+   "link": "https://photo.cctv.com/2026/12/14/PHOAQxtu51xIXXU8VOVKqJsv261214.shtml",
+   "pub": "2026-12-14 14:39",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗称摧毁美军在科威特一处无人机通信中心",
+   "link": "https://news.cctv.com/2026/12/14/ARTIfQG6BKTL3HSK5kpVQGPQ261214.shtml",
+   "pub": "2026-12-14 14:38",
+   "source": "央视网"
+  },
+  {
+   "title": "加强调度 保障甘肃会宁地震灾区油品供应",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748296.shtml",
+   "pub": "2026-12-14 14:31",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "中国气象局启动地震灾害气象服务保障特别工作状态",
    "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748291.shtml",
@@ -430,6 +496,12 @@
    "source": "中国新闻网·国内"
   },
   {
+   "title": "农业农村部部署推进应对超强厄尔尼诺夺农业丰收行动",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748136.shtml",
+   "pub": "2026-12-14 10:42",
+   "source": "中国新闻网"
+  },
+  {
    "title": "商务部就将德国辛德豪瑟材料有限公司移出出口管制管控名单答记者问",
    "link": "https://news.cctv.com/2026/12/14/ARTIAt14fe3z4YM5qeqGKSpQ261214.shtml",
    "pub": "2026-12-14 10:39",
@@ -598,18 +670,6 @@
    "source": "央视网"
   },
   {
-   "title": "租赁网约车，维权有点难",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748097.shtml",
-   "pub": "2026-12-14 09:30",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "中央气象台同时发布暴雪冰冻低温大风预警 陕鄂湘等地有大到暴雪",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748084.shtml",
-   "pub": "2026-12-14 09:27",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "“千里传信”毫秒级，靠什么？",
    "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748096.shtml",
    "pub": "2026-12-14 09:26",
@@ -662,12 +722,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748081.shtml",
    "pub": "2026-12-14 08:36",
    "source": "中国新闻网"
-  },
-  {
-   "title": "中卢媒体圆桌会在基加利举行",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748079.shtml",
-   "pub": "2026-12-14 08:27",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "一场跨越20年的教育接力",
