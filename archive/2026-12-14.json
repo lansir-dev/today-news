@@ -1,8 +1,14 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 15:05",
+ "fetched": "2026-12-14 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平致电祝贺巴罗当选连任冈比亚总统",
+   "link": "https://news.cctv.com/2026/12/14/ARTIYrHzzrgc4vmQMjDm5e2w261214.shtml",
+   "pub": "2026-12-14 15:27",
+   "source": "央视网"
+  },
   {
    "title": "我国载人深潜取得新突破",
    "link": "https://news.cctv.com/2026/12/14/ARTIJaOJG8A005XhIQDqq443261214.shtml",
