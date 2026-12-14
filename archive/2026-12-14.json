@@ -1,8 +1,26 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 19:35",
+ "fetched": "2026-12-14 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "共建“一带一路”国家能源合作成果丰硕",
+   "link": "https://news.cctv.com/2026/12/14/ARTISf68yqUVtU8UrEYPRmXq261214.shtml",
+   "pub": "2026-12-14 20:01",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电",
+   "link": "https://news.cctv.com/2026/12/14/ARTIwxDQ9JYQqwQ8pb53qxER261214.shtml",
+   "pub": "2026-12-14 19:34",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平致电祝贺巴罗当选连任冈比亚总统",
+   "link": "https://news.cctv.com/2026/12/14/ARTIgFamVQxQewgoayrHMvit261214.shtml",
+   "pub": "2026-12-14 19:32",
+   "source": "央视网"
+  },
   {
    "title": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
    "link": "https://news.cctv.com/2026/12/14/ARTIkPMfrm9DyFyuZzUevPAB261214.shtml",
