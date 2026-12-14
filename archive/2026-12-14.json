@@ -1,8 +1,26 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 12:05",
+ "fetched": "2026-12-14 12:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国务院抗震救灾指挥部、应急管理部将国家地震灾害应急响应提升至二级",
+   "link": "https://news.cctv.com/2026/12/14/ARTIHDjLepjTFfaLFukYOzmh261214.shtml",
+   "pub": "2026-12-14 12:24",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁发生5.8级地震 震区江河水情平稳",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748216.shtml",
+   "pub": "2026-12-14 12:09",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "甘肃会宁5.8级地震 消防救援队伍已救出12人",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748214.shtml",
+   "pub": "2026-12-14 12:06",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电",
    "link": "https://news.cctv.com/2026/12/14/ARTIgZ8XV5jBkE9ZuU184Kep261214.shtml",
@@ -112,7 +130,7 @@
    "source": "央视网"
   },
   {
-   "title": "甘肃张掖：长城烽燧与双子座流星雨同框",
+   "title": "长城烽燧与双子座流星雨同框",
    "link": "https://photo.cctv.com/2026/12/14/PHOAJdf0MvWrjLUPwB3tPcxx261214.shtml",
    "pub": "2026-12-14 11:21",
    "source": "央视网"
@@ -494,12 +512,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748081.shtml",
    "pub": "2026-12-14 08:36",
    "source": "中国新闻网"
-  },
-  {
-   "title": "讨薪遇上“老赖”，辛苦钱如何要回",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748080.shtml",
-   "pub": "2026-12-14 08:35",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "中卢媒体圆桌会在基加利举行",
