@@ -1,8 +1,86 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 10:35",
+ "fetched": "2026-12-14 11:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "驳斥传言 伊拉克称无意退出欧佩克",
+   "link": "https://news.cctv.com/2026/12/14/ARTI4hHdnB5r3KYesqhUCAmd261214.shtml",
+   "pub": "2026-12-14 10:48",
+   "source": "央视网"
+  },
+  {
+   "title": "韩国前行政安全部长李祥敏涉紧急戒严案终审获刑9年",
+   "link": "https://news.cctv.com/2026/12/14/ARTI2BPud1cSViyQcyQCBjLV261214.shtml",
+   "pub": "2026-12-14 10:46",
+   "source": "央视网"
+  },
+  {
+   "title": "联合国特使呼吁苏丹冲突方尽快达成人道主义停火",
+   "link": "https://news.cctv.com/2026/12/14/ARTI7UiFZgRQw1z5GcFZFpAA261214.shtml",
+   "pub": "2026-12-14 10:46",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁5.8级地震已致甘肃37人、宁夏2人遇难",
+   "link": "https://news.cctv.com/2026/12/14/ARTIVxmq9DbXjPtm5K9G3lv6261214.shtml",
+   "pub": "2026-12-14 10:46",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁发生5.8级地震 两部门启动国家地震灾害三级应急响应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748149.shtml",
+   "pub": "2026-12-14 10:43",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "商务部就将德国辛德豪瑟材料有限公司移出出口管制管控名单答记者问",
+   "link": "https://news.cctv.com/2026/12/14/ARTIAt14fe3z4YM5qeqGKSpQ261214.shtml",
+   "pub": "2026-12-14 10:39",
+   "source": "央视网"
+  },
+  {
+   "title": "第十六届中国航展闭幕 签约总额约2980亿元",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748125.shtml",
+   "pub": "2026-12-14 10:37",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "从百克到百公斤——法国民众与大熊猫双胞胎的五年情缘",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748122.shtml",
+   "pub": "2026-12-14 10:36",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "暴雪黄色预警：湖北西藏云南等地局部地区有大暴雪",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748147.shtml",
+   "pub": "2026-12-14 10:36",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "核动力潜艇 高超音速导弹：日本军事扩张野心昭然若揭",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748118.shtml",
+   "pub": "2026-12-14 10:35",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "一展三区，中国航展已远不止是航展",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748124.shtml",
+   "pub": "2026-12-14 10:33",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "在东京，听见南京大屠杀幸存者的证言",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748116.shtml",
+   "pub": "2026-12-14 10:32",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "拾光纪·习主席抵达迈阿密，各方期待在G20上聆听中国方案",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748088.shtml",
+   "pub": "2026-12-14 10:31",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "涨军费还要减税 高市政权“既要又要”藏不住功利算计",
    "link": "https://news.cctv.com/2026/12/14/ARTISKUrdzzTIxhjpWdyrFjB261214.shtml",
@@ -14,6 +92,12 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748113.shtml",
    "pub": "2026-12-14 10:28",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "时习之丨“继续做完善全球治理、推动历史进步的力量”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748089.shtml",
+   "pub": "2026-12-14 10:26",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "26万亿元流向“六张网”，大工程里找到你我的机会",
