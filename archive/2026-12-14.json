@@ -1,8 +1,50 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 14:05",
+ "fetched": "2026-12-14 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国气象局启动地震灾害气象服务保障特别工作状态",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748291.shtml",
+   "pub": "2026-12-14 14:29",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "整治职业技能评价“包过”“代考”等乱象 国家出手了",
+   "link": "https://news.cctv.com/2026/12/14/ARTIp402iPg1JFZwTiA905Xp261214.shtml",
+   "pub": "2026-12-14 14:21",
+   "source": "央视网"
+  },
+  {
+   "title": "气温坐上“过山车”，这是否与厄尔尼诺有关？来看专家分析",
+   "link": "https://news.cctv.com/2026/12/14/ARTIG5rIXS4fUSHJg8P5Q6T3261214.shtml",
+   "pub": "2026-12-14 14:19",
+   "source": "央视网"
+  },
+  {
+   "title": "胡塞武装称沙特主导联军空袭也门一医院 致6死9伤",
+   "link": "https://news.cctv.com/2026/12/14/ARTIRMY7u7sxkQas6Zf2k8jW261214.shtml",
+   "pub": "2026-12-14 14:17",
+   "source": "央视网"
+  },
+  {
+   "title": "更好统筹发展和安全——论学习贯彻中央经济工作会议精神",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748242.shtml",
+   "pub": "2026-12-14 14:12",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国家发展改革委安排1亿元支持甘肃会宁5.8级地震灾害灾后应急恢复",
+   "link": "https://news.cctv.com/2026/12/14/ARTIGqex8jEQs3RYsa0Jam3I261214.shtml",
+   "pub": "2026-12-14 14:07",
+   "source": "央视网"
+  },
+  {
+   "title": "“大国工程”双江口水电站实现全容量投产 将优质绿电送达千家万户",
+   "link": "https://news.cctv.com/2026/12/14/ARTIUDSxPwOKsKYK8tykgEAr261214.shtml",
+   "pub": "2026-12-14 14:03",
+   "source": "央视网"
+  },
   {
    "title": "国家发展改革委紧急安排1亿元中央预算内投资支持甘肃会宁5.8级地震灾害灾后应急恢复",
    "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748260.shtml",
@@ -670,6 +712,12 @@
    "source": "央视网"
   },
   {
+   "title": "从街头小吃到漂洋过海！谁悄悄占领了中国人的早餐桌？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748068.shtml",
+   "pub": "2026-12-14 07:50",
+   "source": "中国新闻网"
+  },
+  {
    "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
    "link": "https://news.cctv.com/2026/12/14/ARTI3QpcpCwwJHJrx2DcYuvi261214.shtml",
    "pub": "2026-12-14 07:46",
@@ -820,12 +868,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "新华图讯｜习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748039.shtml",
-   "pub": "2026-12-14 03:22",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "深入推进“人工智能+”行动！2027年应用普及率将超70%→",
    "link": "https://news.cctv.com/2026/12/14/ARTI4zfR4miNiQbmIEbuIvce261213.shtml",
    "pub": "2026-12-14 02:07",
@@ -854,12 +896,6 @@
    "link": "https://news.cctv.com/2026/12/14/ARTIqmoLqE5B0eO9rdssTJLF261214.shtml",
    "pub": "2026-12-14 01:19",
    "source": "央视网"
-  },
-  {
-   "title": "新华图讯｜习近平抵达迈阿密",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748030.shtml",
-   "pub": "2026-12-14 01:16",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "如何推进“四个农业” 三位院士用科研实践作答",
