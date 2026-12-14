@@ -1,8 +1,20 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 17:35",
+ "fetched": "2026-12-14 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "交通运输部启动公路交通突发事件三级应急响应",
+   "link": "https://news.cctv.com/2026/12/14/ARTIlsRVKUJrcLdH5nvUBzuJ261214.shtml",
+   "pub": "2026-12-14 17:45",
+   "source": "央视网"
+  },
+  {
+   "title": "会宁5.8级地震已造成62人遇难",
+   "link": "https://news.cctv.com/2026/12/14/ARTIsr8us8rmg7NWhQ6beEpe261214.shtml",
+   "pub": "2026-12-14 17:35",
+   "source": "央视网"
+  },
   {
    "title": "时政微周刊丨总书记的一周（12月7日—12月13日）",
    "link": "https://news.cctv.com/2026/12/14/ARTIk6KCe5LY08B8aCyh9GVD261214.shtml",
