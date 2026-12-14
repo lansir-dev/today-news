@@ -1,8 +1,56 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 16:05",
+ "fetched": "2026-12-14 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "生活服务台 | 冬季雨雪天气行车 牢记安全行车六字诀",
+   "link": "https://news.cctv.com/2026/12/14/ARTImSRLekUBUoyz19R8NvaT261214.shtml",
+   "pub": "2026-12-14 16:32",
+   "source": "央视网"
+  },
+  {
+   "title": "外贸数据有力驳斥所谓中国“只卖不买”论调 外交部回应",
+   "link": "https://news.cctv.com/2026/12/14/ARTIn89rJKoEDokzW4C3K55s261214.shtml",
+   "pub": "2026-12-14 16:22",
+   "source": "央视网"
+  },
+  {
+   "title": "文化中国行·校馆弦歌 | 赓续报国初心 把学问做到国家需要的地方",
+   "link": "https://news.cctv.com/2026/12/14/ARTIWIOBNN1sDePVsPM5ottv261214.shtml",
+   "pub": "2026-12-14 16:21",
+   "source": "央视网"
+  },
+  {
+   "title": "市场监管总局集中纠治限制商品要素自由流动卡点堵点问题",
+   "link": "https://news.cctv.com/2026/12/14/ARTIzrfG4i5WiPtFJdAO1vky261214.shtml",
+   "pub": "2026-12-14 16:15",
+   "source": "央视网"
+  },
+  {
+   "title": "财政部、海关总署、税务总局有关司负责人就调整消费税征收环节等有关事项答记者问",
+   "link": "https://news.cctv.com/2026/12/14/ARTIquAwfDiJTyETJvyjMIZE261214.shtml",
+   "pub": "2026-12-14 16:12",
+   "source": "央视网"
+  },
+  {
+   "title": "明年1月1日起 我国调整部分消费税征收环节、税目、税率",
+   "link": "https://news.cctv.com/2026/12/14/ARTIQB6xqZ1iZpHGPxfEwVvx261214.shtml",
+   "pub": "2026-12-14 16:08",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗警方称捣毁一个从事军用级武器运输与非法销售的团伙",
+   "link": "https://news.cctv.com/2026/12/14/ARTIHvUTsPz9EgqD8AIVA5Ok261214.shtml",
+   "pub": "2026-12-14 16:02",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平会见德国总理默茨",
+   "link": "https://news.cctv.com/2026/12/14/ARTIN2KcmJGpo8ye6tY7e4FV261214.shtml",
+   "pub": "2026-12-14 16:02",
+   "source": "央视网"
+  },
   {
    "title": "科威特谴责伊朗无人机袭击 警告局势“危险升级”",
    "link": "https://news.cctv.com/2026/12/14/ARTIfsPyKufV2xxoTKHHJVFc261214.shtml",
@@ -824,12 +872,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748068.shtml",
    "pub": "2026-12-14 07:50",
    "source": "中国新闻网"
-  },
-  {
-   "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
-   "link": "https://news.cctv.com/2026/12/14/ARTI3QpcpCwwJHJrx2DcYuvi261214.shtml",
-   "pub": "2026-12-14 07:46",
-   "source": "央视网"
   },
   {
    "title": "特稿｜从APEC到G20，中国方案汇聚发展合力",
