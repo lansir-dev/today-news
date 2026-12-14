@@ -1,8 +1,74 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 11:35",
+ "fetched": "2026-12-14 12:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电",
+   "link": "https://news.cctv.com/2026/12/14/ARTIgZ8XV5jBkE9ZuU184Kep261214.shtml",
+   "pub": "2026-12-14 12:03",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁县5.8级地震 | 多方力量驰援震中 各项救援工作紧张有序展开",
+   "link": "https://news.cctv.com/2026/12/14/ARTIAHrfepeqFWfugfc2Y2vr261214.shtml",
+   "pub": "2026-12-14 12:00",
+   "source": "央视网"
+  },
+  {
+   "title": "老挝国家主席：老中铁路开启老挝历史新篇章",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748212.shtml",
+   "pub": "2026-12-14 11:57",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“中国味道”美食文化体验活动在韩国首尔举办",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748191.shtml",
+   "pub": "2026-12-14 11:50",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“读书不如当主播”？别让流量幻象遮蔽未成年人求学本心",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748211.shtml",
+   "pub": "2026-12-14 11:47",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "习言道｜中国不是欧洲所面临问题的制造者，而是可以帮助欧洲解决问题、应对挑战的同路人",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748193.shtml",
+   "pub": "2026-12-14 11:44",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "大学英语四、六级考题话题刷屏网络，学科专家给出备考建议",
+   "link": "https://www.chinanews.com.cn/edu/2026/12-14/10748190.shtml",
+   "pub": "2026-12-14 11:40",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "甘肃会宁对通往震中区域道路实施交通管制",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748209.shtml",
+   "pub": "2026-12-14 11:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "七三一部队罪行档案公布 日军侵华的滔天罪行再添铁证",
+   "link": "https://news.cctv.com/2026/12/14/ARTI22yyS8ohp6v217yyIA9H261214.shtml",
+   "pub": "2026-12-14 11:38",
+   "source": "央视网"
+  },
+  {
+   "title": "哈马斯：以色列新外长涉加沙言论意在“洗白”罪行",
+   "link": "https://news.cctv.com/2026/12/14/ARTIG5iAiPJ7iiv4RnGxN6e9261214.shtml",
+   "pub": "2026-12-14 11:34",
+   "source": "央视网"
+  },
+  {
+   "title": "迈阿密静待G20峰会时刻",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748120.shtml",
+   "pub": "2026-12-14 11:30",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "甘肃、宁夏各预拨2000万元应对抗震应急救灾",
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748202.shtml",
@@ -14,6 +80,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748129.shtml",
    "pub": "2026-12-14 11:29",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "视频丨促进共同发展 完善全球治理——国际人士期待习近平主席出席二十国集团领导人第二十一次峰会",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748162.shtml",
+   "pub": "2026-12-14 11:27",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "内蒙古克什克腾旗：乌兰布统草原冬日雪原风光",
@@ -70,7 +142,7 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "昆明：水杉湿地景如画",
+   "title": "甘肃临泽：冬日徒步健身赏景悦身心",
    "link": "https://photo.cctv.com/2026/12/14/PHOAdSsCrQ3VTy0l6zImnEaP261214.shtml",
    "pub": "2026-12-14 11:15",
    "source": "央视网"
@@ -307,7 +379,7 @@
    "title": "织密基层医疗网 “15分钟服务圈”不仅可达而且可靠",
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748106.shtml",
    "pub": "2026-12-14 09:46",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
@@ -412,6 +484,12 @@
    "source": "央视网"
   },
   {
+   "title": "多部门部署明年经济工作重点，信息量大→",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748082.shtml",
+   "pub": "2026-12-14 08:44",
+   "source": "中国新闻网"
+  },
+  {
    "title": "复合业态经营场所违规接纳未成年人，该由谁来管？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748081.shtml",
    "pub": "2026-12-14 08:36",
@@ -442,24 +520,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "“挂不到号”“配不到药”窗口，让患者少跑空",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748077.shtml",
-   "pub": "2026-12-14 08:17",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "没有物业，小区公共账怎么管？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748076.shtml",
-   "pub": "2026-12-14 08:15",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "已成功救出数名被困群众 甘肃会宁地震搜救工作全面展开",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748071.shtml",
-   "pub": "2026-12-14 08:08",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "大国外交进行时丨习近平会见德国总理默茨",
    "link": "https://news.cctv.com/2026/12/14/ARTIPo6yiIq65Jchi9cuPo1T261214.shtml",
    "pub": "2026-12-14 08:03",
@@ -488,12 +548,6 @@
    "link": "https://news.cctv.com/2026/12/14/ARTIWrdUbGE4UsPDgWZe8jXx261214.shtml",
    "pub": "2026-12-14 07:59",
    "source": "央视网"
-  },
-  {
-   "title": "从街头小吃到漂洋过海！谁悄悄占领了中国人的早餐桌？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748068.shtml",
-   "pub": "2026-12-14 07:50",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
