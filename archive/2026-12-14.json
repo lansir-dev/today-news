@@ -1,8 +1,20 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 10:30",
+ "fetched": "2026-12-14 10:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "涨军费还要减税 高市政权“既要又要”藏不住功利算计",
+   "link": "https://news.cctv.com/2026/12/14/ARTISKUrdzzTIxhjpWdyrFjB261214.shtml",
+   "pub": "2026-12-14 10:29",
+   "source": "央视网"
+  },
+  {
+   "title": "日媒：历史责任不容淡化 举债扩军不可取",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748113.shtml",
+   "pub": "2026-12-14 10:28",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "26万亿元流向“六张网”，大工程里找到你我的机会",
    "link": "https://news.cctv.com/2026/12/14/ARTICEorN3oDqevkGcVUCJA7261214.shtml",
@@ -14,6 +26,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748128.shtml",
    "pub": "2026-12-14 10:22",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "AI漫剧爆火：有人为圆梦卖房，有人三个月就得转型",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-14/10748126.shtml",
+   "pub": "2026-12-14 10:21",
+   "source": "中国新闻网"
   },
   {
    "title": "中消协：警惕企业制造“甲醛焦虑”诱导消费",
