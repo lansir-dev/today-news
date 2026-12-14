@@ -1,8 +1,20 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 17:05",
+ "fetched": "2026-12-14 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "时政微周刊丨总书记的一周（12月7日—12月13日）",
+   "link": "https://news.cctv.com/2026/12/14/ARTIk6KCe5LY08B8aCyh9GVD261214.shtml",
+   "pub": "2026-12-14 17:29",
+   "source": "央视网"
+  },
+  {
+   "title": "首批中央救灾物资运抵甘肃会宁地震灾区",
+   "link": "https://news.cctv.com/2026/12/14/ARTIJob8VArnP4Qo7fz2f5zz261214.shtml",
+   "pub": "2026-12-14 17:04",
+   "source": "央视网"
+  },
   {
    "title": "国家安全生产应急救援中心调派队伍参与甘肃会宁5.8级地震抗震救灾工作",
    "link": "https://news.cctv.com/2026/12/14/ARTIAVZwqo75G758Ov6iIVv8261214.shtml",
@@ -10,7 +22,7 @@
    "source": "央视网"
   },
   {
-   "title": "各地打好供电服务“组合拳” 迎“寒”而上守护群众用电可靠",
+   "title": "各地打好供电服务“组合拳” 迎“寒”而上保障群众用电可靠",
    "link": "https://news.cctv.com/2026/12/14/ARTI2xWM7S9c65CXNc1DUT0u261214.shtml",
    "pub": "2026-12-14 16:57",
    "source": "央视网"
