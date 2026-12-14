@@ -1,8 +1,38 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 22:05",
+ "fetched": "2026-12-14 22:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "三价流感疫苗覆盖当前流行的流感病毒株",
+   "link": "https://news.cctv.com/2026/12/14/ARTIvMo0cMLarS73QEnqeF6o261214.shtml",
+   "pub": "2026-12-14 22:18",
+   "source": "央视网"
+  },
+  {
+   "title": "11月金融数据出炉，释放哪些信号",
+   "link": "https://jingji.cctv.com/2026/12/14/ARTIIfcx9sf0NV5NQwzq5QRz261214.shtml",
+   "pub": "2026-12-14 22:14",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁震后第一夜，救治、安置、保障情况如何？发布会最新通报",
+   "link": "https://news.cctv.com/2026/12/14/ARTI3YOuZzxD7YcEgCrkW72l261214.shtml",
+   "pub": "2026-12-14 22:11",
+   "source": "央视网"
+  },
+  {
+   "title": "全国社会保障基金理事会：充分发挥社保基金长期资本和耐心资本作用",
+   "link": "https://jingji.cctv.com/2026/12/14/ARTISdvKMgiVZzoGP7rYrCxJ261214.shtml",
+   "pub": "2026-12-14 22:07",
+   "source": "央视网"
+  },
+  {
+   "title": "俄国防部宣布将在年末及年初传统节日及新年期间临时停火",
+   "link": "https://news.cctv.com/2026/12/14/ARTIPPdJpZdXWNB4gJT322hZ261214.shtml",
+   "pub": "2026-12-14 22:03",
+   "source": "央视网"
+  },
   {
    "title": "中央组织部从代中央管理党费中划拨7000万元用于支持甘肃、宁夏2省区抗震救灾工作",
    "link": "https://news.cctv.com/2026/12/14/ARTIdC7U7AqLzQDUS9abH7X6261214.shtml",
