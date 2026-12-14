@@ -1,8 +1,20 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 20:05",
+ "fetched": "2026-12-14 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国家能源局协调指导开展甘肃会宁县5.8级地震抢修复电和供电保障工作",
+   "link": "https://news.cctv.com/2026/12/14/ARTIqb5Xg8Qh4gTPwRZ8yOe1261214.shtml",
+   "pub": "2026-12-14 20:28",
+   "source": "央视网"
+  },
+  {
+   "title": "我国加速推进人工智能赋能科学研究",
+   "link": "https://news.cctv.com/2026/12/14/ARTI5JZWny1JGgBGj9RTsuOj261214.shtml",
+   "pub": "2026-12-14 20:06",
+   "source": "央视网"
+  },
   {
    "title": "共建“一带一路”国家能源合作成果丰硕",
    "link": "https://news.cctv.com/2026/12/14/ARTISf68yqUVtU8UrEYPRmXq261214.shtml",
