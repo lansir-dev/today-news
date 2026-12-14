@@ -1,8 +1,44 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 12:35",
+ "fetched": "2026-12-14 13:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "会宁5.8级地震已致61人遇难、百余人受伤",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748230.shtml",
+   "pub": "2026-12-14 12:58",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "不断提升新时代全民国防教育的科学化、制度化、规范化水平——中央宣传部、中央军委国防动员部负责人就《新时代全民国防教育大纲》答记者问",
+   "link": "https://news.cctv.com/2026/12/14/ARTIuexdO9rPHprroR4zMDRn261214.shtml",
+   "pub": "2026-12-14 12:54",
+   "source": "央视网"
+  },
+  {
+   "title": "以康养赋能精致城市 第五届人民康养大会在威海举办",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748225.shtml",
+   "pub": "2026-12-14 12:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "甘肃会宁发生5.8级地震 青海消防增援赶赴震中",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748224.shtml",
+   "pub": "2026-12-14 12:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "印度西孟加拉邦一煤矿发生爆炸 2人死亡50余人被困",
+   "link": "https://news.cctv.com/2026/12/14/ARTIRPRV6CQmTawQG33Guw62261214.shtml",
+   "pub": "2026-12-14 12:38",
+   "source": "央视网"
+  },
+  {
+   "title": "中共中央宣传部、中央军委国防动员部印发《新时代全民国防教育大纲》",
+   "link": "https://news.cctv.com/2026/12/14/ARTI5DDzPLZhcYiILVJ8PwKd261214.shtml",
+   "pub": "2026-12-14 12:35",
+   "source": "央视网"
+  },
   {
    "title": "国务院抗震救灾指挥部、应急管理部将国家地震灾害应急响应提升至二级",
    "link": "https://news.cctv.com/2026/12/14/ARTIHDjLepjTFfaLFukYOzmh261214.shtml",
@@ -482,18 +518,6 @@
    "link": "https://news.cctv.com/2026/12/14/ARTITZFx8PAeDIc6RWZ93ICF261214.shtml",
    "pub": "2026-12-14 09:14",
    "source": "央视网"
-  },
-  {
-   "title": "甘肃5.8级地震已造成66人受伤 医疗救治全面展开",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748091.shtml",
-   "pub": "2026-12-14 09:12",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "甘肃白银市会宁县发生5.8级地震 两部门派出工作组赶赴震区指导抗震救灾工作",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748090.shtml",
-   "pub": "2026-12-14 09:10",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "低温雨雪冰冻天气来袭 各地多措并举保障“出行+民生”",
