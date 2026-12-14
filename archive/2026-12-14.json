@@ -1,8 +1,44 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 19:05",
+ "fetched": "2026-12-14 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
+   "link": "https://news.cctv.com/2026/12/14/ARTIkPMfrm9DyFyuZzUevPAB261214.shtml",
+   "pub": "2026-12-14 19:30",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平会见德国总理默茨",
+   "link": "https://news.cctv.com/2026/12/14/ARTI9mJ0nT4jNk8bxYnCscRV261214.shtml",
+   "pub": "2026-12-14 19:27",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+   "link": "https://news.cctv.com/2026/12/14/ARTIt4ngL8FHztj5mJLnDPJx261214.shtml",
+   "pub": "2026-12-14 19:20",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
+   "link": "https://news.cctv.com/2026/12/14/ARTIqb1LGnZlEXYabgG9aPeB261214.shtml",
+   "pub": "2026-12-14 19:18",
+   "source": "央视网"
+  },
+  {
+   "title": "国家卫生健康委迅速支持开展会宁5.8级地震医疗救治工作",
+   "link": "https://news.cctv.com/2026/12/14/ARTIKQ7FIlsugt95hEW7Feqd261214.shtml",
+   "pub": "2026-12-14 19:10",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗军队称第四艘油轮在霍尔木兹海峡以东起火",
+   "link": "https://news.cctv.com/2026/12/14/ARTIyYWoBTDNx6xsgbOFtVn9261214.shtml",
+   "pub": "2026-12-14 19:06",
+   "source": "央视网"
+  },
   {
    "title": "中国足协：坚决抵制“饭圈文化”侵入足球领域",
    "link": "https://news.cctv.com/2026/12/14/ARTIbUOiTA7KqucXTKIiJgX7261214.shtml",
