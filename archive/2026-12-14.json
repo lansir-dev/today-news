@@ -1,8 +1,14 @@
 {
  "day": "2026-12-14",
- "fetched": "2026-12-14 18:05",
+ "fetched": "2026-12-14 18:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "以色列政府批准设立2023年10月7日袭击事件国家调查委员会",
+   "link": "https://news.cctv.com/2026/12/14/ARTIQZ3JGYWSSLAZXQdtQ2my261214.shtml",
+   "pub": "2026-12-14 18:05",
+   "source": "央视网"
+  },
   {
    "title": "交通运输部启动公路交通突发事件三级应急响应",
    "link": "https://news.cctv.com/2026/12/14/ARTIlsRVKUJrcLdH5nvUBzuJ261214.shtml",
