@@ -1,8 +1,32 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 12:05",
+ "fetched": "2026-12-15 12:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "日本东京都一动物园发生狼逃脱事件",
+   "link": "https://news.cctv.com/2026/12/15/ARTICZb16ZkeakzgW4JnHDdX261215.shtml",
+   "pub": "2026-12-15 12:30",
+   "source": "央视网"
+  },
+  {
+   "title": "桥下闲置空间变身便民菜场 “心”举措守住城市“面子”兜住民生“里子”",
+   "link": "https://news.cctv.com/2026/12/15/ARTIwbo8pT1PucOlU7JyesGU261215.shtml",
+   "pub": "2026-12-15 12:10",
+   "source": "央视网"
+  },
+  {
+   "title": "北京：冬至临近 颐和园十七孔桥“金光穿洞”景观迎最佳观赏期",
+   "link": "https://photo.cctv.com/2026/12/15/PHOAaxRwZi2jIpI7tK92tNOc261215.shtml",
+   "pub": "2026-12-15 12:07",
+   "source": "央视网"
+  },
+  {
+   "title": "安徽淮北：雪后相山国家森林公园风光",
+   "link": "https://photo.cctv.com/2026/12/15/PHOAIg7t76R1Y67jVsKL0KOg261215.shtml",
+   "pub": "2026-12-15 12:05",
+   "source": "央视网"
+  },
   {
    "title": "云南南涧：无量山冬樱盛开",
    "link": "https://photo.cctv.com/2026/12/15/PHOAAfdc1NSNQSteejiToGtc261215.shtml",
