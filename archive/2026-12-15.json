@@ -1,8 +1,26 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 15:35",
+ "fetched": "2026-12-15 16:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "白俄罗斯称俄乌计划15日至16日进行大规模战俘交换",
+   "link": "https://news.cctv.com/2026/12/15/ARTIJoQF2D5pZlJoA6yLy0z5261215.shtml",
+   "pub": "2026-12-15 15:53",
+   "source": "央视网"
+  },
+  {
+   "title": "文化中国行·校馆弦歌 | 让古籍在青年指尖“活”起来",
+   "link": "https://news.cctv.com/2026/12/15/ARTIKBrk11TLGPmFxO6jdIkH261215.shtml",
+   "pub": "2026-12-15 15:46",
+   "source": "央视网"
+  },
+  {
+   "title": "国防部：强大的祖国和人民军队才是台湾最坚实的靠山",
+   "link": "https://news.cctv.com/2026/12/15/ARTIwibZjvNutGNQmxKpJkry261215.shtml",
+   "pub": "2026-12-15 15:32",
+   "source": "央视网"
+  },
   {
    "title": "4份关于地下矿藏的文件印发 破解了哪些矿业权难题？",
    "link": "https://news.cctv.com/2026/12/15/ARTIgulYUObF7dJRUcKaNJro261215.shtml",
@@ -12,12 +30,6 @@
   {
    "title": "中国气象局：我国完成3.5万余公里高速公路风险地图绘制",
    "link": "https://news.cctv.com/2026/12/15/ARTI8nlGeu4awdvWvucj56xn261215.shtml",
-   "pub": "2026-12-15 15:30",
-   "source": "央视网"
-  },
-  {
-   "title": "国防部：强大的祖国和人民军队才是台湾最坚实的靠山",
-   "link": "https://news.cctv.com/2026/12/15/ARTIhAL4NGiSABi2qgWkGn1D261215.shtml",
    "pub": "2026-12-15 15:30",
    "source": "央视网"
   },
