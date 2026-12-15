@@ -1,8 +1,26 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 21:35",
+ "fetched": "2026-12-15 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "甘肃向全社会发起抗震救灾支援倡议",
+   "link": "https://news.cctv.com/2026/12/15/ARTIBhxWTsZetcSzSYf2lDMj261215.shtml",
+   "pub": "2026-12-15 21:56",
+   "source": "央视网"
+  },
+  {
+   "title": "多家车企宣布智驾收费 是否相当于“一辆车卖两遍”？",
+   "link": "https://jingji.cctv.com/2026/12/15/ARTI8kFRGotIvtT3Dvy0tvyN261215.shtml",
+   "pub": "2026-12-15 21:50",
+   "source": "央视网"
+  },
+  {
+   "title": "长春大冬会火炬传递、开幕式亮点抢先看！",
+   "link": "https://news.cctv.com/2026/12/15/ARTI105JcYqxQ3xkcJOdZjtT261215.shtml",
+   "pub": "2026-12-15 21:48",
+   "source": "央视网"
+  },
   {
    "title": "国家能源局：今冬全国用电负荷首创冬季新高",
    "link": "https://news.cctv.com/2026/12/15/ARTI4eFmb4L42E0oAiS9nUtW261215.shtml",
