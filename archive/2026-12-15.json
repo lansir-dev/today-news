@@ -1,8 +1,26 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 17:05",
+ "fetched": "2026-12-15 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "美国立法解禁超音速民航",
+   "link": "https://news.cctv.com/2026/12/15/ARTIFoI5ZFglNWtWfVBMvjc7261215.shtml",
+   "pub": "2026-12-15 17:24",
+   "source": "央视网"
+  },
+  {
+   "title": "《生产安全事故隐患排查治理条例》公布 明年1月1日起施行",
+   "link": "https://news.cctv.com/2026/12/15/ARTI2LDBxEdmNR2VlQKLQ7zK261215.shtml",
+   "pub": "2026-12-15 17:23",
+   "source": "央视网"
+  },
+  {
+   "title": "从前11个月“成绩单”看中国经济“稳中有进”向新向优",
+   "link": "https://news.cctv.com/2026/12/15/ARTIomXeZXXJDYBpUABLXBSG261215.shtml",
+   "pub": "2026-12-15 17:08",
+   "source": "央视网"
+  },
   {
    "title": "原四川银监局党委书记、局长王筠权一审被判无期徒刑",
    "link": "https://news.cctv.com/2026/12/15/ARTI4hjWCECdOV596ncOnCSu261215.shtml",
