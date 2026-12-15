@@ -1,8 +1,32 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 19:35",
+ "fetched": "2026-12-15 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "会宁5.8级地震抗震救灾工作有序推进",
+   "link": "https://news.cctv.com/2026/12/15/ARTI1AUAzs1aqKrOrZY7JRNw261215.shtml",
+   "pub": "2026-12-15 20:19",
+   "source": "央视网"
+  },
+  {
+   "title": "泰国政府将向外国游客收取旅游入境费",
+   "link": "https://news.cctv.com/2026/12/15/ARTIe9suUlI0LUV65888cVeM261215.shtml",
+   "pub": "2026-12-15 20:11",
+   "source": "央视网"
+  },
+  {
+   "title": "11月份国民经济运行总体平稳 向新向优态势明显",
+   "link": "https://news.cctv.com/2026/12/15/ARTIZI0O2Z0dVw0QAKXPX2q3261215.shtml",
+   "pub": "2026-12-15 20:09",
+   "source": "央视网"
+  },
+  {
+   "title": "学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
+   "link": "https://news.cctv.com/2026/12/15/ARTIV8yh3LN2TGhIdqvuhgCb261215.shtml",
+   "pub": "2026-12-15 20:05",
+   "source": "央视网"
+  },
   {
    "title": "习近平会见英国首相伯纳姆",
    "link": "https://news.cctv.com/2026/12/15/ARTInAKuzkrbN90sVkkHFPoG261215.shtml",
