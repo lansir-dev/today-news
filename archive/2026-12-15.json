@@ -1,8 +1,14 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 17:35",
+ "fetched": "2026-12-15 18:07",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "“风帆助力”驱动巨轮远洋航行 绿色科技内核让船舶顺利“借东风”",
+   "link": "https://news.cctv.com/2026/12/15/ARTIgwVIUFClGEjWH3KDxemD261215.shtml",
+   "pub": "2026-12-15 17:39",
+   "source": "央视网"
+  },
   {
    "title": "美国立法解禁超音速民航",
    "link": "https://news.cctv.com/2026/12/15/ARTIFoI5ZFglNWtWfVBMvjc7261215.shtml",
