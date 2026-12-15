@@ -1,8 +1,38 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 21:05",
+ "fetched": "2026-12-15 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国家能源局：今冬全国用电负荷首创冬季新高",
+   "link": "https://news.cctv.com/2026/12/15/ARTI4eFmb4L42E0oAiS9nUtW261215.shtml",
+   "pub": "2026-12-15 21:31",
+   "source": "央视网"
+  },
+  {
+   "title": "工、农、中、建、交、邮储 六大行集体发声→",
+   "link": "https://jingji.cctv.com/2026/12/15/ARTIBk738YZqoq6Kknpw37xJ261215.shtml",
+   "pub": "2026-12-15 21:29",
+   "source": "央视网"
+  },
+  {
+   "title": "旅韩双胞胎大熊猫幼崽“睿宝”和“辉宝”平安接返回国",
+   "link": "https://news.cctv.com/2026/12/15/ARTIFetLtJ9uUX5QOl4cZPrI261215.shtml",
+   "pub": "2026-12-15 21:24",
+   "source": "央视网"
+  },
+  {
+   "title": "古特雷斯发表告别演说 用联合国六种语言致谢",
+   "link": "https://news.cctv.com/2026/12/15/ARTIZ2OBv9xM4YqPckkJv8tG261215.shtml",
+   "pub": "2026-12-15 21:23",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜寒夜驰援、同心抗灾……直击甘肃会宁地震救灾一线",
+   "link": "https://news.cctv.com/2026/12/15/ARTIuVrx04frQVBGWNzXLkgD261215.shtml",
+   "pub": "2026-12-15 21:21",
+   "source": "央视网"
+  },
   {
    "title": "12月28日起铁路调图，这些列车有变化→",
    "link": "https://news.cctv.com/2026/12/15/ARTIOg7dtj3Ei8T0QGIXWzCM261215.shtml",
