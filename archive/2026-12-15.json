@@ -1,8 +1,44 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 13:55",
+ "fetched": "2026-12-15 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "双子座流星雨闪耀夜空",
+   "link": "https://photo.cctv.com/2026/12/15/PHOA6q6XJQS49pTJE5sEV2EU261215.shtml",
+   "pub": "2026-12-15 14:24",
+   "source": "央视网"
+  },
+  {
+   "title": "内蒙古多所中学兴起“排球热”",
+   "link": "https://news.cctv.com/2026/12/15/ARTIVV5rAgpMRe0ii1YKnm9F261215.shtml",
+   "pub": "2026-12-15 14:19",
+   "source": "央视网"
+  },
+  {
+   "title": "8元暖心餐“温暖”新就业群体 提升劳动者生活幸福感",
+   "link": "https://news.cctv.com/2026/12/15/ARTIRTV8E7BLSwN3JapAWqHl261215.shtml",
+   "pub": "2026-12-15 14:19",
+   "source": "央视网"
+  },
+  {
+   "title": "美国战略石油储备降至40多年来最低水平",
+   "link": "https://news.cctv.com/2026/12/15/ARTIqZETIySKWPt5winSg7Oq261215.shtml",
+   "pub": "2026-12-15 14:11",
+   "source": "央视网"
+  },
+  {
+   "title": "海南自贸港首趟中欧班列发车 驶往俄罗斯莫斯科",
+   "link": "https://news.cctv.com/2026/12/15/ARTI9baq8at1dD7BFFphbONm261215.shtml",
+   "pub": "2026-12-15 14:09",
+   "source": "央视网"
+  },
+  {
+   "title": "法治在线丨4年150余起事故 票据重复露马脚 男子碰瓷骗保获刑4年",
+   "link": "https://news.cctv.com/2026/12/15/ARTINtUVYI49v8ANFmAz1OBF261215.shtml",
+   "pub": "2026-12-15 14:04",
+   "source": "央视网"
+  },
   {
    "title": "11月份经济运行总体平稳 动能向新、结构向优态势明显",
    "link": "https://news.cctv.com/2026/12/15/ARTIVfBg0kloFrNyxBjjsWLH261215.shtml",
