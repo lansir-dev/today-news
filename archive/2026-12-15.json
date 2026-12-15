@@ -1,8 +1,14 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 14:35",
+ "fetched": "2026-12-15 15:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "子弟兵昼夜奋战救灾一线 全力守护人民群众生命财产安全",
+   "link": "https://news.cctv.com/2026/12/15/ARTITPAHHmKpnDXXqbODcfL2261215.shtml",
+   "pub": "2026-12-15 14:42",
+   "source": "央视网"
+  },
   {
    "title": "双子座流星雨闪耀夜空",
    "link": "https://photo.cctv.com/2026/12/15/PHOA6q6XJQS49pTJE5sEV2EU261215.shtml",
