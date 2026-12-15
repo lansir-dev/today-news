@@ -1,8 +1,14 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 12:35",
+ "fetched": "2026-12-15 13:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "“铭记历史 珍爱和平”二战历史图片展在菲律宾举行",
+   "link": "https://news.cctv.com/2026/12/15/ARTIV0llv3533YVC1G7rROax261215.shtml",
+   "pub": "2026-12-15 12:32",
+   "source": "央视网"
+  },
   {
    "title": "日本东京都一动物园发生狼逃脱事件",
    "link": "https://news.cctv.com/2026/12/15/ARTICZb16ZkeakzgW4JnHDdX261215.shtml",
