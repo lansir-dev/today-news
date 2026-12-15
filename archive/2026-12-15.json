@@ -1,8 +1,14 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 20:35",
+ "fetched": "2026-12-15 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "12月28日起铁路调图，这些列车有变化→",
+   "link": "https://news.cctv.com/2026/12/15/ARTIOg7dtj3Ei8T0QGIXWzCM261215.shtml",
+   "pub": "2026-12-15 20:35",
+   "source": "央视网"
+  },
   {
    "title": "会宁5.8级地震抗震救灾工作有序推进",
    "link": "https://news.cctv.com/2026/12/15/ARTI1AUAzs1aqKrOrZY7JRNw261215.shtml",
