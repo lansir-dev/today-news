@@ -1,8 +1,62 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 11:35",
+ "fetched": "2026-12-15 12:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "云南南涧：无量山冬樱盛开",
+   "link": "https://photo.cctv.com/2026/12/15/PHOAAfdc1NSNQSteejiToGtc261215.shtml",
+   "pub": "2026-12-15 12:01",
+   "source": "央视网"
+  },
+  {
+   "title": "夜访宁夏西吉县地震安置点",
+   "link": "https://photo.cctv.com/2026/12/15/PHOAaq2umFWqOk0iDZ5CxM36261215.shtml",
+   "pub": "2026-12-15 12:00",
+   "source": "央视网"
+  },
+  {
+   "title": "山西洪洞：一个县级安委办的实体化运行观察",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748875.shtml",
+   "pub": "2026-12-15 11:52",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "珠江委部署超强厄尔尼诺防范应对工作",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748871.shtml",
+   "pub": "2026-12-15 11:46",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "各地“兴科技+修水利”抢抓窗口期 夯实明年农业丰收基础",
+   "link": "https://news.cctv.com/2026/12/15/ARTI78x4q3UM7GtIVwpHYP6J261215.shtml",
+   "pub": "2026-12-15 11:41",
+   "source": "央视网"
+  },
+  {
+   "title": "河南省高级人民法院审判委员会原委员曲海滨被开除党籍",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748858.shtml",
+   "pub": "2026-12-15 11:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "贵州黔东经济开发区党工委原委员、管委会原副主任姚元祥被开除党籍",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748862.shtml",
+   "pub": "2026-12-15 11:34",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "（经济观察）外国游客“深度游”中国  解锁消费新场景",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748864.shtml",
+   "pub": "2026-12-15 11:32",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中央气象台继续发布暴雪黄色预警",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748857.shtml",
+   "pub": "2026-12-15 11:32",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "“海牛Ⅲ号”刷新世界纪录 我国全海深钻探装备研制取得新突破",
    "link": "https://news.cctv.com/2026/12/15/ARTIbjctrTMkqZTm1e7ZlhrR261215.shtml",
@@ -56,6 +110,12 @@
    "link": "https://news.cctv.com/2026/12/15/ARTIdD71QQ960OPlcEs4Lmji261215.shtml",
    "pub": "2026-12-15 11:22",
    "source": "央视网"
+  },
+  {
+   "title": "“涨”潮来袭！电脑、手机、游戏机，全球大涨价！",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748759.shtml",
+   "pub": "2026-12-15 11:21",
+   "source": "中国新闻网"
   },
   {
    "title": "习近平会见法国总统马克龙",
@@ -490,12 +550,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "近期鱼油价格涨幅近八成 消费者该如何理性选购？",
-   "link": "https://www.chinanews.com.cn/jk/2026/12-15/10748717.shtml",
-   "pub": "2026-12-15 07:49",
-   "source": "中国新闻网"
-  },
-  {
    "title": "甘肃会宁5.8级地震成因是什么？为何伤亡较重？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748716.shtml",
    "pub": "2026-12-15 07:47",
@@ -674,12 +728,6 @@
    "link": "https://news.cctv.com/2026/12/15/ARTI2a8Y6SGBnrte5XQ5xiwU261214.shtml",
    "pub": "2026-12-15 00:41",
    "source": "央视网"
-  },
-  {
-   "title": "新华图讯丨习近平主席出席二十国集团领导人第二十一次峰会",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748684.shtml",
-   "pub": "2026-12-15 00:34",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "泰国提出经济发展新规划",
