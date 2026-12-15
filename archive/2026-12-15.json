@@ -1,8 +1,20 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 16:35",
+ "fetched": "2026-12-15 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "原四川银监局党委书记、局长王筠权一审被判无期徒刑",
+   "link": "https://news.cctv.com/2026/12/15/ARTI4hjWCECdOV596ncOnCSu261215.shtml",
+   "pub": "2026-12-15 17:00",
+   "source": "央视网"
+  },
+  {
+   "title": "新一代全国产超节点发布 进一步提升我国高端算力供给能力",
+   "link": "https://news.cctv.com/2026/12/15/ARTIyf8zpNOJwZvx5ZofRui9261215.shtml",
+   "pub": "2026-12-15 16:51",
+   "source": "央视网"
+  },
   {
    "title": "冻雨科普 | 雨落成冰，冻雨有哪些危害？如何防御？",
    "link": "https://news.cctv.com/2026/12/15/ARTIlHAqK3ZkOjAT6HJgL4wm261215.shtml",
