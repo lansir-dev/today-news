@@ -1,8 +1,92 @@
 {
  "day": "2026-12-16",
- "fetched": "2026-12-16 10:35",
+ "fetched": "2026-12-16 11:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国台办“点赞”南非标注“中国台湾”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749536.shtml",
+   "pub": "2026-12-16 10:56",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“未来建立在信任、互补与共同利益之上”——访法国丝路商学院院长阿祖莱",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749534.shtml",
+   "pub": "2026-12-16 10:54",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "在迈阿密，感受中国分量（记者手记）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749475.shtml",
+   "pub": "2026-12-16 10:52",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "台当局扬言处置参加文代会台湾艺人 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749529.shtml",
+   "pub": "2026-12-16 10:52",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新华社评论员：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749468.shtml",
+   "pub": "2026-12-16 10:47",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "台湾民众质疑教召加码冲击产业发展 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749524.shtml",
+   "pub": "2026-12-16 10:47",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“通”字当选为2026年海峡两岸年度汉字 国台办：抒发了两岸同胞的共同心声",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749519.shtml",
+   "pub": "2026-12-16 10:46",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "会宁5.8级地震灾区中小学校有序恢复教学",
+   "link": "https://news.cctv.com/2026/12/16/ARTI7cxKqwpjwRK6kHsHQMVm261216.shtml",
+   "pub": "2026-12-16 10:43",
+   "source": "央视网"
+  },
+  {
+   "title": "国台办回应台当局称没有“台独”问题",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749517.shtml",
+   "pub": "2026-12-16 10:40",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办介绍2026两岸企业家峰会年会成果：助力台企把握“十五五”机遇 融入新发展格局",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749512.shtml",
+   "pub": "2026-12-16 10:40",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "台积电创始人张忠谋称台积电赴海外设厂因台湾缺电 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749515.shtml",
+   "pub": "2026-12-16 10:39",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办：“台独”胆敢铤而走险 必遭迎头痛击",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749509.shtml",
+   "pub": "2026-12-16 10:36",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办回应台陆委会涉两岸关系言论：有关说法偷换概念、混淆是非、自欺欺人",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749511.shtml",
+   "pub": "2026-12-16 10:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中经评论：不只“各自成网”，还要“六网协同”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749510.shtml",
+   "pub": "2026-12-16 10:34",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "取暖医疗餐饮保障到位 记者探访会宁震中安置点",
    "link": "https://news.cctv.com/2026/12/16/ARTIHYvh6chJATDTqiOA67lE261216.shtml",
@@ -355,7 +439,7 @@
    "title": "年轻职场人为啥爱上“旅游兴趣班”？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749428.shtml",
    "pub": "2026-12-16 07:45",
-   "source": "中国新闻网"
+   "source": "中国新闻网·社会"
   },
   {
    "title": "治了几十年沙，特意“留”了13万亩沙漠 为啥？",
@@ -394,12 +478,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "习言道｜坚持把发展经济的着力点放在实体经济上",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749406.shtml",
-   "pub": "2026-12-16 07:22",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "“学AI短剧”低门槛高收益？如此“致富课”靠谱吗",
    "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749412.shtml",
    "pub": "2026-12-16 07:12",
@@ -410,12 +488,6 @@
    "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749411.shtml",
    "pub": "2026-12-16 07:09",
    "source": "中国新闻网"
-  },
-  {
-   "title": "习言道｜合力实现全球能源共享富足的美好愿景",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749407.shtml",
-   "pub": "2026-12-16 07:09",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "习近平会见巴西总统卢拉",
@@ -434,12 +506,6 @@
    "link": "https://news.cctv.com/2026/12/16/ARTI1VtUOxvx9qBjhyi6FeQO261216.shtml",
    "pub": "2026-12-16 06:25",
    "source": "央视网"
-  },
-  {
-   "title": "中方代表“全球治理之友小组”就人工智能发展提三点建议",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749396.shtml",
-   "pub": "2026-12-16 06:20",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
@@ -554,12 +620,6 @@
    "link": "https://news.cctv.com/2026/12/16/ARTIy5McVNQ23OCDriYPXNcY261215.shtml",
    "pub": "2026-12-16 00:10",
    "source": "央视网"
-  },
-  {
-   "title": "上海市政府代表团抵达台北参加“2026上海台北城市论坛”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml",
-   "pub": "2026-12-16 00:04",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "山西晋中通报“未开放文保单位存在私自游览问题” 公安部门已介入调查",
