@@ -1,12 +1,78 @@
 {
  "day": "2026-12-16",
- "fetched": "2026-12-16 11:35",
+ "fetched": "2026-12-16 12:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "江西抚州交通事故致6死 警方通报",
+   "link": "https://news.cctv.com/2026/12/16/ARTIVCwusvoU1s33kZQFVjaH261216.shtml",
+   "pub": "2026-12-16 11:56",
+   "source": "央视网"
+  },
+  {
+   "title": "我国成功发射中国移动03星、泰景六号卫星",
+   "link": "https://news.cctv.com/2026/12/16/ARTImJ85FetOnxxpE0pMCWVI261216.shtml",
+   "pub": "2026-12-16 11:53",
+   "source": "央视网"
+  },
+  {
+   "title": "国保单位“花钱打点”即可私游，四方都要被问责",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749560.shtml",
+   "pub": "2026-12-16 11:49",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "哈尔滨机场开通两条哈尔滨—泰国曼谷航线",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749559.shtml",
+   "pub": "2026-12-16 11:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "台湾科技文旅交流团访湘 探寻科技赋能民生实践",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749558.shtml",
+   "pub": "2026-12-16 11:43",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "湖南南县推行“智慧监管” 把服务评价权交给老人",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749550.shtml",
+   "pub": "2026-12-16 11:39",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "长江江苏段实施临时交通管制措施",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749546.shtml",
+   "pub": "2026-12-16 11:37",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "员工带走一份饭菜的事，何必羞辱式处罚示众",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749548.shtml",
+   "pub": "2026-12-16 11:36",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "前11月上海进出口4.89万亿元 已超去年全年总额",
+   "link": "https://news.cctv.com/2026/12/16/ARTIynmhpELUt3rpBE7MJ33w261216.shtml",
+   "pub": "2026-12-16 11:34",
+   "source": "央视网"
+  },
+  {
+   "title": "虎门大桥开始首次全封闭作业",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749539.shtml",
+   "pub": "2026-12-16 11:32",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "拼凑作战体系 发展先进武器 日本安保政策转向释放危险信号",
    "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749557.shtml",
    "pub": "2026-12-16 11:30",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "视频丨推动互利合作 促进全球增长——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749477.shtml",
+   "pub": "2026-12-16 11:28",
    "source": "中国新闻网·国际"
   },
   {
@@ -409,24 +475,6 @@
    "title": "习近平：坚持人民至上 建设高效、普惠、可负担、有韧性的国际能源供给体系",
    "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749433.shtml",
    "pub": "2026-12-16 09:03",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "习近平：持续加强全球能源合作 共创清洁美丽的世界",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749432.shtml",
-   "pub": "2026-12-16 09:00",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "习近平出席二十国集团领导人峰会欢迎晚宴",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749431.shtml",
-   "pub": "2026-12-16 08:57",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "新华图讯丨习近平同美国总统特朗普举行会晤",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749441.shtml",
-   "pub": "2026-12-16 08:54",
    "source": "中国新闻网·国内"
   },
   {
