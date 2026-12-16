@@ -1,8 +1,38 @@
 {
  "day": "2026-12-16",
- "fetched": "2026-12-16 17:35",
+ "fetched": "2026-12-16 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平对高校思想政治工作作出重要指示",
+   "link": "https://news.cctv.com/2026/12/16/ARTIkq4Bj5obU0ZdpX1Sg59M261216.shtml",
+   "pub": "2026-12-16 18:02",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+   "link": "https://news.cctv.com/2026/12/16/ARTIeZcCBmqAUFWlptcuK98M261216.shtml",
+   "pub": "2026-12-16 17:57",
+   "source": "央视网"
+  },
+  {
+   "title": "本轮低温雨雪天气持续多久？天气如何发展？ | 解读",
+   "link": "https://news.cctv.com/2026/12/16/ARTI7Dm8drbqgoIibIdGQlsj261216.shtml",
+   "pub": "2026-12-16 17:53",
+   "source": "央视网"
+  },
+  {
+   "title": "会宁5.8级地震 |多方合力吃饭用电均已保障 安置板房加快建设、小学有序复课",
+   "link": "https://news.cctv.com/2026/12/16/ARTIMcoFTKGAi8XMN8TnzVWS261216.shtml",
+   "pub": "2026-12-16 17:52",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+   "link": "https://news.cctv.com/2026/12/16/ARTIQGlZFiDKsHiXsibd0oEO261216.shtml",
+   "pub": "2026-12-16 17:32",
+   "source": "央视网"
+  },
   {
    "title": "“好物出川”“畅游乐山”更便捷 新机场激活文旅与物流产业发展新活力",
    "link": "https://news.cctv.com/2026/12/16/ARTIglTzhoGYuTsNiajYMCnZ261216.shtml",
