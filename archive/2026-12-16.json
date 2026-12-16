@@ -1,8 +1,14 @@
 {
  "day": "2026-12-16",
- "fetched": "2026-12-16 15:35",
+ "fetched": "2026-12-16 16:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "伊朗称一油轮在霍尔木兹海峡以东海域起火",
+   "link": "https://news.cctv.com/2026/12/16/ARTIVw3Dwm6JUjhscIEtgb3C261216.shtml",
+   "pub": "2026-12-16 15:49",
+   "source": "央视网"
+  },
   {
    "title": "冒充监管喊你“退旧换新”？新型保单骗局盯上年金、寿险持有人",
    "link": "https://news.cctv.com/2026/12/16/ARTI50s2KVexnWOiER3UfBtQ261216.shtml",
