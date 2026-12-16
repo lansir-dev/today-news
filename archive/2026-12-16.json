@@ -1,8 +1,14 @@
 {
  "day": "2026-12-16",
- "fetched": "2026-12-16 12:05",
+ "fetched": "2026-12-16 12:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平出席美国总统特朗普举行的晚宴",
+   "link": "https://news.cctv.com/2026/12/16/ARTIS0kehqReCq3ks92FqxTi261216.shtml",
+   "pub": "2026-12-16 12:09",
+   "source": "央视网"
+  },
   {
    "title": "江西抚州交通事故致6死 警方通报",
    "link": "https://news.cctv.com/2026/12/16/ARTIVCwusvoU1s33kZQFVjaH261216.shtml",
