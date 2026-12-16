@@ -1,8 +1,14 @@
 {
  "day": "2026-12-16",
- "fetched": "2026-12-16 18:35",
+ "fetched": "2026-12-16 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "多部门向甘肃调拨1000套救灾板房",
+   "link": "https://news.cctv.com/2026/12/16/ARTIsRvwfV4u1GICDzlhFBfU261216.shtml",
+   "pub": "2026-12-16 19:09",
+   "source": "央视网"
+  },
   {
    "title": "“数”看生物制造“成绩单” 科技成果跨越从实验室到生产线的“死亡谷”",
    "link": "https://news.cctv.com/2026/12/16/ARTIjS7OwG1vsCIWp9CwiE3F261216.shtml",
@@ -94,7 +100,7 @@
    "source": "央视网"
   },
   {
-   "title": "北京发布大风蓝色预警信号 明天阵风可达6至7级",
+   "title": "中国、澳大利亚执法部门联合打击烟草走私犯罪取得重大战果",
    "link": "https://news.cctv.com/2026/12/16/ARTIli1gvJuXDKYXAQTRmu9b261216.shtml",
    "pub": "2026-12-16 16:33",
    "source": "央视网"
