@@ -1,13 +1,103 @@
 {
  "day": "2026-12-16",
- "fetched": "2026-12-16 12:35",
+ "fetched": "2026-12-16 13:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国台办推荐台胞来大陆体验冰雪活动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749611.shtml",
+   "pub": "2026-12-16 13:17",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办回应郑丽文涉“九合一”选举谈话",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749610.shtml",
+   "pub": "2026-12-16 13:16",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办驳斥岛内所谓“介选”指控：完全是无中生有、造谣抹黑",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749602.shtml",
+   "pub": "2026-12-16 13:12",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "我国设置国家高原病医学中心",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749594.shtml",
+   "pub": "2026-12-16 13:05",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "吉林省委常委、统战部部长邱江任上被查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749583.shtml",
+   "pub": "2026-12-16 13:01",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "国台办：从六个方面支持台商台企在大陆发展",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749575.shtml",
+   "pub": "2026-12-16 12:58",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "多拉尔宣言（摘译）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749572.shtml",
+   "pub": "2026-12-16 12:41",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“升级设备+创新场景”让观影从“看片”延伸为可互动的线下文化消费",
+   "link": "https://news.cctv.com/2026/12/16/ARTI5kMQe8OgIJL7Z6IgABEr261216.shtml",
+   "pub": "2026-12-16 12:37",
+   "source": "央视网"
+  },
+  {
+   "title": "无人机融雪守护冬日“菜篮子” 确保冬季蔬菜供应不断档",
+   "link": "https://news.cctv.com/2026/12/16/ARTIS2zzc7xZ7smhg0LboV7g261216.shtml",
+   "pub": "2026-12-16 12:37",
+   "source": "央视网"
+  },
+  {
+   "title": "“借地建港”“一片园区”“一个格局” 透过经济热词感受“全国统一大市场”建设加速跑",
+   "link": "https://news.cctv.com/2026/12/16/ARTIoB4BkqMzm4fAZMJcCyfc261216.shtml",
+   "pub": "2026-12-16 12:36",
+   "source": "央视网"
+  },
+  {
+   "title": "各路救援力量汇集 伤员救治、群众安置、基础设施修复有序推进",
+   "link": "https://news.cctv.com/2026/12/16/ARTIjB1y4nqKETJR70nfYwpl261216.shtml",
+   "pub": "2026-12-16 12:36",
+   "source": "央视网"
+  },
+  {
+   "title": "11月我国涉外交易规模上升 跨境投融资更趋活跃",
+   "link": "https://news.cctv.com/2026/12/16/ARTILYo02U7CrKTJolOwGVNO261216.shtml",
+   "pub": "2026-12-16 12:36",
+   "source": "央视网"
+  },
+  {
+   "title": "除冰机器人“啃”冰保障高铁安全运行 多地降雪落区重叠需做好科学防范",
+   "link": "https://news.cctv.com/2026/12/16/ARTIh0MSCBeR1YegaiEs2qME261216.shtml",
+   "pub": "2026-12-16 12:36",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁5.8级地震应急指挥部：暂缓接收捐赠物资工作",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749569.shtml",
+   "pub": "2026-12-16 12:11",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "习近平出席美国总统特朗普举行的晚宴",
    "link": "https://news.cctv.com/2026/12/16/ARTIS0kehqReCq3ks92FqxTi261216.shtml",
    "pub": "2026-12-16 12:09",
    "source": "央视网"
+  },
+  {
+   "title": "江西抚州交通事故致6死 警方通报：排除酒驾毒驾嫌疑",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749564.shtml",
+   "pub": "2026-12-16 12:02",
+   "source": "中国新闻网"
   },
   {
    "title": "江西抚州交通事故致6死 警方通报",
@@ -25,7 +115,7 @@
    "title": "国保单位“花钱打点”即可私游，四方都要被问责",
    "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749560.shtml",
    "pub": "2026-12-16 11:49",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "哈尔滨机场开通两条哈尔滨—泰国曼谷航线",
@@ -133,7 +223,7 @@
    "title": "“错误不能重演” 日本和平人士走进七三一部队遗址",
    "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749542.shtml",
    "pub": "2026-12-16 11:16",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "视频丨学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
@@ -274,12 +364,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "赖清德叫嚣强化防务力量 国台办回应",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749502.shtml",
-   "pub": "2026-12-16 10:25",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "云南弥勒：油菜花开游人来",
    "link": "https://photo.cctv.com/2026/12/16/PHOAICVrgumU63J9MkAoV984261216.shtml",
    "pub": "2026-12-16 10:23",
@@ -290,18 +374,6 @@
    "link": "https://news.cctv.com/2026/12/16/ARTINChWqnyXtZOfwwKJAZAC261216.shtml",
    "pub": "2026-12-16 10:22",
    "source": "央视网"
-  },
-  {
-   "title": "两岸青年媒体人锦州行：市井烟火牵起两岸情缘",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749494.shtml",
-   "pub": "2026-12-16 10:21",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "封关一年企业算三笔海南自贸港“红利账”：省钱、提速、拓市场",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749491.shtml",
-   "pub": "2026-12-16 10:20",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "法国卫生部门预警年末假期期间病毒感染叠加风险",
@@ -442,12 +514,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "习言道｜G20峰会上，习近平强调全球经济“肌体”的健康",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749446.shtml",
-   "pub": "2026-12-16 09:23",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "“中译中”也是对乡愁的尊重",
    "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749444.shtml",
    "pub": "2026-12-16 09:22",
@@ -476,12 +542,6 @@
    "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749445.shtml",
    "pub": "2026-12-16 09:07",
    "source": "中国新闻网"
-  },
-  {
-   "title": "习近平：坚持人民至上 建设高效、普惠、可负担、有韧性的国际能源供给体系",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749433.shtml",
-   "pub": "2026-12-16 09:03",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "习近平会见巴西总统卢拉",
