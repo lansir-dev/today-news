@@ -1,8 +1,20 @@
 {
  "day": "2026-12-16",
- "fetched": "2026-12-16 18:05",
+ "fetched": "2026-12-16 18:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "“数”看生物制造“成绩单” 科技成果跨越从实验室到生产线的“死亡谷”",
+   "link": "https://news.cctv.com/2026/12/16/ARTIjS7OwG1vsCIWp9CwiE3F261216.shtml",
+   "pub": "2026-12-16 18:15",
+   "source": "央视网"
+  },
+  {
+   "title": "养老、托幼下沉到“家门口” 服务由“生活兜底”向“就近可及”延伸",
+   "link": "https://news.cctv.com/2026/12/16/ARTILi9eVyHjnDSy8rVC2ubI261216.shtml",
+   "pub": "2026-12-16 18:15",
+   "source": "央视网"
+  },
   {
    "title": "习近平对高校思想政治工作作出重要指示",
    "link": "https://news.cctv.com/2026/12/16/ARTIkq4Bj5obU0ZdpX1Sg59M261216.shtml",
