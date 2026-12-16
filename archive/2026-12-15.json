@@ -1,8 +1,32 @@
 {
  "day": "2026-12-15",
- "fetched": "2026-12-15 22:35",
+ "fetched": "2026-12-16 10:21",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "时政新闻眼丨G20峰会首日，习近平为“全球增长”开良方",
+   "link": "https://news.cctv.com/2026/12/15/ARTIZAXQhXk8sHL2PIC3RycF261215.shtml",
+   "pub": "2026-12-15 23:31",
+   "source": "央视网"
+  },
+  {
+   "title": "济南首次发现旧石器时代遗址",
+   "link": "https://news.cctv.com/2026/12/15/ARTI8CIW3inviwLewCGPHgyd261215.shtml",
+   "pub": "2026-12-15 23:20",
+   "source": "央视网"
+  },
+  {
+   "title": "在万米高空免费上网 空地互联版C919客机即将启航",
+   "link": "https://news.cctv.com/2026/12/15/ARTIKQtmx2kigh7ISUsO5iDi261215.shtml",
+   "pub": "2026-12-15 23:11",
+   "source": "央视网"
+  },
+  {
+   "title": "以色列新任总理埃森科特计划近期访美",
+   "link": "https://news.cctv.com/2026/12/15/ARTIcaoDURmDVkrSwlMo1s37261215.shtml",
+   "pub": "2026-12-15 23:06",
+   "source": "央视网"
+  },
   {
    "title": "11月经济数据出炉，如何看待当前经济运行态势",
    "link": "https://jingji.cctv.com/2026/12/15/ARTIrPQwpEdNuD9fonshWIBq261215.shtml",
