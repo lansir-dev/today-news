@@ -1,8 +1,74 @@
 {
  "day": "2026-12-16",
- "fetched": "2026-12-16 10:21",
+ "fetched": "2026-12-16 10:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "取暖医疗餐饮保障到位 记者探访会宁震中安置点",
+   "link": "https://news.cctv.com/2026/12/16/ARTIHYvh6chJATDTqiOA67lE261216.shtml",
+   "pub": "2026-12-16 10:31",
+   "source": "央视网"
+  },
+  {
+   "title": "毛宁发布多条帖文，介绍习近平会见欧盟及德英法三国领导人情况",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749508.shtml",
+   "pub": "2026-12-16 10:30",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "沪上中学校长齐聚复旦，共议拔尖创新人才贯通培养",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749507.shtml",
+   "pub": "2026-12-16 10:29",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "赖清德叫嚣强化防务力量 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749502.shtml",
+   "pub": "2026-12-16 10:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "云南弥勒：油菜花开游人来",
+   "link": "https://photo.cctv.com/2026/12/16/PHOAICVrgumU63J9MkAoV984261216.shtml",
+   "pub": "2026-12-16 10:23",
+   "source": "央视网"
+  },
+  {
+   "title": "国台办：欢迎更多台湾文艺界人士携手传承弘扬中华优秀传统文化",
+   "link": "https://news.cctv.com/2026/12/16/ARTINChWqnyXtZOfwwKJAZAC261216.shtml",
+   "pub": "2026-12-16 10:22",
+   "source": "央视网"
+  },
+  {
+   "title": "两岸青年媒体人锦州行：市井烟火牵起两岸情缘",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749494.shtml",
+   "pub": "2026-12-16 10:21",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "封关一年企业算三笔海南自贸港“红利账”：省钱、提速、拓市场",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749491.shtml",
+   "pub": "2026-12-16 10:20",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "法国卫生部门预警年末假期期间病毒感染叠加风险",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749486.shtml",
+   "pub": "2026-12-16 10:20",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "法国通过法案以加强抵御网络攻击能力",
+   "link": "https://news.cctv.com/2026/12/16/ARTINUB2LRDyrrqUlB0LZ4UW261216.shtml",
+   "pub": "2026-12-16 10:20",
+   "source": "央视网"
+  },
+  {
+   "title": "国台办谈厦门翔安机场将投入运营：增进金门民众利益福祉的好事",
+   "link": "https://news.cctv.com/2026/12/16/ARTIdUj1qroMmxxKWeyKfQfY261216.shtml",
+   "pub": "2026-12-16 10:20",
+   "source": "央视网"
+  },
   {
    "title": "中央经济工作会议举行引发台湾各界高度关注 国台办回应",
    "link": "https://news.cctv.com/2026/12/16/ARTIpkYQCQYjuki3ngp5utE4261216.shtml",
@@ -151,6 +217,12 @@
    "title": "长江沿线雨雪暂歇 17日起新一轮雨雪冰冻天气将影响南方地区",
    "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749443.shtml",
    "pub": "2026-12-16 09:12",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "大闸蟹市场“崩盘”？真相来了",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749445.shtml",
+   "pub": "2026-12-16 09:07",
    "source": "中国新闻网"
   },
   {
@@ -409,7 +481,7 @@
    "title": "英国接棒成为二十国集团新一任轮值主席国",
    "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749395.shtml",
    "pub": "2026-12-16 05:14",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "巴西前11个月农牧业产品出口达1646亿美元",
