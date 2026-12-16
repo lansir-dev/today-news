@@ -1,13 +1,187 @@
 {
  "day": "2026-12-16",
- "fetched": "2026-12-16 16:05",
+ "fetched": "2026-12-16 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "北京发布大风蓝色预警信号 明天阵风可达6至7级",
+   "link": "https://news.cctv.com/2026/12/16/ARTIli1gvJuXDKYXAQTRmu9b261216.shtml",
+   "pub": "2026-12-16 16:33",
+   "source": "央视网"
+  },
+  {
+   "title": "长光卫星9星下线：新型卫星具备AI算法在轨更新能力",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749756.shtml",
+   "pub": "2026-12-16 16:29",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "浙江省“乡村旅游看浙江”主题活动在丽水莲都举行",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749749.shtml",
+   "pub": "2026-12-16 16:23",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新疆阿克苏地区库车市发生3.2级地震，震源深度16千米",
+   "link": "https://news.cctv.com/2026/12/16/ARTIX2r2zqfRaPbWPIU99hCZ261216.shtml",
+   "pub": "2026-12-16 16:23",
+   "source": "央视网"
+  },
+  {
+   "title": "（走进中国乡村）贵州织金：小南瓜“链”上国际大市场",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749750.shtml",
+   "pub": "2026-12-16 16:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "台盟十一届五中全会在京召开",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749748.shtml",
+   "pub": "2026-12-16 16:21",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "福建天宝岩保护区首次记录到红喉歌鸲 野生鸟类影像记录达232种",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749747.shtml",
+   "pub": "2026-12-16 16:21",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "甘肃会宁地震救治一线：风雪中的生命接力",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749744.shtml",
+   "pub": "2026-12-16 16:11",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "毛宁发布中美元首合照：今年内中美元首第四次会晤 ，“创造了历史”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749761.shtml",
+   "pub": "2026-12-16 16:08",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "国家发展改革委资源节约和环境保护司环保处处长、一级调研员程慧强被查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749718.shtml",
+   "pub": "2026-12-16 16:05",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "2026中国新媒体大会在浙江杭州开幕",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749766.shtml",
+   "pub": "2026-12-16 16:05",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "湖北通山：幸福食堂风雪无阻守护留守老人三餐",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749741.shtml",
+   "pub": "2026-12-16 16:04",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "贵州搬迁脱贫劳动力已就业80.7万人",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749740.shtml",
+   "pub": "2026-12-16 16:03",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "直击武汉应对低温雨雪冰冻天气",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749739.shtml",
+   "pub": "2026-12-16 16:03",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "四十年代际接力 浙江黄岩民营经济的“守、变、创”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749736.shtml",
+   "pub": "2026-12-16 16:01",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "印尼“平民美食”天贝涨价背后",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749665.shtml",
+   "pub": "2026-12-16 16:00",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“2026中国中东欧政党对话”举行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749733.shtml",
+   "pub": "2026-12-16 15:59",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "为温暖寒冬的每一个你，点赞！",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749758.shtml",
+   "pub": "2026-12-16 15:59",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "湖北宜昌雨雪天气持续 游船停航",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749734.shtml",
+   "pub": "2026-12-16 15:59",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "宁波国际医疗服务观察：看见开放中国的医疗力量",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749731.shtml",
+   "pub": "2026-12-16 15:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“会移动的烟囱”如何治理？无人机巡飞+智慧门禁 数智手段上新",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749753.shtml",
+   "pub": "2026-12-16 15:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中方：各方应加强合作保障国际能源通道安全畅通",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749757.shtml",
+   "pub": "2026-12-16 15:56",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "全球媒体聚焦丨外媒关注中国G20主张：加强全球能源合作 让创新造福全人类",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749738.shtml",
+   "pub": "2026-12-16 15:55",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中方：愿与各方一道为促进世界经济增长和完善全球治理作出积极贡献",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749752.shtml",
+   "pub": "2026-12-16 15:51",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "伊朗称一油轮在霍尔木兹海峡以东海域起火",
    "link": "https://news.cctv.com/2026/12/16/ARTIVw3Dwm6JUjhscIEtgb3C261216.shtml",
    "pub": "2026-12-16 15:49",
    "source": "央视网"
+  },
+  {
+   "title": "特朗普表示美方不支持台湾地区领导人的想法和举动 外交部回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749723.shtml",
+   "pub": "2026-12-16 15:48",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "外交部：中美双方应共同落实好两国元首达成的重要共识",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749737.shtml",
+   "pub": "2026-12-16 15:44",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "外交部：中方关于中日关系的立场是明确的",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749728.shtml",
+   "pub": "2026-12-16 15:37",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办回应“双城论坛”筹办波折：克服困难 造福市民",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749714.shtml",
+   "pub": "2026-12-16 15:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国、澳大利亚执法部门联合打击烟草走私犯罪取得重大战果",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749724.shtml",
+   "pub": "2026-12-16 15:32",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "冒充监管喊你“退旧换新”？新型保单骗局盯上年金、寿险持有人",
@@ -316,40 +490,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "国台办回应郑丽文涉“九合一”选举谈话",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749610.shtml",
-   "pub": "2026-12-16 13:16",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "国台办驳斥岛内所谓“介选”指控：完全是无中生有、造谣抹黑",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749602.shtml",
-   "pub": "2026-12-16 13:12",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "我国设置国家高原病医学中心",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749594.shtml",
-   "pub": "2026-12-16 13:05",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "吉林省委常委、统战部部长邱江任上被查",
    "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749583.shtml",
    "pub": "2026-12-16 13:01",
    "source": "中国新闻网"
-  },
-  {
-   "title": "国台办：从六个方面支持台商台企在大陆发展",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749575.shtml",
-   "pub": "2026-12-16 12:58",
-   "source": "中国新闻网"
-  },
-  {
-   "title": "多拉尔宣言（摘译）",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749572.shtml",
-   "pub": "2026-12-16 12:41",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "“升级设备+创新场景”让观影从“看片”延伸为可互动的线下文化消费",
@@ -418,46 +562,10 @@
    "source": "中国新闻网"
   },
   {
-   "title": "哈尔滨机场开通两条哈尔滨—泰国曼谷航线",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749559.shtml",
-   "pub": "2026-12-16 11:46",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "台湾科技文旅交流团访湘 探寻科技赋能民生实践",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749558.shtml",
-   "pub": "2026-12-16 11:43",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "湖南南县推行“智慧监管” 把服务评价权交给老人",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749550.shtml",
-   "pub": "2026-12-16 11:39",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "长江江苏段实施临时交通管制措施",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749546.shtml",
-   "pub": "2026-12-16 11:37",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "员工带走一份饭菜的事，何必羞辱式处罚示众",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749548.shtml",
-   "pub": "2026-12-16 11:36",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "前11月上海进出口4.89万亿元 已超去年全年总额",
    "link": "https://news.cctv.com/2026/12/16/ARTIynmhpELUt3rpBE7MJ33w261216.shtml",
    "pub": "2026-12-16 11:34",
    "source": "央视网"
-  },
-  {
-   "title": "虎门大桥开始首次全封闭作业",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749539.shtml",
-   "pub": "2026-12-16 11:32",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "拼凑作战体系 发展先进武器 日本安保政策转向释放危险信号",
@@ -478,22 +586,10 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "对“雪中表演”要关心更要尊重",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749504.shtml",
-   "pub": "2026-12-16 11:26",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "我国生物制造产业总规模突破1.25万亿元",
    "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749554.shtml",
    "pub": "2026-12-16 11:25",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "不认同“九二共识”也能开展两岸正常交流？国台办：纯属混淆视听",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749541.shtml",
-   "pub": "2026-12-16 11:24",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "日本民间组织发表联合声明 反对为“无核三原则”设置例外规定",
@@ -508,12 +604,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "村民皮卡车成“摆渡车” 连夜配送救援物资",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749540.shtml",
-   "pub": "2026-12-16 11:22",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "黄河以南大范围雨雪冰冻来袭 文化和旅游部紧急提示",
    "link": "https://news.cctv.com/2026/12/16/ARTIoCJRdITusLbo4f27wu84261216.shtml",
    "pub": "2026-12-16 11:19",
@@ -524,12 +614,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749542.shtml",
    "pub": "2026-12-16 11:16",
    "source": "中国新闻网"
-  },
-  {
-   "title": "视频丨学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749467.shtml",
-   "pub": "2026-12-16 11:05",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "印度东部煤矿爆炸已致7人死亡",
@@ -548,12 +632,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749525.shtml",
    "pub": "2026-12-16 11:01",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "大范围雨雪冰冻来袭，如何做好应对？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749523.shtml",
-   "pub": "2026-12-16 11:01",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "国台办“点赞”南非标注“中国台湾”",
@@ -914,12 +992,6 @@
    "link": "https://news.cctv.com/2026/12/16/ARTIlJluhkFO9bHTaDuQJEMA261216.shtml",
    "pub": "2026-12-16 05:55",
    "source": "央视网"
-  },
-  {
-   "title": "英国接棒成为二十国集团新一任轮值主席国",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749395.shtml",
-   "pub": "2026-12-16 05:14",
-   "source": "中国新闻网"
   },
   {
    "title": "巴西前11个月农牧业产品出口达1646亿美元",
