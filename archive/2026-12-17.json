@@ -1,8 +1,32 @@
 {
  "day": "2026-12-17",
- "fetched": "2026-12-17 16:05",
+ "fetched": "2026-12-17 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "封关一年来 海南自贸港核心政策加速落地",
+   "link": "https://jingji.cctv.com/2026/12/17/ARTI5ywmPpV13Rcyo81nThAl261217.shtml",
+   "pub": "2026-12-17 16:29",
+   "source": "央视网"
+  },
+  {
+   "title": "首批全国标准实施监测点名单公布",
+   "link": "https://news.cctv.com/2026/12/17/ARTI45jltb4gUW35MeREyz0B261217.shtml",
+   "pub": "2026-12-17 16:26",
+   "source": "央视网"
+  },
+  {
+   "title": "商务部：希望欧方充分重视中国企业有关诉求 提供公平、透明营商环境",
+   "link": "https://news.cctv.com/2026/12/17/ARTIGdmtnQ2EZvvAfXTwZZya261217.shtml",
+   "pub": "2026-12-17 16:23",
+   "source": "央视网"
+  },
+  {
+   "title": "河南省信阳市人大常委会原副主任陈延虎被开除党籍",
+   "link": "https://news.cctv.com/2026/12/17/ARTIz5aypsvxq9tSP6OVerzA261217.shtml",
+   "pub": "2026-12-17 16:04",
+   "source": "央视网"
+  },
   {
    "title": "时政微纪录丨习主席的迈阿密时间",
    "link": "https://news.cctv.com/2026/12/17/ARTImhnsxuEPeNgnBm1Fitwq261217.shtml",
