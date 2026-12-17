@@ -1,8 +1,26 @@
 {
  "day": "2026-12-17",
- "fetched": "2026-12-17 19:05",
+ "fetched": "2026-12-17 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "《习近平谈治国理政》第五卷5种民族文字版出版发行",
+   "link": "https://news.cctv.com/2026/12/17/ARTIQJxpWOZgsWaru4L915Nm261217.shtml",
+   "pub": "2026-12-17 19:26",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平结束出席二十国集团领导人第二十一次峰会回到北京",
+   "link": "https://news.cctv.com/2026/12/17/ARTIKRXZ3ze5unPKN63hOU54261217.shtml",
+   "pub": "2026-12-17 19:25",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+   "link": "https://news.cctv.com/2026/12/17/ARTISbQwPYBu7RpMkoGPA3T3261217.shtml",
+   "pub": "2026-12-17 19:25",
+   "source": "央视网"
+  },
   {
    "title": "北京警方通报荣某某案：两人被刑拘​​",
    "link": "https://news.cctv.com/2026/12/17/ARTIn78TP7RMbZKUaokW9DKb261217.shtml",
