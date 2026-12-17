@@ -1,13 +1,97 @@
 {
  "day": "2026-12-17",
- "fetched": "2026-12-17 11:05",
+ "fetched": "2026-12-17 11:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "第一观察｜习近平主席为中欧关系指引方向",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750183.shtml",
+   "pub": "2026-12-17 11:21",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "一见·“向上”“向优”，习近平主席为全球增长提供重要指引",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750181.shtml",
+   "pub": "2026-12-17 11:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "日本学者：日政府企图修订“无核三原则”错误且危险",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750159.shtml",
+   "pub": "2026-12-17 11:18",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "菲律宾首都地区部署逾1.2万警力 应对副总统莎拉弹劾案裁决",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750194.shtml",
+   "pub": "2026-12-17 11:15",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "日本大阪发生多车相撞事故 致11人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750196.shtml",
+   "pub": "2026-12-17 11:11",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "各地爱心捐赠物资陆续汇聚 多部门拨付救灾资金保障震区多重需求",
+   "link": "https://news.cctv.com/2026/12/17/ARTI4AdHPcycCwnhbH3ny7MD261217.shtml",
+   "pub": "2026-12-17 11:10",
+   "source": "央视网"
+  },
+  {
+   "title": "会宁5.8级地震 | “一对一”关爱帮扶 保障学生平安返校、安心学习",
+   "link": "https://news.cctv.com/2026/12/17/ARTIOZhPzOEUgNNmvDpwbgbp261217.shtml",
+   "pub": "2026-12-17 11:10",
+   "source": "央视网"
+  },
+  {
+   "title": "元旦火车票即将开售！假期购票日历已安排",
+   "link": "https://news.cctv.com/2026/12/17/ARTIbexmuAVunMpMPtxTyNQc261217.shtml",
+   "pub": "2026-12-17 11:09",
+   "source": "央视网"
+  },
+  {
+   "title": "《机器人产品标识码》国家标准正式发布",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750193.shtml",
+   "pub": "2026-12-17 11:09",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "机器人将有数字身份！《机器人产品标识码》国标正式发布",
+   "link": "https://news.cctv.com/2026/12/17/ARTIKDmLixVVRpOB0VHATyOG261217.shtml",
+   "pub": "2026-12-17 11:07",
+   "source": "央视网"
+  },
+  {
+   "title": "原甘肃省农信联社党委副书记、主任李峰接受审查调查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750189.shtml",
+   "pub": "2026-12-17 11:05",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "平顶山市卫东区委原书记张伟严重违纪违法被“双开”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750184.shtml",
    "pub": "2026-12-17 11:02",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "文艺赋能防灾科普 广西“刘三姐+防震减灾”走进千家万户",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750176.shtml",
+   "pub": "2026-12-17 11:02",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2名网络主播用直播打赏洗钱上千万，双双获刑",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750175.shtml",
+   "pub": "2026-12-17 11:02",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "外籍研修学员探访浙江企业 科技创新赋能民生改善",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750172.shtml",
+   "pub": "2026-12-17 11:00",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "“四海传福——福文化走进印尼”活动在雅加达举行",
@@ -58,7 +142,7 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "视频丨争分夺秒抢救被困群众 武警官兵奋战在柳家岔村的24小时",
+   "title": "争分夺秒抢救被困群众 武警官兵奋战在柳家岔村的24小时",
    "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750138.shtml",
    "pub": "2026-12-17 10:40",
    "source": "中国新闻网·社会"
@@ -343,7 +427,7 @@
    "title": "中国海上风电，规模技术“双领跑”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750087.shtml",
    "pub": "2026-12-17 07:51",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国内"
   },
   {
    "title": "这届年轻人，为何爱上“手搓”",
