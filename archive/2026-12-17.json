@@ -1,8 +1,14 @@
 {
  "day": "2026-12-17",
- "fetched": "2026-12-17 18:05",
+ "fetched": "2026-12-17 18:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "市场监管总局依法组织对快手平台“幽灵外卖”案作出行政处罚",
+   "link": "https://news.cctv.com/2026/12/17/ARTIquDebNVs7iPSffU2YJkk261217.shtml",
+   "pub": "2026-12-17 18:04",
+   "source": "央视网"
+  },
   {
    "title": "市场监管总局发布鱼油类保健食品消费提示",
    "link": "https://news.cctv.com/2026/12/17/ARTIfq69mHYvQHKdKUThkkVF261217.shtml",
