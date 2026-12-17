@@ -1,8 +1,158 @@
 {
  "day": "2026-12-17",
- "fetched": "2026-12-17 15:05",
- "note": "今日抓取",
+ "fetched": "2026-12-17 15:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "一桩桩暖心实事、一个个党员身影 鲜红党旗在抗震救灾一线高高飘扬",
+   "link": "https://news.cctv.com/2026/12/17/ARTIBEvzTsnHDkHroX4pUq5N261217.shtml",
+   "pub": "2026-12-17 15:31",
+   "source": "央视网"
+  },
+  {
+   "title": "从肿瘤放射治疗到芯片制造 让和平利用核技术成果惠及更多群众",
+   "link": "https://news.cctv.com/2026/12/17/ARTIS02V9ZH3EPuCh1BbkOa7261217.shtml",
+   "pub": "2026-12-17 15:30",
+   "source": "央视网"
+  },
+  {
+   "title": "完善住房租赁体系 增加宿舍型、公寓型供应 满足青年群体居住需求",
+   "link": "https://news.cctv.com/2026/12/17/ARTIsKzDsDMTMdW7HuHI5bc2261217.shtml",
+   "pub": "2026-12-17 15:30",
+   "source": "央视网"
+  },
+  {
+   "title": "Z世代创客探访重庆古今之美：川江号子寻文脉 潮舞之中见活力",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750342.shtml",
+   "pub": "2026-12-17 15:25",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "美参议院通过法案拟禁中国汽车输美直至2042年 中方回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750344.shtml",
+   "pub": "2026-12-17 15:24",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "韩国6名高考作弊考生被禁考十年",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750317.shtml",
+   "pub": "2026-12-17 15:19",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国电信内蒙古分公司原副总经理萨音高瓦接受审查调查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750338.shtml",
+   "pub": "2026-12-17 15:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "山西省运城市人大常委会原副主任裴良杰接受审查调查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750336.shtml",
+   "pub": "2026-12-17 15:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "柬埔寨再增一例输入性猴痘确诊病例",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750269.shtml",
+   "pub": "2026-12-17 15:18",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "印尼东努省、巴厘省教育工作者代表团访问语合中心",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750268.shtml",
+   "pub": "2026-12-17 15:18",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "习近平结束出席二十国集团领导人第二十一次峰会回到北京",
+   "link": "https://news.cctv.com/2026/12/17/ARTIruZVAouOZaE1YFqTZbOh261217.shtml",
+   "pub": "2026-12-17 15:14",
+   "source": "央视网"
+  },
+  {
+   "title": "记者手记｜从三个关键词读懂完善全球治理的中国主张",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750335.shtml",
+   "pub": "2026-12-17 15:13",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "韩国两大航空公司正式合并",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750265.shtml",
+   "pub": "2026-12-17 15:13",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国和平发展基金会柬埔寨绿色可持续发展工程项目启动",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750257.shtml",
+   "pub": "2026-12-17 15:13",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "王毅将主持召开中国—中亚外长第七次会晤",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750337.shtml",
+   "pub": "2026-12-17 15:12",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "报告预测：法国经济年末有望回升 明年上半年仍低迷",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750219.shtml",
+   "pub": "2026-12-17 15:12",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "一见·2026中美元首外交的四城印记",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750333.shtml",
+   "pub": "2026-12-17 15:11",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国电信内蒙古分公司原党组成员、副总经理萨音高瓦接受纪律审查和监察调查",
+   "link": "https://news.cctv.com/2026/12/17/ARTIyjtOnGmi18r5hMVuthWF261217.shtml",
+   "pub": "2026-12-17 15:10",
+   "source": "央视网"
+  },
+  {
+   "title": "山西省运城市人大常委会原副主任裴良杰接受纪律审查和监察调查",
+   "link": "https://news.cctv.com/2026/12/17/ARTIPRNlc1LMGceufq4EyecB261217.shtml",
+   "pub": "2026-12-17 15:09",
+   "source": "央视网"
+  },
+  {
+   "title": "赛场内，大冬会志愿者已集结 赛场外，居民“开口”迎盛会",
+   "link": "https://news.cctv.com/2026/12/17/ARTIvMZZzzNxkaMy7oge0ovm261217.shtml",
+   "pub": "2026-12-17 15:07",
+   "source": "央视网"
+  },
+  {
+   "title": "国家移民管理局新推6项政策措施支持高标准建设海南自由贸易港",
+   "link": "https://news.cctv.com/2026/12/17/ARTIkcB1S1VeVrSpbc6fR0cG261217.shtml",
+   "pub": "2026-12-17 15:06",
+   "source": "央视网"
+  },
+  {
+   "title": "创新国防教育形式 将“国防”概念转化为可感可知的身边故事",
+   "link": "https://news.cctv.com/2026/12/17/ARTI70EYAkxpR39GOoqan7mu261217.shtml",
+   "pub": "2026-12-17 15:06",
+   "source": "央视网"
+  },
+  {
+   "title": "国家移民管理局关于实施支持高标准建设海南自由贸易港6项政策措施的公告",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750331.shtml",
+   "pub": "2026-12-17 15:03",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中外科研团队研发出新一代蛋白质动态结构预测大模型",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750325.shtml",
+   "pub": "2026-12-17 14:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国最高法发布依法惩处洗钱犯罪案例 涉利用虚假贸易跨境洗钱等",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750312.shtml",
+   "pub": "2026-12-17 14:51",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "海南自贸港核心政策发展实效显现 “海上班轮环线”助力跨境物流货运倍增",
    "link": "https://news.cctv.com/2026/12/17/ARTIWdsiCQteYBrqtF2yJWwl261217.shtml",
@@ -10,9 +160,15 @@
    "source": "央视网"
   },
   {
-   "title": "中国最高法发布依法惩处洗钱犯罪案例 涉利用虚假贸易跨境洗钱等",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750312.shtml",
-   "pub": "2026-12-17 14:51",
+   "title": "中国官方发布新国标赋予机器人数字身份",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750293.shtml",
+   "pub": "2026-12-17 14:50",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "会宁震区昼夜抢建 预计今日24时前完成2112套活动板房搭建",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750324.shtml",
+   "pub": "2026-12-17 14:50",
    "source": "中国新闻网·国内"
   },
   {
@@ -26,12 +182,6 @@
    "link": "https://news.cctv.com/2026/12/17/ARTIukmcex8ufp4cisM9Z7hy261217.shtml",
    "pub": "2026-12-17 14:50",
    "source": "央视网"
-  },
-  {
-   "title": "会宁震区昼夜抢建 预计今日24时前完成2112套活动板房搭建",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750324.shtml",
-   "pub": "2026-12-17 14:50",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "国家原子能机构等十三部门公布核技术应用产业发展目标",
@@ -94,16 +244,16 @@
    "source": "央视网"
   },
   {
-   "title": "车多了排放降了 未来移动源污染防治重点是这两类",
-   "link": "https://news.cctv.com/2026/12/17/ARTITXuTKTTf2cdX6XyU9Ocg261217.shtml",
-   "pub": "2026-12-17 14:29",
-   "source": "央视网"
-  },
-  {
    "title": "中国两部门合力规范大宗商品贸易秩序",
    "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750292.shtml",
    "pub": "2026-12-17 14:29",
    "source": "中国新闻网"
+  },
+  {
+   "title": "车多了排放降了 未来移动源污染防治重点是这两类",
+   "link": "https://news.cctv.com/2026/12/17/ARTITXuTKTTf2cdX6XyU9Ocg261217.shtml",
+   "pub": "2026-12-17 14:29",
+   "source": "央视网"
   },
   {
    "title": "台舆论关注特朗普最新表态：反“独”意味更深",
@@ -142,16 +292,16 @@
    "source": "央视网"
   },
   {
-   "title": "截至2026年底 全国耕地灌溉面积已超11亿亩",
-   "link": "https://news.cctv.com/2026/12/17/ARTIKMRbJoR4YIphwwttOynf261217.shtml",
-   "pub": "2026-12-17 14:14",
-   "source": "央视网"
-  },
-  {
    "title": "日媒：日本政府拟于18日通过新版“安保三文件”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750283.shtml",
    "pub": "2026-12-17 14:14",
    "source": "中国新闻网"
+  },
+  {
+   "title": "截至2026年底 全国耕地灌溉面积已超11亿亩",
+   "link": "https://news.cctv.com/2026/12/17/ARTIKMRbJoR4YIphwwttOynf261217.shtml",
+   "pub": "2026-12-17 14:14",
+   "source": "央视网"
   },
   {
    "title": "315.9亿元、454.9万人次、2634.2万件，升温！海南国际旅游消费中心“吸引力”强劲",
@@ -190,16 +340,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "长春大冬会将至 “流动的小名片”诚意满满迎宾客",
-   "link": "https://news.cctv.com/2026/12/17/ARTI0WN16d1bZX0Ia9LBALHx261217.shtml",
-   "pub": "2026-12-17 13:58",
-   "source": "央视网"
-  },
-  {
    "title": "民调显示：近七成台湾民众支持岛内政党就台湾未来走向举行辩论",
    "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750260.shtml",
    "pub": "2026-12-17 13:58",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "长春大冬会将至 “流动的小名片”诚意满满迎宾客",
+   "link": "https://news.cctv.com/2026/12/17/ARTI0WN16d1bZX0Ia9LBALHx261217.shtml",
+   "pub": "2026-12-17 13:58",
+   "source": "央视网"
   },
   {
    "title": "不烧秸秆、少施化肥，农民腰包反倒更鼓了？",
@@ -454,18 +604,6 @@
    "source": "央视网"
   },
   {
-   "title": "原甘肃省农信联社党委副书记、主任李峰接受审查调查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750189.shtml",
-   "pub": "2026-12-17 11:05",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "平顶山市卫东区委原书记张伟严重违纪违法被“双开”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750184.shtml",
-   "pub": "2026-12-17 11:02",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "文艺赋能防灾科普 广西“刘三姐+防震减灾”走进千家万户",
    "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750176.shtml",
    "pub": "2026-12-17 11:02",
@@ -508,34 +646,10 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "新思想引领新征程·南疆新貌 |“五环”聚力织就南疆发展新格局",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750163.shtml",
-   "pub": "2026-12-17 10:52",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
    "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750158.shtml",
    "pub": "2026-12-17 10:52",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "封关一年，海南热度持续攀升",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750167.shtml",
-   "pub": "2026-12-17 10:49",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "视频丨学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750152.shtml",
-   "pub": "2026-12-17 10:49",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "展览场馆服务两项新国标发布 明年3月起实施",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750171.shtml",
-   "pub": "2026-12-17 10:46",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "争分夺秒抢救被困群众 武警官兵奋战在柳家岔村的24小时",
@@ -586,12 +700,6 @@
    "source": "央视网"
   },
   {
-   "title": "海南自贸港封关一周年 三项核心政策推动产业消费双升温",
-   "link": "https://news.cctv.com/2026/12/17/ARTIRJANOESq3fKEy32w6aKo261217.shtml",
-   "pub": "2026-12-17 10:18",
-   "source": "央视网"
-  },
-  {
    "title": "最新天文研究：天基观测地球建模或助探寻类地宜居行星",
    "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750114.shtml",
    "pub": "2026-12-17 10:18",
@@ -602,6 +710,12 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750142.shtml",
    "pub": "2026-12-17 10:18",
    "source": "中国新闻网"
+  },
+  {
+   "title": "海南自贸港封关一周年 三项核心政策推动产业消费双升温",
+   "link": "https://news.cctv.com/2026/12/17/ARTIRJANOESq3fKEy32w6aKo261217.shtml",
+   "pub": "2026-12-17 10:18",
+   "source": "央视网"
   },
   {
    "title": "云南援建尼泊尔太阳能公共浴室交付使用",
@@ -628,16 +742,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "重庆永川：水杉换装绘就赭红画卷",
-   "link": "https://photo.cctv.com/2026/12/17/PHOAdUNYH4RCdElUx3ku1AzP261217.shtml",
-   "pub": "2026-12-17 10:12",
-   "source": "央视网"
-  },
-  {
    "title": "12月17日央行开展2625亿元隔夜逆回购操作",
    "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750135.shtml",
    "pub": "2026-12-17 10:12",
    "source": "中国新闻网"
+  },
+  {
+   "title": "重庆永川：水杉换装绘就赭红画卷",
+   "link": "https://photo.cctv.com/2026/12/17/PHOAdUNYH4RCdElUx3ku1AzP261217.shtml",
+   "pub": "2026-12-17 10:12",
+   "source": "央视网"
   },
   {
    "title": "聚焦未成年人医美、人格权保护等 最高检发布典型案例",
@@ -792,12 +906,6 @@
   {
    "title": "好几百块的羊毛衫，洗一次就成了童装！到底还有救吗？",
    "link": "https://www.chinanews.com.cn/life/2026/12-17/10750080.shtml",
-   "pub": "2026-12-17 07:42",
-   "source": "中国新闻网"
-  },
-  {
-   "title": "“雪龙兄弟”协同开展卸货作业 南极考察为什么总会提及卸货？",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750079.shtml",
    "pub": "2026-12-17 07:42",
    "source": "中国新闻网"
   },
