@@ -1,8 +1,26 @@
 {
  "day": "2026-12-17",
- "fetched": "2026-12-17 20:35",
+ "fetched": "2026-12-17 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "唱响家国同心的和声（暖闻热评）",
+   "link": "https://news.cctv.com/2026/12/17/ARTIN2uTnSySky0qXwvbJcMy261217.shtml",
+   "pub": "2026-12-17 21:33",
+   "source": "央视网"
+  },
+  {
+   "title": "一男子自称向甘肃灾区捐款100万元实际仅捐0.1元 警方：行拘",
+   "link": "https://news.cctv.com/2026/12/17/ARTI4Oeu03eIuhvir745EZId261217.shtml",
+   "pub": "2026-12-17 21:21",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜各地多措并举应对冰雪考验 保畅保供保民生",
+   "link": "https://news.cctv.com/2026/12/17/ARTIGomFTeddZfFGABffJrqN261217.shtml",
+   "pub": "2026-12-17 21:12",
+   "source": "央视网"
+  },
   {
    "title": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办",
    "link": "https://news.cctv.com/2026/12/17/ARTItE8blWX3fAY5TucTZQD2261217.shtml",
