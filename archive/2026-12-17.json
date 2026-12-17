@@ -1,8 +1,20 @@
 {
  "day": "2026-12-17",
- "fetched": "2026-12-17 15:35",
+ "fetched": "2026-12-17 16:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "时政微纪录丨习主席的迈阿密时间",
+   "link": "https://news.cctv.com/2026/12/17/ARTImhnsxuEPeNgnBm1Fitwq261217.shtml",
+   "pub": "2026-12-17 15:52",
+   "source": "央视网"
+  },
+  {
+   "title": "阿根廷经济连续两季度萎缩",
+   "link": "https://news.cctv.com/2026/12/17/ARTIfaMFDyIv5cvYH2kcmlWb261217.shtml",
+   "pub": "2026-12-17 15:50",
+   "source": "央视网"
+  },
   {
    "title": "一桩桩暖心实事、一个个党员身影 鲜红党旗在抗震救灾一线高高飘扬",
    "link": "https://news.cctv.com/2026/12/17/ARTIBEvzTsnHDkHroX4pUq5N261217.shtml",
