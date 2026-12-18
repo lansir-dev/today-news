@@ -1,8 +1,134 @@
 {
  "day": "2026-12-18",
- "fetched": "2026-12-18 16:05",
- "note": "今日抓取",
+ "fetched": "2026-12-18 16:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "美国学者：中国电动汽车源于高效创新 欧洲应借鉴而非设置壁垒",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751038.shtml",
+   "pub": "2026-12-18 16:32",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "外媒聚焦海南自贸港全岛封关一年运行成绩单：贸易枢纽价值持续提升",
+   "link": "https://news.cctv.com/2026/12/18/ARTIxNhUPiRmEok8FAUPilGO261218.shtml",
+   "pub": "2026-12-18 16:31",
+   "source": "央视网"
+  },
+  {
+   "title": "创意微视频丨跨越山海的开放味道",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10751040.shtml",
+   "pub": "2026-12-18 16:29",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "湖南建设投资集团有限责任公司原党委书记蔡典维被“双开”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751056.shtml",
+   "pub": "2026-12-18 16:26",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "日本蓄意给核政策松绑留后路 是何居心？",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751058.shtml",
+   "pub": "2026-12-18 16:26",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "美国常驻联合国副代表遭特朗普解雇",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751042.shtml",
+   "pub": "2026-12-18 16:23",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "南京大屠杀2026东京证言集会举行，日本有识之士呼吁——“正视历史是日本避免重蹈覆辙的第一步”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751064.shtml",
+   "pub": "2026-12-18 16:22",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "市场监管总局发布新方法 攻克肉类掺假检验难题",
+   "link": "https://news.cctv.com/2026/12/18/ARTIHizAKPbAABnc2fJdTCSl261218.shtml",
+   "pub": "2026-12-18 16:21",
+   "source": "央视网"
+  },
+  {
+   "title": "重庆举行高校党外知识分子“双岗建功”成果展示会",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751063.shtml",
+   "pub": "2026-12-18 16:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "近50国代表中国行：看到了中国保障经社文权利的具体实践",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751047.shtml",
+   "pub": "2026-12-18 16:17",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "大连、沈阳海关协同促进鞍山宠物出海流速倍增、规模跃升",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10751021.shtml",
+   "pub": "2026-12-18 16:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "数说“十五五”开局之年“三农”发展新成效",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751057.shtml",
+   "pub": "2026-12-18 16:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国医生创造性研究纳入美国脑出血管理指南",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10751044.shtml",
+   "pub": "2026-12-18 16:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "各地多措并举应对冰雪考验 保畅保供保民生",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10751041.shtml",
+   "pub": "2026-12-18 16:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“为美中两国合作贡献青春力量”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751034.shtml",
+   "pub": "2026-12-18 16:11",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "2026杭州艺术季启幕 “玉”见一城宋韵风雅",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10751049.shtml",
+   "pub": "2026-12-18 16:11",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "北京科技大学雄安校区校名石揭幕",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10751054.shtml",
+   "pub": "2026-12-18 16:09",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "今年前11个月全国一般公共预算收入保持平稳增长",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-18/10751053.shtml",
+   "pub": "2026-12-18 16:07",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "第七届海峡两岸电商科技文化节福州专场启幕",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751031.shtml",
+   "pub": "2026-12-18 16:04",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "市场监管总局发布牛羊肉及其制品中猪鸭鸡成分定量检验方法",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751046.shtml",
+   "pub": "2026-12-18 16:03",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "特朗普称中美正探讨将美国原油运往中国进行提炼 中方回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751045.shtml",
+   "pub": "2026-12-18 16:03",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "法治在线丨数万元现金藏树下？起底一条链上的两套交友骗局",
    "link": "https://news.cctv.com/2026/12/18/ARTIbDYsI0BgpZcGPIVXvMHa261218.shtml",
@@ -40,16 +166,16 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "最高人民法院发布未成年人保护民事公益诉讼典型案例",
-   "link": "https://news.cctv.com/2026/12/18/ARTIoe6AuTT497fdnqlHeODX261218.shtml",
-   "pub": "2026-12-18 15:53",
-   "source": "央视网"
-  },
-  {
    "title": "卢卡申科称中国不会为西方利益对白俄罗斯施压 中方回应",
    "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751037.shtml",
    "pub": "2026-12-18 15:53",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "最高人民法院发布未成年人保护民事公益诉讼典型案例",
+   "link": "https://news.cctv.com/2026/12/18/ARTIoe6AuTT497fdnqlHeODX261218.shtml",
+   "pub": "2026-12-18 15:53",
+   "source": "央视网"
   },
   {
    "title": "青海西宁推出3000场活动 激活高原冬春文旅消费市场",
@@ -58,16 +184,16 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "“霹雳除冰”无人机硬核“上岗” 科技护航山区供电线路",
-   "link": "https://news.cctv.com/2026/12/18/ARTIgINSkwd97n9FBf98XkAn261218.shtml",
-   "pub": "2026-12-18 15:51",
-   "source": "央视网"
-  },
-  {
    "title": "“板凳姑娘”苏晓琳“攒了个局” 启东残疾人吃上“手艺饭”",
    "link": "https://www.chinanews.com.cn/sh/2026/12-18/10751015.shtml",
    "pub": "2026-12-18 15:51",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“霹雳除冰”无人机硬核“上岗” 科技护航山区供电线路",
+   "link": "https://news.cctv.com/2026/12/18/ARTIgINSkwd97n9FBf98XkAn261218.shtml",
+   "pub": "2026-12-18 15:51",
+   "source": "央视网"
   },
   {
    "title": "台湾美食组团亮相湖北武穴 特色风味受欢迎",
@@ -106,12 +232,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "自贸港“新名片”：在海南，修全球",
-   "link": "https://news.cctv.com/2026/12/18/ARTIrok97Dk8Hq87o4bAKeJw261218.shtml",
-   "pub": "2026-12-18 15:38",
-   "source": "央视网"
-  },
-  {
    "title": "美国拟出台新规追踪芯片位置去向 外交部：中方在美国输华芯片问题上的立场是一贯的",
    "link": "https://www.chinanews.com.cn/gn/2026/12-18/10751018.shtml",
    "pub": "2026-12-18 15:38",
@@ -128,6 +248,12 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751019.shtml",
    "pub": "2026-12-18 15:38",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "自贸港“新名片”：在海南，修全球",
+   "link": "https://news.cctv.com/2026/12/18/ARTIrok97Dk8Hq87o4bAKeJw261218.shtml",
+   "pub": "2026-12-18 15:38",
+   "source": "央视网"
   },
   {
    "title": "中方：尽己所能帮助发展中国家提高应对气候变化综合能力",
@@ -196,16 +322,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "今年冷链行业发展规模稳中有进 “四横四纵”冷链网络基本贯通",
-   "link": "https://news.cctv.com/2026/12/18/ARTITv8HE6HFTSPpVb11nj4G261218.shtml",
-   "pub": "2026-12-18 15:08",
-   "source": "央视网"
-  },
-  {
    "title": "职工医保个账资金，能买啥",
    "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750999.shtml",
    "pub": "2026-12-18 15:08",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "今年冷链行业发展规模稳中有进 “四横四纵”冷链网络基本贯通",
+   "link": "https://news.cctv.com/2026/12/18/ARTITv8HE6HFTSPpVb11nj4G261218.shtml",
+   "pub": "2026-12-18 15:08",
+   "source": "央视网"
   },
   {
    "title": "从四个关键词感受海南自贸港的开放与活力",
@@ -232,16 +358,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "交通运输部：启动低温雨雪冰冻一级防御响应 重点地区非必要不出行",
-   "link": "https://news.cctv.com/2026/12/18/ARTISyvEgTOyKxROgFIm7gdG261218.shtml",
-   "pub": "2026-12-18 14:53",
-   "source": "央视网"
-  },
-  {
    "title": "旅法大熊猫“欢黎黎”“圆嘟嘟”平安回国",
    "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750982.shtml",
    "pub": "2026-12-18 14:53",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "交通运输部：启动低温雨雪冰冻一级防御响应 重点地区非必要不出行",
+   "link": "https://news.cctv.com/2026/12/18/ARTISyvEgTOyKxROgFIm7gdG261218.shtml",
+   "pub": "2026-12-18 14:53",
+   "source": "央视网"
   },
   {
    "title": "（乡村行·看振兴）通往豫西塬上的农村公路：山货出，客留住",
@@ -406,28 +532,10 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "湖南发布暴雪橙色预警 局地积雪深度可达20厘米以上",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750937.shtml",
-   "pub": "2026-12-18 13:44",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "武契奇重新当选塞尔维亚前进党主席",
    "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750917.shtml",
    "pub": "2026-12-18 13:41",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "城市提质、山区补短板 各地普惠托育探索新解法",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750936.shtml",
-   "pub": "2026-12-18 13:40",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "守文脉兴乡土绘新卷 海南推动传统村落保护利用提质增效",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750924.shtml",
-   "pub": "2026-12-18 13:23",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "冻雨有哪些危害？公众如何防护？",
@@ -440,24 +548,6 @@
    "link": "https://news.cctv.com/2026/12/18/ARTIoTsv6w8HCWSAgnihyQuI261218.shtml",
    "pub": "2026-12-18 13:20",
    "source": "央视网"
-  },
-  {
-   "title": "【中国游记】泰山专治“嘴硬”？外国博主纷纷亲测，却意外邂逅一座宝藏城市",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750882.shtml",
-   "pub": "2026-12-18 13:19",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "海外博主看中国｜“中国的太阳能电站夜晚也在供能！”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750878.shtml",
-   "pub": "2026-12-18 13:18",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "新思想引领新征程·南疆新貌 | 丝路南道焕新 开放赋能南疆",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750875.shtml",
-   "pub": "2026-12-18 13:17",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "马杜罗夫妇在美国再出庭：身穿囚服，通过西班牙语翻译跟进庭审",
@@ -484,12 +574,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "两岸青年媒体人辽宁冰雪行走进朝阳：冰雪映红山 青春叙辽情",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10750923.shtml",
-   "pub": "2026-12-18 13:03",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "中新网评：WPS，对诈骗不设防？",
    "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750922.shtml",
    "pub": "2026-12-18 13:01",
@@ -514,22 +598,10 @@
    "source": "央视网"
   },
   {
-   "title": "报告认为比利时智利联合申办《海洋生物多样性协定》秘书处方案难以成立",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10750915.shtml",
-   "pub": "2026-12-18 12:42",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "大冬会志愿服务保障进入冲刺阶段 全城聚力共迎盛会",
    "link": "https://news.cctv.com/2026/12/18/ARTIHbxgM2kmZl22nTMN1eOe261218.shtml",
    "pub": "2026-12-18 12:35",
    "source": "央视网"
-  },
-  {
-   "title": "王沪宁将访问越南、柬埔寨",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10750912.shtml",
-   "pub": "2026-12-18 12:22",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "低温风雪里的暖心守护 军民鱼水情在救灾一线持续流淌",
@@ -580,22 +652,10 @@
    "source": "央视网"
   },
   {
-   "title": "全国首个气象灾害防御跨省四市协同立法实践成果即将施行",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10750890.shtml",
-   "pub": "2026-12-18 11:49",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "韩国6名考生高考作弊被禁考10年",
    "link": "https://news.cctv.com/2026/12/18/ARTIbHtQrjjtWdSBYZw3fdz3261218.shtml",
    "pub": "2026-12-18 11:47",
    "source": "央视网"
-  },
-  {
-   "title": "世界第一高坝“边建边发” 双江口水电站为阿坝清洁能源添动能",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10750880.shtml",
-   "pub": "2026-12-18 11:42",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "今天夜间将迎降雪最强时段 交通运输部部署应对",
@@ -640,28 +700,22 @@
    "source": "央视网"
   },
   {
-   "title": "山东省政协围绕“开发老年人力资源，发挥活力老人作用” 开展月度协商",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-18/10750893.shtml",
-   "pub": "2026-12-18 11:32",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "德国近期报告流感病例数大幅增加",
    "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750879.shtml",
    "pub": "2026-12-18 11:29",
    "source": "中国新闻网·国际"
   },
   {
-   "title": "中方谴责以军炮击致联合国维和人员死亡",
-   "link": "https://news.cctv.com/2026/12/18/ARTIjhOE7bmoj6l5TtzcbOHB261218.shtml",
-   "pub": "2026-12-18 11:27",
-   "source": "央视网"
-  },
-  {
    "title": "伊朗外长：伊美仍保持信息交换 但尚无实质性谈判",
    "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750871.shtml",
    "pub": "2026-12-18 11:27",
    "source": "中国新闻网"
+  },
+  {
+   "title": "中方谴责以军炮击致联合国维和人员死亡",
+   "link": "https://news.cctv.com/2026/12/18/ARTIjhOE7bmoj6l5TtzcbOHB261218.shtml",
+   "pub": "2026-12-18 11:27",
+   "source": "央视网"
   },
   {
    "title": "德国12月IFO商业景气指数连续第八个月回升",
@@ -694,16 +748,16 @@
    "source": "央视网"
   },
   {
-   "title": "贵州从江：苗侗同胞欢庆芦笙节",
-   "link": "https://photo.cctv.com/2026/12/18/PHOA7Cc7eYIC09Gr4iDBsak5261218.shtml",
-   "pub": "2026-12-18 11:06",
-   "source": "央视网"
-  },
-  {
    "title": "10家网店竟是同一出餐点 起底超4亿元罚单背后的幽灵外卖乱象",
    "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750874.shtml",
    "pub": "2026-12-18 11:06",
    "source": "中国新闻网"
+  },
+  {
+   "title": "贵州从江：苗侗同胞欢庆芦笙节",
+   "link": "https://photo.cctv.com/2026/12/18/PHOA7Cc7eYIC09Gr4iDBsak5261218.shtml",
+   "pub": "2026-12-18 11:06",
+   "source": "央视网"
   },
   {
    "title": "日本央行将政策利率上调至1.5%左右",
@@ -904,16 +958,16 @@
    "source": "央视网"
   },
   {
-   "title": "全球数智健康创新呈现三大特点",
-   "link": "https://news.cctv.com/2026/12/18/ARTIskyXPxpBBbzvNpyYJ53s261218.shtml",
-   "pub": "2026-12-18 09:01",
-   "source": "央视网"
-  },
-  {
    "title": "巴西央行下调2027年经济增长预期至0.7%",
    "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750761.shtml",
    "pub": "2026-12-18 09:01",
    "source": "中国新闻网"
+  },
+  {
+   "title": "全球数智健康创新呈现三大特点",
+   "link": "https://news.cctv.com/2026/12/18/ARTIskyXPxpBBbzvNpyYJ53s261218.shtml",
+   "pub": "2026-12-18 09:01",
+   "source": "央视网"
   },
   {
    "title": "特朗普的否决被否决了",
@@ -946,21 +1000,9 @@
    "source": "中国新闻网"
   },
   {
-   "title": "一名中国公民在智利首都遭持枪抢劫身亡",
-   "link": "https://www.chinanews.com.cn/hr/2026/12-18/10750758.shtml",
-   "pub": "2026-12-18 07:51",
-   "source": "中国新闻网"
-  },
-  {
    "title": "武契奇当选塞尔维亚前进党新任主席",
    "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750755.shtml",
    "pub": "2026-12-18 07:37",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "美参众两院压倒性多数推翻特朗普的否决，涉爱泼斯坦案法案正式生效，特朗普回应",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750750.shtml",
-   "pub": "2026-12-18 07:24",
    "source": "中国新闻网·国际"
   },
   {
@@ -974,12 +1016,6 @@
    "link": "https://news.cctv.com/2026/12/18/ARTIBT3T0PvTP4JfNzIpXmEx261218.shtml",
    "pub": "2026-12-18 06:54",
    "source": "央视网"
-  },
-  {
-   "title": "普京宣布：俄控制乌军多个重要防御枢纽",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750743.shtml",
-   "pub": "2026-12-18 06:52",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "商超里打折的临期即食三文鱼，还能安全食用吗？",
@@ -1016,12 +1052,6 @@
    "link": "https://news.cctv.com/2026/12/18/ARTIU22AnQV17jQmnl1LD0wN261218.shtml",
    "pub": "2026-12-18 04:10",
    "source": "央视网"
-  },
-  {
-   "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml",
-   "pub": "2026-12-18 03:01",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "日本有识之士批评：高市政府试图将日本引向错误发展方向",
@@ -1076,12 +1106,6 @@
    "link": "https://news.cctv.com/2026/12/18/ARTIJP75S4ww3PIRdEJWoo18261218.shtml",
    "pub": "2026-12-18 00:04",
    "source": "央视网"
-  },
-  {
-   "title": "欧盟对俄罗斯发起第22轮制裁",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
-   "pub": "2026-12-18 00:03",
-   "source": "中国新闻网·国际"
   }
  ],
  "ai": []
