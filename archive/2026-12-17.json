@@ -1,8 +1,14 @@
 {
  "day": "2026-12-17",
- "fetched": "2026-12-17 22:35",
+ "fetched": "2026-12-18 13:46",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "四川乐至县医院外发生伤人事件？警方：造谣传谣者已被依法处罚",
+   "link": "https://news.cctv.com/2026/12/17/ARTIVJ0BHMOXdHOElFXTvkLb261217.shtml",
+   "pub": "2026-12-17 22:57",
+   "source": "央视网"
+  },
   {
    "title": "两部门组织联合会商 调度部署新一轮大范围雨雪冰冻天气防范应对工作",
    "link": "https://news.cctv.com/2026/12/17/ARTI9Wtx8Mbb1EYYN3rCUD0v261217.shtml",
