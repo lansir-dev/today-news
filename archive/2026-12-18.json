@@ -1,8 +1,32 @@
 {
  "day": "2026-12-18",
- "fetched": "2026-12-18 22:05",
+ "fetched": "2026-12-18 22:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "江西庐山为迎客流高峰 19日采取限流措施",
+   "link": "https://news.cctv.com/2026/12/18/ARTIvAvP1iMPIC5VzwfCib5k261218.shtml",
+   "pub": "2026-12-18 22:28",
+   "source": "央视网"
+  },
+  {
+   "title": "低温心脑血管健康风险提示：青海等五省局部地区风险高",
+   "link": "https://news.cctv.com/2026/12/18/ARTIwvWXXMxFkDfCC3s0nQcc261218.shtml",
+   "pub": "2026-12-18 22:15",
+   "source": "央视网"
+  },
+  {
+   "title": "打击非法代理维权！金融消费投诉处理新规发布",
+   "link": "https://jingji.cctv.com/2026/12/18/ARTIBL1sXIuyPEF4gxhu9RUB261218.shtml",
+   "pub": "2026-12-18 22:10",
+   "source": "央视网"
+  },
+  {
+   "title": "千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震",
+   "link": "https://news.cctv.com/2026/12/18/ARTIuoNR9tZUb8OFjzPw4VgT261218.shtml",
+   "pub": "2026-12-18 22:04",
+   "source": "央视网"
+  },
   {
    "title": "四川盆地探明首个亿吨级页岩油田",
    "link": "https://news.cctv.com/2026/12/18/ARTIu6wupAnHILGHnCa8F4s8261218.shtml",
