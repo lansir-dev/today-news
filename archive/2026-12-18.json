@@ -1,8 +1,26 @@
 {
  "day": "2026-12-18",
- "fetched": "2026-12-18 20:05",
+ "fetched": "2026-12-18 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "今年我国能源生产总量达52亿吨标准煤",
+   "link": "https://news.cctv.com/2026/12/18/ARTIhTdIiIUBlYRcgrYduEl4261218.shtml",
+   "pub": "2026-12-18 20:33",
+   "source": "央视网"
+  },
+  {
+   "title": "《基层卫生健康发展“十五五”规划》发布",
+   "link": "https://news.cctv.com/2026/12/18/ARTIZoinLA67UkyfMUhvm5V8261218.shtml",
+   "pub": "2026-12-18 20:26",
+   "source": "央视网"
+  },
+  {
+   "title": "【学习贯彻党的二十届五中全会精神】基层宣讲形式多样 推动全会精神深入人心",
+   "link": "https://news.cctv.com/2026/12/18/ARTIcYcBoioIrWpVjtzwCKMb261218.shtml",
+   "pub": "2026-12-18 20:23",
+   "source": "央视网"
+  },
   {
    "title": "独家视频丨习近平同G20与会多国领导人友好交流",
    "link": "https://news.cctv.com/2026/12/18/ARTI9QxB7ca3qslE4oKOkiK8261218.shtml",
