@@ -1,8 +1,32 @@
 {
  "day": "2026-12-18",
- "fetched": "2026-12-18 18:35",
+ "fetched": "2026-12-18 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中央军委主席习近平签署命令 发布《军队卫生条例》",
+   "link": "https://news.cctv.com/2026/12/18/ARTIRKl0LEStn8Xn8uFF5J3L261218.shtml",
+   "pub": "2026-12-18 19:24",
+   "source": "央视网"
+  },
+  {
+   "title": "中央军委主席习近平签署命令 发布《中外联合军事训练条例》",
+   "link": "https://news.cctv.com/2026/12/18/ARTIedd4LMWL3tR6CG7nw4Z2261218.shtml",
+   "pub": "2026-12-18 19:23",
+   "source": "央视网"
+  },
+  {
+   "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+   "link": "https://news.cctv.com/2026/12/18/ARTIWbwG69MTpsL104Xsvp6m261218.shtml",
+   "pub": "2026-12-18 19:18",
+   "source": "央视网"
+  },
+  {
+   "title": "湖南省政协原副主席张灼华严重职务违法被开除公职",
+   "link": "https://news.cctv.com/2026/12/18/ARTI9MCrCt6gvORV97P22MiI261218.shtml",
+   "pub": "2026-12-18 19:08",
+   "source": "央视网"
+  },
   {
    "title": "中央军委主席习近平签署命令 发布《军队卫生条例》",
    "link": "https://news.cctv.com/2026/12/18/ARTIRzBGsUT99lHkpTO4qJv9261218.shtml",
