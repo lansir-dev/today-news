@@ -1,8 +1,26 @@
 {
  "day": "2026-12-18",
- "fetched": "2026-12-18 18:05",
+ "fetched": "2026-12-18 18:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中央军委主席习近平签署命令 发布《军队卫生条例》",
+   "link": "https://news.cctv.com/2026/12/18/ARTIRzBGsUT99lHkpTO4qJv9261218.shtml",
+   "pub": "2026-12-18 18:10",
+   "source": "央视网"
+  },
+  {
+   "title": "中央军委主席习近平签署命令 发布《中外联合军事训练条例》",
+   "link": "https://news.cctv.com/2026/12/18/ARTIRcEA0XWiz92CjpLFVKMJ261218.shtml",
+   "pub": "2026-12-18 18:10",
+   "source": "央视网"
+  },
+  {
+   "title": "意大利兰佩杜萨岛附近一艘移民船触礁 已致14人死亡",
+   "link": "https://news.cctv.com/2026/12/18/ARTI3rHDCDyWQfr1wJLlydS9261218.shtml",
+   "pub": "2026-12-18 18:05",
+   "source": "央视网"
+  },
   {
    "title": "中老缅泰湄公河联合巡逻执法15年 巡航总里程超11万公里",
    "link": "https://news.cctv.com/2026/12/18/ARTIuhUKxZHrkJvReReq3MT3261218.shtml",
