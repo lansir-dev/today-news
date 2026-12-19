@@ -1,8 +1,38 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 14:05",
+ "fetched": "2026-12-19 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "台青聚大江论坛：发挥所长 顺势而为",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751577.shtml",
+   "pub": "2026-12-19 14:30",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "抛弃战后和平承诺，日本新版“安保三文件”为新型军国主义招魂",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751573.shtml",
+   "pub": "2026-12-19 14:19",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“晒回本账单”刷屏社交平台 临近岁末，你的游园年卡回本了吗？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751571.shtml",
+   "pub": "2026-12-19 14:13",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "稳货源、增储备，各地在行动！风雪中的“菜篮子”藏着民生底气",
+   "link": "https://news.cctv.com/2026/12/19/ARTIdg9aX9KU3KFdca3BBdyy261219.shtml",
+   "pub": "2026-12-19 14:11",
+   "source": "央视网"
+  },
+  {
+   "title": "从“别麻烦人”到“我需要你”：大学生如何建立友谊网",
+   "link": "https://www.chinanews.com.cn/edu/2026/12-19/10751565.shtml",
+   "pub": "2026-12-19 14:06",
+   "source": "中国新闻网"
+  },
   {
    "title": "基层宣讲形式多样 推动全会精神深入人心",
    "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751547.shtml",
@@ -19,7 +49,7 @@
    "title": "专家“复盘”2026年两岸经贸：流量向好、增量拓展、红利释放",
    "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751561.shtml",
    "pub": "2026-12-19 13:56",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "四川一批存在重大事故隐患的“带病”矿山依法关闭退出",
