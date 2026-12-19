@@ -1,8 +1,38 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 15:05",
+ "fetched": "2026-12-19 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "创意款糖葫芦走红 美味也需控糖适量理性选购",
+   "link": "https://news.cctv.com/2026/12/19/ARTIR7106w7826f9gmNCdsxs261219.shtml",
+   "pub": "2026-12-19 15:33",
+   "source": "央视网"
+  },
+  {
+   "title": "世界首个鲸类迁地保护区长江江豚种群繁育有成",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751587.shtml",
+   "pub": "2026-12-19 15:26",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "11月全社会用电量同比增长4.3%",
+   "link": "https://news.cctv.com/2026/12/19/ARTICWg3VTNhaAN9ypObX7fm261219.shtml",
+   "pub": "2026-12-19 15:13",
+   "source": "央视网"
+  },
+  {
+   "title": "国家图书馆中餐知识库上线试运行：收藏近2万种文献、5000余分钟影像",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751582.shtml",
+   "pub": "2026-12-19 15:09",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "我国加快推进“旱能浇、涝能排”的高标准农田建设",
+   "link": "https://news.cctv.com/2026/12/19/ARTILe3ugXESNAseH4eG2hPY261219.shtml",
+   "pub": "2026-12-19 15:04",
+   "source": "央视网"
+  },
   {
    "title": "海南自贸港成为开放热土 外资企业用真金白银投下“信心票”",
    "link": "https://news.cctv.com/2026/12/19/ARTIaEuh2hlcCv2mFfcJOx48261219.shtml",
