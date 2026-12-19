@@ -1,8 +1,20 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 14:35",
+ "fetched": "2026-12-19 15:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "海南自贸港成为开放热土 外资企业用真金白银投下“信心票”",
+   "link": "https://news.cctv.com/2026/12/19/ARTIaEuh2hlcCv2mFfcJOx48261219.shtml",
+   "pub": "2026-12-19 14:48",
+   "source": "央视网"
+  },
+  {
+   "title": "部分地区暴雪冰冻 交通运输部持续调度全力防范",
+   "link": "https://news.cctv.com/2026/12/19/ARTIaf0Mh15JKnZ8iU6GaeyI261219.shtml",
+   "pub": "2026-12-19 14:45",
+   "source": "央视网"
+  },
   {
    "title": "台青聚大江论坛：发挥所长 顺势而为",
    "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751577.shtml",
