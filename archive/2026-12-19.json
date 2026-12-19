@@ -1,8 +1,26 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 19:05",
+ "fetched": "2026-12-19 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中央经济工作会议为何强调“统筹近中远期问题”",
+   "link": "https://news.cctv.com/2026/12/19/ARTIvofuQB83XVrHcAFzsfIR261219.shtml",
+   "pub": "2026-12-19 19:06",
+   "source": "央视网"
+  },
+  {
+   "title": "开局之年“三农”探新丨川西深山里的“黑色黄金”",
+   "link": "https://news.cctv.com/2026/12/19/ARTIUhWcRbnafaf5vkZsYtzo261219.shtml",
+   "pub": "2026-12-19 19:06",
+   "source": "央视网"
+  },
+  {
+   "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
+   "link": "https://news.cctv.com/2026/12/19/ARTI5Oh32qxrpQqAqVtVwGXp261219.shtml",
+   "pub": "2026-12-19 19:05",
+   "source": "央视网"
+  },
   {
    "title": "持续筑牢发展基础，推动农业农村现代化（社论）",
    "link": "https://news.cctv.com/2026/12/19/ARTIoSiRzYtdWaE7NwVLJn4V261219.shtml",
