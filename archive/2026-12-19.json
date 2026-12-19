@@ -1,8 +1,32 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 21:35",
+ "fetched": "2026-12-19 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "美味鱼生暗藏隐患 警惕肝吸虫感染风险",
+   "link": "https://news.cctv.com/2026/12/19/ARTIVJfBfmUvhDyFey2CjxI9261219.shtml",
+   "pub": "2026-12-19 21:44",
+   "source": "央视网"
+  },
+  {
+   "title": "我国刷新超导温度纪录 逼近水的冰点",
+   "link": "https://news.cctv.com/2026/12/19/ARTI6TstkCPVhqEA2hLXDFO7261219.shtml",
+   "pub": "2026-12-19 21:43",
+   "source": "央视网"
+  },
+  {
+   "title": "粉丝圈网暴背后 警方揭开一条“网络开盒”黑产链条",
+   "link": "https://news.cctv.com/2026/12/19/ARTIGmtxqCijCPaj2MfcfPzi261219.shtml",
+   "pub": "2026-12-19 21:34",
+   "source": "央视网"
+  },
+  {
+   "title": "国家级物流大数据平台“物流有数”发布",
+   "link": "https://jingji.cctv.com/2026/12/19/ARTItC2oOr09ixCx8yM0T35E261219.shtml",
+   "pub": "2026-12-19 21:33",
+   "source": "央视网"
+  },
   {
    "title": "德国一列车与汽车相撞 造成2人死亡",
    "link": "https://news.cctv.com/2026/12/19/ARTIEUBO5C4KVt5zacpJ4REx261219.shtml",
