@@ -1,8 +1,32 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 16:35",
+ "fetched": "2026-12-19 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "东西问丨吴志良：为何唯有中华文明五千多年不断流？",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751618.shtml",
+   "pub": "2026-12-19 16:49",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "不只管一餐热饭——助老食堂政策落地三年追踪",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751624.shtml",
+   "pub": "2026-12-19 16:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "我国生物制造产业规模超万亿元 未来产业发展“解码”新引擎",
+   "link": "https://news.cctv.com/2026/12/19/ARTI6pl3hnPNJGPsla9FlVcG261219.shtml",
+   "pub": "2026-12-19 16:39",
+   "source": "央视网"
+  },
+  {
+   "title": "黄河宁夏段进入年度凌汛期",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751617.shtml",
+   "pub": "2026-12-19 16:37",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "2027年“三农”工作怎么干 中央农村工作会议划出重点",
    "link": "https://news.cctv.com/2026/12/19/ARTIcfKl7iK3K0e11APufcah261219.shtml",
@@ -866,12 +890,6 @@
    "link": "https://news.cctv.com/2026/12/19/ARTIpCr0VaEA1auTY95lUU5w261218.shtml",
    "pub": "2026-12-19 02:38",
    "source": "央视网"
-  },
-  {
-   "title": "我国成功发射遥感五十号05星",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml",
-   "pub": "2026-12-19 02:07",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "感知中国活力｜多部门发布最新数据",
