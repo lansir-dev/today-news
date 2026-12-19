@@ -1,8 +1,38 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 16:05",
+ "fetched": "2026-12-19 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "2027年“三农”工作怎么干 中央农村工作会议划出重点",
+   "link": "https://news.cctv.com/2026/12/19/ARTIcfKl7iK3K0e11APufcah261219.shtml",
+   "pub": "2026-12-19 16:24",
+   "source": "央视网"
+  },
+  {
+   "title": "福建师范大学发布大千新文科大模型",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751605.shtml",
+   "pub": "2026-12-19 16:13",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "全国首个气象灾害防御跨省四市协同立法 2027年起施行",
+   "link": "https://news.cctv.com/2026/12/19/ARTIHudwOXTNc238QVZGatJA261219.shtml",
+   "pub": "2026-12-19 16:13",
+   "source": "央视网"
+  },
+  {
+   "title": "突发故障、烟雾弥漫！地铁火灾怎样逃生？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751611.shtml",
+   "pub": "2026-12-19 16:07",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "深山踏雪为输电线路“把脉” 全力守护群众“光与暖”",
+   "link": "https://news.cctv.com/2026/12/19/ARTIlo1tJJo1sdVD5bf5TA6D261219.shtml",
+   "pub": "2026-12-19 16:06",
+   "source": "央视网"
+  },
   {
    "title": "委内瑞拉公布大规模特赦法令",
    "link": "https://news.cctv.com/2026/12/19/ARTIPK9DAdqO6a1fPn2POIMU261219.shtml",
@@ -794,6 +824,12 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
    "pub": "2026-12-19 07:04",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "今日考研！这份提示出门前必看",
+   "link": "https://www.chinanews.com.cn/edu/2026/12-19/10751446.shtml",
+   "pub": "2026-12-19 07:00",
+   "source": "中国新闻网"
   },
   {
    "title": "首艘、首次、首台！本周多领域硬核成果上新",
