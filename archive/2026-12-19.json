@@ -1,8 +1,32 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 18:35",
+ "fetched": "2026-12-19 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "持续筑牢发展基础，推动农业农村现代化（社论）",
+   "link": "https://news.cctv.com/2026/12/19/ARTIoSiRzYtdWaE7NwVLJn4V261219.shtml",
+   "pub": "2026-12-19 18:57",
+   "source": "央视网"
+  },
+  {
+   "title": "海南自贸港封关运作一周年观察",
+   "link": "https://news.cctv.com/2026/12/19/ARTITcMRBCtK58PZV72fCfTF261219.shtml",
+   "pub": "2026-12-19 18:56",
+   "source": "央视网"
+  },
+  {
+   "title": "心相近｜跨越大洋，感受中美青春之约的暖流",
+   "link": "https://news.cctv.com/2026/12/19/ARTImWIPtK4xHbtSpxOiQGOX261219.shtml",
+   "pub": "2026-12-19 18:46",
+   "source": "央视网"
+  },
+  {
+   "title": "雪假连秋假，错峰游带动消费热",
+   "link": "https://news.cctv.com/2026/12/19/ARTIDuXc4SjoEb6vG2T30YYy261219.shtml",
+   "pub": "2026-12-19 18:45",
+   "source": "央视网"
+  },
   {
    "title": "不只管一餐热饭——助老食堂政策落地三年追踪",
    "link": "https://news.cctv.com/2026/12/19/ARTIOqQnsd29adAlH9AdKIVT261219.shtml",
