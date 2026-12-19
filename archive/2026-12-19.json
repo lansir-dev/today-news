@@ -1,8 +1,62 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 12:05",
+ "fetched": "2026-12-19 12:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "赛场扎根日常 冰雪融入城市",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751538.shtml",
+   "pub": "2026-12-19 12:23",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "前三季度检察机关起诉医保骗保犯罪3200余人",
+   "link": "https://news.cctv.com/2026/12/19/ARTIbappk94hVcZb5yvTB8V9261219.shtml",
+   "pub": "2026-12-19 12:20",
+   "source": "央视网"
+  },
+  {
+   "title": "乌蒙山里的“生命接力”：农工党重庆市委会“地域+领域”组团式帮扶毕节纪实",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751535.shtml",
+   "pub": "2026-12-19 12:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "日本通过新版“安保三文件” 扩军野心绑架地区和平",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751537.shtml",
+   "pub": "2026-12-19 12:18",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "成都院在藏七十年建成200余个重大工程 创100余项纪录",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751533.shtml",
+   "pub": "2026-12-19 12:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "两轮雨雪接连锁定长江中下游：为何集中？如何防范？",
+   "link": "https://news.cctv.com/2026/12/19/ARTIOMby9QfeCqQhtRGaCB4n261219.shtml",
+   "pub": "2026-12-19 12:14",
+   "source": "央视网"
+  },
+  {
+   "title": "湖北崇阳：冰雪封山，“马帮”踏冰送物资",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751532.shtml",
+   "pub": "2026-12-19 12:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "巴西将再赴华发行人民币债券",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751529.shtml",
+   "pub": "2026-12-19 12:10",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "广东紧急调拨防寒保暖物资支援各地防御强冷空气",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751528.shtml",
+   "pub": "2026-12-19 12:06",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "前11个月全国铁路累计发送旅客45亿人次 从“人畅其行”迈向“人享其行”",
    "link": "https://news.cctv.com/2026/12/19/ARTIhyBztO6BS597Z9AjpXPF261219.shtml",
@@ -298,7 +352,7 @@
    "source": "央视网"
   },
   {
-   "title": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平",
+   "title": "中汽协会：呼吁行业企业坚持长期主义",
    "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751484.shtml",
    "pub": "2026-12-19 10:00",
    "source": "中国新闻网·国内"
@@ -410,12 +464,6 @@
    "link": "https://news.cctv.com/2026/12/19/ARTIzWsr8O1bE1fQAdCKgboM261219.shtml",
    "pub": "2026-12-19 09:08",
    "source": "央视网"
-  },
-  {
-   "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751469.shtml",
-   "pub": "2026-12-19 09:00",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "法国文化部：将推动非法所获文物归还相关法律实施",
