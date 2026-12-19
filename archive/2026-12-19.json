@@ -1,8 +1,14 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 20:05",
+ "fetched": "2026-12-19 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "【党旗在基层一线高高飘扬】风雪大别山 守护万家暖",
+   "link": "https://news.cctv.com/2026/12/19/ARTIY6hsXryxTxoIwuPR6Anb261219.shtml",
+   "pub": "2026-12-19 20:05",
+   "source": "央视网"
+  },
   {
    "title": "住房消费政策“组合拳”持续发力",
    "link": "https://news.cctv.com/2026/12/19/ARTIDd25N7N92sET3jcN6OZm261219.shtml",
