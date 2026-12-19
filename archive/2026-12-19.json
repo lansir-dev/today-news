@@ -1,8 +1,20 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 17:05",
+ "fetched": "2026-12-19 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "在震后一线忙碌着一群“50后” 他们用行动诠释了邻里互助的温情",
+   "link": "https://news.cctv.com/2026/12/19/ARTIP4XqxMHP2xsYBeQUfaEM261219.shtml",
+   "pub": "2026-12-19 17:26",
+   "source": "央视网"
+  },
+  {
+   "title": "“传统小吃+创意”激发购买热情 “舌尖上”新体验打开消费新空间",
+   "link": "https://news.cctv.com/2026/12/19/ARTIWP6I7qDgV3m1Obbfl2eZ261219.shtml",
+   "pub": "2026-12-19 17:05",
+   "source": "央视网"
+  },
   {
    "title": "东西问丨吴志良：为何唯有中华文明五千多年不断流？",
    "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751618.shtml",
