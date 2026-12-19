@@ -1,0 +1,548 @@
+{
+ "day": "2026-12-19",
+ "fetched": "2026-12-19 11:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
+ "items": [
+  {
+   "title": "“中国雪乡”：冰雪旅游正火热",
+   "link": "https://photo.cctv.com/2026/12/19/PHOAK1XF8twpMg90usW5y7q6261219.shtml",
+   "pub": "2026-12-19 11:32",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁：顶风冒雪 转移物资",
+   "link": "https://photo.cctv.com/2026/12/19/PHOAtofmEfMm1wNdM3kjAela261219.shtml",
+   "pub": "2026-12-19 11:29",
+   "source": "央视网"
+  },
+  {
+   "title": "直击救援一线｜谢家岔村首批受灾群众入住板房 生活秩序逐步恢复",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751514.shtml",
+   "pub": "2026-12-19 11:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "7550亿元、37.8亿吨，货畅其流！前11个月铁路发展交出亮眼成绩单",
+   "link": "https://news.cctv.com/2026/12/19/ARTILnAOSW862ICKgWwxQgeR261219.shtml",
+   "pub": "2026-12-19 11:20",
+   "source": "央视网"
+  },
+  {
+   "title": "南疆新貌 | 发展成就自信 奋斗筑就幸福",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751505.shtml",
+   "pub": "2026-12-19 11:11",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "日本前首相鸠山由纪夫：军费扩张暴露日本外交不自信",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751503.shtml",
+   "pub": "2026-12-19 11:10",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "G20峰会闭幕，中国如何用务实行动回答全球治理之问？",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751486.shtml",
+   "pub": "2026-12-19 11:09",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新规出台，您的金融投诉以后真的不一样了",
+   "link": "https://news.cctv.com/2026/12/19/ARTIM6IWUhMTiDASt0sT8iw2261219.shtml",
+   "pub": "2026-12-19 11:09",
+   "source": "央视网"
+  },
+  {
+   "title": "美国外教丹尼斯的中国情缘",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751483.shtml",
+   "pub": "2026-12-19 11:04",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "内蒙古包头市：4.3万新就业群体感受城市温度",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751497.shtml",
+   "pub": "2026-12-19 11:02",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中央气象台黄色预警：安徽、湖南等地部分地区有暴雪",
+   "link": "https://news.cctv.com/2026/12/19/ARTIBGAV5mq38LbnFssvGQer261219.shtml",
+   "pub": "2026-12-19 11:01",
+   "source": "央视网"
+  },
+  {
+   "title": "以政府计划给哈马斯设定四个月解除武装期限",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751504.shtml",
+   "pub": "2026-12-19 10:59",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "境外接单境内寄 日发上万份涉诈快递 多名快递从业者获刑",
+   "link": "https://news.cctv.com/2026/12/19/ARTIvhjvWfqzgWaIvxByyrGF261219.shtml",
+   "pub": "2026-12-19 10:59",
+   "source": "央视网"
+  },
+  {
+   "title": "巴西圣保罗立法将“圣母妈祖纪念日”纳入官方活动日历",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751491.shtml",
+   "pub": "2026-12-19 10:58",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“全”释硬科技 | 大国重器“破壁号”下线 直面“地狱级难度”地质环境",
+   "link": "https://news.cctv.com/2026/12/19/ARTIXF8vZ7tstKh6yGnxxX0M261219.shtml",
+   "pub": "2026-12-19 10:56",
+   "source": "央视网"
+  },
+  {
+   "title": "“单靠文字不足以认识一个国家！”摩洛哥网红博主苏子安在北京看见多元鲜活的中国",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751507.shtml",
+   "pub": "2026-12-19 10:55",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "帮派暴力持续升级 海地政府宣布三省延长紧急状态",
+   "link": "https://news.cctv.com/2026/12/19/ARTIfHwNPi0bjxD9nM8qLyVV261219.shtml",
+   "pub": "2026-12-19 10:50",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年硕士招生考试开考，这些新变化值得关注",
+   "link": "https://news.cctv.com/2026/12/19/ARTImHu9RUFvHTUIQV1brEUt261219.shtml",
+   "pub": "2026-12-19 10:49",
+   "source": "央视网"
+  },
+  {
+   "title": "意大利一艘移民船触礁已致15人死亡 搜救工作仍在继续",
+   "link": "https://news.cctv.com/2026/12/19/ARTIUlat3nION4kI049JYGsg261219.shtml",
+   "pub": "2026-12-19 10:48",
+   "source": "央视网"
+  },
+  {
+   "title": "日政府拟2027财年决定是否引进核潜艇 民间质疑",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751502.shtml",
+   "pub": "2026-12-19 10:45",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "国家粮食和物资储备局增调中央救灾物资支持安徽、湖北、湖南做好低温雨雪冰冻救灾救助工作",
+   "link": "https://news.cctv.com/2026/12/19/ARTIPMhp33spgHTCVsA2zSI9261219.shtml",
+   "pub": "2026-12-19 10:43",
+   "source": "央视网"
+  },
+  {
+   "title": "11月份国家铁路日均装车数突破20万车 创历史新高",
+   "link": "https://news.cctv.com/2026/12/19/ARTIl3dpzQ7YG57LVYUmYmUn261219.shtml",
+   "pub": "2026-12-19 10:40",
+   "source": "央视网"
+  },
+  {
+   "title": "日本扩武狂飙背后不散的“兴亚”幽魂",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751496.shtml",
+   "pub": "2026-12-19 10:36",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "有不法分子冒充使馆人员实施电信诈骗 中国驻比利时使馆紧急提醒",
+   "link": "https://news.cctv.com/2026/12/19/ARTIeK8nGahtnl65V43xCQEs261219.shtml",
+   "pub": "2026-12-19 10:35",
+   "source": "央视网"
+  },
+  {
+   "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751490.shtml",
+   "pub": "2026-12-19 10:31",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "业委会被判侵权 诉讼费该谁出？律师解答",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751488.shtml",
+   "pub": "2026-12-19 10:27",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "感受科技惠民成果 携手共促发展 各国代表点赞这个研修班",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751487.shtml",
+   "pub": "2026-12-19 10:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "划重点！2027年“三农”工作这样干",
+   "link": "https://news.cctv.com/2026/12/19/ARTI9EcSPQq4ggJsEEjYOLS0261219.shtml",
+   "pub": "2026-12-19 10:22",
+   "source": "央视网"
+  },
+  {
+   "title": "“鹅毛大雪”不一定是暴雪？降雪量等级这样划分",
+   "link": "https://news.cctv.com/2026/12/19/ARTIIt3zV1imlbORXTGHhH1X261219.shtml",
+   "pub": "2026-12-19 10:14",
+   "source": "央视网"
+  },
+  {
+   "title": "中国驻新潟总领馆提醒领区中国公民注意防范地震",
+   "link": "https://news.cctv.com/2026/12/19/ARTIaRjiXmoP8U511SM2Xqby261219.shtml",
+   "pub": "2026-12-19 10:12",
+   "source": "央视网"
+  },
+  {
+   "title": "雨雪冰冻天气影响农业生产 多地数措并举稳产保供护民生",
+   "link": "https://news.cctv.com/2026/12/19/ARTIe9X3OTLRkrYUw91dK24f261219.shtml",
+   "pub": "2026-12-19 10:10",
+   "source": "央视网"
+  },
+  {
+   "title": "“四海共冀 强省有我”专家助企燕赵行（张家口站）活动举行",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751482.shtml",
+   "pub": "2026-12-19 10:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "今年我国高标准农田建设任务已开工约九成",
+   "link": "https://news.cctv.com/2026/12/19/ARTIcuZ0XbaXMgzRuWrqSTjc261219.shtml",
+   "pub": "2026-12-19 10:07",
+   "source": "央视网"
+  },
+  {
+   "title": "视频画报｜习近平主席的G20峰会时间",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751465.shtml",
+   "pub": "2026-12-19 10:03",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "强化重农意识 厚植爱农情怀 提高强农本领",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751475.shtml",
+   "pub": "2026-12-19 10:02",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751466.shtml",
+   "pub": "2026-12-19 10:02",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "俄称日本军事化进程是显而易见的",
+   "link": "https://news.cctv.com/2026/12/19/ARTIMOrSBPySZZx6ZD3fLAUj261219.shtml",
+   "pub": "2026-12-19 10:01",
+   "source": "央视网"
+  },
+  {
+   "title": "2027考研今日开考 紧盯新作弊手段守护考场公平",
+   "link": "https://news.cctv.com/2026/12/19/ARTIwEbBx4p7WcGKdbzLNTrY261219.shtml",
+   "pub": "2026-12-19 10:01",
+   "source": "央视网"
+  },
+  {
+   "title": "法国文化部：将推动非法所获文物归还相关法律实施",
+   "link": "https://news.cctv.com/2026/12/19/ARTIzdEbuUekHOeAW1jLjEwr261219.shtml",
+   "pub": "2026-12-19 10:01",
+   "source": "央视网"
+  },
+  {
+   "title": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751484.shtml",
+   "pub": "2026-12-19 10:00",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "我国首个科考船“专属通道”正式开放 通关时长压缩六成",
+   "link": "https://news.cctv.com/2026/12/19/ARTIWWwqGLbgeygYv0UltUYQ261219.shtml",
+   "pub": "2026-12-19 10:00",
+   "source": "央视网"
+  },
+  {
+   "title": "受雨雪冰冻天气影响 铁路部门今天停运部分列车",
+   "link": "https://news.cctv.com/2026/12/19/ARTINy8xYoTeT5JrLZjkEq9U261219.shtml",
+   "pub": "2026-12-19 10:00",
+   "source": "央视网"
+  },
+  {
+   "title": "在实践中总结经验把握规律",
+   "link": "https://news.cctv.com/2026/12/19/ARTIxf491iQYn7rUZgZ2j1Eg261219.shtml",
+   "pub": "2026-12-19 10:00",
+   "source": "央视网"
+  },
+  {
+   "title": "您的金融投诉 以后不一样了 记者梳理新规重点→",
+   "link": "https://news.cctv.com/2026/12/19/ARTIu1uO2XxMkKT98MZq0SA9261219.shtml",
+   "pub": "2026-12-19 09:58",
+   "source": "央视网"
+  },
+  {
+   "title": "保供有力、转型提速 我国能源“家底”更厚更绿",
+   "link": "https://news.cctv.com/2026/12/19/ARTISWZBXapqtnAXXqgVTiov261219.shtml",
+   "pub": "2026-12-19 09:58",
+   "source": "央视网"
+  },
+  {
+   "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+   "link": "https://news.cctv.com/2026/12/19/ARTIXpofsCgFdcr4uiVQ6xTZ261219.shtml",
+   "pub": "2026-12-19 09:54",
+   "source": "央视网"
+  },
+  {
+   "title": "9200公里护栏难挡牛羊 哈萨克斯坦列车前11个月撞上动物762次",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751457.shtml",
+   "pub": "2026-12-19 09:48",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "纪念黄纬禄院士诞辰110周年座谈会在北京举办",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751477.shtml",
+   "pub": "2026-12-19 09:43",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "最新天文研究：“伯利恒之星”或非天文现象",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751476.shtml",
+   "pub": "2026-12-19 09:42",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "（乡村行·看振兴）松花湖畔画家村：一支画笔画出乡村增收新路径",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751479.shtml",
+   "pub": "2026-12-19 09:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "透过多维度数据看中国经济“稳+进”活力足",
+   "link": "https://news.cctv.com/2026/12/19/ARTIW9xwPNgYfRPogxrJJEs5261219.shtml",
+   "pub": "2026-12-19 09:40",
+   "source": "央视网"
+  },
+  {
+   "title": "中国成功发射遥感五十号05星",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751478.shtml",
+   "pub": "2026-12-19 09:38",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新“安保三文件”遭多方批评：日本民众集会 抗议政府“罔顾民生”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751480.shtml",
+   "pub": "2026-12-19 09:37",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“政策+口岸+市场”三方面变化感受海南自贸港的开放与活力",
+   "link": "https://news.cctv.com/2026/12/19/ARTIZxl2U8GJXnDvjEFYiHxI261219.shtml",
+   "pub": "2026-12-19 09:34",
+   "source": "央视网"
+  },
+  {
+   "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751474.shtml",
+   "pub": "2026-12-19 09:27",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "江淮江南等地仍有雨雪冰冻天气 全国大部地区气温持续偏低",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751471.shtml",
+   "pub": "2026-12-19 09:19",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“尊界V800事件”调查结果发布 总台记者独家采访检验机构",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751472.shtml",
+   "pub": "2026-12-19 09:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "三部门联合调查组发布“尊界V800事件”调查结果",
+   "link": "https://news.cctv.com/2026/12/19/ARTIzWsr8O1bE1fQAdCKgboM261219.shtml",
+   "pub": "2026-12-19 09:08",
+   "source": "央视网"
+  },
+  {
+   "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751469.shtml",
+   "pub": "2026-12-19 09:00",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "法国文化部：将推动非法所获文物归还相关法律实施",
+   "link": "https://news.cctv.com/2026/12/19/ARTInZYZZSBGRP952X3K9gIj261219.shtml",
+   "pub": "2026-12-19 08:58",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平主席出席二十国集团领导人迈阿密峰会纪实",
+   "link": "https://news.cctv.com/2026/12/19/ARTIO9uR36nRGzpkKvyxBb8i261219.shtml",
+   "pub": "2026-12-19 08:50",
+   "source": "央视网"
+  },
+  {
+   "title": "封关一年，中外学者建言海南自贸港提速开放",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml",
+   "pub": "2026-12-19 08:49",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "广西81条线路覆冰 电网维持三级应急响应抗冰保供电",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751456.shtml",
+   "pub": "2026-12-19 08:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "朝鲜劳动党第九届中央委员会第三次扩大全会召开 金正恩主持",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751463.shtml",
+   "pub": "2026-12-19 08:46",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“剧宿”火了！住酒店还能当演员？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751454.shtml",
+   "pub": "2026-12-19 08:34",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "流水线炮制虚假人设牟利，如何追责主播背后的MCN机构？",
+   "link": "https://news.cctv.com/2026/12/19/ARTIOB56r0x53P4ZKuDKPOTJ261219.shtml",
+   "pub": "2026-12-19 07:59",
+   "source": "央视网"
+  },
+  {
+   "title": "补脾胃、壮筋骨、益气血！冬天吃它正合适",
+   "link": "https://news.cctv.com/2026/12/19/ARTI2r74bQHSb19Nre1vkqeS261219.shtml",
+   "pub": "2026-12-19 07:34",
+   "source": "央视网"
+  },
+  {
+   "title": "大风+冰冻+低温+暴雪 中央气象台四预警齐发",
+   "link": "https://news.cctv.com/2026/12/19/ARTIJmggqk92bcMNtflxWKUJ261219.shtml",
+   "pub": "2026-12-19 07:30",
+   "source": "央视网"
+  },
+  {
+   "title": "菲律宾前副总统莎拉：尚未考虑2028年总统选举",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751450.shtml",
+   "pub": "2026-12-19 07:28",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "欧盟追加340万欧元援助应对非洲埃博拉疫情",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751452.shtml",
+   "pub": "2026-12-19 07:27",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "美参议院通过约1.4万亿美元农业法案",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751451.shtml",
+   "pub": "2026-12-19 07:27",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "新闻1+1丨再罚“幽灵外卖” 重监管在释放什么？",
+   "link": "https://news.cctv.com/2026/12/19/ARTIfNt4FBPHyy1u3qryb4aZ261219.shtml",
+   "pub": "2026-12-19 07:24",
+   "source": "央视网"
+  },
+  {
+   "title": "四川将从2028年起实施职教高考",
+   "link": "https://news.cctv.com/2026/12/19/ARTImafnoHa1XwPsj5RUmUye261219.shtml",
+   "pub": "2026-12-19 07:16",
+   "source": "央视网"
+  },
+  {
+   "title": "22个节目亮相第十四届全国相声小品优秀节目展演",
+   "link": "https://news.cctv.com/2026/12/19/ARTIbUcleBreM0PmAz8kt96J261219.shtml",
+   "pub": "2026-12-19 07:09",
+   "source": "央视网"
+  },
+  {
+   "title": "以媒称艾森科特将给哈马斯四个月时间解除武装",
+   "link": "https://news.cctv.com/2026/12/19/ARTIUB28rfbz1MLm4hCbKpZG261219.shtml",
+   "pub": "2026-12-19 07:07",
+   "source": "央视网"
+  },
+  {
+   "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
+   "pub": "2026-12-19 07:04",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "首艘、首次、首台！本周多领域硬核成果上新",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751445.shtml",
+   "pub": "2026-12-19 06:55",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "北京交管整治货车安全隐患",
+   "link": "https://news.cctv.com/2026/12/19/ARTIOcbolT2XHNmL1veKM2qs261218.shtml",
+   "pub": "2026-12-19 04:39",
+   "source": "央视网"
+  },
+  {
+   "title": "八大山人诞辰四百周年书画艺术大展在沪开幕",
+   "link": "https://news.cctv.com/2026/12/19/ARTIWdO0sFFvJdml4hQZPHxt261218.shtml",
+   "pub": "2026-12-19 04:23",
+   "source": "央视网"
+  },
+  {
+   "title": "给种子下订单 农业“芯片”打开产业新空间",
+   "link": "https://news.cctv.com/2026/12/19/ARTIB3ukBmWS84ixKPb9uDV2261218.shtml",
+   "pub": "2026-12-19 03:53",
+   "source": "央视网"
+  },
+  {
+   "title": "会宁5.8级地震｜震后安置有序进行 生活保障逐步完善",
+   "link": "https://news.cctv.com/2026/12/19/ARTIWv7pSbwCTZIySP0xG3Ie261218.shtml",
+   "pub": "2026-12-19 03:41",
+   "source": "央视网"
+  },
+  {
+   "title": "海南自贸港：封关展新程 开放向未来",
+   "link": "https://news.cctv.com/2026/12/19/ARTIpCr0VaEA1auTY95lUU5w261218.shtml",
+   "pub": "2026-12-19 02:38",
+   "source": "央视网"
+  },
+  {
+   "title": "我国成功发射遥感五十号05星",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml",
+   "pub": "2026-12-19 02:07",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "感知中国活力｜多部门发布最新数据",
+   "link": "https://news.cctv.com/2026/12/19/ARTIKMk0Mn72jNk0B3Bjk8UZ261218.shtml",
+   "pub": "2026-12-19 01:39",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡",
+   "link": "https://news.cctv.com/2026/12/19/ARTIqDZhWkv4DVeJYu0qtD41261219.shtml",
+   "pub": "2026-12-19 00:38",
+   "source": "央视网"
+  },
+  {
+   "title": "三部门发布低温心脑血管健康风险提示",
+   "link": "https://news.cctv.com/2026/12/19/ARTIduSWX4YrbZp8310BIB5N261218.shtml",
+   "pub": "2026-12-19 00:26",
+   "source": "央视网"
+  },
+  {
+   "title": "应对雨雪冰冻 全力稳产保供护民生",
+   "link": "https://news.cctv.com/2026/12/19/ARTIGmhE6OZSXAMida3e7qSq261218.shtml",
+   "pub": "2026-12-19 00:23",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年研考19日举行：合理规划赴考行程安排 注意防寒保暖",
+   "link": "https://news.cctv.com/2026/12/19/ARTIxMGeurrbjvB3YdNyVJMW261219.shtml",
+   "pub": "2026-12-19 00:17",
+   "source": "央视网"
+  },
+  {
+   "title": "旅游列车持续上新 带来新亮点新服务",
+   "link": "https://news.cctv.com/2026/12/19/ARTIiPiF1N6YSv4a9t2tKeAg261218.shtml",
+   "pub": "2026-12-19 00:05",
+   "source": "央视网"
+  },
+  {
+   "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml",
+   "pub": "2026-12-19 00:03",
+   "source": "中国新闻网"
+  }
+ ],
+ "ai": []
+}

@@ -1,8 +1,26 @@
 {
  "day": "2026-12-18",
- "fetched": "2026-12-18 22:35",
+ "fetched": "2026-12-19 11:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
+   "link": "https://news.cctv.com/2026/12/18/ARTIFllhhnI1LrWLkZvDpp3d261218.shtml",
+   "pub": "2026-12-18 23:34",
+   "source": "央视网"
+  },
+  {
+   "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作",
+   "link": "https://news.cctv.com/2026/12/18/ARTIeEIshzSyFcP7weaDNJZx261218.shtml",
+   "pub": "2026-12-18 23:29",
+   "source": "央视网"
+  },
+  {
+   "title": "连发4个严重！外交部就日本通过新版“安保三文件”答问",
+   "link": "https://news.cctv.com/2026/12/18/ARTIHB3gLgbb1yStsujCOZPr261218.shtml",
+   "pub": "2026-12-18 23:28",
+   "source": "央视网"
+  },
   {
    "title": "江西庐山为迎客流高峰 19日采取限流措施",
    "link": "https://news.cctv.com/2026/12/18/ARTIvAvP1iMPIC5VzwfCib5k261218.shtml",
