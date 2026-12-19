@@ -1,8 +1,14 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 13:05",
+ "fetched": "2026-12-19 13:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "清雪除冰 保障会宁震区物资运输",
+   "link": "https://news.cctv.com/2026/12/19/ARTIDjSw655rb7tBVmYRH9to261219.shtml",
+   "pub": "2026-12-19 13:18",
+   "source": "央视网"
+  },
   {
    "title": "开局之年“三农”探新丨川西深山里的“黑色黄金”",
    "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751539.shtml",
@@ -154,6 +160,12 @@
    "source": "央视网"
   },
   {
+   "title": "快递业务收入增速“跑赢”业务量增速",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751510.shtml",
+   "pub": "2026-12-19 11:17",
+   "source": "中国新闻网"
+  },
+  {
    "title": "南疆新貌 | 发展成就自信 奋斗筑就幸福",
    "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751505.shtml",
    "pub": "2026-12-19 11:11",
@@ -211,7 +223,7 @@
    "title": "巴西圣保罗立法将“圣母妈祖纪念日”纳入官方活动日历",
    "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751491.shtml",
    "pub": "2026-12-19 10:58",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "“全”释硬科技 | 大国重器“破壁号”下线 直面“地狱级难度”地质环境",
