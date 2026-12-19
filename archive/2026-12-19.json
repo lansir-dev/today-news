@@ -1,8 +1,32 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 21:05",
+ "fetched": "2026-12-19 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "德国一列车与汽车相撞 造成2人死亡",
+   "link": "https://news.cctv.com/2026/12/19/ARTIEUBO5C4KVt5zacpJ4REx261219.shtml",
+   "pub": "2026-12-19 21:27",
+   "source": "央视网"
+  },
+  {
+   "title": "乌驻英大使递交辞呈被曝未提前告知乌总统 二人关系再度引猜测",
+   "link": "https://news.cctv.com/2026/12/19/ARTIhHRZBuIrshBBy6I1cNjI261219.shtml",
+   "pub": "2026-12-19 21:24",
+   "source": "央视网"
+  },
+  {
+   "title": "世界人工智能合作组织进入实体化运行新阶段",
+   "link": "https://news.cctv.com/2026/12/19/ARTIXs4z6wHKcIOHmeAgeQo3261219.shtml",
+   "pub": "2026-12-19 21:19",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜持续筑牢农业农村发展基础 扎实推进乡村全面振兴",
+   "link": "https://news.cctv.com/2026/12/19/ARTIBtfndN2A91sNHBYfNAqg261219.shtml",
+   "pub": "2026-12-19 21:14",
+   "source": "央视网"
+  },
   {
    "title": "西安赛格国际购物中心一顾客坠楼死亡 警方通报",
    "link": "https://news.cctv.com/2026/12/19/ARTImhC4kabTnIys7HP38ELB261219.shtml",
