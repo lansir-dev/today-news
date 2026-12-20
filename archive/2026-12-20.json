@@ -1,8 +1,104 @@
 {
  "day": "2026-12-20",
- "fetched": "2026-12-20 21:05",
- "note": "今日抓取",
+ "fetched": "2026-12-20 21:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "连续10年超1300亿斤，解码“中原粮仓”丰收密码",
+   "link": "https://news.cctv.com/2026/12/20/ARTId47CfUSZq6TbzLM6pBO7261220.shtml",
+   "pub": "2026-12-20 21:30",
+   "source": "央视网"
+  },
+  {
+   "title": "日本新版“安保三文件”引发国际社会坚决反对和强烈抗议",
+   "link": "https://news.cctv.com/2026/12/20/ARTIqlORY6xp5LbRTxZ6j052261220.shtml",
+   "pub": "2026-12-20 21:28",
+   "source": "央视网"
+  },
+  {
+   "title": "日本多地民众集会反对政府借新版“安保三文件”扩军",
+   "link": "https://news.cctv.com/2026/12/20/ARTIhO1DDTQm5Gr4K6DlIjZI261220.shtml",
+   "pub": "2026-12-20 21:26",
+   "source": "央视网"
+  },
+  {
+   "title": "心相近丨跨越大洋，感受中美青春之约的暖流",
+   "link": "https://news.cctv.com/2026/12/20/ARTIxmqtlphG8r6iAplQrcol261220.shtml",
+   "pub": "2026-12-20 21:25",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜“政策含金量”变成“实在获得感” 海南自贸港书写新的开放篇章",
+   "link": "https://news.cctv.com/2026/12/20/ARTIT9N6pMX9bdUOAcawkNiB261220.shtml",
+   "pub": "2026-12-20 21:24",
+   "source": "央视网"
+  },
+  {
+   "title": "天路二十载 风雪砺青春（追梦人·青春让理想闪光）",
+   "link": "https://news.cctv.com/2026/12/20/ARTIwan0qn5xihL0cvP6mgmV261220.shtml",
+   "pub": "2026-12-20 21:23",
+   "source": "央视网"
+  },
+  {
+   "title": "中国为推动包容性全球发展贡献重要力量（国际论坛）",
+   "link": "https://news.cctv.com/2026/12/20/ARTIQLemKARKARtyqaGthOh4261220.shtml",
+   "pub": "2026-12-20 21:21",
+   "source": "央视网"
+  },
+  {
+   "title": "浙江56条水上客运航线因大风停航 141个涉水工程停工",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml",
+   "pub": "2026-12-20 21:18",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "让受灾群众温暖过冬——甘肃会宁地震安置点见闻",
+   "link": "https://news.cctv.com/2026/12/20/ARTI9IPuwjbecBFm4kVYTBxu261220.shtml",
+   "pub": "2026-12-20 21:18",
+   "source": "央视网"
+  },
+  {
+   "title": "金观平：坚守实体经济不动摇 坚持传统产业不能丢",
+   "link": "https://news.cctv.com/2026/12/20/ARTIpjad4jziLDfCBuPBxWl8261220.shtml",
+   "pub": "2026-12-20 21:17",
+   "source": "央视网"
+  },
+  {
+   "title": "中国红外望远镜半分钟内响应伽马暴 填补北天近红外快速观测空白",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml",
+   "pub": "2026-12-20 21:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "内蒙古额济纳旗：农牧民喜提分红",
+   "link": "https://news.cctv.com/2026/12/20/ARTIc6C9jiKBFycdVJ7Hcwym261220.shtml",
+   "pub": "2026-12-20 21:13",
+   "source": "央视网"
+  },
+  {
+   "title": "第八届Dream The World国际儿童艺术展在巴黎举行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
+   "pub": "2026-12-20 21:12",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "国际随笔丨日本新“安保三文件”暴露“再军事化”野心",
+   "link": "https://news.cctv.com/2026/12/20/ARTIoVsebOyYFSIbDLhrCQeo261220.shtml",
+   "pub": "2026-12-20 21:11",
+   "source": "央视网"
+  },
+  {
+   "title": "飞虎队昆明空战大捷85周年 中美民间人士共话友谊赓续",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752113.shtml",
+   "pub": "2026-12-20 21:07",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "南海救助局救起8名遇险渔民",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml",
+   "pub": "2026-12-20 21:00",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光",
    "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml",
@@ -172,16 +268,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "冰雪微笑曲线｜以赛为媒兴春城，冰雪共享启未来",
-   "link": "https://news.cctv.com/2026/12/20/ARTIdFjb0JdIOVxvNl9LESwB261220.shtml",
-   "pub": "2026-12-20 18:48",
-   "source": "央视网"
-  },
-  {
    "title": "未来之城全国展评在国家速滑馆举办 千余名青少年共绘未来城市新蓝图",
    "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752053.shtml",
    "pub": "2026-12-20 18:48",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "冰雪微笑曲线｜以赛为媒兴春城，冰雪共享启未来",
+   "link": "https://news.cctv.com/2026/12/20/ARTIdFjb0JdIOVxvNl9LESwB261220.shtml",
+   "pub": "2026-12-20 18:48",
+   "source": "央视网"
   },
   {
    "title": "日本自卫队员遭霸凌死亡事件更多细节曝光",
@@ -340,40 +436,16 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "以案促治，让生态环境法典落地生根",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752003.shtml",
-   "pub": "2026-12-20 16:34",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "“三剑客”到“四剑客”，不是简单数字增加丨2026年人民军队年终盘点→",
    "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752001.shtml",
    "pub": "2026-12-20 16:33",
    "source": "中国新闻网·国内"
   },
   {
-   "title": "连续10年超1300亿斤，解“中原粮仓”丰收密码",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-20/10751997.shtml",
-   "pub": "2026-12-20 16:28",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "为生命继航，北京铁路民警成功捐献造血干细胞",
    "link": "https://news.cctv.com/2026/12/20/ARTIRJzgGtw11Tu0FV1HdEdH261220.shtml",
    "pub": "2026-12-20 16:20",
    "source": "央视网"
-  },
-  {
-   "title": "充电宝新规征求意见 你的充电宝还能带上飞机吗？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-20/10751993.shtml",
-   "pub": "2026-12-20 16:20",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "动物过冬有方 沈阳森林动物园呈现冬日限定景观",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-20/10751992.shtml",
-   "pub": "2026-12-20 16:18",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "近300名大陆跑者参与2026台北马拉松",
@@ -658,27 +730,15 @@
    "source": "中国新闻网"
   },
   {
-   "title": "科技赋能除雪保畅通 多部门“以雪为令”全力保出行、护生产",
-   "link": "https://news.cctv.com/2026/12/20/ARTIotUDMkTQwVKfaEA9Mpil261220.shtml",
-   "pub": "2026-12-20 10:37",
-   "source": "央视网"
-  },
-  {
    "title": "特朗普称中国台湾让台当局气急败坏，台舆论称特朗普并非口误，他已接受大陆对台立场",
    "link": "https://www.chinanews.com.cn/gn/2026/12-20/10751852.shtml",
    "pub": "2026-12-20 10:37",
    "source": "中国新闻网·国内"
   },
   {
-   "title": "人流、货流加速畅通→产业链、创新链深度融合 区域协同为经济发展注入动力源",
-   "link": "https://news.cctv.com/2026/12/20/ARTI8KAUj4PhJuSa99O4Vr4x261220.shtml",
-   "pub": "2026-12-20 10:36",
-   "source": "央视网"
-  },
-  {
-   "title": "筑牢农业农村发展基础 多维度看懂农民增收从哪儿来→",
-   "link": "https://news.cctv.com/2026/12/20/ARTI2sOx2FFgbSomSEulwleC261220.shtml",
-   "pub": "2026-12-20 10:36",
+   "title": "科技赋能除雪保畅通 多部门“以雪为令”全力保出行、护生产",
+   "link": "https://news.cctv.com/2026/12/20/ARTIotUDMkTQwVKfaEA9Mpil261220.shtml",
+   "pub": "2026-12-20 10:37",
    "source": "央视网"
   },
   {
@@ -694,9 +754,15 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "从实景研学到舞台演绎 形式多元的“大思政课”在各地开展",
-   "link": "https://news.cctv.com/2026/12/20/ARTIB3Z9Xhusw6PWDx0NeyXb261220.shtml",
-   "pub": "2026-12-20 10:35",
+   "title": "人流、货流加速畅通→产业链、创新链深度融合 区域协同为经济发展注入动力源",
+   "link": "https://news.cctv.com/2026/12/20/ARTI8KAUj4PhJuSa99O4Vr4x261220.shtml",
+   "pub": "2026-12-20 10:36",
+   "source": "央视网"
+  },
+  {
+   "title": "筑牢农业农村发展基础 多维度看懂农民增收从哪儿来→",
+   "link": "https://news.cctv.com/2026/12/20/ARTI2sOx2FFgbSomSEulwleC261220.shtml",
+   "pub": "2026-12-20 10:36",
    "source": "央视网"
   },
   {
@@ -704,6 +770,12 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751836.shtml",
    "pub": "2026-12-20 10:35",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "从实景研学到舞台演绎 形式多元的“大思政课”在各地开展",
+   "link": "https://news.cctv.com/2026/12/20/ARTIB3Z9Xhusw6PWDx0NeyXb261220.shtml",
+   "pub": "2026-12-20 10:35",
+   "source": "央视网"
   },
   {
    "title": "美军在东太平洋打击所谓“贩毒船” 三名幸存者获救",
@@ -718,16 +790,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "应对低温 南水北调中线一期工程优化调度",
-   "link": "https://news.cctv.com/2026/12/20/ARTIw6rIuhL1l8gxxOmPsIov261220.shtml",
-   "pub": "2026-12-20 10:25",
-   "source": "央视网"
-  },
-  {
    "title": "法国总统安全组车辆涉嫌撞死行人，检方展开调查",
    "link": "https://www.chinanews.com.cn/gj/2026/12-20/10751857.shtml",
    "pub": "2026-12-20 10:25",
    "source": "中国新闻网"
+  },
+  {
+   "title": "应对低温 南水北调中线一期工程优化调度",
+   "link": "https://news.cctv.com/2026/12/20/ARTIw6rIuhL1l8gxxOmPsIov261220.shtml",
+   "pub": "2026-12-20 10:25",
+   "source": "央视网"
   },
   {
    "title": "俄罗斯一处军方医院发生火灾 已致7名军人死亡",
