@@ -1,8 +1,38 @@
 {
  "day": "2026-12-20",
- "fetched": "2026-12-20 18:35",
+ "fetched": "2026-12-20 19:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "6G工业场景技术试验在湖北武汉启动",
+   "link": "https://news.cctv.com/2026/12/20/ARTI1PoAfFl4aLVxKnHhpSTW261220.shtml",
+   "pub": "2026-12-20 18:52",
+   "source": "央视网"
+  },
+  {
+   "title": "冰雪微笑曲线｜以赛为媒兴春城，冰雪共享启未来",
+   "link": "https://news.cctv.com/2026/12/20/ARTIdFjb0JdIOVxvNl9LESwB261220.shtml",
+   "pub": "2026-12-20 18:48",
+   "source": "央视网"
+  },
+  {
+   "title": "未来之城全国展评在国家速滑馆举办 千余名青少年共绘未来城市新蓝图",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752053.shtml",
+   "pub": "2026-12-20 18:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "日本自卫队员遭霸凌死亡事件更多细节曝光",
+   "link": "https://news.cctv.com/2026/12/20/ARTIq3iSdAUx0rsEDsPrAcrq261220.shtml",
+   "pub": "2026-12-20 18:43",
+   "source": "央视网"
+  },
+  {
+   "title": "美国国防授权法案未在参议院通过",
+   "link": "https://news.cctv.com/2026/12/20/ARTI7LoPzsQwHONlBb0RScsO261220.shtml",
+   "pub": "2026-12-20 18:35",
+   "source": "央视网"
+  },
   {
    "title": "俄方拘捕两名涉克里米亚破坏活动人员",
    "link": "https://news.cctv.com/2026/12/20/ARTIGOtN9dIoMDdS6p7qvE7j261220.shtml",
@@ -46,6 +76,12 @@
    "source": "中国新闻网·社会"
   },
   {
+   "title": "澳门特区政府举行升旗仪式和酒会庆祝回归祖国27周年",
+   "link": "https://www.chinanews.com.cn/dwq/2026/12-20/10752023.shtml",
+   "pub": "2026-12-20 18:06",
+   "source": "中国新闻网"
+  },
+  {
    "title": "2026年度“夜班媒体人援助项目”名单公布 68人获援助",
    "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752030.shtml",
    "pub": "2026-12-20 18:00",
@@ -67,7 +103,7 @@
    "title": "甘肃会宁震区：昼夜清障拓路 板房进村到位",
    "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752020.shtml",
    "pub": "2026-12-20 17:41",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "中央气象台：近期中东部地区低温雨雪冰冻过程为近两年最强",
