@@ -1,8 +1,20 @@
 {
  "day": "2026-12-19",
- "fetched": "2026-12-19 22:35",
+ "fetched": "2026-12-20 11:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "考研遇上南方雨雪天 考前出行这几件事要注意",
+   "link": "https://news.cctv.com/2026/12/19/ARTItyt6LOiyj0I7AcwHCsYd261219.shtml",
+   "pub": "2026-12-19 23:30",
+   "source": "央视网"
+  },
+  {
+   "title": "7名军人在俄军方医院火灾中死亡",
+   "link": "https://news.cctv.com/2026/12/19/ARTIgo5m7P8aTRR3oL6rhb84261219.shtml",
+   "pub": "2026-12-19 23:09",
+   "source": "央视网"
+  },
   {
    "title": "中澳联合侦破一起特大跨国烟草走私案 详情披露",
    "link": "https://news.cctv.com/2026/12/19/ARTIahxMhRv6zdtkhusjtskH261219.shtml",
