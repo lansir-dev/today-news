@@ -1,8 +1,50 @@
 {
  "day": "2026-12-21",
- "fetched": "2026-12-21 17:35",
+ "fetched": "2026-12-21 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平听取李家超述职报告",
+   "link": "https://news.cctv.com/2026/12/21/ARTIf1ADtvzP4TW4kYfxJMHX261221.shtml",
+   "pub": "2026-12-21 18:03",
+   "source": "央视网"
+  },
+  {
+   "title": "各地用多彩民俗、熟悉味道迎接冬至 祈愿冬日安康、岁岁平安",
+   "link": "https://news.cctv.com/2026/12/21/ARTIlhbts5RdzEohPkl9SmP1261221.shtml",
+   "pub": "2026-12-21 17:59",
+   "source": "央视网"
+  },
+  {
+   "title": "按图游玩“打卡”跨年消费文旅盛宴 多点联动释放消费活力",
+   "link": "https://news.cctv.com/2026/12/21/ARTIvlg1Ja4XRQNp8BeRqw9j261221.shtml",
+   "pub": "2026-12-21 17:59",
+   "source": "央视网"
+  },
+  {
+   "title": "昔日草原“冬闲期”变身冰雪文旅“冬旺季”焕发蓬勃生机",
+   "link": "https://news.cctv.com/2026/12/21/ARTIHwZ9xekvXJ2aLsjZjfpr261221.shtml",
+   "pub": "2026-12-21 17:58",
+   "source": "央视网"
+  },
+  {
+   "title": "“门到门”“车船直取”“不落地” 透过关键词读懂铁水联运高质量发展",
+   "link": "https://news.cctv.com/2026/12/21/ARTIvKIUiYU99YDDTDZxu4A8261221.shtml",
+   "pub": "2026-12-21 17:58",
+   "source": "央视网"
+  },
+  {
+   "title": "食品销售连锁企业怎么管住风险有了“标尺”",
+   "link": "https://news.cctv.com/2026/12/21/ARTIfNjFKaZyogf0eVEAg8ae261221.shtml",
+   "pub": "2026-12-21 17:58",
+   "source": "央视网"
+  },
+  {
+   "title": "马来西亚总理宣布内阁改组 扎希德辞去副总理职务",
+   "link": "https://news.cctv.com/2026/12/21/ARTIUXKaDp6IjvizZ6bl3bZD261221.shtml",
+   "pub": "2026-12-21 17:52",
+   "source": "央视网"
+  },
   {
    "title": "我国自主设计建造重型燃气轮机联合循环浮式发电船今天启航",
    "link": "https://news.cctv.com/2026/12/21/ARTI4UzAZjKOgwWznn7vVzOi261221.shtml",
