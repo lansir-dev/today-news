@@ -1,8 +1,68 @@
 {
  "day": "2026-12-21",
- "fetched": "2026-12-21 16:35",
- "note": "今日抓取",
+ "fetched": "2026-12-21 17:05",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "岁末演出市场好戏连连 科技赋能“第二现场”把戏送到百姓“家门口”",
+   "link": "https://news.cctv.com/2026/12/21/ARTIU1VTri2CoWAVYZlJa5Vr261221.shtml",
+   "pub": "2026-12-21 16:58",
+   "source": "央视网"
+  },
+  {
+   "title": "从地道小吃到融合菜肴 中餐跨越山海让世界品味中华文化",
+   "link": "https://news.cctv.com/2026/12/21/ARTIXi8rA0Gw6AOIeYCgCrhU261221.shtml",
+   "pub": "2026-12-21 16:58",
+   "source": "央视网"
+  },
+  {
+   "title": "新场景 新动力 | “电解液租赁”降门槛 储能“打多份工”算增收账",
+   "link": "https://news.cctv.com/2026/12/21/ARTIeW5nxdG6A6X7S5zzhKBb261221.shtml",
+   "pub": "2026-12-21 16:58",
+   "source": "央视网"
+  },
+  {
+   "title": "纽约再发暴力抢劫：一华裔外卖员遭多名蒙面男子围殴，摩托车被抢",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752422.shtml",
+   "pub": "2026-12-21 16:49",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国篮球协会规划与法务部高级专员纪泓序接受监察调查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752420.shtml",
+   "pub": "2026-12-21 16:46",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国篮球协会技术部副部长张密接受纪律审查和监察调查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752418.shtml",
+   "pub": "2026-12-21 16:46",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "以钉钉子精神解决群众急难愁盼——深化整治群众身边不正之风和腐败问题·切实为民篇",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752405.shtml",
+   "pub": "2026-12-21 16:34",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "吉林训犬员携警犬雪地砺练 提升寒地实战能力",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752404.shtml",
+   "pub": "2026-12-21 16:34",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "赵乐际主持召开十四届全国人大常委会第七十七次委员长会议 决定十四届全国人大常委会第二十六次会议12月28日至31日在京举行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752413.shtml",
+   "pub": "2026-12-21 16:32",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "87款违法违规收集使用个人信息的移动应用被通报",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752407.shtml",
+   "pub": "2026-12-21 16:32",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "礼赞青藏铁路辉煌成就 凝聚民族复兴磅礴伟力｜五集纪录片《天路二十载》即将播出",
    "link": "https://news.cctv.com/2026/12/21/ARTIhda3nyFLsj3gAaqgCW7z261221.shtml",
@@ -40,6 +100,12 @@
    "source": "中国新闻网·国内"
   },
   {
+   "title": "外交部：欢迎更多志同道合的国家尽快加入世界人工智能合作组织",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752391.shtml",
+   "pub": "2026-12-21 16:03",
+   "source": "中国新闻网·国内"
+  },
+  {
    "title": "美国以协助伊朗石油贸易为由制裁中国公司 中方回应",
    "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752390.shtml",
    "pub": "2026-12-21 16:00",
@@ -52,22 +118,28 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "应急管理部公布2026年第四批化工非法生产典型案例",
-   "link": "https://news.cctv.com/2026/12/21/ARTIGEDcySiK7eoGruJ2bZlV261221.shtml",
-   "pub": "2026-12-21 15:53",
-   "source": "央视网"
-  },
-  {
    "title": "外交部：中方提名陈杰担任世界人工智能合作组织首任秘书长 得到广泛支持",
    "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752381.shtml",
    "pub": "2026-12-21 15:53",
    "source": "中国新闻网·国内"
   },
   {
+   "title": "应急管理部公布2026年第四批化工非法生产典型案例",
+   "link": "https://news.cctv.com/2026/12/21/ARTIGEDcySiK7eoGruJ2bZlV261221.shtml",
+   "pub": "2026-12-21 15:53",
+   "source": "央视网"
+  },
+  {
    "title": "从“淡出”到再度“走红” 城际大巴凭借“定制+精细”服务赢得客流",
    "link": "https://news.cctv.com/2026/12/21/ARTIq5IY586PnTs82LmLfAPK261221.shtml",
    "pub": "2026-12-21 15:51",
    "source": "央视网"
+  },
+  {
+   "title": "美国对古巴制裁涉及中国公司 中方：美方应立即停止干扰破坏中古正常合作",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752379.shtml",
+   "pub": "2026-12-21 15:50",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "错峰“雪假”催热多元周边消费 “冷冰雪”热力四射“滑”出红火大市场",
@@ -80,12 +152,6 @@
    "link": "https://news.cctv.com/2026/12/21/ARTIyq2IMluNWPxMlMDBIy1k261221.shtml",
    "pub": "2026-12-21 15:50",
    "source": "央视网"
-  },
-  {
-   "title": "美国对古巴制裁涉及中国公司 中方：美方应立即停止干扰破坏中古正常合作",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752379.shtml",
-   "pub": "2026-12-21 15:50",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放",
@@ -112,16 +178,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "欧洲被曝对美国隐瞒涉乌克兰作战计划情报",
-   "link": "https://news.cctv.com/2026/12/21/ARTIDdjxUtxHm8GZkY1BN132261221.shtml",
-   "pub": "2026-12-21 15:40",
-   "source": "央视网"
-  },
-  {
    "title": "日本2027防卫省预算规模创新高 中方：国际社会应共同遏制日本“再军事化”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752374.shtml",
    "pub": "2026-12-21 15:40",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "欧洲被曝对美国隐瞒涉乌克兰作战计划情报",
+   "link": "https://news.cctv.com/2026/12/21/ARTIDdjxUtxHm8GZkY1BN132261221.shtml",
+   "pub": "2026-12-21 15:40",
+   "source": "央视网"
   },
   {
    "title": "市场监管总局公布一批燃气相关产品质量安全典型案例",
@@ -256,16 +322,16 @@
    "source": "央视网"
   },
   {
-   "title": "外贸增长、工程竣工、口岸热络、生态向好 多视角“数”看发展澎湃新活力",
-   "link": "https://news.cctv.com/2026/12/21/ARTIQzYYhTxepyupIjkycs8N261221.shtml",
-   "pub": "2026-12-21 12:49",
-   "source": "央视网"
-  },
-  {
    "title": "多个跨省定制大巴“重启” 持续探索转型",
    "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752307.shtml",
    "pub": "2026-12-21 12:49",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "外贸增长、工程竣工、口岸热络、生态向好 多视角“数”看发展澎湃新活力",
+   "link": "https://news.cctv.com/2026/12/21/ARTIQzYYhTxepyupIjkycs8N261221.shtml",
+   "pub": "2026-12-21 12:49",
+   "source": "央视网"
   },
   {
    "title": "烩菜、臊子面……会宁震区受灾群众吃上现做热餐食",
@@ -358,12 +424,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "当代学人聚焦“梁从诫的时代价值” 毫无保留躬身实践社会公益",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752284.shtml",
-   "pub": "2026-12-21 11:31",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "（年终特稿）外国游客从猎奇惊叹到走进中国人的烟火日常",
    "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752283.shtml",
    "pub": "2026-12-21 11:31",
@@ -388,15 +448,15 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "二〇二六，人民军队的铿锵足迹",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752246.shtml",
-   "pub": "2026-12-21 11:22",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "全岛封关运作一年，企业更有获得感",
    "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752239.shtml",
    "pub": "2026-12-21 11:19",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "让人民群众切实感受到公平正义就在身边",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752234.shtml",
+   "pub": "2026-12-21 11:17",
    "source": "中国新闻网·社会"
   },
   {
@@ -404,12 +464,6 @@
    "link": "https://news.cctv.com/2026/12/21/ARTIqRD1O6ZVUwvregSicEXe261221.shtml",
    "pub": "2026-12-21 11:17",
    "source": "央视网"
-  },
-  {
-   "title": "让人民群众切实感受到公平正义就在身边",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752234.shtml",
-   "pub": "2026-12-21 11:17",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题",
@@ -460,24 +514,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "中国以自身高质量发展为世界提供稳定性",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752242.shtml",
-   "pub": "2026-12-21 10:49",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "“继续倡导开放贸易和包容发展”——访美国哥伦比亚大学教授杰弗里·萨克斯",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752236.shtml",
-   "pub": "2026-12-21 10:47",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "“既算经济账，更算文化账、人心账”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752248.shtml",
-   "pub": "2026-12-21 10:47",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "“素人探店”免费吃却被诱导充值游戏账号 揭秘背后骗局",
    "link": "https://news.cctv.com/2026/12/21/ARTIKse3LSVY0Ilagl5WuvGv261221.shtml",
    "pub": "2026-12-21 10:44",
@@ -496,12 +532,6 @@
    "source": "央视网"
   },
   {
-   "title": "视频丨我国成功发射卫星互联网低轨32组卫星",
-   "link": "https://news.cctv.com/2026/12/21/ARTImguNV99H8W0fnJrIRrDz261221.shtml",
-   "pub": "2026-12-21 10:36",
-   "source": "央视网"
-  },
-  {
    "title": "哥伦比亚中西部发生武装袭击已致8人死亡 包括2名未成年人",
    "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752231.shtml",
    "pub": "2026-12-21 10:36",
@@ -512,6 +542,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752249.shtml",
    "pub": "2026-12-21 10:36",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "视频丨我国成功发射卫星互联网低轨32组卫星",
+   "link": "https://news.cctv.com/2026/12/21/ARTImguNV99H8W0fnJrIRrDz261221.shtml",
+   "pub": "2026-12-21 10:36",
+   "source": "央视网"
   },
   {
    "title": "黎真主党支持者集会抗议政府 其间发生枪击致1死多人伤",
@@ -550,16 +586,16 @@
    "source": "央视网"
   },
   {
-   "title": "为规范携宠消费服务 中消协等联合发出倡议",
-   "link": "https://news.cctv.com/2026/12/21/ARTIQQeYG0xsMM93wn5uW5Z2261221.shtml",
-   "pub": "2026-12-21 10:19",
-   "source": "央视网"
-  },
-  {
    "title": "以防长：将给哈马斯三个月时间解除武装",
    "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752195.shtml",
    "pub": "2026-12-21 10:19",
    "source": "中国新闻网"
+  },
+  {
+   "title": "为规范携宠消费服务 中消协等联合发出倡议",
+   "link": "https://news.cctv.com/2026/12/21/ARTIQQeYG0xsMM93wn5uW5Z2261221.shtml",
+   "pub": "2026-12-21 10:19",
+   "source": "央视网"
   },
   {
    "title": "一艘油轮在伊拉克领海遭不明来源无人机袭击",
@@ -646,6 +682,12 @@
    "source": "央视网"
   },
   {
+   "title": "12月LPR报价出炉：1年期LPR为3.0%，5年期以上LPR为3.5%",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml",
+   "pub": "2026-12-21 09:05",
+   "source": "中国新闻网"
+  },
+  {
    "title": "中国农业发展银行总行专家委员会原委员杜晓力被开除党籍和公职",
    "link": "https://news.cctv.com/2026/12/21/ARTI5SVUzvdUIKMwEVuoAAHU261221.shtml",
    "pub": "2026-12-21 09:05",
@@ -656,12 +698,6 @@
    "link": "https://news.cctv.com/2026/12/21/ARTIBAgrD2tBPGFwMGRVi7Xd261221.shtml",
    "pub": "2026-12-21 09:05",
    "source": "央视网"
-  },
-  {
-   "title": "12月LPR报价出炉：1年期LPR为3.0%，5年期以上LPR为3.5%",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml",
-   "pub": "2026-12-21 09:05",
-   "source": "中国新闻网"
   },
   {
    "title": "汉魏风骨的“端直”与“骏爽”",
@@ -697,12 +733,6 @@
    "title": "今晨全国多地气温创下半年新低 气温何时回升？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752174.shtml",
    "pub": "2026-12-21 08:51",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "我国大部未来三天以升温为主 中东部降水较少",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752173.shtml",
-   "pub": "2026-12-21 08:46",
    "source": "中国新闻网·社会"
   },
   {
