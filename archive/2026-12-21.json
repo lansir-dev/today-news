@@ -1,8 +1,20 @@
 {
  "day": "2026-12-21",
- "fetched": "2026-12-21 19:05",
+ "fetched": "2026-12-21 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平听取岑浩辉述职报告",
+   "link": "https://news.cctv.com/2026/12/21/ARTIil4nNGQ2pgzcPlfQBqHS261221.shtml",
+   "pub": "2026-12-21 19:17",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平听取李家超述职报告",
+   "link": "https://news.cctv.com/2026/12/21/ARTIe0sLUA8R0A0FEDwBD04X261221.shtml",
+   "pub": "2026-12-21 19:17",
+   "source": "央视网"
+  },
   {
    "title": "极寒边陲的守护——阿尔山“暖心驿站”贴心服务百姓",
    "link": "https://news.cctv.com/2026/12/21/ARTIecP9FeJlHPVKOdrtByIG261221.shtml",
