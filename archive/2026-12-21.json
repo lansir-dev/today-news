@@ -1,8 +1,14 @@
 {
  "day": "2026-12-21",
- "fetched": "2026-12-21 20:35",
+ "fetched": "2026-12-21 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "焦点访谈｜争分夺秒 守护震区受灾群众温暖过冬",
+   "link": "https://news.cctv.com/2026/12/21/ARTIOk0DhAZcB98bb2nO5SOu261221.shtml",
+   "pub": "2026-12-21 21:07",
+   "source": "央视网"
+  },
   {
    "title": "应对雨雪冰冻天气 各地多举措保“菜篮子”供给",
    "link": "https://news.cctv.com/2026/12/21/ARTIs5vm7GGhn5pzE4HkhJdG261221.shtml",
