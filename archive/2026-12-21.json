@@ -1,8 +1,26 @@
 {
  "day": "2026-12-21",
- "fetched": "2026-12-21 18:35",
+ "fetched": "2026-12-21 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "极寒边陲的守护——阿尔山“暖心驿站”贴心服务百姓",
+   "link": "https://news.cctv.com/2026/12/21/ARTIecP9FeJlHPVKOdrtByIG261221.shtml",
+   "pub": "2026-12-21 19:02",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平听取岑浩辉述职报告",
+   "link": "https://news.cctv.com/2026/12/21/ARTIfwctgxnCl3216706bkkT261221.shtml",
+   "pub": "2026-12-21 18:42",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平听取李家超述职报告",
+   "link": "https://news.cctv.com/2026/12/21/ARTIuaDy5Ut2WyMEeuAPUnde261221.shtml",
+   "pub": "2026-12-21 18:42",
+   "source": "央视网"
+  },
   {
    "title": "十四届全国人大财政经济委员会原副主任委员易炼红严重违纪违法被开除党籍和公职",
    "link": "https://news.cctv.com/2026/12/21/ARTIkfxalSnZXCQvrcWZHPnJ261221.shtml",
