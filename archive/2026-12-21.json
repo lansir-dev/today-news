@@ -1,8 +1,68 @@
 {
  "day": "2026-12-21",
- "fetched": "2026-12-21 17:05",
+ "fetched": "2026-12-21 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "我国自主设计建造重型燃气轮机联合循环浮式发电船今天启航",
+   "link": "https://news.cctv.com/2026/12/21/ARTI4UzAZjKOgwWznn7vVzOi261221.shtml",
+   "pub": "2026-12-21 17:33",
+   "source": "央视网"
+  },
+  {
+   "title": "塞尔维亚前总理武切维奇被捕",
+   "link": "https://news.cctv.com/2026/12/21/ARTIKsWHpaeYM8P1ffhYq6gp261221.shtml",
+   "pub": "2026-12-21 17:30",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁地震次生地质灾害排查完成",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752438.shtml",
+   "pub": "2026-12-21 17:26",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "日本布局太平洋纵深岛屿暗藏何种图谋？",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752399.shtml",
+   "pub": "2026-12-21 17:14",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "自然资源部：甘肃会宁地震次生地质灾害排查完成",
+   "link": "https://news.cctv.com/2026/12/21/ARTIxbX7Yjb2duVf57jD3fwc261221.shtml",
+   "pub": "2026-12-21 17:14",
+   "source": "央视网"
+  },
+  {
+   "title": "河北省政协原党组成员、副主席姜德果受贿、利用影响力受贿案一审宣判",
+   "link": "https://news.cctv.com/2026/12/21/ARTIAY8tGcri1oPyjD6pIfFg261221.shtml",
+   "pub": "2026-12-21 17:12",
+   "source": "央视网"
+  },
+  {
+   "title": "记者手记丨从“中国游”到“中国购”——韩国人的消费新选项",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752396.shtml",
+   "pub": "2026-12-21 17:10",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "英媒：AI赋能中国污水处理技术快速发展",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752394.shtml",
+   "pub": "2026-12-21 17:05",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "五中全会精神在基层丨党建做实了就是生产力",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752392.shtml",
+   "pub": "2026-12-21 17:03",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "河北省政协原副主席姜德果一审被判无期徒刑",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752428.shtml",
+   "pub": "2026-12-21 17:01",
+   "source": "中国新闻网"
+  },
   {
    "title": "岁末演出市场好戏连连 科技赋能“第二现场”把戏送到百姓“家门口”",
    "link": "https://news.cctv.com/2026/12/21/ARTIU1VTri2CoWAVYZlJa5Vr261221.shtml",
@@ -26,6 +86,12 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752422.shtml",
    "pub": "2026-12-21 16:49",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "闲置园所“变身”聚人气 漳州龙文探索民生服务综合体新“玩”法",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752419.shtml",
+   "pub": "2026-12-21 16:47",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "中国篮球协会规划与法务部高级专员纪泓序接受监察调查",
@@ -412,18 +478,6 @@
    "source": "央视网"
   },
   {
-   "title": "台胞“喜福汇” 共叙两岸情",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752287.shtml",
-   "pub": "2026-12-21 11:32",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "中外青年扬州展示大运河国际传播成果 2027“CANAL PARTNERS”启航",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752286.shtml",
-   "pub": "2026-12-21 11:32",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "（年终特稿）外国游客从猎奇惊叹到走进中国人的烟火日常",
    "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752283.shtml",
    "pub": "2026-12-21 11:31",
@@ -722,18 +776,6 @@
    "link": "https://news.cctv.com/2026/12/21/ARTIiLNs3MJzv6NGikojZVZ3261221.shtml",
    "pub": "2026-12-21 08:52",
    "source": "央视网"
-  },
-  {
-   "title": "电子公交站牌为何总“失灵”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752175.shtml",
-   "pub": "2026-12-21 08:51",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "今晨全国多地气温创下半年新低 气温何时回升？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752174.shtml",
-   "pub": "2026-12-21 08:51",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "青岛邮政管理部门依法对虚假“海外直邮”涉事快递企业立案调查",
