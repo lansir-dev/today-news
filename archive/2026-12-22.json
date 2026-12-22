@@ -1,8 +1,50 @@
 {
  "day": "2026-12-22",
- "fetched": "2026-12-22 21:05",
+ "fetched": "2026-12-22 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "焦点访谈｜爆炸背后 安全底线因何失守",
+   "link": "https://news.cctv.com/2026/12/22/ARTIJInvSeP1kNVXg8M2AU2Q261222.shtml",
+   "pub": "2026-12-22 21:33",
+   "source": "央视网"
+  },
+  {
+   "title": "司法部：持续推进普法志愿服务规范化建设",
+   "link": "https://news.cctv.com/2026/12/22/ARTIbo5m2TOxSTcdevKV8iFG261222.shtml",
+   "pub": "2026-12-22 21:29",
+   "source": "央视网"
+  },
+  {
+   "title": "消息称日本防卫预算将连续第15年创新高",
+   "link": "https://news.cctv.com/2026/12/22/ARTIpPRZKa39czPhxK0obTf0261222.shtml",
+   "pub": "2026-12-22 21:21",
+   "source": "央视网"
+  },
+  {
+   "title": "京津冀累计共建医联体150个",
+   "link": "https://news.cctv.com/2026/12/22/ARTIe6k0bwHvhlBGhjHRfnrc261222.shtml",
+   "pub": "2026-12-22 21:14",
+   "source": "央视网"
+  },
+  {
+   "title": "2.3万吨“弯梁”转体成功 合武高铁建设迎新进展",
+   "link": "https://news.cctv.com/2026/12/22/ARTI2MGtcXKBL3QL1c7VdAfS261222.shtml",
+   "pub": "2026-12-22 21:14",
+   "source": "央视网"
+  },
+  {
+   "title": "织密国际物流网络 中欧班列（西安）今年开行超6000列",
+   "link": "https://jingji.cctv.com/2026/12/22/ARTIeC1WuZs4GmTRg4ZV7cV6261222.shtml",
+   "pub": "2026-12-22 21:10",
+   "source": "央视网"
+  },
+  {
+   "title": "民营企业参与重大项目能投啥、怎么投、咋保障 一组问答来详解",
+   "link": "https://jingji.cctv.com/2026/12/22/ARTI5hZQO06W7J5acTBspWaX261222.shtml",
+   "pub": "2026-12-22 21:06",
+   "source": "央视网"
+  },
   {
    "title": "美国“数字游民”为何把中国排第一？",
    "link": "https://news.cctv.com/2026/12/22/ARTIDhfk7x9A57a2nUZ6YtcS261222.shtml",
@@ -173,7 +215,7 @@
   },
   {
    "title": "三部门联合下发通知要求做好新年春节期间拥军优属拥政爱民工作",
-   "link": "https://news.cctv.com/2026/12/22/ARTIAoj98umievFdYo6xrzRT261222.shtml",
+   "link": "https://military.cctv.com/2026/12/22/ARTIAoj98umievFdYo6xrzRT261222.shtml",
    "pub": "2026-12-22 17:08",
    "source": "央视网"
   },
