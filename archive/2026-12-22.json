@@ -1,8 +1,26 @@
 {
  "day": "2026-12-22",
- "fetched": "2026-12-22 18:05",
+ "fetched": "2026-12-22 18:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国建设银行广东省分行原资深副经理李宝生被开除党籍",
+   "link": "https://news.cctv.com/2026/12/22/ARTIez5V9UtJiup6OmvbGoBw261222.shtml",
+   "pub": "2026-12-22 18:24",
+   "source": "央视网"
+  },
+  {
+   "title": "中国乒协：周雨被禁赛1年",
+   "link": "https://news.cctv.com/2026/12/22/ARTIDxSZkCkmjWEwsWdr9KnM261222.shtml",
+   "pub": "2026-12-22 18:22",
+   "source": "央视网"
+  },
+  {
+   "title": "广西玉林市陆川县发生2.8级地震 震源深度9千米",
+   "link": "https://news.cctv.com/2026/12/22/ARTI1lfWC3GhJhU1jXu09QBa261222.shtml",
+   "pub": "2026-12-22 18:18",
+   "source": "央视网"
+  },
   {
    "title": "我国建立新药首发价格形成机制 新规将于明年1月1日起实施",
    "link": "https://news.cctv.com/2026/12/22/ARTIpd9jXHxO1sodcLSynfEK261222.shtml",
