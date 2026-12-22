@@ -1,8 +1,20 @@
 {
  "day": "2026-12-22",
- "fetched": "2026-12-22 21:35",
+ "fetched": "2026-12-22 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "技术痛点挂上墙、研发预算标清楚 高校在科交会现场“揭榜”",
+   "link": "https://news.cctv.com/2026/12/22/ARTIBKnTPhbu0vZB7bgqFSrl261222.shtml",
+   "pub": "2026-12-22 21:44",
+   "source": "央视网"
+  },
+  {
+   "title": "事关儿童和学生用品 市场监管总局处置不合格产品346批次",
+   "link": "https://news.cctv.com/2026/12/22/ARTIgC5S2PHzvMTxKkMyVgv6261222.shtml",
+   "pub": "2026-12-22 21:42",
+   "source": "央视网"
+  },
   {
    "title": "焦点访谈｜爆炸背后 安全底线因何失守",
    "link": "https://news.cctv.com/2026/12/22/ARTIJInvSeP1kNVXg8M2AU2Q261222.shtml",
