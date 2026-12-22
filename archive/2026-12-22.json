@@ -1,8 +1,50 @@
 {
  "day": "2026-12-22",
- "fetched": "2026-12-22 22:05",
+ "fetched": "2026-12-22 22:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "走近“国家的孩子”丨“多一个人爱你”",
+   "link": "https://people.cctv.com/2026/12/22/ARTIX6tXWxTS7yx6pKFa9VYn261222.shtml",
+   "pub": "2026-12-22 22:31",
+   "source": "央视网"
+  },
+  {
+   "title": "北京中心城区新增超万个错时共享车位",
+   "link": "https://news.cctv.com/2026/12/22/ARTIRAp0p5HAqJcqQPeq7v4o261222.shtml",
+   "pub": "2026-12-22 22:26",
+   "source": "央视网"
+  },
+  {
+   "title": "冬季老人摔倒后别急着起身！先查伤势，警惕隐匿性骨折",
+   "link": "https://news.cctv.com/2026/12/22/ARTI1uak217iL1wQzeIYJZvI261222.shtml",
+   "pub": "2026-12-22 22:25",
+   "source": "央视网"
+  },
+  {
+   "title": "我国商业雷达遥感卫星取得技术新突破",
+   "link": "https://news.cctv.com/2026/12/22/ARTIgfsWt5Q45i0dhAQxwtMd261222.shtml",
+   "pub": "2026-12-22 22:18",
+   "source": "央视网"
+  },
+  {
+   "title": "全球企业活跃智能体今年将超7900万个 AI推动智能经济演进",
+   "link": "https://news.cctv.com/2026/12/22/ARTIKOdtgictxwcD5H2ZqDjz261222.shtml",
+   "pub": "2026-12-22 22:15",
+   "source": "央视网"
+  },
+  {
+   "title": "赏灯逛庙会 北京上新3000余项活动贯穿元旦春节",
+   "link": "https://news.cctv.com/2026/12/22/ARTIbadwOe2QPRiULFzZluiz261222.shtml",
+   "pub": "2026-12-22 22:13",
+   "source": "央视网"
+  },
+  {
+   "title": "众多归国文物首次展出 详解国宝回家背后的追索之路",
+   "link": "https://news.cctv.com/2026/12/22/ARTIDJ9F7McRe7d0tl5GzfQy261222.shtml",
+   "pub": "2026-12-22 22:10",
+   "source": "央视网"
+  },
   {
    "title": "技术痛点挂上墙、研发预算标清楚 高校在科交会现场“揭榜”",
    "link": "https://news.cctv.com/2026/12/22/ARTIBKnTPhbu0vZB7bgqFSrl261222.shtml",
