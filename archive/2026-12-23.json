@@ -1,8 +1,14 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 19:05",
+ "fetched": "2026-12-23 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平对全国老干部工作作出重要指示",
+   "link": "https://news.cctv.com/2026/12/23/ARTI5DjPTi5XZXTKKQboK1op261223.shtml",
+   "pub": "2026-12-23 19:23",
+   "source": "央视网"
+  },
   {
    "title": "紧盯节令、网红食品，严查虚假宣传！事关食品安全最新部署",
    "link": "https://news.cctv.com/2026/12/23/ARTIeKb4NYuroxvR2oQ1ACwj261223.shtml",
