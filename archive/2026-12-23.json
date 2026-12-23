@@ -1,8 +1,44 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 16:35",
+ "fetched": "2026-12-23 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "“最暖”长春冬，静待大冬会",
+   "link": "https://news.cctv.com/2026/12/23/ARTIhMWE8NSJ4dH67i3aEWLV261223.shtml",
+   "pub": "2026-12-23 16:49",
+   "source": "央视网"
+  },
+  {
+   "title": "病房里，震后救治有温度",
+   "link": "https://news.cctv.com/2026/12/23/ARTI18vVmIfYCHfhoro21uiS261223.shtml",
+   "pub": "2026-12-23 16:49",
+   "source": "央视网"
+  },
+  {
+   "title": "亮度超太阳万亿倍 亚洲首个第四代同步辐射光源面向全球开放",
+   "link": "https://news.cctv.com/2026/12/23/ARTI0FEVi4GIImZ1ZDLNscUD261223.shtml",
+   "pub": "2026-12-23 16:45",
+   "source": "央视网"
+  },
+  {
+   "title": "2026年医保账本里的百姓获得感",
+   "link": "https://news.cctv.com/2026/12/23/ARTIJXN4EX2WT801yeMfGHLX261223.shtml",
+   "pub": "2026-12-23 16:41",
+   "source": "央视网"
+  },
+  {
+   "title": "年终报道丨数说我们的2026",
+   "link": "https://news.cctv.com/2026/12/23/ARTIWRtSZcnmG7U2u6as4jsp261223.shtml",
+   "pub": "2026-12-23 16:41",
+   "source": "央视网"
+  },
+  {
+   "title": "安全是发展的前提 发展是安全的保障",
+   "link": "https://news.cctv.com/2026/12/23/ARTIo8fjCa9gWGYZ2KVUbAsV261223.shtml",
+   "pub": "2026-12-23 16:41",
+   "source": "央视网"
+  },
   {
    "title": "肯尼亚宣布本轮埃博拉疫情结束",
    "link": "https://news.cctv.com/2026/12/23/ARTIS7wZ0j3hXaYIZJAh5Fz8261223.shtml",
