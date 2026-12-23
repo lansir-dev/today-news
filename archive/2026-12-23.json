@@ -1,8 +1,32 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 15:35",
+ "fetched": "2026-12-23 16:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "全释硬科技 | “火眼金睛”“定身法”，这台“大国重器”能干什么？",
+   "link": "https://news.cctv.com/2026/12/23/ARTIETtNTS9eb8OJG8jkDiw1261223.shtml",
+   "pub": "2026-12-23 16:01",
+   "source": "央视网"
+  },
+  {
+   "title": "《尺牍情深——习近平书信里的故事》第三集：《勇攀高峰》",
+   "link": "https://news.cctv.com/2026/12/23/ARTIPyAmFZzol4VpO3DgyNxg261223.shtml",
+   "pub": "2026-12-23 15:53",
+   "source": "央视网"
+  },
+  {
+   "title": "受多重因素影响 美国12月消费者信心指数大幅回落",
+   "link": "https://news.cctv.com/2026/12/23/ARTIksz8UiaLhkbcNWRKQnDe261223.shtml",
+   "pub": "2026-12-23 15:42",
+   "source": "央视网"
+  },
+  {
+   "title": "节前备货进入高峰期 特色年货成为激活“年经济”新引擎",
+   "link": "https://news.cctv.com/2026/12/23/ARTIftGLTVRjfiGlOzNkLQan261223.shtml",
+   "pub": "2026-12-23 15:32",
+   "source": "央视网"
+  },
   {
    "title": "四川资阳通报“学生课堂吃馒头被停课一个月”：涉事学校已道歉",
    "link": "https://news.cctv.com/2026/12/23/ARTItgaE5YnQ0bE0nReA4mVR261223.shtml",
