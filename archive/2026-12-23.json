@@ -1,8 +1,32 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 13:35",
+ "fetched": "2026-12-23 14:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "法治在线丨学校里一记杀球致同学右眼八级伤残，谁来担责？",
+   "link": "https://news.cctv.com/2026/12/23/ARTIrCLYlNBjpkP632ItMD6K261223.shtml",
+   "pub": "2026-12-23 14:00",
+   "source": "央视网"
+  },
+  {
+   "title": "两家在华日资企业被罚超5亿元 商务部回应",
+   "link": "https://news.cctv.com/2026/12/23/ARTIkNUN0sO6CayAAPRtM6EN261223.shtml",
+   "pub": "2026-12-23 13:50",
+   "source": "央视网"
+  },
+  {
+   "title": "两部门：开展数据赋能服务业扩能提质行动",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753423.shtml",
+   "pub": "2026-12-23 13:49",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "美军称在加勒比海打击“贩毒船” 已致2人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753419.shtml",
+   "pub": "2026-12-23 13:32",
+   "source": "中国新闻网"
+  },
   {
    "title": "习近平对全国老干部工作作出重要指示",
    "link": "https://news.cctv.com/2026/12/23/ARTIaXmVXD2gBCO6C1N92dWk261223.shtml",
@@ -616,14 +640,14 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "通讯丨在筑港一线共成长——中企助力坦桑尼亚培育本土技术人才",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753273.shtml",
-   "pub": "2026-12-23 09:22",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "朝鲜：日本通过修改安保战略再暴露侵略意图，严重挑衅地区和平稳定",
    "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753285.shtml",
+   "pub": "2026-12-23 09:22",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "通讯丨在筑港一线共成长——中企助力坦桑尼亚培育本土技术人才",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753273.shtml",
    "pub": "2026-12-23 09:22",
    "source": "中国新闻网·国际"
   },
@@ -706,10 +730,16 @@
    "source": "中国新闻网"
   },
   {
+   "title": "中新网评：5元就能买假“海外直邮”，谁在给假轨迹放行？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753248.shtml",
+   "pub": "2026-12-23 08:22",
+   "source": "中国新闻网"
+  },
+  {
    "title": "特朗普发罕见长文：打伊朗是一次“完美攻击”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753250.shtml",
    "pub": "2026-12-23 08:20",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "2026金橙指数发布｜以数据丈量精品 用评价引领创作",
