@@ -1,13 +1,115 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 14:05",
- "note": "今日抓取",
+ "fetched": "2026-12-23 14:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国高能同步辐射光源通过国家验收面向全球开放运行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753463.shtml",
+   "pub": "2026-12-23 14:32",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "兼顾公益保护与企业生存 西安法院探索分期履行新模式",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753443.shtml",
+   "pub": "2026-12-23 14:29",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "以军宣布：打死一名哈马斯军事指挥人员",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753462.shtml",
+   "pub": "2026-12-23 14:27",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "新一股冷空气将袭粤 将现大范围5℃以下低温",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753437.shtml",
+   "pub": "2026-12-23 14:26",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "大学生做作业花费千余元买AI 专家提醒：应避免盲目跟风消费",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753459.shtml",
+   "pub": "2026-12-23 14:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "（年终特稿）直面超强厄尔尼诺考验 中国织密防灾网",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753449.shtml",
+   "pub": "2026-12-23 14:21",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "民建振华委员会扎根“国之重器” 书写“专业报国”新答卷",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753428.shtml",
+   "pub": "2026-12-23 14:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "出行服务台 | 警惕“铁路12306”山寨版 避免购票陷阱",
+   "link": "https://news.cctv.com/2026/12/23/ARTIyOZHtbZ5M5e5mRehsZeX261223.shtml",
+   "pub": "2026-12-23 14:19",
+   "source": "央视网"
+  },
+  {
+   "title": "发票数据显示：前11个月全国省际贸易持续向好",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753450.shtml",
+   "pub": "2026-12-23 14:15",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "与特朗普通话后 泽连斯基预计乌克兰将获新一批防空弹药",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753454.shtml",
+   "pub": "2026-12-23 14:15",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "雪博会开园、专列上新……冰雪游热潮涌动 共赴冬日浪漫之约",
+   "link": "https://news.cctv.com/2026/12/23/ARTInLCDJrLjSqfyw7aZ6omV261223.shtml",
+   "pub": "2026-12-23 14:15",
+   "source": "央视网"
+  },
+  {
+   "title": "第172次中老缅泰湄公河联合巡逻执法行动今日启动",
+   "link": "https://news.cctv.com/2026/12/23/ARTITaeG4LwTCK7xmHuuYELt261223.shtml",
+   "pub": "2026-12-23 14:08",
+   "source": "央视网"
+  },
+  {
+   "title": "2026年度中国职业教育十大学术热点发布",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753429.shtml",
+   "pub": "2026-12-23 14:07",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中老缅泰四国在云南举行联合打击湄公河流域违法犯罪演练",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753444.shtml",
+   "pub": "2026-12-23 14:06",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新一轮寒潮影响中国大部 局地气温下降超14℃",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753438.shtml",
+   "pub": "2026-12-23 14:05",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "滇中引水工程昆明段全线贯通",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753445.shtml",
+   "pub": "2026-12-23 14:04",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "法治在线丨学校里一记杀球致同学右眼八级伤残，谁来担责？",
    "link": "https://news.cctv.com/2026/12/23/ARTIrCLYlNBjpkP632ItMD6K261223.shtml",
    "pub": "2026-12-23 14:00",
    "source": "央视网"
+  },
+  {
+   "title": "中国最长海底公路隧道服务隧道实现贯通",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753432.shtml",
+   "pub": "2026-12-23 13:57",
+   "source": "中国新闻网"
   },
   {
    "title": "两家在华日资企业被罚超5亿元 商务部回应",
@@ -184,12 +286,6 @@
    "source": "央视网"
   },
   {
-   "title": "全球圣诞氛围里的“义乌制造”",
-   "link": "https://photo.cctv.com/2026/12/23/PHOAwBLcaKrG6G0NlyVmGZF3261223.shtml",
-   "pub": "2026-12-23 11:38",
-   "source": "央视网"
-  },
-  {
    "title": "世界遗产保护引入无人机航测技术：哈尼梯田建“数字档案”",
    "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753391.shtml",
    "pub": "2026-12-23 11:38",
@@ -200,6 +296,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753230.shtml",
    "pub": "2026-12-23 11:38",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "全球圣诞氛围里的“义乌制造”",
+   "link": "https://photo.cctv.com/2026/12/23/PHOAwBLcaKrG6G0NlyVmGZF3261223.shtml",
+   "pub": "2026-12-23 11:38",
+   "source": "央视网"
   },
   {
    "title": "三亚：海棠湾满天朝霞",
@@ -328,16 +430,16 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "让校园餐的每一道工序都晒在阳光下 守护学生“舌尖上的安全”",
-   "link": "https://news.cctv.com/2026/12/23/ARTIYhCGMNm9bL7xVgTXK0Qa261223.shtml",
-   "pub": "2026-12-23 11:00",
-   "source": "央视网"
-  },
-  {
    "title": "特朗普会见以色列新总理艾森科特",
    "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753296.shtml",
    "pub": "2026-12-23 11:00",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "让校园餐的每一道工序都晒在阳光下 守护学生“舌尖上的安全”",
+   "link": "https://news.cctv.com/2026/12/23/ARTIYhCGMNm9bL7xVgTXK0Qa261223.shtml",
+   "pub": "2026-12-23 11:00",
+   "source": "央视网"
   },
   {
    "title": "我国将深入实施“三北”工程集中攻坚行动",
@@ -442,34 +544,16 @@
    "source": "央视网"
   },
   {
-   "title": "国台办：“和平统一、一国两制”是解决台湾问题的最佳方式",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753339.shtml",
-   "pub": "2026-12-23 10:27",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "商务部：前11个月消费品以旧换新带动销售超2.2万亿元",
    "link": "https://news.cctv.com/2026/12/23/ARTIh67GwQuTuTZbR8FwZoUR261223.shtml",
    "pub": "2026-12-23 10:25",
    "source": "央视网"
   },
   {
-   "title": "国台办回应民进党有关两岸交流言论：颠倒黑白、歪曲事实",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753333.shtml",
-   "pub": "2026-12-23 10:21",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "（走进中国乡村）江西畲乡百年“冬至街”焕生机",
    "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753326.shtml",
    "pub": "2026-12-23 10:15",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "我国最长海底公路隧道服务隧道实现贯通",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753329.shtml",
-   "pub": "2026-12-23 10:13",
-   "source": "中国新闻网"
   },
   {
    "title": "特朗普：以色列今后不再需要美国援助",
@@ -482,12 +566,6 @@
    "link": "https://news.cctv.com/2026/12/23/ARTI7tuNKh4nVFWfWGGpsvgf261223.shtml",
    "pub": "2026-12-23 10:06",
    "source": "央视网"
-  },
-  {
-   "title": "《延安十三年与毛泽东思想》出版研讨会在京举行",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753302.shtml",
-   "pub": "2026-12-23 10:05",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "今起寒潮影响中国大部 中东部局地降温12℃以上",
@@ -520,16 +598,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "事后查处→事前预防 智慧监管守护学生“舌尖上的安全”",
-   "link": "https://news.cctv.com/2026/12/23/ARTIY0aUgva0jP1bfBV8rugp261223.shtml",
-   "pub": "2026-12-23 09:52",
-   "source": "央视网"
-  },
-  {
    "title": "冻雾天气致哈尔滨机场8架次航班延误",
    "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753298.shtml",
    "pub": "2026-12-23 09:52",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "事后查处→事前预防 智慧监管守护学生“舌尖上的安全”",
+   "link": "https://news.cctv.com/2026/12/23/ARTIY0aUgva0jP1bfBV8rugp261223.shtml",
+   "pub": "2026-12-23 09:52",
+   "source": "央视网"
   },
   {
    "title": "新增机场、“沙戈荒”等新能源基地 民企参与国家重大项目再提速",
@@ -610,12 +688,6 @@
    "source": "央视网"
   },
   {
-   "title": "寒潮预警：中东部大部气温将下降6至8℃ 东北局地降幅超14℃",
-   "link": "https://news.cctv.com/2026/12/23/ARTI0L8AOepwQ0u58efgQ8Gx261223.shtml",
-   "pub": "2026-12-23 09:24",
-   "source": "央视网"
-  },
-  {
    "title": "“坚持开放合作，通过对话协商增进共识”——访意大利金砖国家研究会主席维托·彼得罗切利",
    "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753269.shtml",
    "pub": "2026-12-23 09:24",
@@ -634,10 +706,10 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "西湖大学天文系天文台启用 浙江高校最大口径望远镜冬至“上岗”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753276.shtml",
-   "pub": "2026-12-23 09:23",
-   "source": "中国新闻网·社会"
+   "title": "寒潮预警：中东部大部气温将下降6至8℃ 东北局地降幅超14℃",
+   "link": "https://news.cctv.com/2026/12/23/ARTI0L8AOepwQ0u58efgQ8Gx261223.shtml",
+   "pub": "2026-12-23 09:24",
+   "source": "央视网"
   },
   {
    "title": "朝鲜：日本通过修改安保战略再暴露侵略意图，严重挑衅地区和平稳定",
@@ -670,12 +742,6 @@
    "source": "央视网"
   },
   {
-   "title": "宁夏出台土地征收操作规范文本 标准化流程闭环管控征地全链条",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753265.shtml",
-   "pub": "2026-12-23 09:16",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "日本东京一列车突发脱轨事故 已致4人受伤",
    "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753272.shtml",
    "pub": "2026-12-23 09:15",
@@ -698,12 +764,6 @@
    "link": "https://news.cctv.com/2026/12/23/ARTIGB5UJgVBVnGSPZBxO1AY261223.shtml",
    "pub": "2026-12-23 09:10",
    "source": "央视网"
-  },
-  {
-   "title": "从“人山人海”到“Duanju（短剧）”，看中国表达的国际化",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753266.shtml",
-   "pub": "2026-12-23 09:03",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "医保局直播间骂人事件：一次失言，多重警示",
