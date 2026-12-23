@@ -1,8 +1,38 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 21:35",
+ "fetched": "2026-12-23 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "三地雪场新雪季开板！林海、沙漠、高山齐赴冰雪之约",
+   "link": "https://news.cctv.com/2026/12/23/ARTIM7E7kS0xBCU4xl2HBtAS261223.shtml",
+   "pub": "2026-12-23 21:53",
+   "source": "央视网"
+  },
+  {
+   "title": "超260个雪雕亮相！太阳岛雪博会试开园",
+   "link": "https://news.cctv.com/2026/12/23/ARTI61BJvucDSUtTIKMGdOse261223.shtml",
+   "pub": "2026-12-23 21:49",
+   "source": "央视网"
+  },
+  {
+   "title": "总台报道有反馈丨湖北通报荆州丹水河污染问题：涉事企业被立案、25人被追责问责",
+   "link": "https://news.cctv.com/2026/12/23/ARTIRqQEDbEnusrtGfWieDAq261223.shtml",
+   "pub": "2026-12-23 21:45",
+   "source": "央视网"
+  },
+  {
+   "title": "钻爆+盾构“双向奔赴” 在海底挖隧道要克服哪些困难？",
+   "link": "https://news.cctv.com/2026/12/23/ARTIW56fvIPBDJEvw8D1cYFC261223.shtml",
+   "pub": "2026-12-23 21:42",
+   "source": "央视网"
+  },
+  {
+   "title": "上海市交通部门回应近期网约车情况：春节前计划新增约1万辆出租运力",
+   "link": "https://news.cctv.com/2026/12/23/ARTIz7bTi8jOHYKlUGMU78GJ261223.shtml",
+   "pub": "2026-12-23 21:40",
+   "source": "央视网"
+  },
   {
    "title": "焦点访谈｜跨越千里的押解 为重病少年架起一条生命通道",
    "link": "https://news.cctv.com/2026/12/23/ARTIRd4O3SJcrjEKNdd7dh5Q261223.shtml",
