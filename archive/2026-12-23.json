@@ -1,8 +1,20 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 12:05",
+ "fetched": "2026-12-23 12:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "韩国计划将央行等174家机构迁离首尔",
+   "link": "https://news.cctv.com/2026/12/23/ARTI1I4P05dUN9zfaY93XZ5M261223.shtml",
+   "pub": "2026-12-23 12:18",
+   "source": "央视网"
+  },
+  {
+   "title": "打通生产服务、便民场景 我国将开展数据赋能服务业扩能提质行动",
+   "link": "https://news.cctv.com/2026/12/23/ARTIuGGA7AIm23Uq7VZXdkzv261223.shtml",
+   "pub": "2026-12-23 12:11",
+   "source": "央视网"
+  },
   {
    "title": "夏季用电激增 秘鲁将宣布电网紧急状态",
    "link": "https://news.cctv.com/2026/12/23/ARTIqV6Cqt6RW3Ry4JRrpsk6261223.shtml",
@@ -26,6 +38,12 @@
    "link": "https://news.cctv.com/2026/12/23/ARTIgYGq1bcLFNduEnUwAHox261223.shtml",
    "pub": "2026-12-23 11:44",
    "source": "央视网"
+  },
+  {
+   "title": "王沪宁对柬埔寨进行正式友好访问",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753394.shtml",
+   "pub": "2026-12-23 11:43",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "6项智能化医疗器械国家标准发布",
@@ -614,12 +632,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753253.shtml",
    "pub": "2026-12-23 08:31",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "直播海报：国新办请航天员和有关航天领域专家代表与中外记者见面交流",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753254.shtml",
-   "pub": "2026-12-23 08:27",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "辞职并非“说走就走” 涉及商业秘密还要过“脱密关”",
