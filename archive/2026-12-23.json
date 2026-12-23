@@ -1,8 +1,14 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 18:35",
+ "fetched": "2026-12-23 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "紧盯节令、网红食品，严查虚假宣传！事关食品安全最新部署",
+   "link": "https://news.cctv.com/2026/12/23/ARTIeKb4NYuroxvR2oQ1ACwj261223.shtml",
+   "pub": "2026-12-23 18:51",
+   "source": "央视网"
+  },
   {
    "title": "重庆市委原副书记、市政府原市长胡衡华被“双开”",
    "link": "https://news.cctv.com/2026/12/23/ARTIRpXXdlnHwBvb4mrkR6ob261223.shtml",
