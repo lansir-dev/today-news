@@ -1,8 +1,14 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 19:35",
+ "fetched": "2026-12-23 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "【新思想引领新征程】城市更新 让生活更美好",
+   "link": "https://news.cctv.com/2026/12/23/ARTI4MD9v4P72ncz8icmNjQ8261223.shtml",
+   "pub": "2026-12-23 19:53",
+   "source": "央视网"
+  },
   {
    "title": "习近平对全国老干部工作作出重要指示",
    "link": "https://news.cctv.com/2026/12/23/ARTI5DjPTi5XZXTKKQboK1op261223.shtml",
