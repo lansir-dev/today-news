@@ -1,8 +1,44 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 18:05",
+ "fetched": "2026-12-23 18:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "重庆市委原副书记、市政府原市长胡衡华被“双开”",
+   "link": "https://news.cctv.com/2026/12/23/ARTIRpXXdlnHwBvb4mrkR6ob261223.shtml",
+   "pub": "2026-12-23 18:34",
+   "source": "央视网"
+  },
+  {
+   "title": "北齐佛像“金身合璧”！近400件套回归文物亮相国博",
+   "link": "https://news.cctv.com/2026/12/23/ARTIZvghE94ABEYjOVBBvuNs261223.shtml",
+   "pub": "2026-12-23 18:13",
+   "source": "央视网"
+  },
+  {
+   "title": "2026年长江干线港口货物吞吐量超41亿吨",
+   "link": "https://jingji.cctv.com/2026/12/23/ARTIRzhqQ2KVqAXQMzMvfei6261223.shtml",
+   "pub": "2026-12-23 18:10",
+   "source": "央视网"
+  },
+  {
+   "title": "沪深北交易所发布2027年部分节假日休市安排",
+   "link": "https://jingji.cctv.com/2026/12/23/ARTIaObRlYdzjmAJWm8429f7261223.shtml",
+   "pub": "2026-12-23 18:09",
+   "source": "央视网"
+  },
+  {
+   "title": "教育部、公安部联合发布预警 依法严打校外培训退费类电诈",
+   "link": "https://news.cctv.com/2026/12/23/ARTIiDW2gRy1CC0ZCV934Vvv261223.shtml",
+   "pub": "2026-12-23 18:07",
+   "source": "央视网"
+  },
+  {
+   "title": "活力、转型、共赢！“数”看前11个月电子商务稳定创新发展",
+   "link": "https://news.cctv.com/2026/12/23/ARTIkUSqbcJCYjBtNKBFK5Dm261223.shtml",
+   "pub": "2026-12-23 18:07",
+   "source": "央视网"
+  },
   {
    "title": "“同圆飞天梦、携手叩苍穹”黎家盈等三名航天员返回地球后首次公开亮相",
    "link": "https://news.cctv.com/2026/12/23/ARTIGUilXRwhBeYZyJcmTzaK261223.shtml",
