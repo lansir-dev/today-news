@@ -1,8 +1,38 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 16:05",
+ "fetched": "2026-12-23 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "肯尼亚宣布本轮埃博拉疫情结束",
+   "link": "https://news.cctv.com/2026/12/23/ARTIS7wZ0j3hXaYIZJAh5Fz8261223.shtml",
+   "pub": "2026-12-23 16:31",
+   "source": "央视网"
+  },
+  {
+   "title": "限期两月离境 美国拟驱逐无绿卡索马里难民",
+   "link": "https://news.cctv.com/2026/12/23/ARTIqTgj3r7vo7Up5VmmYe7k261223.shtml",
+   "pub": "2026-12-23 16:30",
+   "source": "央视网"
+  },
+  {
+   "title": "12月中旬低温雨雪冰冻为何成近两年最强？",
+   "link": "https://news.cctv.com/2026/12/23/ARTID4KCLC37ou3xV1grA0xU261223.shtml",
+   "pub": "2026-12-23 16:29",
+   "source": "央视网"
+  },
+  {
+   "title": "2026年消费品以旧换新政策惠及超3亿人次",
+   "link": "https://news.cctv.com/2026/12/23/ARTIRqC9xgxv29VopyX54Tol261223.shtml",
+   "pub": "2026-12-23 16:22",
+   "source": "央视网"
+  },
+  {
+   "title": "截至今年9月我国网民规模达11.34亿人 互联网普及率达80.7%",
+   "link": "https://news.cctv.com/2026/12/23/ARTIwb7AEgEq3MJ0ssNtxjYX261223.shtml",
+   "pub": "2026-12-23 16:17",
+   "source": "央视网"
+  },
   {
    "title": "全释硬科技 | “火眼金睛”“定身法”，这台“大国重器”能干什么？",
    "link": "https://news.cctv.com/2026/12/23/ARTIETtNTS9eb8OJG8jkDiw1261223.shtml",
@@ -776,6 +806,12 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753284.shtml",
    "pub": "2026-12-23 09:31",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“维爱同行”公益行上海站：多方专家协同发力 推进泌尿肿瘤全周期防治",
+   "link": "https://news.cctv.com/2026/12/23/ARTIdzwOUEBRkzH7tnwxo4Ow261223.shtml",
+   "pub": "2026-12-23 09:31",
+   "source": "央视网"
   },
   {
    "title": "多维数据勾勒高质量发展“活力”图景 中国经济彰显强劲韧性与底气",
