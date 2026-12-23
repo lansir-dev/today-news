@@ -1,8 +1,44 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 13:05",
+ "fetched": "2026-12-23 13:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "习近平对全国老干部工作作出重要指示",
+   "link": "https://news.cctv.com/2026/12/23/ARTIaXmVXD2gBCO6C1N92dWk261223.shtml",
+   "pub": "2026-12-23 13:28",
+   "source": "央视网"
+  },
+  {
+   "title": "巴西就1964年军政府时期9名中国公民遭迫害正式道歉",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753398.shtml",
+   "pub": "2026-12-23 13:26",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "日本反核团体抗议新版“安保三文件” 要求政府立即撤回",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753407.shtml",
+   "pub": "2026-12-23 13:17",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "特朗普与以色列新总理首次会晤：谈伊朗、加沙，还收到特殊礼物",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753385.shtml",
+   "pub": "2026-12-23 13:16",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "国台办回应台南设安倍晋三铜像：“媚日卖台”注定失败",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753406.shtml",
+   "pub": "2026-12-23 13:06",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新一股寒潮已发货！中东部多地气温将再创新低 东北等地降温最猛",
+   "link": "https://news.cctv.com/2026/12/23/ARTIBhYNyWiVJMWqll019Xgm261223.shtml",
+   "pub": "2026-12-23 13:05",
+   "source": "央视网"
+  },
   {
    "title": "国家发展改革委原地区经济司巡视员陈宣庆受贿案一审公开宣判",
    "link": "https://news.cctv.com/2026/12/23/ARTIo9JuJ8x0LmaldpN1VbjM261223.shtml",
@@ -10,9 +46,9 @@
    "source": "央视网"
   },
   {
-   "title": "新一股寒潮已发货！中东部多地气温将再创新低 东北等地降温最猛",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753403.shtml",
-   "pub": "2026-12-23 12:55",
+   "title": "银发学习平台“兴趣岛”接连陷退费纠纷 卖课和诱导消费的界线在哪",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753404.shtml",
+   "pub": "2026-12-23 12:58",
    "source": "中国新闻网·社会"
   },
   {
@@ -232,14 +268,14 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "国台办：敦促日方停止在台湾问题上挑衅滋事",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753369.shtml",
-   "pub": "2026-12-23 11:06",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "国台办谈陆剧带动岛内历史热升温",
    "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753376.shtml",
+   "pub": "2026-12-23 11:06",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "国台办：敦促日方停止在台湾问题上挑衅滋事",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753369.shtml",
    "pub": "2026-12-23 11:06",
    "source": "中国新闻网·国内"
   },
@@ -452,18 +488,6 @@
    "link": "https://news.cctv.com/2026/12/23/ARTIdfUKUsxS7Qz3bcFQfCXQ261223.shtml",
    "pub": "2026-12-23 09:57",
    "source": "央视网"
-  },
-  {
-   "title": "台湾音乐人郭沛青：两岸民歌里唱着同一段旋律",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753301.shtml",
-   "pub": "2026-12-23 09:57",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "上海推动知联会组织从“有形覆盖”向“有效覆盖”升级",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753306.shtml",
-   "pub": "2026-12-23 09:56",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "23日至26日寒潮来袭 大部地区气温下跌雨雪总体较弱",
