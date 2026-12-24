@@ -1,8 +1,20 @@
 {
  "day": "2026-12-24",
- "fetched": "2026-12-24 20:35",
+ "fetched": "2026-12-24 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "贵州纳雍一路边现10余头死猪 官方通报：情况属实 公安机关介入调查",
+   "link": "https://news.cctv.com/2026/12/24/ARTIekQAMN4gZEMKQRNYLNCm261224.shtml",
+   "pub": "2026-12-24 21:00",
+   "source": "央视网"
+  },
+  {
+   "title": "总书记的人民情怀 | “以高品质生态环境支撑高质量发展”",
+   "link": "https://news.cctv.com/2026/12/24/ARTIxbRT0Ts2sSqYJzmlsSoR261224.shtml",
+   "pub": "2026-12-24 20:36",
+   "source": "央视网"
+  },
   {
    "title": "中国老龄事业发展基金会：所谓“知青文化基金”未满足设立条件 即刻终止商洽",
    "link": "https://news.cctv.com/2026/12/24/ARTItkVzbqFKeJ0JF8isyWOc261224.shtml",
