@@ -1,8 +1,50 @@
 {
  "day": "2026-12-24",
- "fetched": "2026-12-24 11:35",
+ "fetched": "2026-12-24 12:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "2026年全年粮食收购量达4亿吨",
+   "link": "https://news.cctv.com/2026/12/24/ARTIrEoWSAOFOwrWbFG2meHB261224.shtml",
+   "pub": "2026-12-24 11:58",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年元旦假期北京口岸出入境客流预计19.1万人次",
+   "link": "https://jingji.cctv.com/2026/12/24/ARTIgOT7HSlY8M7cINcnzGRy261224.shtml",
+   "pub": "2026-12-24 11:55",
+   "source": "央视网"
+  },
+  {
+   "title": "从宋城古韵到产业新景 中外网络达人探寻江西赣州“魅力密码”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754019.shtml",
+   "pub": "2026-12-24 11:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从“老手艺”到“新动能” 江苏扬州发布历史经典产业高质量发展“路线图”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754021.shtml",
+   "pub": "2026-12-24 11:45",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "安徽对安全生产工作明查暗访并“点名道姓”披露问题",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754020.shtml",
+   "pub": "2026-12-24 11:44",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "国家消防救援局通报五类严重火灾隐患整治进展",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754012.shtml",
+   "pub": "2026-12-24 11:38",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "呼和浩特海关一级巡视员陆杨接受审查调查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754013.shtml",
+   "pub": "2026-12-24 11:36",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "国家消防救援局：今年重大火灾均有堵塞生命通道问题",
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754011.shtml",
@@ -76,6 +118,12 @@
    "source": "央视网"
   },
   {
+   "title": "这一年，世界这样读懂中国式现代化",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753985.shtml",
+   "pub": "2026-12-24 11:03",
+   "source": "中国新闻网·国内"
+  },
+  {
    "title": "墨西哥恰帕斯州发生客车坠沟事故致十余人死亡",
    "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753943.shtml",
    "pub": "2026-12-24 11:02",
@@ -139,6 +187,12 @@
    "title": "AI赋能基础教育的天津实践 | 新华智见",
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753990.shtml",
    "pub": "2026-12-24 10:47",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "文物回家 文脉新辉",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753917.shtml",
+   "pub": "2026-12-24 10:45",
    "source": "中国新闻网·国内"
   },
   {
@@ -706,12 +760,6 @@
    "source": "央视网"
   },
   {
-   "title": "山西新绛化工厂爆炸 目前已救出9人",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
-   "pub": "2026-12-24 02:00",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "最新调查显示：柬埔寨全国人口约1780万",
    "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml",
    "pub": "2026-12-24 01:04",
@@ -722,12 +770,6 @@
    "link": "https://news.cctv.com/2026/12/24/ARTIPDBNELN65nMVSnkrcs9s261223.shtml",
    "pub": "2026-12-24 01:01",
    "source": "央视网"
-  },
-  {
-   "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml",
-   "pub": "2026-12-24 00:40",
-   "source": "中国新闻网·社会"
   }
  ],
  "ai": []
