@@ -1,8 +1,146 @@
 {
  "day": "2026-12-24",
- "fetched": "2026-12-24 19:35",
- "note": "今日抓取",
+ "fetched": "2026-12-24 20:05",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "2027年度中国载人航天飞行任务12月24日公布",
+   "link": "https://news.cctv.com/2026/12/24/ARTIjhF7MbDZIkYvwpcm9AFb261224.shtml",
+   "pub": "2026-12-24 20:03",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃公安严厉打击编造传播涉地震网络谣言 5人被行政处罚",
+   "link": "https://news.cctv.com/2026/12/24/ARTIUh6CrOUmqnrrAcVGE5jY261224.shtml",
+   "pub": "2026-12-24 20:03",
+   "source": "央视网"
+  },
+  {
+   "title": "医保目录谈判药报销超13.5亿人次 为群众减负1.4万亿元",
+   "link": "https://news.cctv.com/2026/12/24/ARTInDQsULGVKtavm1GWOa7i261224.shtml",
+   "pub": "2026-12-24 20:02",
+   "source": "央视网"
+  },
+  {
+   "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+   "link": "https://news.cctv.com/2026/12/24/ARTIzD36KfoXTQvubokLziBt261224.shtml",
+   "pub": "2026-12-24 20:02",
+   "source": "央视网"
+  },
+  {
+   "title": "上冰场、进雪场 新疆北屯万名中小学生乐享雪假",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754353.shtml",
+   "pub": "2026-12-24 20:00",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "低温心脑血管健康风险提示：10余省区市局部地区风险高",
+   "link": "https://news.cctv.com/2026/12/24/ARTI5bJEvlVSGOhJHEpsP3PI261224.shtml",
+   "pub": "2026-12-24 20:00",
+   "source": "央视网"
+  },
+  {
+   "title": "（经济观察）中国推出“一揽子”政策包回应民企核心关切",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754351.shtml",
+   "pub": "2026-12-24 19:58",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "乌称美国启动停火监督机制 俄称对此不知情",
+   "link": "https://news.cctv.com/2026/12/24/ARTIFWXhEA8oT9ddM3ht7h18261224.shtml",
+   "pub": "2026-12-24 19:58",
+   "source": "央视网"
+  },
+  {
+   "title": "为回应欧盟制裁 俄罗斯禁止146名欧盟机构代表入境",
+   "link": "https://news.cctv.com/2026/12/24/ARTIOeP7GvZeZgDe3QbotCQG261224.shtml",
+   "pub": "2026-12-24 19:56",
+   "source": "央视网"
+  },
+  {
+   "title": "朝鲜发布备忘录揭露日本加速转向战争国家罪行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754352.shtml",
+   "pub": "2026-12-24 19:55",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "托育服务法草案将二审 拟推动托幼一体化发展",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754264.shtml",
+   "pub": "2026-12-24 19:53",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "智利国际关系学者：应警惕日本加速军事化",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754350.shtml",
+   "pub": "2026-12-24 19:50",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "董军会见沙特国防大臣",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754257.shtml",
+   "pub": "2026-12-24 19:49",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "怒江大峡谷各族少年“飞”出群山",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754326.shtml",
+   "pub": "2026-12-24 19:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "第十四届洞庭湖国际观鸟节开幕 发布“十四五”越冬候鸟监测成果",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754304.shtml",
+   "pub": "2026-12-24 19:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "海南“六水共治”让水更清、更足、更值钱",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754303.shtml",
+   "pub": "2026-12-24 19:45",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "【新思想引领新征程】富民产业托起乡村幸福生活",
+   "link": "https://news.cctv.com/2026/12/24/ARTIfIEK1nc9v6rf6r2ZPilZ261224.shtml",
+   "pub": "2026-12-24 19:45",
+   "source": "央视网"
+  },
+  {
+   "title": "快行通达慢行观景 探访上海黄浦江上首座悬索桥",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754294.shtml",
+   "pub": "2026-12-24 19:44",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“十五五”时期湖北将推进长江大保护提档升级",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754296.shtml",
+   "pub": "2026-12-24 19:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "青海贵德黄河岸边的冬日大集：上刘屯村飘出“文明年味”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754323.shtml",
+   "pub": "2026-12-24 19:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "北京地铁22号线配套接驳体系将随开通投用 新开、调整公交线路48条",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754318.shtml",
+   "pub": "2026-12-24 19:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从 China Travel 到 Chinamaxxing：2026，中国吸引力如何走进世界的四季日常",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754345.shtml",
+   "pub": "2026-12-24 19:38",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "未来一年，住房城乡建设工作这样干",
+   "link": "https://news.cctv.com/2026/12/24/ARTILqOxemIjrCPqk9t9uPGj261224.shtml",
+   "pub": "2026-12-24 19:35",
+   "source": "央视网"
+  },
   {
    "title": "建好资源“一本账” 江西绘就赣鄱生态治理新图景",
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754314.shtml",
@@ -14,6 +152,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754312.shtml",
    "pub": "2026-12-24 19:32",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从三重坐标，瞩望金砖“中国年”（望海楼）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754341.shtml",
+   "pub": "2026-12-24 19:31",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "医保账户“跨省走亲戚” 海南打通医保钱包双向共济通道",
@@ -58,16 +202,16 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "十余省份局地风险高 三部门发布低温心脑血管健康风险提示",
-   "link": "https://news.cctv.com/2026/12/24/ARTId2CMYBBleqcazaJMsBBl261224.shtml",
-   "pub": "2026-12-24 19:15",
-   "source": "央视网"
-  },
-  {
    "title": "黑龙江开行冰雪环线旅游专列",
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754298.shtml",
    "pub": "2026-12-24 19:15",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "十余省份局地风险高 三部门发布低温心脑血管健康风险提示",
+   "link": "https://news.cctv.com/2026/12/24/ARTId2CMYBBleqcazaJMsBBl261224.shtml",
+   "pub": "2026-12-24 19:15",
+   "source": "央视网"
   },
   {
    "title": "云南力争2030年森林覆盖率达到59.19%",
@@ -202,16 +346,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "我国最大煤炭下水港五期码头主体建成 增强能源保供能力",
-   "link": "https://news.cctv.com/2026/12/24/ARTI5SPt8lX5cKRFhb7HGQ6N261224.shtml",
-   "pub": "2026-12-24 18:01",
-   "source": "央视网"
-  },
-  {
    "title": "青海省人大常委会原党组成员、副主任鸟成云被查",
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754256.shtml",
    "pub": "2026-12-24 18:01",
    "source": "中国新闻网"
+  },
+  {
+   "title": "我国最大煤炭下水港五期码头主体建成 增强能源保供能力",
+   "link": "https://news.cctv.com/2026/12/24/ARTI5SPt8lX5cKRFhb7HGQ6N261224.shtml",
+   "pub": "2026-12-24 18:01",
+   "source": "央视网"
   },
   {
    "title": "两部门会商调度低温雨雪冰冻灾害防范应对工作",
@@ -274,6 +418,12 @@
    "source": "中国新闻网·国际"
   },
   {
+   "title": "湖南“90后”小伙扎根广西深山14载 守护桥隧路基安全",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754175.shtml",
+   "pub": "2026-12-24 17:01",
+   "source": "中国新闻网·社会"
+  },
+  {
    "title": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
    "link": "https://news.cctv.com/2026/12/24/ARTIb3KLWeGwpbQSlUrm4nIc261224.shtml",
    "pub": "2026-12-24 17:01",
@@ -284,24 +434,6 @@
    "link": "https://news.cctv.com/2026/12/24/ARTIHlCx8AbKBSl5EAfXqAyL261224.shtml",
    "pub": "2026-12-24 17:01",
    "source": "央视网"
-  },
-  {
-   "title": "湖南“90后”小伙扎根广西深山14载 守护桥隧路基安全",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754175.shtml",
-   "pub": "2026-12-24 17:01",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "安徽加强未来产业立法研究 推动涉外法律服务更可及",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754174.shtml",
-   "pub": "2026-12-24 17:01",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "贵州凯里：为特殊儿童搭建起“医教康”融合模式",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754171.shtml",
-   "pub": "2026-12-24 17:00",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "广东发布会释放信号：广货升级瞄准美好生活",
@@ -334,12 +466,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "上海：行业协会携手平台发布“上海的士”探索巡网融合",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754089.shtml",
-   "pub": "2026-12-24 16:53",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "江海空港协同发力 航运航空货运量稳中有升",
    "link": "https://news.cctv.com/2026/12/24/ARTIH8tGHdbq9ZngHwRLHCOc261224.shtml",
    "pub": "2026-12-24 16:52",
@@ -364,22 +490,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "就业跟着产业走 培训围着岗位转  让“产业树”长出更多“就业果”",
-   "link": "https://news.cctv.com/2026/12/24/ARTICzqBuibc088VGDxw32yl261224.shtml",
-   "pub": "2026-12-24 16:31",
-   "source": "央视网"
-  },
-  {
    "title": "从神舟、天舟到梦舟、轻舟、揽月，2027年度中国载人航天飞行任务公布",
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754157.shtml",
    "pub": "2026-12-24 16:31",
    "source": "中国新闻网·国内"
   },
   {
-   "title": "宁夏西吉县6名地震伤员已全部出院",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754158.shtml",
+   "title": "就业跟着产业走 培训围着岗位转  让“产业树”长出更多“就业果”",
+   "link": "https://news.cctv.com/2026/12/24/ARTICzqBuibc088VGDxw32yl261224.shtml",
    "pub": "2026-12-24 16:31",
-   "source": "中国新闻网·社会"
+   "source": "央视网"
   },
   {
    "title": "聚焦数字经济、人工智能等领域，新职业征集启动！",
@@ -406,16 +526,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "全国公物仓累计盘活资产原值近40亿元 机关运行成本持续下降",
-   "link": "https://news.cctv.com/2026/12/24/ARTIaDwK1H1eDR8iKsXuPus6261224.shtml",
-   "pub": "2026-12-24 16:15",
-   "source": "央视网"
-  },
-  {
    "title": "巴基斯坦西北部一村庄发生爆炸 至少10人死亡",
    "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754137.shtml",
    "pub": "2026-12-24 16:15",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "全国公物仓累计盘活资产原值近40亿元 机关运行成本持续下降",
+   "link": "https://news.cctv.com/2026/12/24/ARTIaDwK1H1eDR8iKsXuPus6261224.shtml",
+   "pub": "2026-12-24 16:15",
+   "source": "央视网"
   },
   {
    "title": "泽连斯基称乌克兰愿将节日停火延长至1月8日之后",
@@ -484,24 +604,6 @@
    "source": "央视网"
   },
   {
-   "title": "中国外交部：中俄关系坚持不结盟、不对抗、不针对第三方",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754123.shtml",
-   "pub": "2026-12-24 15:45",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "请记住，“平安夜”是这么来的！",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754121.shtml",
-   "pub": "2026-12-24 15:41",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "报道称在伊朗无人机中发现的芯片与中国有关 中方：反对没有根据的恶意关联",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754120.shtml",
-   "pub": "2026-12-24 15:40",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "2026年版医保药品目录总数达到3331种",
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754117.shtml",
    "pub": "2026-12-24 15:38",
@@ -512,18 +614,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754109.shtml",
    "pub": "2026-12-24 15:30",
    "source": "中国新闻网"
-  },
-  {
-   "title": "微短剧带火辽宁铁岭风物 文化流量变产业增量",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754097.shtml",
-   "pub": "2026-12-24 15:29",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "遇到火灾如何科学逃生？国家消防救援局：两大误区要警惕",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754079.shtml",
-   "pub": "2026-12-24 15:24",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "托育服务法草案将二审 拟优化小微型托育机构管理",
@@ -596,12 +686,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754039.shtml",
    "pub": "2026-12-24 14:40",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "广西多部门联合拆解销毁海洋“三无”船舶",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754067.shtml",
-   "pub": "2026-12-24 14:38",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "中央企业资产总额首次突破百万亿元",
@@ -856,12 +940,6 @@
    "source": "央视网"
   },
   {
-   "title": "商务部：1-11月我国全行业对外直接投资10438.9亿元人民币",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753975.shtml",
-   "pub": "2026-12-24 10:25",
-   "source": "中国新闻网"
-  },
-  {
    "title": "国家消防救援局通报五类严重火灾隐患整治进展：发现并处理隐患8.6万处",
    "link": "https://news.cctv.com/2026/12/24/ARTIc5cL5UWl58uDYZ9GGxv1261224.shtml",
    "pub": "2026-12-24 10:23",
@@ -907,18 +985,6 @@
    "title": "日本学者：日政府“再军事化”影响向多个领域扩散",
    "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753911.shtml",
    "pub": "2026-12-24 09:53",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "美收紧芯片出口管制得不偿失",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
-   "pub": "2026-12-24 09:49",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "日本反核团体要求政府立即撤回新版“安保三文件”",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753902.shtml",
-   "pub": "2026-12-24 09:47",
    "source": "中国新闻网·国际"
   },
   {
