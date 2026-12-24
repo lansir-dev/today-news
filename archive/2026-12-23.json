@@ -1,8 +1,20 @@
 {
  "day": "2026-12-23",
- "fetched": "2026-12-23 22:35",
+ "fetched": "2026-12-24 11:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "以总理：美若停止对以军援会有“严重问题”",
+   "link": "https://news.cctv.com/2026/12/23/ARTI71P9fTgBGweInZ8ejL8O261223.shtml",
+   "pub": "2026-12-23 22:42",
+   "source": "央视网"
+  },
+  {
+   "title": "国务院学位委员会印发《博士硕士学位授予点合格评估办法》",
+   "link": "https://news.cctv.com/2026/12/23/ARTIONRsbuGEdr0M4QFHJftq261223.shtml",
+   "pub": "2026-12-23 22:35",
+   "source": "央视网"
+  },
   {
    "title": "教育部、公安部联合发布预警！警惕这类新型电诈",
    "link": "https://news.cctv.com/2026/12/23/ARTIQ23XOvbf2BV6AQHcHrOd261223.shtml",
@@ -766,7 +778,7 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "全球圣诞氛围里的“义乌制造”",
+   "title": "中国高能同步辐射光源向全球开放",
    "link": "https://photo.cctv.com/2026/12/23/PHOAwBLcaKrG6G0NlyVmGZF3261223.shtml",
    "pub": "2026-12-23 11:38",
    "source": "央视网"

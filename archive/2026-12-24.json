@@ -1,0 +1,734 @@
+{
+ "day": "2026-12-24",
+ "fetched": "2026-12-24 11:35",
+ "note": "今日抓取",
+ "items": [
+  {
+   "title": "国家消防救援局：今年重大火灾均有堵塞生命通道问题",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754011.shtml",
+   "pub": "2026-12-24 11:28",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "多地口岸出入境客流增长亮眼 开放活力持续释放",
+   "link": "https://news.cctv.com/2026/12/24/ARTIij33LwgSFQLoUbPrr5BV261224.shtml",
+   "pub": "2026-12-24 11:27",
+   "source": "央视网"
+  },
+  {
+   "title": "维森特·索托宣誓就任菲律宾副总统",
+   "link": "https://news.cctv.com/2026/12/24/ARTIet8xKyiv3mCz5FlH8vvw261224.shtml",
+   "pub": "2026-12-24 11:26",
+   "source": "央视网"
+  },
+  {
+   "title": "平陆运河通航满100天 累计接待游客超10万人次",
+   "link": "https://news.cctv.com/2026/12/24/ARTIhVhoE5Uexg6bp1ugQpuC261224.shtml",
+   "pub": "2026-12-24 11:26",
+   "source": "央视网"
+  },
+  {
+   "title": "截至11月底全国累计发电装机容量42亿千瓦 同比增长10.8%",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754009.shtml",
+   "pub": "2026-12-24 11:20",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "我国生成式AI用户超7亿人 技术赋能产业升级激活数字消费",
+   "link": "https://news.cctv.com/2026/12/24/ARTIKkK7t8A58aXLIQwV093p261224.shtml",
+   "pub": "2026-12-24 11:19",
+   "source": "央视网"
+  },
+  {
+   "title": "印度在首都核心区给达赖集团“安家”，“安”的什么心？",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754010.shtml",
+   "pub": "2026-12-24 11:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "今年消费品以旧换新政策惠及超3亿人次 惠民生促转型激活市场",
+   "link": "https://news.cctv.com/2026/12/24/ARTIeEmKrQ2x5JehwiZjQmAG261224.shtml",
+   "pub": "2026-12-24 11:14",
+   "source": "央视网"
+  },
+  {
+   "title": "聚焦代谢基础研究等领域 国产人体代谢舱舱群落地启用",
+   "link": "https://news.cctv.com/2026/12/24/ARTIf1DL6P0pCJOs6YbQhqOw261224.shtml",
+   "pub": "2026-12-24 11:12",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁安置点持续做好精细化服务（在现场）",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754008.shtml",
+   "pub": "2026-12-24 11:12",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "民营企业参与重大项目能投啥、怎么投、咋保障 一组问答来详解",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754005.shtml",
+   "pub": "2026-12-24 11:08",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "数字家庭建设提速 便民场景落地激活万亿消费蓝海",
+   "link": "https://news.cctv.com/2026/12/24/ARTI0WoEarTX4qzS122Uaqzc261224.shtml",
+   "pub": "2026-12-24 11:07",
+   "source": "央视网"
+  },
+  {
+   "title": "墨西哥恰帕斯州发生客车坠沟事故致十余人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753943.shtml",
+   "pub": "2026-12-24 11:02",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "墨西哥作家因“读者杀人”遭逮捕引发众怒 检方撤销指控",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753914.shtml",
+   "pub": "2026-12-24 11:00",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“至高无上的荣耀！”穆罕默德·齐尚·阿里讲述在轨感受",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753933.shtml",
+   "pub": "2026-12-24 11:00",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新加坡警方开枪击毙危险驾驶巴士司机",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753901.shtml",
+   "pub": "2026-12-24 10:59",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "新进展！西渝高铁康渝段铺轨工程24日启动",
+   "link": "https://news.cctv.com/2026/12/24/ARTIlKpGW4CJZ6K4jTK1syKe261224.shtml",
+   "pub": "2026-12-24 10:58",
+   "source": "央视网"
+  },
+  {
+   "title": "交通运输部印发部属单位中央财政资金直接投资项目管理办法",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754006.shtml",
+   "pub": "2026-12-24 10:58",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "法国2027年举债规模预计将达3400亿欧元",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753898.shtml",
+   "pub": "2026-12-24 10:56",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "波兰采购价值约20亿美元火控雷达",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753897.shtml",
+   "pub": "2026-12-24 10:55",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "菲律宾中部朗布隆省近一个月逾250只海龟死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753886.shtml",
+   "pub": "2026-12-24 10:54",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "平陆运河累计通航过货量超过500万吨",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753999.shtml",
+   "pub": "2026-12-24 10:47",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "AI赋能基础教育的天津实践 | 新华智见",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753990.shtml",
+   "pub": "2026-12-24 10:47",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "全国省际贸易持续向好 跨省经营活力持续释放",
+   "link": "https://news.cctv.com/2026/12/24/ARTI5mt03FTdcouWVGQhuGUn261224.shtml",
+   "pub": "2026-12-24 10:42",
+   "source": "央视网"
+  },
+  {
+   "title": "应对寒潮强降温 多部门联动守护民生运行安全",
+   "link": "https://news.cctv.com/2026/12/24/ARTIsLwAiZqn601U4214utXF261224.shtml",
+   "pub": "2026-12-24 10:42",
+   "source": "央视网"
+  },
+  {
+   "title": "国家消防救援局披露：太原“11·8”重大火灾暴露多业态管理乱象",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753998.shtml",
+   "pub": "2026-12-24 10:36",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "四川安岳：千亩柠海冬晨风光",
+   "link": "https://photo.cctv.com/2026/12/24/PHOAhYETdAHomhxOIZ7iUuER261224.shtml",
+   "pub": "2026-12-24 10:33",
+   "source": "央视网"
+  },
+  {
+   "title": "时隔24年再扩军，NBA第31支球队为何落户拉斯维加斯？",
+   "link": "https://www.chinanews.com.cn/ty/2026/12-24/10753979.shtml",
+   "pub": "2026-12-24 10:33",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "安徽岳西：特色林果富民生",
+   "link": "https://photo.cctv.com/2026/12/24/PHOA88nD4jVWAt7SAkejiPO9261224.shtml",
+   "pub": "2026-12-24 10:31",
+   "source": "央视网"
+  },
+  {
+   "title": "贵州金沙：“坝区农业”助力乡村振兴",
+   "link": "https://photo.cctv.com/2026/12/24/PHOAFVOENca7oQZY90PsKuWq261224.shtml",
+   "pub": "2026-12-24 10:27",
+   "source": "央视网"
+  },
+  {
+   "title": "韩国前总统尹锡悦涉嫌违反《政治资金法》案终审被判无罪",
+   "link": "https://news.cctv.com/2026/12/24/ARTIUVzVHM5R08b88ASGtFFk261224.shtml",
+   "pub": "2026-12-24 10:25",
+   "source": "央视网"
+  },
+  {
+   "title": "商务部：1-11月我国全行业对外直接投资10438.9亿元人民币",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753975.shtml",
+   "pub": "2026-12-24 10:25",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "国家消防救援局通报五类严重火灾隐患整治进展：发现并处理隐患8.6万处",
+   "link": "https://news.cctv.com/2026/12/24/ARTIc5cL5UWl58uDYZ9GGxv1261224.shtml",
+   "pub": "2026-12-24 10:23",
+   "source": "央视网"
+  },
+  {
+   "title": "年终报道｜词说·我们的2026",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753972.shtml",
+   "pub": "2026-12-24 10:21",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2026年，世界都在流行什么词？全球年度字词盘点来了",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753977.shtml",
+   "pub": "2026-12-24 10:20",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "云南丽江：冬日好风光 文旅添魅力",
+   "link": "https://photo.cctv.com/2026/12/24/PHOAp0agagEHPWPWBXIMbOvF261224.shtml",
+   "pub": "2026-12-24 10:19",
+   "source": "央视网"
+  },
+  {
+   "title": "【学习贯彻党的二十届五中全会精神】深入基层宣讲 推动全会精神落地落实",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753964.shtml",
+   "pub": "2026-12-24 10:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "海外博主看中国 | 中国——让我看见人类的更多可能",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753957.shtml",
+   "pub": "2026-12-24 10:14",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国饺子遇上土耳其Manti：一张面皮里的千年丝路故事",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753955.shtml",
+   "pub": "2026-12-24 10:12",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "记者手记丨从稻田到路灯 中印尼地方合作点亮巴厘乡村",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753940.shtml",
+   "pub": "2026-12-24 10:09",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "交通运输部再启台湾岛以东海域海上执法",
+   "link": "https://news.cctv.com/2026/12/24/ARTIsoI8hkaXWaRtCO8SjvmY261224.shtml",
+   "pub": "2026-12-24 10:03",
+   "source": "央视网"
+  },
+  {
+   "title": "冬日暖阳走西藏｜“日光城”里“追太阳的人”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753926.shtml",
+   "pub": "2026-12-24 10:02",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "武汉明确六项重点任务 绘就“十五五”生态新图景",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753944.shtml",
+   "pub": "2026-12-24 10:00",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "（台湾写真）“理科生”陈夏生的中国结半生缘",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753942.shtml",
+   "pub": "2026-12-24 09:59",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案获批复",
+   "link": "https://news.cctv.com/2026/12/24/ARTIRmRrhjwIpzGprogNxIOg261224.shtml",
+   "pub": "2026-12-24 09:54",
+   "source": "央视网"
+  },
+  {
+   "title": "【新思想引领新征程】城市更新 让生活更美好",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753887.shtml",
+   "pub": "2026-12-24 09:54",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "日本学者：日政府“再军事化”影响向多个领域扩散",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753911.shtml",
+   "pub": "2026-12-24 09:53",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "看中国｜北京：赓续文明薪火，奋楫时代新程",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753889.shtml",
+   "pub": "2026-12-24 09:50",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "AI时代，教育要跳出单纯的知识传递",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753946.shtml",
+   "pub": "2026-12-24 09:50",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "美收紧芯片出口管制得不偿失",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
+   "pub": "2026-12-24 09:49",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "日本反核团体要求政府立即撤回新版“安保三文件”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753902.shtml",
+   "pub": "2026-12-24 09:47",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "近观2026｜枝叶关情",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753888.shtml",
+   "pub": "2026-12-24 09:45",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "员工入职先买“推广套餐”，“短剧投资”梦醒钱空",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753932.shtml",
+   "pub": "2026-12-24 09:39",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "寒潮将逐步影响中东部地区 气温下降注意防寒保暖",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753915.shtml",
+   "pub": "2026-12-24 09:37",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2026年育儿补贴已发放超2900万人",
+   "link": "https://news.cctv.com/2026/12/24/ARTIM70xhYMKtcQa7rM5Bpo0261224.shtml",
+   "pub": "2026-12-24 09:35",
+   "source": "央视网"
+  },
+  {
+   "title": "国家税务总局大连市税务局原一级巡视员谷兆春被查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753903.shtml",
+   "pub": "2026-12-24 09:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "商务部世贸司负责人解读《2026年美国履行世贸组织规则义务情况报告》",
+   "link": "https://news.cctv.com/2026/12/24/ARTIPueFTHLeVkc9UmafOZfd261224.shtml",
+   "pub": "2026-12-24 09:31",
+   "source": "央视网"
+  },
+  {
+   "title": "生活按下倍速键 87.2%受访者深感要更加珍惜眼前人",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753921.shtml",
+   "pub": "2026-12-24 09:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "美“最全”出口管制法案因何不得人心？",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753918.shtml",
+   "pub": "2026-12-24 09:28",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "持刀侵闯中国驻日使馆凶犯被判18个月监禁 缓刑4年",
+   "link": "https://news.cctv.com/2026/12/24/ARTI4g9faLHCB00Nz0N202lP261224.shtml",
+   "pub": "2026-12-24 09:27",
+   "source": "央视网"
+  },
+  {
+   "title": "看中国大工程，够“硬核”也够“暖”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753907.shtml",
+   "pub": "2026-12-24 09:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "日媒：持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753908.shtml",
+   "pub": "2026-12-24 09:19",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "樊崇义：让刑诉法从“治罪”走向“治理”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753904.shtml",
+   "pub": "2026-12-24 09:15",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "山东文旅赴广州发出“冬游齐鲁”邀约",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753900.shtml",
+   "pub": "2026-12-24 09:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753899.shtml",
+   "pub": "2026-12-24 09:10",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "江西万安林业服务队扎根青山实现富民兴林",
+   "link": "https://news.cctv.com/2026/12/24/ARTI9uumzIRTfgIBY9RUNgUq261224.shtml",
+   "pub": "2026-12-24 09:09",
+   "source": "央视网"
+  },
+  {
+   "title": "田轩：宏大政策要落进生活的褶皱里",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753896.shtml",
+   "pub": "2026-12-24 09:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "伊朗最高领袖在伊朗“父亲节”缅怀哈梅内伊",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753895.shtml",
+   "pub": "2026-12-24 09:06",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "联合国大会任命凯瑟琳·波拉德为代理秘书长，波拉德成为“首位领导联合国的女性”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753894.shtml",
+   "pub": "2026-12-24 09:05",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "俄罗斯国防部宣布：24日至26日在特别军事行动全线临时停火",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753893.shtml",
+   "pub": "2026-12-24 09:04",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "试用限时、续费才能用 汽车方向盘加热订阅合理吗？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753890.shtml",
+   "pub": "2026-12-24 09:00",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "1.2亿日元当街被抢走！日本连发街头“大劫案”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753885.shtml",
+   "pub": "2026-12-24 08:34",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "善待求职者也是长期投资",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753884.shtml",
+   "pub": "2026-12-24 08:29",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "补贴退潮后，词元生意怎么做",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753883.shtml",
+   "pub": "2026-12-24 08:27",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "儿童贪玩误吞磁力珠 不料“吸”进消化道 医生提醒",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753880.shtml",
+   "pub": "2026-12-24 08:24",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "山西新绛化工厂有二次爆炸风险 当地已转移千人 救援进行中",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753879.shtml",
+   "pub": "2026-12-24 08:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753878.shtml",
+   "pub": "2026-12-24 08:19",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "年终回望 超六成受访青年建议对无法改变的人和事“翻篇”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753876.shtml",
+   "pub": "2026-12-24 08:16",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "寒潮将影响我国中东部地区 我国东部和南部海区有大风",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753871.shtml",
+   "pub": "2026-12-24 08:12",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "自媒体原创遭恶意投诉后被封号 法院判定平台应担责",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753873.shtml",
+   "pub": "2026-12-24 08:09",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "今年育儿补贴已发放超过2900万人 明年1月4日开启新一年度申请",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753869.shtml",
+   "pub": "2026-12-24 08:01",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "【8点见】官方通报“学生课堂吃馒头被停课一个月”",
+   "link": "https://news.cctv.com/2026/12/24/ARTI56EMnHhM3fBnLasVRFTq261224.shtml",
+   "pub": "2026-12-24 08:00",
+   "source": "央视网"
+  },
+  {
+   "title": "CAR-T医疗服务费用纳入医保，意味着什么？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753867.shtml",
+   "pub": "2026-12-24 07:53",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "转正前被通知“加时考察” 劳动者有权对延长试用期说不",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753866.shtml",
+   "pub": "2026-12-24 07:47",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "大风蓝色预警：10省区市部分地区有大风 局地阵风可达10级以上",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753864.shtml",
+   "pub": "2026-12-24 07:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "寒潮蓝色预警：东北华北江南等地降温8至10℃ 局地降幅超14℃",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753863.shtml",
+   "pub": "2026-12-24 07:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "事关你的钱袋子！快到年底了，这些事没做的抓紧",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753862.shtml",
+   "pub": "2026-12-24 07:38",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "高架飙车189km/h？一男子AI合成视频博流量被查",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753861.shtml",
+   "pub": "2026-12-24 07:35",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "北京今天有弱降雪气温下降 明后天将全天冰冻",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753860.shtml",
+   "pub": "2026-12-24 07:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "山西新绛一化工厂爆炸造成5名工人失联、1名工人轻伤",
+   "link": "https://news.cctv.com/2026/12/24/ARTIFSqLDBoMc4oEBDukvMPr261224.shtml",
+   "pub": "2026-12-24 07:23",
+   "source": "央视网"
+  },
+  {
+   "title": "山西新绛化工厂爆炸事故已致5人失联1人轻伤",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753859.shtml",
+   "pub": "2026-12-24 07:11",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "涉水利、交通等多领域 一系列重大工程项目迎关键节点",
+   "link": "https://news.cctv.com/2026/12/24/ARTIpMZhBdSZLBrXjqJHCLUB261224.shtml",
+   "pub": "2026-12-24 07:10",
+   "source": "央视网"
+  },
+  {
+   "title": "新闻1+1丨CAR-T医疗服务费用纳入医保，意味着什么？",
+   "link": "https://news.cctv.com/2026/12/24/ARTILGm5fWJhbU7Ah2eak3UE261224.shtml",
+   "pub": "2026-12-24 07:02",
+   "source": "央视网"
+  },
+  {
+   "title": "山西新绛一化工厂发生爆炸 事故造成5人失联",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753857.shtml",
+   "pub": "2026-12-24 06:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "盘点2026时尚消费：六成受访青年期待“科技国潮”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753856.shtml",
+   "pub": "2026-12-24 06:46",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "2026，你的时间都去哪儿了",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753855.shtml",
+   "pub": "2026-12-24 06:38",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“AI+消费”多点开花，打开市场增长新空间",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753853.shtml",
+   "pub": "2026-12-24 06:25",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "俄国防部宣布24日至26日特别军事行动全线临时停火",
+   "link": "https://news.cctv.com/2026/12/24/ARTIEeFAVkjw1oirVpjfsoWG261224.shtml",
+   "pub": "2026-12-24 06:21",
+   "source": "央视网"
+  },
+  {
+   "title": "尼泊尔新增认定541名泥石流灾害失联者死亡",
+   "link": "https://news.cctv.com/2026/12/24/ARTIjqQDiZneAMykD9mnpDNC261224.shtml",
+   "pub": "2026-12-24 06:21",
+   "source": "央视网"
+  },
+  {
+   "title": "乌拉圭宣布明年1月1日起对中国公民实施免签政策",
+   "link": "https://news.cctv.com/2026/12/24/ARTIO3j8F1lJJEPHKAi2LeHn261224.shtml",
+   "pub": "2026-12-24 06:21",
+   "source": "央视网"
+  },
+  {
+   "title": "山西新绛一化工厂爆炸目前至少造成2人死亡",
+   "link": "https://news.cctv.com/2026/12/24/ARTINJ5I784MtJ3bwagzve94261224.shtml",
+   "pub": "2026-12-24 06:21",
+   "source": "央视网"
+  },
+  {
+   "title": "用中华优秀传统文化涵养党性",
+   "link": "https://news.cctv.com/2026/12/24/ARTIrxsxIoTt6jxyLF17bAXl261224.shtml",
+   "pub": "2026-12-24 06:21",
+   "source": "央视网"
+  },
+  {
+   "title": "真相来了丨个头大的都是催大的吗？关于草莓的最新消费提示",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753852.shtml",
+   "pub": "2026-12-24 06:17",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "联大正式任命联合国副秘书长波拉德为代理秘书长",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753851.shtml",
+   "pub": "2026-12-24 06:14",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "法国官方将2027年总统选举投票日期提前一周",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753850.shtml",
+   "pub": "2026-12-24 06:13",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "南非发生一起枪击事件 至少9人死亡",
+   "link": "https://news.cctv.com/2026/12/24/ARTI2Rh4AcuJD9Cg316P8320261224.shtml",
+   "pub": "2026-12-24 06:06",
+   "source": "央视网"
+  },
+  {
+   "title": "泽连斯基：俄军对乌克兰发动大规模袭击",
+   "link": "https://news.cctv.com/2026/12/24/ARTI5avqnZhZhiBNruhGOx8g261224.shtml",
+   "pub": "2026-12-24 06:03",
+   "source": "央视网"
+  },
+  {
+   "title": "古特雷斯呼吁国际社会推动和平 加大人道主义援助力度",
+   "link": "https://news.cctv.com/2026/12/24/ARTIzK2uSIF5NtdQAohFFRSG261223.shtml",
+   "pub": "2026-12-24 05:03",
+   "source": "央视网"
+  },
+  {
+   "title": "俄方：若乌方违反节日停火 俄将作“大规模回应”",
+   "link": "https://news.cctv.com/2026/12/24/ARTI6l4Latd8n8pkrNs9OAfs261223.shtml",
+   "pub": "2026-12-24 05:03",
+   "source": "央视网"
+  },
+  {
+   "title": "多项外汇政策再优化 利好小微企业和个人用汇",
+   "link": "https://news.cctv.com/2026/12/24/ARTInfYBmS4SlXsVnRT7JUz4261223.shtml",
+   "pub": "2026-12-24 05:03",
+   "source": "央视网"
+  },
+  {
+   "title": "46个投资项目向民营企业集中推介",
+   "link": "https://news.cctv.com/2026/12/24/ARTIy90pXsHxiGhyeGNE82l1261223.shtml",
+   "pub": "2026-12-24 04:03",
+   "source": "央视网"
+  },
+  {
+   "title": "80余载穿行林海雪原 这趟慢火车成了“流动集市”",
+   "link": "https://news.cctv.com/2026/12/24/ARTI7xATpGi63tUZYuGeD1t4261223.shtml",
+   "pub": "2026-12-24 04:03",
+   "source": "央视网"
+  },
+  {
+   "title": "“数字家庭”来了！6个城市将先行开展“数字家庭”建设",
+   "link": "https://news.cctv.com/2026/12/24/ARTI22kfXBbTbzGcSnSiHICw261223.shtml",
+   "pub": "2026-12-24 03:02",
+   "source": "央视网"
+  },
+  {
+   "title": "平陆运河通航将满100天 累计接待游客超10万人次",
+   "link": "https://news.cctv.com/2026/12/24/ARTI4x1txrzrCP5fSAmd7wPo261223.shtml",
+   "pub": "2026-12-24 03:02",
+   "source": "央视网"
+  },
+  {
+   "title": "我国生成式AI用户超7亿人 赋能产业与消费升级",
+   "link": "https://news.cctv.com/2026/12/24/ARTIrXaEn2wEGcXw61Fe62o3261223.shtml",
+   "pub": "2026-12-24 02:02",
+   "source": "央视网"
+  },
+  {
+   "title": "野猪频繁现身城区 南京多管齐下守住生态与市民安全底线",
+   "link": "https://news.cctv.com/2026/12/24/ARTI0Mx5yHJaFkMcVPrLXUET261223.shtml",
+   "pub": "2026-12-24 02:02",
+   "source": "央视网"
+  },
+  {
+   "title": "列国鉴丨年终观察：欧洲多国选举如何影响欧盟棋盘",
+   "link": "https://news.cctv.com/2026/12/24/ARTI2tO28DheSRsMa8T10QiW261223.shtml",
+   "pub": "2026-12-24 02:02",
+   "source": "央视网"
+  },
+  {
+   "title": "山西新绛化工厂爆炸 目前已救出9人",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
+   "pub": "2026-12-24 02:00",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "最新调查显示：柬埔寨全国人口约1780万",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml",
+   "pub": "2026-12-24 01:04",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "三位航天员返回地球后首次公开亮相",
+   "link": "https://news.cctv.com/2026/12/24/ARTIPDBNELN65nMVSnkrcs9s261223.shtml",
+   "pub": "2026-12-24 01:01",
+   "source": "央视网"
+  },
+  {
+   "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml",
+   "pub": "2026-12-24 00:40",
+   "source": "中国新闻网·社会"
+  }
+ ],
+ "ai": []
+}
