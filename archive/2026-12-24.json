@@ -1,13 +1,103 @@
 {
  "day": "2026-12-24",
- "fetched": "2026-12-24 16:35",
+ "fetched": "2026-12-24 17:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
+   "link": "https://news.cctv.com/2026/12/24/ARTIb3KLWeGwpbQSlUrm4nIc261224.shtml",
+   "pub": "2026-12-24 17:01",
+   "source": "央视网"
+  },
+  {
+   "title": "中国贸促会新闻发言人就美国国会审议通过《2026年出口管制现代化法案》发表谈话",
+   "link": "https://news.cctv.com/2026/12/24/ARTIHlCx8AbKBSl5EAfXqAyL261224.shtml",
+   "pub": "2026-12-24 17:01",
+   "source": "央视网"
+  },
+  {
+   "title": "湖南“90后”小伙扎根广西深山14载 守护桥隧路基安全",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754175.shtml",
+   "pub": "2026-12-24 17:01",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "安徽加强未来产业立法研究 推动涉外法律服务更可及",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754174.shtml",
+   "pub": "2026-12-24 17:01",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "贵州凯里：为特殊儿童搭建起“医教康”融合模式",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754171.shtml",
+   "pub": "2026-12-24 17:00",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "广东发布会释放信号：广货升级瞄准美好生活",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754147.shtml",
+   "pub": "2026-12-24 16:59",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "第172次中老缅泰湄公河联合巡逻执法行动启动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754195.shtml",
+   "pub": "2026-12-24 16:59",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "官方通报游客不听劝阻攀爬松树、摇晃摆拍",
+   "link": "https://news.cctv.com/2026/12/24/ARTIDTjnSIY16qA2mbjqWom9261224.shtml",
+   "pub": "2026-12-24 16:57",
+   "source": "央视网"
+  },
+  {
+   "title": "致敬，奋战开局之年的科学家们",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754189.shtml",
+   "pub": "2026-12-24 16:56",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国科学院院士俞大鹏：应追求“有用的量子优越性”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754090.shtml",
+   "pub": "2026-12-24 16:53",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "上海：行业协会携手平台发布“上海的士”探索巡网融合",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754089.shtml",
+   "pub": "2026-12-24 16:53",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "江海空港协同发力 航运航空货运量稳中有升",
+   "link": "https://news.cctv.com/2026/12/24/ARTIH8tGHdbq9ZngHwRLHCOc261224.shtml",
+   "pub": "2026-12-24 16:52",
+   "source": "央视网"
+  },
+  {
+   "title": "今年中国五类火灾隐患和消防安全违法行为突出",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754146.shtml",
+   "pub": "2026-12-24 16:50",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "检察机关依法分别对刘升勤、高尚、段庆、张爱红提起公诉",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754156.shtml",
+   "pub": "2026-12-24 16:32",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "就业跟着产业走 培训围着岗位转  让“产业树”长出更多“就业果”",
    "link": "https://news.cctv.com/2026/12/24/ARTICzqBuibc088VGDxw32yl261224.shtml",
    "pub": "2026-12-24 16:31",
    "source": "央视网"
+  },
+  {
+   "title": "从神舟、天舟到梦舟、轻舟、揽月，2027年度中国载人航天飞行任务公布",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754157.shtml",
+   "pub": "2026-12-24 16:31",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "宁夏西吉县6名地震伤员已全部出院",
@@ -28,15 +118,15 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "2027年度载人航天飞行任务清单来了",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754150.shtml",
-   "pub": "2026-12-24 16:22",
+   "title": "油价迎年内最后一次调整 加满一箱油预计省10.5元",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754138.shtml",
+   "pub": "2026-12-24 16:24",
    "source": "中国新闻网"
   },
   {
-   "title": "坚决反对！中国贸促会回应美国国会审议通过《2026年出口管制现代化法案》",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754149.shtml",
-   "pub": "2026-12-24 16:19",
+   "title": "2027年度载人航天飞行任务清单来了",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754150.shtml",
+   "pub": "2026-12-24 16:22",
    "source": "中国新闻网·国内"
   },
   {
@@ -268,12 +358,6 @@
    "source": "央视网"
   },
   {
-   "title": "自12月24日24时起，国内汽、柴油价格每吨分别下调275元、270元",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754081.shtml",
-   "pub": "2026-12-24 15:02",
-   "source": "中国新闻网"
-  },
-  {
    "title": "我国今年实施城市更新项目近4.8万个",
    "link": "https://news.cctv.com/2026/12/24/ARTIBh7kfz2oa03F21RwJvQJ261224.shtml",
    "pub": "2026-12-24 14:51",
@@ -328,12 +412,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "如何绿色安全生产己二酸？中国团队研发新技术从实验室走向产业化",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754060.shtml",
-   "pub": "2026-12-24 14:18",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "《辽宁省未成年人保护条例》2027年2月1日起施行",
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754055.shtml",
    "pub": "2026-12-24 14:17",
@@ -362,12 +440,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754051.shtml",
    "pub": "2026-12-24 13:59",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "（年终特稿）中国重塑长江航运格局",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754048.shtml",
-   "pub": "2026-12-24 13:54",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "日媒：美军驻留经费日方负担全貌曝光 总额约1.66万亿日元",
@@ -428,12 +500,6 @@
    "link": "https://news.cctv.com/2026/12/24/ARTIaTbvhN2otYbKYC6vnqnA261224.shtml",
    "pub": "2026-12-24 13:08",
    "source": "央视网"
-  },
-  {
-   "title": "依法护航“十五五”统计改革发展 扎实开展第四次全国农业普查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754033.shtml",
-   "pub": "2026-12-24 13:00",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
@@ -823,30 +889,6 @@
    "title": "寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨",
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753878.shtml",
    "pub": "2026-12-24 08:19",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "年终回望 超六成受访青年建议对无法改变的人和事“翻篇”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753876.shtml",
-   "pub": "2026-12-24 08:16",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "寒潮将影响我国中东部地区 我国东部和南部海区有大风",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753871.shtml",
-   "pub": "2026-12-24 08:12",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "自媒体原创遭恶意投诉后被封号 法院判定平台应担责",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753873.shtml",
-   "pub": "2026-12-24 08:09",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "今年育儿补贴已发放超过2900万人 明年1月4日开启新一年度申请",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753869.shtml",
-   "pub": "2026-12-24 08:01",
    "source": "中国新闻网·社会"
   },
   {
