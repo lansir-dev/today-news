@@ -1,8 +1,56 @@
 {
  "day": "2026-12-24",
- "fetched": "2026-12-24 14:05",
+ "fetched": "2026-12-24 14:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "中央企业资产总额首次突破百万亿元",
+   "link": "https://news.cctv.com/2026/12/24/ARTI5aTkd5gBiDylDCrB8Utd261224.shtml",
+   "pub": "2026-12-24 14:27",
+   "source": "央视网"
+  },
+  {
+   "title": "广西已发布五批生态产品价值实现典型案例 拓宽“两山”转化路径",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754066.shtml",
+   "pub": "2026-12-24 14:24",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "最新调查显示：超七成韩国赴华游客对中国旅游表示满意",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754058.shtml",
+   "pub": "2026-12-24 14:21",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "如何绿色安全生产己二酸？中国团队研发新技术从实验室走向产业化",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754060.shtml",
+   "pub": "2026-12-24 14:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "《辽宁省未成年人保护条例》2027年2月1日起施行",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754055.shtml",
+   "pub": "2026-12-24 14:17",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "特朗普：俄乌圣诞停火已生效 期待双方全面履行承诺",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754062.shtml",
+   "pub": "2026-12-24 14:15",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“看见”照养人 专家学者探讨完善儿童早期发展支持体系",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754057.shtml",
+   "pub": "2026-12-24 14:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "一渔船在辽宁锦州海域发生翻扣 7人失联",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754053.shtml",
+   "pub": "2026-12-24 14:07",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "AI味儿，到底是什么味儿？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754051.shtml",
@@ -19,7 +67,7 @@
    "title": "我国今年实施城市更新项目近4.8万个",
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754049.shtml",
    "pub": "2026-12-24 13:52",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "日媒：美军驻留经费日方负担全貌曝光 总额约1.66万亿日元",
@@ -454,12 +502,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "AI时代，教育要跳出单纯的知识传递",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753946.shtml",
-   "pub": "2026-12-24 09:50",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "美收紧芯片出口管制得不偿失",
    "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
    "pub": "2026-12-24 09:49",
@@ -470,12 +512,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753902.shtml",
    "pub": "2026-12-24 09:47",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "近观2026｜枝叶关情",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753888.shtml",
-   "pub": "2026-12-24 09:45",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "员工入职先买“推广套餐”，“短剧投资”梦醒钱空",
@@ -670,12 +706,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "北京今天有弱降雪气温下降 明后天将全天冰冻",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753860.shtml",
-   "pub": "2026-12-24 07:33",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "山西新绛一化工厂爆炸造成5名工人失联、1名工人轻伤",
    "link": "https://news.cctv.com/2026/12/24/ARTIFSqLDBoMc4oEBDukvMPr261224.shtml",
    "pub": "2026-12-24 07:23",
@@ -742,16 +772,10 @@
    "source": "央视网"
   },
   {
-   "title": "真相来了丨个头大的都是催大的吗？关于草莓的最新消费提示",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753852.shtml",
-   "pub": "2026-12-24 06:17",
-   "source": "中国新闻网"
-  },
-  {
    "title": "联大正式任命联合国副秘书长波拉德为代理秘书长",
    "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753851.shtml",
    "pub": "2026-12-24 06:14",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "法国官方将2027年总统选举投票日期提前一周",
