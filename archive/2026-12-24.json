@@ -1,8 +1,56 @@
 {
  "day": "2026-12-24",
- "fetched": "2026-12-24 21:05",
+ "fetched": "2026-12-24 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "水往高处流 此中有深意（评论员观察）",
+   "link": "https://news.cctv.com/2026/12/24/ARTIjpveeRdMUq5Klof2EcVe261224.shtml",
+   "pub": "2026-12-24 21:33",
+   "source": "央视网"
+  },
+  {
+   "title": "看中国丨深圳：在“奇迹之城”读懂奋进中国",
+   "link": "https://news.cctv.com/2026/12/24/ARTIGbIEMkCoLAqQT1X7xThv261224.shtml",
+   "pub": "2026-12-24 21:32",
+   "source": "央视网"
+  },
+  {
+   "title": "用中华优秀传统文化涵养党性",
+   "link": "https://news.cctv.com/2026/12/24/ARTICG1zz22PLa9GSqEi9hKe261224.shtml",
+   "pub": "2026-12-24 21:26",
+   "source": "央视网"
+  },
+  {
+   "title": "朝鲜发布备忘录揭露日本加速转向战争国家罪行",
+   "link": "https://news.cctv.com/2026/12/24/ARTIYqTnQfjA6GnP5L5bgoyC261224.shtml",
+   "pub": "2026-12-24 21:25",
+   "source": "央视网"
+  },
+  {
+   "title": "从三重坐标，瞩望金砖“中国年”（望海楼）",
+   "link": "https://news.cctv.com/2026/12/24/ARTIjcyY0MXUUnYspmHjqVOx261224.shtml",
+   "pub": "2026-12-24 21:24",
+   "source": "央视网"
+  },
+  {
+   "title": "记者手记丨从稻田到路灯 中印尼地方合作点亮巴厘乡村",
+   "link": "https://news.cctv.com/2026/12/24/ARTI7x9bVZIOUZHgKCfrjj4v261224.shtml",
+   "pub": "2026-12-24 21:06",
+   "source": "央视网"
+  },
+  {
+   "title": "美收紧芯片出口管制得不偿失",
+   "link": "https://news.cctv.com/2026/12/24/ARTIYcGNyr5mU7icy2lxk7yy261224.shtml",
+   "pub": "2026-12-24 21:05",
+   "source": "央视网"
+  },
+  {
+   "title": "【理响中国·经视图】推进新型基础设施集约高效发展",
+   "link": "https://news.cctv.com/2026/12/24/ARTIqtLoU0rSZGGhFlnPrCUO261224.shtml",
+   "pub": "2026-12-24 21:04",
+   "source": "央视网"
+  },
   {
    "title": "贵州纳雍一路边现10余头死猪 官方通报：情况属实 公安机关介入调查",
    "link": "https://news.cctv.com/2026/12/24/ARTIekQAMN4gZEMKQRNYLNCm261224.shtml",
