@@ -1,8 +1,26 @@
 {
  "day": "2026-12-24",
- "fetched": "2026-12-24 21:35",
+ "fetched": "2026-12-24 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "首次突破2000亿件 透视“小包裹”里的经济活力",
+   "link": "https://news.cctv.com/2026/12/24/ARTIfXY7HOmR2zpP0mdt7Tt2261224.shtml",
+   "pub": "2026-12-24 21:43",
+   "source": "央视网"
+  },
+  {
+   "title": "文物回家 文脉新辉",
+   "link": "https://news.cctv.com/2026/12/24/ARTIRYk0fRGPIGtRGJTiBUjj261224.shtml",
+   "pub": "2026-12-24 21:42",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜海生万象启新章 第八届海南岛国际电影节绘就光影新图景",
+   "link": "https://news.cctv.com/2026/12/24/ARTIwYay79mGolWxueAN04MZ261224.shtml",
+   "pub": "2026-12-24 21:34",
+   "source": "央视网"
+  },
   {
    "title": "水往高处流 此中有深意（评论员观察）",
    "link": "https://news.cctv.com/2026/12/24/ARTIjpveeRdMUq5Klof2EcVe261224.shtml",
