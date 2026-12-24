@@ -1,18 +1,54 @@
 {
  "day": "2026-12-24",
- "fetched": "2026-12-24 13:05",
+ "fetched": "2026-12-24 13:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "宁夏发布寒潮蓝色预警 最低气温将降至-22℃",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754041.shtml",
+   "pub": "2026-12-24 13:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "住房城乡建设部：努力稳住房地产市场",
+   "link": "https://news.cctv.com/2026/12/24/ARTITO6pHqOvV2r4JlHFrjFj261224.shtml",
+   "pub": "2026-12-24 13:29",
+   "source": "央视网"
+  },
+  {
+   "title": "巴西外交部谴责美国威胁对古巴动武言论",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754015.shtml",
+   "pub": "2026-12-24 13:16",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "阿富汗称对巴基斯坦发动报复性空袭",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754014.shtml",
+   "pub": "2026-12-24 13:16",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "朝鲜发布备忘录揭露日本新军国主义危险意图",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754034.shtml",
+   "pub": "2026-12-24 13:15",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "筑墙设卡，暴露霸权焦虑 | 新漫评",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754025.shtml",
+   "pub": "2026-12-24 13:14",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话",
+   "link": "https://news.cctv.com/2026/12/24/ARTIaTbvhN2otYbKYC6vnqnA261224.shtml",
+   "pub": "2026-12-24 13:08",
+   "source": "央视网"
+  },
   {
    "title": "依法护航“十五五”统计改革发展 扎实开展第四次全国农业普查",
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754033.shtml",
    "pub": "2026-12-24 13:00",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "住房城乡建设部：努力稳住房地产市场",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754036.shtml",
-   "pub": "2026-12-24 12:57",
    "source": "中国新闻网·国内"
   },
   {
@@ -67,7 +103,7 @@
    "title": "国家消防救援局通报五类严重火灾隐患整治进展",
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754012.shtml",
    "pub": "2026-12-24 11:38",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "呼和浩特海关一级巡视员陆杨接受审查调查",
@@ -242,6 +278,12 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753998.shtml",
    "pub": "2026-12-24 10:36",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国商务部发布《2026年美国履行世贸组织规则义务情况报告》",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753991.shtml",
+   "pub": "2026-12-24 10:35",
+   "source": "中国新闻网"
   },
   {
    "title": "四川安岳：千亩柠海冬晨风光",
@@ -644,12 +686,6 @@
    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753856.shtml",
    "pub": "2026-12-24 06:46",
    "source": "中国新闻网"
-  },
-  {
-   "title": "2026，你的时间都去哪儿了",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753855.shtml",
-   "pub": "2026-12-24 06:38",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "“AI+消费”多点开花，打开市场增长新空间",
