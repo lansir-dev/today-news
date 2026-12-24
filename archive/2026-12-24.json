@@ -1,13 +1,55 @@
 {
  "day": "2026-12-24",
- "fetched": "2026-12-24 18:05",
+ "fetched": "2026-12-24 18:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "青海省人大常委会原党组成员、副主任鸟成云接受中央纪委国家监委纪律审查和监察调查",
+   "link": "https://news.cctv.com/2026/12/24/ARTI8Fl4dHYKUHcTYthkLx1w261224.shtml",
+   "pub": "2026-12-24 18:24",
+   "source": "央视网"
+  },
+  {
+   "title": "中共中央办公厅　国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+   "link": "https://news.cctv.com/2026/12/24/ARTIUbcK7zMvMTNTxBHqcRMy261224.shtml",
+   "pub": "2026-12-24 18:22",
+   "source": "央视网"
+  },
+  {
+   "title": "中办 国办印发《关于做好2027年元旦春节期间有关工作的通知》",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754277.shtml",
+   "pub": "2026-12-24 18:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "菲律宾棉兰老岛爆炸致海军陆战队员1死1伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754239.shtml",
+   "pub": "2026-12-24 18:09",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "民营经济代表人士学习贯彻中央经济工作会议精神专题研讨班在京举办 李干杰出席并讲话",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754255.shtml",
+   "pub": "2026-12-24 18:02",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "我国最大煤炭下水港五期码头主体建成 增强能源保供能力",
    "link": "https://news.cctv.com/2026/12/24/ARTI5SPt8lX5cKRFhb7HGQ6N261224.shtml",
    "pub": "2026-12-24 18:01",
    "source": "央视网"
+  },
+  {
+   "title": "青海省人大常委会原党组成员、副主任鸟成云被查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754256.shtml",
+   "pub": "2026-12-24 18:01",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "两部门会商调度低温雨雪冰冻灾害防范应对工作",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754236.shtml",
+   "pub": "2026-12-24 17:58",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "最高人民法院、国家金融监督管理总局联合发布金融领域纠纷多元化解典型案例",
@@ -307,24 +349,6 @@
    "title": "中国同周边国家互联互通合作接连取得重要进展 外交部回应",
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754115.shtml",
    "pub": "2026-12-24 15:37",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "是否希望美国总统特朗普否决AI芯片法案？中国外交部回应",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754113.shtml",
-   "pub": "2026-12-24 15:36",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "韩正会见沙特国王特使、国防大臣哈立德",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754085.shtml",
-   "pub": "2026-12-24 15:34",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "招标投标法修订草案将二审 拟防范拖欠企业账款",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754111.shtml",
-   "pub": "2026-12-24 15:33",
    "source": "中国新闻网·国内"
   },
   {
@@ -862,12 +886,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "持刀侵闯中国驻日使馆凶犯被判18个月监禁",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753899.shtml",
-   "pub": "2026-12-24 09:10",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "江西万安林业服务队扎根青山实现富民兴林",
    "link": "https://news.cctv.com/2026/12/24/ARTI9uumzIRTfgIBY9RUNgUq261224.shtml",
    "pub": "2026-12-24 09:09",
@@ -878,12 +896,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753896.shtml",
    "pub": "2026-12-24 09:08",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "伊朗最高领袖在伊朗“父亲节”缅怀哈梅内伊",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753895.shtml",
-   "pub": "2026-12-24 09:06",
-   "source": "中国新闻网"
   },
   {
    "title": "试用限时、续费才能用 汽车方向盘加热订阅合理吗？",
