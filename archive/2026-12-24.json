@@ -1,8 +1,104 @@
 {
  "day": "2026-12-24",
- "fetched": "2026-12-24 16:05",
+ "fetched": "2026-12-24 16:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "就业跟着产业走 培训围着岗位转  让“产业树”长出更多“就业果”",
+   "link": "https://news.cctv.com/2026/12/24/ARTICzqBuibc088VGDxw32yl261224.shtml",
+   "pub": "2026-12-24 16:31",
+   "source": "央视网"
+  },
+  {
+   "title": "宁夏西吉县6名地震伤员已全部出院",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754158.shtml",
+   "pub": "2026-12-24 16:31",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "聚焦数字经济、人工智能等领域，新职业征集启动！",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754153.shtml",
+   "pub": "2026-12-24 16:26",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "2027年度载人航天飞行任务标识征集活动启动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754141.shtml",
+   "pub": "2026-12-24 16:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "2027年度载人航天飞行任务清单来了",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754150.shtml",
+   "pub": "2026-12-24 16:22",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "坚决反对！中国贸促会回应美国国会审议通过《2026年出口管制现代化法案》",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754149.shtml",
+   "pub": "2026-12-24 16:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "全国公物仓累计盘活资产原值近40亿元 机关运行成本持续下降",
+   "link": "https://news.cctv.com/2026/12/24/ARTIaDwK1H1eDR8iKsXuPus6261224.shtml",
+   "pub": "2026-12-24 16:15",
+   "source": "央视网"
+  },
+  {
+   "title": "巴基斯坦西北部一村庄发生爆炸 至少10人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754137.shtml",
+   "pub": "2026-12-24 16:15",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "泽连斯基称乌克兰愿将节日停火延长至1月8日之后",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754142.shtml",
+   "pub": "2026-12-24 16:14",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "一见·听取述职报告，习近平主席牵挂港澳发展",
+   "link": "https://news.cctv.com/2026/12/24/ARTIj9zKgcxPSUMldXnQdL3j261224.shtml",
+   "pub": "2026-12-24 16:10",
+   "source": "央视网"
+  },
+  {
+   "title": "有不法分子诱导群众下载非法养老App 人社部提醒",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754127.shtml",
+   "pub": "2026-12-24 16:06",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "丰收托底稳市场 我国粮食保供能力持续增强",
+   "link": "https://news.cctv.com/2026/12/24/ARTIM77KYS5MX9gJjbu4cLZA261224.shtml",
+   "pub": "2026-12-24 16:05",
+   "source": "央视网"
+  },
+  {
+   "title": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务",
+   "link": "https://news.cctv.com/2026/12/24/ARTIESlUJ8o9xkX90naBLIfn261224.shtml",
+   "pub": "2026-12-24 16:04",
+   "source": "央视网"
+  },
+  {
+   "title": "平陆运河通航百日 世纪工程迸发新活力",
+   "link": "https://news.cctv.com/2026/12/24/ARTIMsSJVBUf8Eq6HmMFZlyN261224.shtml",
+   "pub": "2026-12-24 16:04",
+   "source": "央视网"
+  },
+  {
+   "title": "巴基斯坦否认阿富汗对巴境内目标实施空袭",
+   "link": "https://news.cctv.com/2026/12/24/ARTIc8jqFfocREoD26Vpw0mJ261224.shtml",
+   "pub": "2026-12-24 16:04",
+   "source": "央视网"
+  },
+  {
+   "title": "从成都到巴黎 一家中国电竞俱乐部何以聚集各国青年？",
+   "link": "https://www.chinanews.com.cn/ty/2026/12-24/10754101.shtml",
+   "pub": "2026-12-24 16:02",
+   "source": "中国新闻网"
+  },
   {
    "title": "商务部：明年将进一步优化消费品以旧换新政策实施机制",
    "link": "https://news.cctv.com/2026/12/24/ARTIbMFrth2oSD8vyENtLGTh261224.shtml",
@@ -14,12 +110,6 @@
    "link": "https://news.cctv.com/2026/12/24/ARTIbKPePO2qBcggLJsflSVT261224.shtml",
    "pub": "2026-12-24 16:00",
    "source": "央视网"
-  },
-  {
-   "title": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务，任务标识向社会公开征集",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754132.shtml",
-   "pub": "2026-12-24 15:57",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "今年1—11月 协议期内谈判药报销达2.5亿人次",
@@ -55,7 +145,7 @@
    "title": "2026年版医保药品目录总数达到3331种",
    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754117.shtml",
    "pub": "2026-12-24 15:38",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "中国同周边国家互联互通合作接连取得重要进展 外交部回应",
@@ -350,12 +440,6 @@
    "link": "https://news.cctv.com/2026/12/24/ARTIv6vUYUVmF3DzqgNxrbaw261224.shtml",
    "pub": "2026-12-24 12:46",
    "source": "央视网"
-  },
-  {
-   "title": "4291.3万人次！上海口岸出入境人员总量已超去年全年",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754028.shtml",
-   "pub": "2026-12-24 12:28",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "中国海警局部署开展“两节”期间打击海上走私专项行动",
@@ -712,21 +796,9 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "俄罗斯国防部宣布：24日至26日在特别军事行动全线临时停火",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753893.shtml",
-   "pub": "2026-12-24 09:04",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "试用限时、续费才能用 汽车方向盘加热订阅合理吗？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753890.shtml",
    "pub": "2026-12-24 09:00",
-   "source": "中国新闻网"
-  },
-  {
-   "title": "1.2亿日元当街被抢走！日本连发街头“大劫案”",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753885.shtml",
-   "pub": "2026-12-24 08:34",
    "source": "中国新闻网"
   },
   {
@@ -734,12 +806,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753884.shtml",
    "pub": "2026-12-24 08:29",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "补贴退潮后，词元生意怎么做",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753883.shtml",
-   "pub": "2026-12-24 08:27",
-   "source": "中国新闻网"
   },
   {
    "title": "儿童贪玩误吞磁力珠 不料“吸”进消化道 医生提醒",
@@ -757,7 +823,7 @@
    "title": "寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨",
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753878.shtml",
    "pub": "2026-12-24 08:19",
-   "source": "中国新闻网"
+   "source": "中国新闻网·社会"
   },
   {
    "title": "年终回望 超六成受访青年建议对无法改变的人和事“翻篇”",
@@ -775,7 +841,7 @@
    "title": "自媒体原创遭恶意投诉后被封号 法院判定平台应担责",
    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753873.shtml",
    "pub": "2026-12-24 08:09",
-   "source": "中国新闻网"
+   "source": "中国新闻网·社会"
   },
   {
    "title": "今年育儿补贴已发放超过2900万人 明年1月4日开启新一年度申请",
@@ -788,12 +854,6 @@
    "link": "https://news.cctv.com/2026/12/24/ARTI56EMnHhM3fBnLasVRFTq261224.shtml",
    "pub": "2026-12-24 08:00",
    "source": "央视网"
-  },
-  {
-   "title": "CAR-T医疗服务费用纳入医保，意味着什么？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753867.shtml",
-   "pub": "2026-12-24 07:53",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "山西新绛一化工厂爆炸造成5名工人失联、1名工人轻伤",
