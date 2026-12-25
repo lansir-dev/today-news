@@ -1,8 +1,56 @@
 {
  "day": "2026-12-25",
- "fetched": "2026-12-25 17:35",
+ "fetched": "2026-12-25 18:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "台胞捐赠侵华日军史料地图 入藏东宁要塞博物馆",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754880.shtml",
+   "pub": "2026-12-25 17:53",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "河南新野通报小学教师“吃空饷”：问题属实 在全县开展专项排查整治",
+   "link": "https://news.cctv.com/2026/12/25/ARTIk81vFDIaWVfybYA0kDAA261225.shtml",
+   "pub": "2026-12-25 17:46",
+   "source": "央视网"
+  },
+  {
+   "title": "韩国上调寒潮灾害预警级别",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754737.shtml",
+   "pub": "2026-12-25 17:39",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "韩国西南部海域两船相撞致重油泄漏",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754733.shtml",
+   "pub": "2026-12-25 17:38",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "全国算力“一张网”再添科研节点 高性能算力枢纽加快成型",
+   "link": "https://news.cctv.com/2026/12/25/ARTItUGWGXUPmpFXKnbStVcO261225.shtml",
+   "pub": "2026-12-25 17:36",
+   "source": "央视网"
+  },
+  {
+   "title": "直播海报：连接燕郊、平谷 记者体验北京地铁22号线",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754884.shtml",
+   "pub": "2026-12-25 17:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "韩国海关申报网站遭黑客攻击 约86万人信息或遭泄露",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754883.shtml",
+   "pub": "2026-12-25 17:32",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "日媒：日本新政党“自由党”正式成立",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754882.shtml",
+   "pub": "2026-12-25 17:31",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "国务院安委办、应急管理部视频调度岁末年初安全防范工作",
    "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754829.shtml",
@@ -568,18 +616,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "就业服务有温度，更要有后劲",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754663.shtml",
-   "pub": "2026-12-25 11:46",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "看风景养身心，给生活添点“闲”（推动消费扩容提质）",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754652.shtml",
-   "pub": "2026-12-25 11:44",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "新华社权威快报｜全国检察机关共办理公益诉讼案件136.8万件",
    "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754664.shtml",
    "pub": "2026-12-25 11:38",
@@ -868,12 +904,6 @@
    "source": "央视网"
   },
   {
-   "title": "特朗普：将在几周内决定是否对古巴采取军事行动",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754489.shtml",
-   "pub": "2026-12-25 07:41",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "坚持用党的创新理论凝心铸魂 增强青年思想政治引领实效",
    "link": "https://news.cctv.com/2026/12/25/ARTIwPnFp0vrEk0oHiiYFfo2261225.shtml",
    "pub": "2026-12-25 07:05",
@@ -890,12 +920,6 @@
    "link": "https://news.cctv.com/2026/12/25/ARTIrLcqSX045CQCRcxVOk8U261225.shtml",
    "pub": "2026-12-25 06:22",
    "source": "央视网"
-  },
-  {
-   "title": "秘鲁南部泥石流灾害已致64人死亡 逾万人与外界失联",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754475.shtml",
-   "pub": "2026-12-25 06:19",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "俄外交部无限期禁止16名外国人入境俄罗斯",
@@ -926,12 +950,6 @@
    "link": "https://news.cctv.com/2026/12/25/ARTIGUjp6oxH5GGAiLpPYfoU261225.shtml",
    "pub": "2026-12-25 05:56",
    "source": "央视网"
-  },
-  {
-   "title": "美国30年期贷款利率升至7.21%",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
-   "pub": "2026-12-25 05:56",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
