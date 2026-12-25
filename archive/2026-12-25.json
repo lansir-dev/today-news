@@ -1,8 +1,32 @@
 {
  "day": "2026-12-25",
- "fetched": "2026-12-25 18:35",
+ "fetched": "2026-12-25 19:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "北京市通州区政协原党组副书记、副主席倪德才接受纪律审查和监察调查",
+   "link": "https://news.cctv.com/2026/12/25/ARTI70i51Qp4nmKLOYwcC1E6261225.shtml",
+   "pub": "2026-12-25 18:59",
+   "source": "央视网"
+  },
+  {
+   "title": "国家邮政局对中通快递开展行政约谈",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754934.shtml",
+   "pub": "2026-12-25 18:53",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "上海国际邮轮港启用出入境办证服务站 “海上游”旅客登船当天可应急办证",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754867.shtml",
+   "pub": "2026-12-25 18:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "河南新野通报小学教师“吃空饷”：问题属实，正依规依纪依法处置",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754889.shtml",
+   "pub": "2026-12-25 18:36",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "外籍化工船浙江沿海遇危 边检紧急开启救助绿色通道",
    "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754862.shtml",
@@ -466,12 +490,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "马家辉：每个人都有自己的秘密",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754731.shtml",
-   "pub": "2026-12-25 14:48",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "韩国海警称珍岛海域船舶碰撞事故暂不会造成大规模海洋污染",
    "link": "https://news.cctv.com/2026/12/25/ARTIMQjkdsHtQbs88481Kct0261225.shtml",
    "pub": "2026-12-25 14:17",
@@ -560,18 +578,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754699.shtml",
    "pub": "2026-12-25 13:20",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "狮子洋通道跨蕉门水道双层钢桁梁桥完成主体工程施工",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754697.shtml",
-   "pub": "2026-12-25 13:19",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "今年广东高校申报备案本科专业理工农医类占近七成",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754696.shtml",
-   "pub": "2026-12-25 13:18",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "利比亚的黎波里国际机场时隔12年重新开放",
