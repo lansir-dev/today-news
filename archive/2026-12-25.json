@@ -1,8 +1,86 @@
 {
  "day": "2026-12-25",
- "fetched": "2026-12-25 19:35",
+ "fetched": "2026-12-25 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "土耳其国产五代战机“可汗”新原型机首飞",
+   "link": "https://news.cctv.com/2026/12/25/ARTIfFecB79hQJ6zELaxpIeG261225.shtml",
+   "pub": "2026-12-25 20:03",
+   "source": "央视网"
+  },
+  {
+   "title": "国务院新闻办举行“新征程上的奋斗者”中外记者见面会",
+   "link": "https://news.cctv.com/2026/12/25/ARTIPk2a1MxQu36WdpeGjqO2261225.shtml",
+   "pub": "2026-12-25 19:57",
+   "source": "央视网"
+  },
+  {
+   "title": "【党旗在基层一线高高飘扬】冰雪橙园里的抢收接力",
+   "link": "https://news.cctv.com/2026/12/25/ARTINvSiIWZJSgwtRbAesWGO261225.shtml",
+   "pub": "2026-12-25 19:56",
+   "source": "央视网"
+  },
+  {
+   "title": "神舟二十四号载人飞行任务满一个月 多项科学实验高效推进",
+   "link": "https://news.cctv.com/2026/12/25/ARTIh6QEEgYZgqW1BrmUOhBd261225.shtml",
+   "pub": "2026-12-25 19:56",
+   "source": "央视网"
+  },
+  {
+   "title": "国家推出30项举措促进民营经济高质量发展",
+   "link": "https://news.cctv.com/2026/12/25/ARTI245PJs7WthlKNj1a7IGK261225.shtml",
+   "pub": "2026-12-25 19:56",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年更加积极有效的财政政策将着力惠民生增后劲",
+   "link": "https://news.cctv.com/2026/12/25/ARTIzmk9NVf0g063PeveGzxI261225.shtml",
+   "pub": "2026-12-25 19:56",
+   "source": "央视网"
+  },
+  {
+   "title": "中使馆发布关于中国公民入境洪都拉斯的注意事项提醒",
+   "link": "https://news.cctv.com/2026/12/25/ARTIXHG0UUwELfSXTGeDw9Yi261225.shtml",
+   "pub": "2026-12-25 19:55",
+   "source": "央视网"
+  },
+  {
+   "title": "今年我国粮食收购达4亿吨 市场运行平稳",
+   "link": "https://news.cctv.com/2026/12/25/ARTI80Dn8m8pb3Eg6ABbPosg261225.shtml",
+   "pub": "2026-12-25 19:54",
+   "source": "央视网"
+  },
+  {
+   "title": "韩国首尔一住宅发生火灾致7人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754997.shtml",
+   "pub": "2026-12-25 19:49",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "荷兰法院叫停Meta智能眼镜销售：担忧隐蔽拍摄侵犯隐私",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754949.shtml",
+   "pub": "2026-12-25 19:48",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "各地各部门出台多项关爱举措 保障困难群众温暖过节",
+   "link": "https://news.cctv.com/2026/12/25/ARTIQ84qkpDZFAOwHUXM2EXm261225.shtml",
+   "pub": "2026-12-25 19:41",
+   "source": "央视网"
+  },
+  {
+   "title": "中共中央组织部下发通知要求 在元旦春节期间开展走访慰问生活困难党员、老党员、老干部活动",
+   "link": "https://news.cctv.com/2026/12/25/ARTIyQDE1mx59wapvj12VCLj261225.shtml",
+   "pub": "2026-12-25 19:41",
+   "source": "央视网"
+  },
+  {
+   "title": "【学习贯彻党的二十届五中全会精神】深入基层宣讲 推动全会精神走深走实",
+   "link": "https://news.cctv.com/2026/12/25/ARTIEdzfZ2SF3o89oyjvxQpi261225.shtml",
+   "pub": "2026-12-25 19:40",
+   "source": "央视网"
+  },
   {
    "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
    "link": "https://news.cctv.com/2026/12/25/ARTI6JRi7mVzcrJxzOVlKytF261225.shtml",
@@ -31,7 +109,7 @@
    "title": "国家邮政局对中通快递开展行政约谈",
    "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754934.shtml",
    "pub": "2026-12-25 18:53",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "上海国际邮轮港启用出入境办证服务站 “海上游”旅客登船当天可应急办证",
@@ -889,7 +967,7 @@
    "title": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
    "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml",
    "pub": "2026-12-25 08:59",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "俄罗斯回应日本制裁 宣布禁止16人入境",
@@ -913,18 +991,6 @@
    "title": "古巴称准备好应对美国任何可能的军事行动",
    "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754504.shtml",
    "pub": "2026-12-25 08:21",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "刚果（金）首都强降雨致至少115人死亡",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754491.shtml",
-   "pub": "2026-12-25 08:03",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "菲律宾南部海域发生5.3级地震 多地有震感",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754480.shtml",
-   "pub": "2026-12-25 08:02",
    "source": "中国新闻网·国际"
   },
   {
