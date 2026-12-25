@@ -1,8 +1,50 @@
 {
  "day": "2026-12-25",
- "fetched": "2026-12-25 21:35",
+ "fetched": "2026-12-25 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "在转型升级中“强筋壮骨”",
+   "link": "https://news.cctv.com/2026/12/25/ARTIqLp6XQaZZwTl07xqEsqn261225.shtml",
+   "pub": "2026-12-25 21:51",
+   "source": "央视网"
+  },
+  {
+   "title": "千方百计促进农民增收",
+   "link": "https://news.cctv.com/2026/12/25/ARTIBdvIUD3tWZ68ree5ZNCl261225.shtml",
+   "pub": "2026-12-25 21:50",
+   "source": "央视网"
+  },
+  {
+   "title": "金观平：更加注重政策与改革一体谋划",
+   "link": "https://news.cctv.com/2026/12/25/ARTI1KYtnMKq0FClhs33IJEm261225.shtml",
+   "pub": "2026-12-25 21:49",
+   "source": "央视网"
+  },
+  {
+   "title": "新华网评：“一码通办”，关键在做好“通”的文章",
+   "link": "https://news.cctv.com/2026/12/25/ARTI1Dm08PhNo0IMDdn8TO8b261225.shtml",
+   "pub": "2026-12-25 21:47",
+   "source": "央视网"
+  },
+  {
+   "title": "应对寒潮 这些出行安全提示请关注",
+   "link": "https://news.cctv.com/2026/12/25/ARTIDUAWIMUrfx0bj1V1giik261225.shtml",
+   "pub": "2026-12-25 21:45",
+   "source": "央视网"
+  },
+  {
+   "title": "日本防卫预算连续15年创新高 鼓吹“新型作战方式”",
+   "link": "https://news.cctv.com/2026/12/25/ARTINUb2WLN7U7dJRabYavxn261225.shtml",
+   "pub": "2026-12-25 21:43",
+   "source": "央视网"
+  },
+  {
+   "title": "特写丨在土耳其感受“中文热”升温",
+   "link": "https://news.cctv.com/2026/12/25/ARTIFYjq85pCygiy3w4evj83261225.shtml",
+   "pub": "2026-12-25 21:42",
+   "source": "央视网"
+  },
   {
    "title": "深圳警方通报：22岁女子许某某高坠死亡，排除刑案可能",
    "link": "https://news.cctv.com/2026/12/25/ARTIBJ0bjctNaf4yemcb3dbE261225.shtml",
