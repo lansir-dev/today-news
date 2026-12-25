@@ -1,8 +1,20 @@
 {
  "day": "2026-12-25",
- "fetched": "2026-12-25 14:35",
+ "fetched": "2026-12-25 15:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "马家辉：每个人都有自己的秘密",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754731.shtml",
+   "pub": "2026-12-25 14:48",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "海拔3620米 全球最高特高压变电站怎么建？",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754730.shtml",
+   "pub": "2026-12-25 14:37",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "韩国海警称珍岛海域船舶碰撞事故暂不会造成大规模海洋污染",
    "link": "https://news.cctv.com/2026/12/25/ARTIMQjkdsHtQbs88481Kct0261225.shtml",
@@ -596,12 +608,6 @@
    "link": "https://news.cctv.com/2026/12/25/ARTIuJuSoqLSF88MkXUhowno261225.shtml",
    "pub": "2026-12-25 09:38",
    "source": "央视网"
-  },
-  {
-   "title": "元首外交引领中美建设性战略稳定关系新进程",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754524.shtml",
-   "pub": "2026-12-25 09:24",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "春节出境游预订连续9周上涨 正月初二到初六的机票最划算",
