@@ -1,8 +1,26 @@
 {
  "day": "2026-12-25",
- "fetched": "2026-12-25 19:05",
- "note": "今日抓取",
+ "fetched": "2026-12-25 19:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+   "link": "https://news.cctv.com/2026/12/25/ARTI6JRi7mVzcrJxzOVlKytF261225.shtml",
+   "pub": "2026-12-25 19:25",
+   "source": "央视网"
+  },
+  {
+   "title": "中共中央批准：张占礼同志任上海市委委员、常委",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754944.shtml",
+   "pub": "2026-12-25 19:08",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+   "link": "https://news.cctv.com/2026/12/25/ARTIpwBWVvIKINYhrLshrXqT261225.shtml",
+   "pub": "2026-12-25 19:05",
+   "source": "央视网"
+  },
   {
    "title": "北京市通州区政协原党组副书记、副主席倪德才接受纪律审查和监察调查",
    "link": "https://news.cctv.com/2026/12/25/ARTI70i51Qp4nmKLOYwcC1E6261225.shtml",
@@ -160,6 +178,12 @@
    "source": "中国新闻网"
   },
   {
+   "title": "水利部会商部署黄河封河期防凌工作",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754841.shtml",
+   "pub": "2026-12-25 17:13",
+   "source": "中国新闻网·国内"
+  },
+  {
    "title": "金融监管总局发布《国家金融监督管理总局行政复议办法》",
    "link": "https://jingji.cctv.com/2026/12/25/ARTIviLqUcZYZn7WLHVOZWWG261225.shtml",
    "pub": "2026-12-25 17:13",
@@ -170,12 +194,6 @@
    "link": "https://news.cctv.com/2026/12/25/ARTICPtyPlVdGal9TwnqiXWo261225.shtml",
    "pub": "2026-12-25 17:13",
    "source": "央视网"
-  },
-  {
-   "title": "水利部会商部署黄河封河期防凌工作",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754841.shtml",
-   "pub": "2026-12-25 17:13",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "各地多举措应对寒潮天气",
@@ -352,16 +370,16 @@
    "source": "央视网"
   },
   {
-   "title": "《尺牍情深——习近平书信里的故事》第五集：《挺膺报国》",
-   "link": "https://news.cctv.com/2026/12/25/ARTI6XLIa08oMktgoY0dE3cb261225.shtml",
-   "pub": "2026-12-25 16:06",
-   "source": "央视网"
-  },
-  {
    "title": "（经济观察）“进厂扫货”能否成为县域消费升级新动能？",
    "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754802.shtml",
    "pub": "2026-12-25 16:06",
    "source": "中国新闻网"
+  },
+  {
+   "title": "《尺牍情深——习近平书信里的故事》第五集：《挺膺报国》",
+   "link": "https://news.cctv.com/2026/12/25/ARTI6XLIa08oMktgoY0dE3cb261225.shtml",
+   "pub": "2026-12-25 16:06",
+   "source": "央视网"
   },
   {
    "title": "学习贯彻党的二十届五中全会精神｜讲深讲透、可感可及——内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲活动",
@@ -388,16 +406,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "跨年出行需求旺盛：冰雪避寒跨境游齐升温 激活假日消费潜力",
-   "link": "https://news.cctv.com/2026/12/25/ARTIO4ZPhCdJStOk9pvaF1Lc261225.shtml",
-   "pub": "2026-12-25 15:48",
-   "source": "央视网"
-  },
-  {
    "title": "花在国外的论文处理费：一年80亿",
    "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754778.shtml",
    "pub": "2026-12-25 15:48",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "跨年出行需求旺盛：冰雪避寒跨境游齐升温 激活假日消费潜力",
+   "link": "https://news.cctv.com/2026/12/25/ARTIO4ZPhCdJStOk9pvaF1Lc261225.shtml",
+   "pub": "2026-12-25 15:48",
+   "source": "央视网"
   },
   {
    "title": "把AI当“情绪树洞”，为何让年轻人更脆弱？",
@@ -445,18 +463,6 @@
    "title": "外交部：美方应立即停止对古巴的武力威胁",
    "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754768.shtml",
    "pub": "2026-12-25 15:26",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "外交部：中方对圣多美和普林西比政府的积极表态表示赞赏",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754760.shtml",
-   "pub": "2026-12-25 15:23",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "外交部：日方有关行径公然践踏人类良知 必然会遭到各国共同抵制",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754756.shtml",
-   "pub": "2026-12-25 15:19",
    "source": "中国新闻网·国内"
   },
   {
@@ -694,16 +700,16 @@
    "source": "央视网"
   },
   {
-   "title": "西藏定日：珠峰晴雪风光",
-   "link": "https://photo.cctv.com/2026/12/25/PHOARetLr4pgNFOFAi59nVaI261225.shtml",
-   "pub": "2026-12-25 11:03",
-   "source": "央视网"
-  },
-  {
    "title": "秘鲁泥石流冲击公路灾害死亡人数上升至64人",
    "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754620.shtml",
    "pub": "2026-12-25 11:03",
    "source": "中国新闻网"
+  },
+  {
+   "title": "西藏定日：珠峰晴雪风光",
+   "link": "https://photo.cctv.com/2026/12/25/PHOARetLr4pgNFOFAi59nVaI261225.shtml",
+   "pub": "2026-12-25 11:03",
+   "source": "央视网"
   },
   {
    "title": "法国邮政银行因保险合同违规被处以650万欧元罚款",
@@ -712,16 +718,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "年度最大满月亮相天宇",
-   "link": "https://photo.cctv.com/2026/12/25/PHOAvVaP7ennoexPoM2C05q0261225.shtml",
-   "pub": "2026-12-25 11:01",
-   "source": "央视网"
-  },
-  {
    "title": "加拿大本财年前七个月赤字同比降约四成",
    "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754517.shtml",
    "pub": "2026-12-25 11:01",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "年度最大满月亮相天宇",
+   "link": "https://photo.cctv.com/2026/12/25/PHOAvVaP7ennoexPoM2C05q0261225.shtml",
+   "pub": "2026-12-25 11:01",
+   "source": "央视网"
   },
   {
    "title": "“林都”伊春开启冰雪秘境",
@@ -826,16 +832,16 @@
    "source": "央视网"
   },
   {
-   "title": "网传广西贵港有人火烧活狗，当地通报",
-   "link": "https://news.cctv.com/2026/12/25/ARTIx7R5Ik0rYImX78nSwS2c261225.shtml",
-   "pub": "2026-12-25 09:40",
-   "source": "央视网"
-  },
-  {
    "title": "京冀首条跨省域城市轨道交通22号线12月26日首班车起开通试运营",
    "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754532.shtml",
    "pub": "2026-12-25 09:40",
    "source": "中国新闻网"
+  },
+  {
+   "title": "网传广西贵港有人火烧活狗，当地通报",
+   "link": "https://news.cctv.com/2026/12/25/ARTIx7R5Ik0rYImX78nSwS2c261225.shtml",
+   "pub": "2026-12-25 09:40",
+   "source": "央视网"
   },
   {
    "title": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
