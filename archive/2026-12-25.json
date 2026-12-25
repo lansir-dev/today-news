@@ -1,13 +1,49 @@
 {
  "day": "2026-12-25",
- "fetched": "2026-12-25 14:05",
+ "fetched": "2026-12-25 14:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "韩国海警称珍岛海域船舶碰撞事故暂不会造成大规模海洋污染",
+   "link": "https://news.cctv.com/2026/12/25/ARTIMQjkdsHtQbs88481Kct0261225.shtml",
+   "pub": "2026-12-25 14:17",
+   "source": "央视网"
+  },
+  {
+   "title": "在“风”里 感受重庆高铁的速度、温度、力度",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754717.shtml",
+   "pub": "2026-12-25 14:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "多地通过更新改造修复城市生态系统、改善人居环境",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754719.shtml",
+   "pub": "2026-12-25 14:12",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“深海一号”船起航 执行中国大洋101航次科学考察任务",
+   "link": "https://news.cctv.com/2026/12/25/ARTIJWet0lvjIFNY37UVVZOv261225.shtml",
+   "pub": "2026-12-25 14:06",
+   "source": "央视网"
+  },
+  {
+   "title": "从“消劣”到“幸福河湖” 三亚十年治水让生态优势变发展优势",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754713.shtml",
+   "pub": "2026-12-25 14:05",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "伊拉克领海内油轮连遭无人机袭击 损失数亿美元",
    "link": "https://news.cctv.com/2026/12/25/ARTIJZysuI318EeJkAqLPZsw261225.shtml",
    "pub": "2026-12-25 13:58",
    "source": "央视网"
+  },
+  {
+   "title": "羽绒服带火商超渠道 商超自有品牌如何从货架边缘走向舞台中央",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754711.shtml",
+   "pub": "2026-12-25 13:57",
+   "source": "中国新闻网"
   },
   {
    "title": "中国原研可降解封堵器为先心病患儿带来更友好治疗选择",
@@ -86,12 +122,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754695.shtml",
    "pub": "2026-12-25 13:16",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "“深海一号”船起航 执行中国大洋101航次科学考察任务",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754700.shtml",
-   "pub": "2026-12-25 13:15",
-   "source": "中国新闻网"
   },
   {
    "title": "化肥减量、技术增效 海南以农业绿色发展推动“六水共治”",
@@ -568,18 +598,6 @@
    "source": "央视网"
   },
   {
-   "title": "长租车位能不能安装充电桩？法院：无需经业主共同讨论通过",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754557.shtml",
-   "pub": "2026-12-25 09:38",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "马绍尔群岛籍邮轮“娜蒂卡”号首访三亚",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754525.shtml",
-   "pub": "2026-12-25 09:26",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "元首外交引领中美建设性战略稳定关系新进程",
    "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754524.shtml",
    "pub": "2026-12-25 09:24",
@@ -884,12 +902,6 @@
    "link": "https://news.cctv.com/2026/12/25/ARTIpZyjjQWNmC1vaePKvZsr261224.shtml",
    "pub": "2026-12-25 00:26",
    "source": "央视网"
-  },
-  {
-   "title": "中国成功发射遥感五十一号01-03星",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
-   "pub": "2026-12-25 00:03",
-   "source": "中国新闻网"
   },
   {
    "title": "元旦部分热门航线票价回落 “滑雪＋度假”释放冬季出游活力",
