@@ -1,8 +1,32 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 12:05",
+ "fetched": "2026-12-26 12:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习言道｜习近平：共产党就是为老百姓服务的",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755173.shtml",
+   "pub": "2026-12-26 12:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "广西马克思主义学院联盟在桂林交流经典阅读经验",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755166.shtml",
+   "pub": "2026-12-26 12:08",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "甘肃会宁地震志愿者马永宏的三个不眠之夜",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755168.shtml",
+   "pub": "2026-12-26 12:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "四川：除冰机器人与无人机齐上阵 保障川西电力大动脉安全运行",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755157.shtml",
+   "pub": "2026-12-26 12:06",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "护航群众“供暖季+元旦+春节”温暖过冬 相关部门部署供暖锅炉安全保障工作",
    "link": "https://news.cctv.com/2026/12/26/ARTIv4ghRUIXwKlvTv4BKGBo261226.shtml",
