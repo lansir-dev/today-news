@@ -1,8 +1,62 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 19:05",
+ "fetched": "2026-12-26 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "岁末安全生产不容侥幸心态",
+   "link": "https://news.cctv.com/2026/12/26/ARTInmCG4mmrASSUoGwrsg9W261226.shtml",
+   "pub": "2026-12-26 19:26",
+   "source": "央视网"
+  },
+  {
+   "title": "推动经济持续向新向优向好发展（稳中求进，做好2027年经济工作）",
+   "link": "https://news.cctv.com/2026/12/26/ARTI15T5xbh5g7T9NYjeQDuS261226.shtml",
+   "pub": "2026-12-26 19:10",
+   "source": "央视网"
+  },
+  {
+   "title": "日本新版“安保三文件”的三重危险转向（环球热点）",
+   "link": "https://news.cctv.com/2026/12/26/ARTI5xP9Kb3jNbr3rcgCj4Sq261226.shtml",
+   "pub": "2026-12-26 19:10",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁地震灾区：烟火升腾 生活有序",
+   "link": "https://news.cctv.com/2026/12/26/ARTIpM8eDWSF2REcRnPjAMHB261226.shtml",
+   "pub": "2026-12-26 19:09",
+   "source": "央视网"
+  },
+  {
+   "title": "大风蓝色预警：西藏青海等10省区部分地区阵风可达7至8级",
+   "link": "https://news.cctv.com/2026/12/26/ARTICMxHNCL4MTyQNtmg8u6p261226.shtml",
+   "pub": "2026-12-26 19:06",
+   "source": "央视网"
+  },
+  {
+   "title": "万家灯火里的幸福新篇（大国小家这一年）",
+   "link": "https://news.cctv.com/2026/12/26/ARTIRmXaEyDHXVrocGSekKil261226.shtml",
+   "pub": "2026-12-26 19:05",
+   "source": "央视网"
+  },
+  {
+   "title": "通江达海气象新——平陆运河通航百日记",
+   "link": "https://news.cctv.com/2026/12/26/ARTIZHSHHMapZsl0OguQGEH4261226.shtml",
+   "pub": "2026-12-26 19:05",
+   "source": "央视网"
+  },
+  {
+   "title": "“工作不好找？”强身健体找准新动向——三谈警惕所谓“经济寒冬论”流感病毒",
+   "link": "https://news.cctv.com/2026/12/26/ARTIzh58dbav0nCZzVHOv3P7261226.shtml",
+   "pub": "2026-12-26 19:04",
+   "source": "央视网"
+  },
+  {
+   "title": "坚持统筹近中远 一体贯通谋发展",
+   "link": "https://news.cctv.com/2026/12/26/ARTImkoMEjw6UXMEybPsuhEt261226.shtml",
+   "pub": "2026-12-26 19:04",
+   "source": "央视网"
+  },
   {
    "title": "北京警方深入推进平安行动“冬季攻势” 快侦快破侵财类案件",
    "link": "https://news.cctv.com/2026/12/26/ARTIG7SrWulittx8DHnXQrEE261226.shtml",
