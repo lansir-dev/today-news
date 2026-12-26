@@ -1,8 +1,26 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 15:35",
+ "fetched": "2026-12-26 16:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "台湾岛以东海域交通执法和救助演练结束",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755246.shtml",
+   "pub": "2026-12-26 16:01",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "乌尉高速通车一年｜方便群众出行 “新客流+新变化”激活沿线文旅活力",
+   "link": "https://news.cctv.com/2026/12/26/ARTIkPqTaphLRuxqj62V7Rhm261226.shtml",
+   "pub": "2026-12-26 15:46",
+   "source": "央视网"
+  },
+  {
+   "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求",
+   "link": "https://news.cctv.com/2026/12/26/ARTIahvveDmxQDOna8Zyjyc7261226.shtml",
+   "pub": "2026-12-26 15:38",
+   "source": "央视网"
+  },
   {
    "title": "这部老剧，凭什么火了20年",
    "link": "https://www.chinanews.com.cn/cul/2026/12-26/10755235.shtml",
