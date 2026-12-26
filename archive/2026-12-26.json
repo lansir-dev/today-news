@@ -1,19 +1,49 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 14:05",
+ "fetched": "2026-12-26 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "冰雪游持续升温澎湃“冰雪经济”活力 “冷资源”变身“热产业”催生巨大商机",
+   "link": "https://news.cctv.com/2026/12/26/ARTIh3zja8pO6okQbPJCFJt7261226.shtml",
+   "pub": "2026-12-26 14:28",
+   "source": "央视网"
+  },
+  {
+   "title": "安徽铜陵一炼钢厂转炉发生喷爆 致4人死亡",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755211.shtml",
+   "pub": "2026-12-26 14:23",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "日本黄瓜价格飞涨创纪录，行业人士：40年来首见",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755213.shtml",
+   "pub": "2026-12-26 14:13",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "黑河—布拉戈维申斯克浮箱固冰通道客货运输开通",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755207.shtml",
+   "pub": "2026-12-26 14:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "华南地区最长公路隧道建成通车",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755212.shtml",
+   "pub": "2026-12-26 14:12",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "子弹库战国帛书第一卷回归祖国 三卷合璧",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755210.shtml",
+   "pub": "2026-12-26 14:08",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "各地冬捕好“丰”光丰富冬春水产市场供给 产业链升级让农户增收有底气",
    "link": "https://news.cctv.com/2026/12/26/ARTIEthykaBqdHEDv14evqPZ261226.shtml",
    "pub": "2026-12-26 14:01",
    "source": "央视网"
-  },
-  {
-   "title": "安徽铜陵一炼钢厂转炉发生喷爆 致4人死亡",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755204.shtml",
-   "pub": "2026-12-26 13:50",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "多地出台办法 违规徒步者遇险须承担社会救援费用",
