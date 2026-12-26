@@ -1,8 +1,14 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 18:05",
+ "fetched": "2026-12-26 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "北京警方深入推进平安行动“冬季攻势” 快侦快破侵财类案件",
+   "link": "https://news.cctv.com/2026/12/26/ARTIG7SrWulittx8DHnXQrEE261226.shtml",
+   "pub": "2026-12-26 19:00",
+   "source": "央视网"
+  },
   {
    "title": "交通运输部台湾岛以东海域海上交通专项执法圆满结束",
    "link": "https://news.cctv.com/2026/12/26/ARTId6tqK7vjmEVbxeKdPqSc261226.shtml",
