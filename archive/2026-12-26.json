@@ -1,8 +1,50 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 15:05",
+ "fetched": "2026-12-26 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "这部老剧，凭什么火了20年",
+   "link": "https://www.chinanews.com.cn/cul/2026/12-26/10755235.shtml",
+   "pub": "2026-12-26 15:33",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "执大象 天下往",
+   "link": "https://news.cctv.com/2026/12/26/ARTIDdTSh1jfc67fPyI9oeE5261226.shtml",
+   "pub": "2026-12-26 15:33",
+   "source": "央视网"
+  },
+  {
+   "title": "湖南发布优抚医疗优待政策 推“十免十优一赠送”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755231.shtml",
+   "pub": "2026-12-26 15:24",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从“人盯粮”到“数管粮” 多举措织密粮食安全监管网 守牢安全底线",
+   "link": "https://news.cctv.com/2026/12/26/ARTIqikgA3WWzPbZHP1tGqyk261226.shtml",
+   "pub": "2026-12-26 15:24",
+   "source": "央视网"
+  },
+  {
+   "title": "到2030年全国居民健康素养水平力争提升到40%",
+   "link": "https://news.cctv.com/2026/12/26/ARTI1XtE8ZRHpkVkQptEhF9b261226.shtml",
+   "pub": "2026-12-26 15:23",
+   "source": "央视网"
+  },
+  {
+   "title": "习言道｜习近平：“三兴三旺”，这就是人民群众的美好愿望",
+   "link": "https://news.cctv.com/2026/12/26/ARTIx60fK25VakLUvlExPnXy261226.shtml",
+   "pub": "2026-12-26 15:11",
+   "source": "央视网"
+  },
+  {
+   "title": "济滨高铁开通为区域高质量发展注入新动能 一站换乘激活文商旅发展“新引擎”",
+   "link": "https://news.cctv.com/2026/12/26/ARTIqW1H3npKySRNtrCRwQRj261226.shtml",
+   "pub": "2026-12-26 15:07",
+   "source": "央视网"
+  },
   {
    "title": "探寻闽南姜母鸭一方水土里的饮食智慧 “古早味”里添新意让冬日消费焕活力",
    "link": "https://news.cctv.com/2026/12/26/ARTINnDp1psMpaZAUOuLaRh7261226.shtml",
