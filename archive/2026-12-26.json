@@ -1,8 +1,80 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 11:05",
+ "fetched": "2026-12-26 11:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "（年终特稿）一次次太空往返，见证中国航天的开放与突破",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755158.shtml",
+   "pub": "2026-12-26 11:31",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "循着化石痕迹 吉林大学团队解码中国东北的恐龙时代",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755149.shtml",
+   "pub": "2026-12-26 11:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "普京说确保经济稳定是俄政府今年最主要成绩",
+   "link": "https://news.cctv.com/2026/12/26/ARTIFXAd2H5KCQG0uOLtTJa4261226.shtml",
+   "pub": "2026-12-26 11:28",
+   "source": "央视网"
+  },
+  {
+   "title": "30摄氏度 以色列特拉维夫冬季高温刷新百年纪录",
+   "link": "https://news.cctv.com/2026/12/26/ARTIBfKGnW63cZVIJYmj5tmh261226.shtml",
+   "pub": "2026-12-26 11:26",
+   "source": "央视网"
+  },
+  {
+   "title": "【学习贯彻党的二十届五中全会精神】深入基层宣讲 推动全会精神走深走实",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755154.shtml",
+   "pub": "2026-12-26 11:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "南珠高铁玉林北至岑溪东段开通运营",
+   "link": "https://news.cctv.com/2026/12/26/ARTIOA3Is4VhOwpmuaYqCFiq261226.shtml",
+   "pub": "2026-12-26 11:24",
+   "source": "央视网"
+  },
+  {
+   "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
+   "link": "https://news.cctv.com/2026/12/26/ARTIboZ39q2TvuKO0hsk1SSZ261226.shtml",
+   "pub": "2026-12-26 11:15",
+   "source": "央视网"
+  },
+  {
+   "title": "新疆喀什古城小巷“冰滑梯”留住童趣 从浓浓烟火气中透视民生温度",
+   "link": "https://news.cctv.com/2026/12/26/ARTI0RGLB4s63ROrscFLM75r261226.shtml",
+   "pub": "2026-12-26 11:14",
+   "source": "央视网"
+  },
+  {
+   "title": "时政特稿｜2026：历史坐标上的开局之年",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755136.shtml",
+   "pub": "2026-12-26 11:13",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "辛识平：城映山河，读懂自信昂扬的中国",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755139.shtml",
+   "pub": "2026-12-26 11:12",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "推动经济持续向新向优向好发展（稳中求进，做好2027年经济工作）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755142.shtml",
+   "pub": "2026-12-26 11:10",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "青海省海东市政协原一级巡视员赵宁军被查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755140.shtml",
+   "pub": "2026-12-26 11:08",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "财政金融“组合拳”有力有效支持经济向新向优发展 让每一分钱都花在“刀刃”上",
    "link": "https://news.cctv.com/2026/12/26/ARTIjym2djtx0fixSRbfCON3261226.shtml",
@@ -68,12 +140,6 @@
    "link": "https://news.cctv.com/2026/12/26/ARTIUc5JE57ydbLlZOOfc2q0261226.shtml",
    "pub": "2026-12-26 10:33",
    "source": "央视网"
-  },
-  {
-   "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml",
-   "pub": "2026-12-26 10:27",
-   "source": "中国新闻网"
   },
   {
    "title": "云南雨崩景区每日“封顶”迎客 实名预约守住生态与安全",
