@@ -1,8 +1,56 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 12:35",
+ "fetched": "2026-12-26 13:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "托木尔峰下的“护绿人”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755187.shtml",
+   "pub": "2026-12-26 12:50",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "热雪新疆e起来·冰雪丝路向未来丨从功勋矿坑到粉雪赛道——探访团探寻可可托海的传承与新生",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755186.shtml",
+   "pub": "2026-12-26 12:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "日本防卫预算连续第15年创新高 暴露“再军事化”野心",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755183.shtml",
+   "pub": "2026-12-26 12:44",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "第七届“武藏野和平与战争展”举行 日本民间呼吁正视历史",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755181.shtml",
+   "pub": "2026-12-26 12:41",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "寒潮蓝色预警：福建广东等局地降温可达10℃以上",
+   "link": "https://news.cctv.com/2026/12/26/ARTIKiyAjHg8NoB8nTPqY4sL261226.shtml",
+   "pub": "2026-12-26 12:41",
+   "source": "央视网"
+  },
+  {
+   "title": "专访丨军备扩张只会让日本更不安全——访日本上智大学教授中野晃一",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755178.shtml",
+   "pub": "2026-12-26 12:37",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "新华述评｜为世界经济谋增长，中国方案如何作答",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755176.shtml",
+   "pub": "2026-12-26 12:30",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国际锐评丨所谓“贸易失衡”怪不到中国头上",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755177.shtml",
+   "pub": "2026-12-26 12:30",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "习言道｜习近平：共产党就是为老百姓服务的",
    "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755173.shtml",
@@ -10,16 +58,16 @@
    "source": "中国新闻网·国内"
   },
   {
+   "title": "甘肃会宁地震志愿者马永宏的三个不眠之夜",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755168.shtml",
+   "pub": "2026-12-26 12:08",
+   "source": "中国新闻网"
+  },
+  {
    "title": "广西马克思主义学院联盟在桂林交流经典阅读经验",
    "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755166.shtml",
    "pub": "2026-12-26 12:08",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "甘肃会宁地震志愿者马永宏的三个不眠之夜",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755168.shtml",
-   "pub": "2026-12-26 12:08",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "四川：除冰机器人与无人机齐上阵 保障川西电力大动脉安全运行",
@@ -244,6 +292,12 @@
    "source": "央视网"
   },
   {
+   "title": "一条运河改写向海版图 广西从“一片海”走向“全域兴”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755125.shtml",
+   "pub": "2026-12-26 10:28",
+   "source": "中国新闻网"
+  },
+  {
    "title": "云南雨崩景区每日“封顶”迎客 实名预约守住生态与安全",
    "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755124.shtml",
    "pub": "2026-12-26 10:26",
@@ -295,7 +349,7 @@
    "title": "国宝合璧 子弹库战国帛书《四时令》回归祖国",
    "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755120.shtml",
    "pub": "2026-12-26 10:11",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "京冀首条跨省域城市轨道交通线路带来哪些便利？一起走近北京地铁22号线↓",
@@ -374,6 +428,12 @@
    "link": "https://news.cctv.com/2026/12/26/ARTIwSvIEWd5MVeQNWBrHyQE261226.shtml",
    "pub": "2026-12-26 06:08",
    "source": "央视网"
+  },
+  {
+   "title": "金价今年跌超16% 明年或将怎么走？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
+   "pub": "2026-12-26 06:07",
+   "source": "中国新闻网"
   },
   {
    "title": "普京签署总统令征召28.6万人入伍",
