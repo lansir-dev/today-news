@@ -1,8 +1,32 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 21:05",
+ "fetched": "2026-12-26 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "我国成功发射遥感五十六号04-09星",
+   "link": "https://news.cctv.com/2026/12/26/ARTI6yXrkNPePGH6vjo4PFkC261226.shtml",
+   "pub": "2026-12-26 21:32",
+   "source": "央视网"
+  },
+  {
+   "title": "行车安全不容忽视 哪些汽车新规即将落地？",
+   "link": "https://news.cctv.com/2026/12/26/ARTIE0u28mFSoZR9ItRsmsjm261226.shtml",
+   "pub": "2026-12-26 21:25",
+   "source": "央视网"
+  },
+  {
+   "title": "年产6万片晶圆 星钥光子8英寸硅光量产线通线",
+   "link": "https://news.cctv.com/2026/12/26/ARTInb0vdSr3jUCCF2GGilG5261226.shtml",
+   "pub": "2026-12-26 21:11",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜虚假宣传、无证售卖……网售农药乱象调查",
+   "link": "https://news.cctv.com/2026/12/26/ARTImYGH8F1xkHhsDMJPtsIT261226.shtml",
+   "pub": "2026-12-26 21:07",
+   "source": "央视网"
+  },
   {
    "title": "新场景新业态 北方冰雪游持续升温",
    "link": "https://news.cctv.com/2026/12/26/ARTI6kqcBsr7LoGtXrlkPP5n261226.shtml",
