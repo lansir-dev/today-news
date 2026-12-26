@@ -1,8 +1,26 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 19:35",
+ "fetched": "2026-12-26 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "【新思想引领新征程】用心用情守护灾区群众温暖过冬",
+   "link": "https://news.cctv.com/2026/12/26/ARTIKCvpmGJgHZt2sBhuZqYl261226.shtml",
+   "pub": "2026-12-26 19:56",
+   "source": "央视网"
+  },
+  {
+   "title": "守正笃行，做动荡世界的“定盘星”（和音）",
+   "link": "https://news.cctv.com/2026/12/26/ARTIAXF3QqdLXL5nccqmfrWA261226.shtml",
+   "pub": "2026-12-26 19:46",
+   "source": "央视网"
+  },
+  {
+   "title": "国家兴盛 促流失国宝终归来",
+   "link": "https://news.cctv.com/2026/12/26/ARTIPBOZYzf3qnW73PSp2Fbk261226.shtml",
+   "pub": "2026-12-26 19:46",
+   "source": "央视网"
+  },
   {
    "title": "岁末安全生产不容侥幸心态",
    "link": "https://news.cctv.com/2026/12/26/ARTInmCG4mmrASSUoGwrsg9W261226.shtml",
