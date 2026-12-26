@@ -1,8 +1,80 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 16:35",
+ "fetched": "2026-12-26 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "全球媒体聚焦 | 外媒热议：中国正掌握全球机器人竞赛的“钥匙”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755282.shtml",
+   "pub": "2026-12-26 16:59",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“寻声贵阳” 首场音乐会在观山湖公园唱响",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755272.shtml",
+   "pub": "2026-12-26 16:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "特写：岭南英歌舞敲响郑州城市更新街区",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755277.shtml",
+   "pub": "2026-12-26 16:56",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "陕西：烟火搭台消费唱戏 县域探索文商旅融合发展新路径",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755271.shtml",
+   "pub": "2026-12-26 16:56",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "重庆铜梁成立“银龙艺术团” 银发舞龙人接棒非遗传承",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755276.shtml",
+   "pub": "2026-12-26 16:55",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "唠“科”话｜滑雪季到来，如何做到“正确摔”？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755281.shtml",
+   "pub": "2026-12-26 16:54",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "太行山下有间爱心厨房 邯郸涉县小伙以烟火报恩情",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755274.shtml",
+   "pub": "2026-12-26 16:49",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "广西召开人工智能赋能教师发展现场会 启动全覆盖培训",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755232.shtml",
+   "pub": "2026-12-26 16:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "12月28日木星合月，肉眼可见的岁末浪漫",
+   "link": "https://news.cctv.com/2026/12/26/ARTI9MFyGkbJPQeolXODMMxT261226.shtml",
+   "pub": "2026-12-26 16:45",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁地震灾区：烟火升腾 生活有序",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755269.shtml",
+   "pub": "2026-12-26 16:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "各地各部门出台多项关爱举措 保障困难群众温暖过节",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755266.shtml",
+   "pub": "2026-12-26 16:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "（年终特稿）中国汽车驶向“全球化2.0”",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755251.shtml",
+   "pub": "2026-12-26 16:28",
+   "source": "中国新闻网"
+  },
   {
    "title": "万家灯火里的幸福新篇（大国小家这一年）",
    "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755262.shtml",
@@ -226,6 +298,12 @@
    "source": "中国新闻网·社会"
   },
   {
+   "title": "2026年我国人形机器人出货量占全球九成以上",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755202.shtml",
+   "pub": "2026-12-26 13:42",
+   "source": "中国新闻网"
+  },
+  {
    "title": "流失海外80载 “国之瑰宝”子弹库帛书第一卷回归祖国",
    "link": "https://news.cctv.com/2026/12/26/ARTI1WLv8FEjJvofdEiE9cPE261226.shtml",
    "pub": "2026-12-26 13:34",
@@ -298,18 +376,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "托木尔峰下的“护绿人”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755187.shtml",
-   "pub": "2026-12-26 12:50",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "热雪新疆e起来·冰雪丝路向未来丨从功勋矿坑到粉雪赛道——探访团探寻可可托海的传承与新生",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755186.shtml",
-   "pub": "2026-12-26 12:48",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "日本防卫预算连续第15年创新高 暴露“再军事化”野心",
    "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755183.shtml",
    "pub": "2026-12-26 12:44",
@@ -356,12 +422,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755166.shtml",
    "pub": "2026-12-26 12:08",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "四川：除冰机器人与无人机齐上阵 保障川西电力大动脉安全运行",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755157.shtml",
-   "pub": "2026-12-26 12:06",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "护航群众“供暖季+元旦+春节”温暖过冬 相关部门部署供暖锅炉安全保障工作",
@@ -412,12 +472,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "各地展开2027年春季征兵工作 一文带你了解应征入伍流程清单",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755163.shtml",
-   "pub": "2026-12-26 11:45",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "年终报道｜2026年这些纪录被刷新",
    "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755146.shtml",
    "pub": "2026-12-26 11:38",
@@ -440,12 +494,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-26/10755158.shtml",
    "pub": "2026-12-26 11:31",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "循着化石痕迹 吉林大学团队解码中国东北的恐龙时代",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755149.shtml",
-   "pub": "2026-12-26 11:30",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "普京说确保经济稳定是俄政府今年最主要成绩",
