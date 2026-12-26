@@ -1,8 +1,14 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 21:35",
+ "fetched": "2026-12-26 23:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "北京与河北，首次通地铁",
+   "link": "https://news.cctv.com/2026/12/26/ARTIefnp4cOYo3hZ7iXbAPY3261226.shtml",
+   "pub": "2026-12-26 22:49",
+   "source": "央视网"
+  },
   {
    "title": "我国成功发射遥感五十六号04-09星",
    "link": "https://news.cctv.com/2026/12/26/ARTI6yXrkNPePGH6vjo4PFkC261226.shtml",
