@@ -1,8 +1,26 @@
 {
  "day": "2026-12-27",
- "fetched": "2026-12-27 19:05",
+ "fetched": "2026-12-27 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "跨年冷空气来袭 新疆西藏等局地有暴雪灾害风险",
+   "link": "https://news.cctv.com/2026/12/27/ARTIIhMP0zDdE5GIPuHLmt24261227.shtml",
+   "pub": "2026-12-27 19:17",
+   "source": "央视网"
+  },
+  {
+   "title": "大风蓝色预警：内蒙古河北等8省区部分地区阵风可达7至9级",
+   "link": "https://news.cctv.com/2026/12/27/ARTIK8gU8PtWiBtoFFM6el1J261227.shtml",
+   "pub": "2026-12-27 19:12",
+   "source": "央视网"
+  },
+  {
+   "title": "“通学专线”破解学生接送难题 实实在在用心守护学生出行安全",
+   "link": "https://news.cctv.com/2026/12/27/ARTIQBSprVmLoOgYw9lXcrHS261227.shtml",
+   "pub": "2026-12-27 19:10",
+   "source": "央视网"
+  },
   {
    "title": "多所高校向师生发放词元引发关注 词元在高校里能发挥什么作用？一起了解↓",
    "link": "https://news.cctv.com/2026/12/27/ARTIxv4ypP6GiF5140Me4xgU261227.shtml",
