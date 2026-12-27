@@ -1,8 +1,14 @@
 {
  "day": "2026-12-27",
- "fetched": "2026-12-27 22:05",
+ "fetched": "2026-12-27 22:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "上海警方通报“16岁女生持刀伤人”",
+   "link": "https://news.cctv.com/2026/12/27/ARTIitpGexHdcDuDD4kqS3TF261227.shtml",
+   "pub": "2026-12-27 22:27",
+   "source": "央视网"
+  },
   {
    "title": "总台报道有反馈丨海南省严查海口市南北通物流园违规生产弄虚作假问题",
    "link": "https://news.cctv.com/2026/12/27/ARTI5NYZ5pXLs2bSdSb2gmJH261227.shtml",
