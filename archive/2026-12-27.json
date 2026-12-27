@@ -1,8 +1,32 @@
 {
  "day": "2026-12-27",
- "fetched": "2026-12-27 12:05",
+ "fetched": "2026-12-27 12:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "从1至11月规上工业企业利润同比增长14.8%透视中国经济的“稳”与“进”",
+   "link": "https://news.cctv.com/2026/12/27/ARTIuACmf4Q9NYJxhtAvwA47261227.shtml",
+   "pub": "2026-12-27 12:29",
+   "source": "央视网"
+  },
+  {
+   "title": "瞭望·治国理政纪事｜保护和利用好历史文化街区",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-27/10755475.shtml",
+   "pub": "2026-12-27 12:13",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "一箭12星！我国商业航天创新升级 形成面向全球用户提供通信服务能力",
+   "link": "https://news.cctv.com/2026/12/27/ARTI7j7l2YfxBHEEJvaWK2vJ261227.shtml",
+   "pub": "2026-12-27 12:11",
+   "source": "央视网"
+  },
+  {
+   "title": "湖北足协就伪造赛事公文报案",
+   "link": "https://news.cctv.com/2026/12/27/ARTIT77WrXDA6JBV0cdODwjN261227.shtml",
+   "pub": "2026-12-27 12:10",
+   "source": "央视网"
+  },
   {
    "title": "“收750元餐费月底清零”，陕西华山技师学院通报",
    "link": "https://news.cctv.com/2026/12/27/ARTIFxd2FUlhRdmIr6zb9rTj261227.shtml",
@@ -19,7 +43,7 @@
    "title": "低温寒潮下，文旅演艺一线从业者健康保障引关注",
    "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755514.shtml",
    "pub": "2026-12-27 11:55",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "首都花园城市建设3年：一座城市的花园，如何长进普通人的生活",
@@ -37,7 +61,7 @@
    "title": "我国海洋垃圾污染态势得到有效遏制 重点海湾清洁程度稳中向好",
    "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755512.shtml",
    "pub": "2026-12-27 11:49",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "（八闽千姿）从庙檐到航站楼：厦门高崎机场的城市记忆",
