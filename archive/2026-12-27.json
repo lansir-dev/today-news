@@ -1,8 +1,26 @@
 {
  "day": "2026-12-27",
- "fetched": "2026-12-27 21:35",
+ "fetched": "2026-12-27 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "总台报道有反馈丨海南省严查海口市南北通物流园违规生产弄虚作假问题",
+   "link": "https://news.cctv.com/2026/12/27/ARTI5NYZ5pXLs2bSdSb2gmJH261227.shtml",
+   "pub": "2026-12-27 22:01",
+   "source": "央视网"
+  },
+  {
+   "title": "研究发现海龟可将体内微塑料传递给后代",
+   "link": "https://news.cctv.com/2026/12/27/ARTIf0JaFCSF06BdK0l7PyVE261227.shtml",
+   "pub": "2026-12-27 21:37",
+   "source": "央视网"
+  },
+  {
+   "title": "“在很久以前” 战国人讲的是宇宙开机",
+   "link": "https://news.cctv.com/2026/12/27/ARTIigNUvBBa6zZPPqr8kB8R261227.shtml",
+   "pub": "2026-12-27 21:33",
+   "source": "央视网"
+  },
   {
    "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
    "link": "https://news.cctv.com/2026/12/27/ARTI0Knf1SKYuhFrTwYnc5Do261227.shtml",
