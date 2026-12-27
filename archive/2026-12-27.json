@@ -1,8 +1,32 @@
 {
  "day": "2026-12-27",
- "fetched": "2026-12-27 18:05",
+ "fetched": "2026-12-27 18:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "美食文旅节目《寻味山海》在苏州、无锡、南通三城觅奇鲜",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755624.shtml",
+   "pub": "2026-12-27 18:11",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "全国多所高校学子广州比拼AIGC与计算传播创新创意",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755618.shtml",
+   "pub": "2026-12-27 18:07",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "传统文化如何“创生”？第十三届时代记忆大会研讨非遗传承新路",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755615.shtml",
+   "pub": "2026-12-27 18:07",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2026年黑龙江“冷水鱼·冬捕季”启幕",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755614.shtml",
+   "pub": "2026-12-27 18:06",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "全国妇联联动各地开展娘家人暖“新”行动 惠及妇女群众1000多万人次",
    "link": "https://news.cctv.com/2026/12/27/ARTIZfA3XcbWwMwLFOxJbszb261227.shtml",
@@ -127,13 +151,13 @@
    "title": "菲律宾西达沃省附近海域发生5.5级地震",
    "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755568.shtml",
    "pub": "2026-12-27 15:47",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "黎巴嫩真主党支持者封路示威致贝鲁特机场暂时停航",
    "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755567.shtml",
    "pub": "2026-12-27 15:47",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "伊朗总统：虽面临敌人多重施压 但仍确保各项物资供应",
@@ -415,7 +439,7 @@
    "title": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
    "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml",
    "pub": "2026-12-27 11:35",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "安徽岳西：流水养鱼 渔茶相融",
@@ -454,28 +478,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "第八批中国援巴巴多斯医疗队收获当地广泛赞誉——“最可靠的白衣卫士”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755500.shtml",
-   "pub": "2026-12-27 11:05",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "“中文热”打开了解中国新窗口",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755499.shtml",
-   "pub": "2026-12-27 11:04",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "大批日本民众集会批评自卫队乱象 反对扩军修宪",
    "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755498.shtml",
    "pub": "2026-12-27 11:03",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "从本土叙事到跨国对话 妈祖文化加快走向世界",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755497.shtml",
-   "pub": "2026-12-27 11:02",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "新华述评｜为世界经济谋增长，中国方案如何作答",
