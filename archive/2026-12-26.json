@@ -1,18 +1,24 @@
 {
  "day": "2026-12-26",
- "fetched": "2026-12-26 23:05",
+ "fetched": "2026-12-27 11:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "元旦假期怎么玩？消费趋势、热门目的地一次看懂",
+   "link": "https://news.cctv.com/2026/12/26/ARTI80V5t2HM8RZsEDAFqPZ1261226.shtml",
+   "pub": "2026-12-26 23:25",
+   "source": "央视网"
+  },
+  {
+   "title": "换个分类就能绕开国标？揭开“作业糖”的隐藏陷阱",
+   "link": "https://news.cctv.com/2026/12/26/ARTIhhIGR2vepu50zcYtaHwI261226.shtml",
+   "pub": "2026-12-26 23:08",
+   "source": "央视网"
+  },
   {
    "title": "北京与河北，首次通地铁",
    "link": "https://news.cctv.com/2026/12/26/ARTIefnp4cOYo3hZ7iXbAPY3261226.shtml",
    "pub": "2026-12-26 22:49",
-   "source": "央视网"
-  },
-  {
-   "title": "我国成功发射遥感五十六号04-09星",
-   "link": "https://news.cctv.com/2026/12/26/ARTI6yXrkNPePGH6vjo4PFkC261226.shtml",
-   "pub": "2026-12-26 21:32",
    "source": "央视网"
   },
   {
