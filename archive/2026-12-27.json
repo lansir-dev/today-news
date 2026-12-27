@@ -1,8 +1,80 @@
 {
  "day": "2026-12-27",
- "fetched": "2026-12-27 18:35",
- "note": "今日抓取",
+ "fetched": "2026-12-27 19:05",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "多所高校向师生发放词元引发关注 词元在高校里能发挥什么作用？一起了解↓",
+   "link": "https://news.cctv.com/2026/12/27/ARTIxv4ypP6GiF5140Me4xgU261227.shtml",
+   "pub": "2026-12-27 19:00",
+   "source": "央视网"
+  },
+  {
+   "title": "一张泛黄卡纸和一沓老照片——写在中国援纳医疗队派遣30周年之际",
+   "link": "https://news.cctv.com/2026/12/27/ARTIkTS1yKmGA4bNIsB7shFB261227.shtml",
+   "pub": "2026-12-27 18:57",
+   "source": "央视网"
+  },
+  {
+   "title": "为健康中国建设贡献中医力量",
+   "link": "https://news.cctv.com/2026/12/27/ARTIYjWVFBO0ioSEJXDoVV1r261227.shtml",
+   "pub": "2026-12-27 18:47",
+   "source": "央视网"
+  },
+  {
+   "title": "化解“登记难” 安居又安心（贯彻五中全会精神一线见闻）",
+   "link": "https://news.cctv.com/2026/12/27/ARTIOBDvsKZCCKpVP8xRZzxF261227.shtml",
+   "pub": "2026-12-27 18:47",
+   "source": "央视网"
+  },
+  {
+   "title": "烟火不息 温情常在——甘肃会宁震区安置点生活有序恢复",
+   "link": "https://news.cctv.com/2026/12/27/ARTIkQmsh4BoFp3ojlxnF8U7261227.shtml",
+   "pub": "2026-12-27 18:44",
+   "source": "央视网"
+  },
+  {
+   "title": "一条地铁连京冀，通勤线也是发展线",
+   "link": "https://news.cctv.com/2026/12/27/ARTIHObmZGP7xQUHhx5RslED261227.shtml",
+   "pub": "2026-12-27 18:44",
+   "source": "央视网"
+  },
+  {
+   "title": "京沪高铁一站直达、车次编码改革‌ 明天起铁路出行有变化",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755635.shtml",
+   "pub": "2026-12-27 18:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "年宵花姹紫嫣红走俏市场 一抹抹“新年红”装点千家万户带动节前消费热潮",
+   "link": "https://news.cctv.com/2026/12/27/ARTIWGDA0IhkEeiiXSikTq9m261227.shtml",
+   "pub": "2026-12-27 18:43",
+   "source": "央视网"
+  },
+  {
+   "title": "习言道｜领导干部要时时处处抵住“围猎”和侵蚀",
+   "link": "https://news.cctv.com/2026/12/27/ARTIuj2wchBMo1fP1L3OSqro261226.shtml",
+   "pub": "2026-12-27 18:37",
+   "source": "央视网"
+  },
+  {
+   "title": "黄河流凌 河务部门加密巡查频次 确保滩区人民生产安全和工程安全",
+   "link": "https://news.cctv.com/2026/12/27/ARTI0SlUKcDD7HK1KSntSvvA261226.shtml",
+   "pub": "2026-12-27 18:37",
+   "source": "央视网"
+  },
+  {
+   "title": "市场监管总局部署冬季供暖锅炉安全保供工作",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755627.shtml",
+   "pub": "2026-12-27 18:36",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "第三届首都安全治理论坛在北京召开",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-27/10755628.shtml",
+   "pub": "2026-12-27 18:34",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "美食文旅节目《寻味山海》在苏州、无锡、南通三城觅奇鲜",
    "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755624.shtml",
@@ -94,21 +166,9 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "烟火不息 温情常在——甘肃会宁震区安置点生活有序恢复",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755592.shtml",
-   "pub": "2026-12-27 16:29",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "2026 不容易 了不起丨换个方向试试 学出新路",
    "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755591.shtml",
    "pub": "2026-12-27 16:27",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "一条地铁连京冀，通勤线也是发展线",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755589.shtml",
-   "pub": "2026-12-27 16:25",
    "source": "中国新闻网·社会"
   },
   {
@@ -214,16 +274,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "多地积极应对寒潮保通保畅保民生 各地气温将陆续止跌回升",
-   "link": "https://news.cctv.com/2026/12/27/ARTInJu5FJ3A8nX74RV42f0q261227.shtml",
-   "pub": "2026-12-27 14:18",
-   "source": "央视网"
-  },
-  {
    "title": "宁夏泾源：以雪为媒聚人气 冰雪嘉年华点燃冬日狂欢",
    "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755558.shtml",
    "pub": "2026-12-27 14:18",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "多地积极应对寒潮保通保畅保民生 各地气温将陆续止跌回升",
+   "link": "https://news.cctv.com/2026/12/27/ARTInJu5FJ3A8nX74RV42f0q261227.shtml",
+   "pub": "2026-12-27 14:18",
+   "source": "央视网"
   },
   {
    "title": "一个傈僳族家庭，一部怒江大峡谷减贫史",
@@ -340,16 +400,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击",
-   "link": "https://news.cctv.com/2026/12/27/ARTIuAZLPULwzTQdjANfiTEI261227.shtml",
-   "pub": "2026-12-27 12:35",
-   "source": "央视网"
-  },
-  {
    "title": "寒风难抑“追箭”热 游客山东海阳近海见证“一箭十二星”",
    "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755522.shtml",
    "pub": "2026-12-27 12:35",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击",
+   "link": "https://news.cctv.com/2026/12/27/ARTIuAZLPULwzTQdjANfiTEI261227.shtml",
+   "pub": "2026-12-27 12:35",
+   "source": "央视网"
   },
   {
    "title": "从1至11月规上工业企业利润同比增长14.8%透视中国经济的“稳”与“进”",
@@ -406,18 +466,6 @@
    "source": "央视网"
   },
   {
-   "title": "我国海洋垃圾污染态势得到有效遏制 重点海湾清洁程度稳中向好",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755512.shtml",
-   "pub": "2026-12-27 11:49",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "（八闽千姿）从庙檐到航站楼：厦门高崎机场的城市记忆",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755510.shtml",
-   "pub": "2026-12-27 11:45",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "海上一箭12星 中国成功发射吉利星座07组卫星",
    "link": "https://www.chinanews.com.cn/gn/2026/12-27/10755511.shtml",
    "pub": "2026-12-27 11:44",
@@ -430,16 +478,16 @@
    "source": "央视网"
   },
   {
-   "title": "吉林长白山点亮雪雕版“云顶天宫”",
-   "link": "https://photo.cctv.com/2026/12/27/PHOAlJwuW8aVhelBJR0IRv6Y261227.shtml",
-   "pub": "2026-12-27 11:35",
-   "source": "央视网"
-  },
-  {
    "title": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
    "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml",
    "pub": "2026-12-27 11:35",
    "source": "中国新闻网"
+  },
+  {
+   "title": "吉林长白山点亮雪雕版“云顶天宫”",
+   "link": "https://photo.cctv.com/2026/12/27/PHOAlJwuW8aVhelBJR0IRv6Y261227.shtml",
+   "pub": "2026-12-27 11:35",
+   "source": "央视网"
   },
   {
    "title": "安徽岳西：流水养鱼 渔茶相融",
@@ -604,16 +652,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "医保药品目录“上新”将给患者带来什么？",
-   "link": "https://news.cctv.com/2026/12/27/ARTIu8np59NC1tSYBHgvyfbo261227.shtml",
-   "pub": "2026-12-27 08:54",
-   "source": "央视网"
-  },
-  {
    "title": "防寒“三件套”为动车组披上专属“防护铠甲”",
    "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755438.shtml",
    "pub": "2026-12-27 08:54",
    "source": "中国新闻网"
+  },
+  {
+   "title": "医保药品目录“上新”将给患者带来什么？",
+   "link": "https://news.cctv.com/2026/12/27/ARTIu8np59NC1tSYBHgvyfbo261227.shtml",
+   "pub": "2026-12-27 08:54",
+   "source": "央视网"
   },
   {
    "title": "博主万字帖文造谣上市公司 “AI生成”能否成免责理由",
@@ -706,16 +754,16 @@
    "source": "央视网"
   },
   {
-   "title": "新闻周刊丨“语文、数学，哪个老师占我的体育课我都不给”",
-   "link": "https://news.cctv.com/2026/12/27/ARTIu1dAc0d2wCBVhbhgebCd261227.shtml",
-   "pub": "2026-12-27 06:22",
-   "source": "央视网"
-  },
-  {
    "title": "新版医保药品目录明年1月1日实施 将给患者带来什么",
    "link": "https://www.chinanews.com.cn/jk/2026/12-27/10755433.shtml",
    "pub": "2026-12-27 06:22",
    "source": "中国新闻网"
+  },
+  {
+   "title": "新闻周刊丨“语文、数学，哪个老师占我的体育课我都不给”",
+   "link": "https://news.cctv.com/2026/12/27/ARTIu1dAc0d2wCBVhbhgebCd261227.shtml",
+   "pub": "2026-12-27 06:22",
+   "source": "央视网"
   },
   {
    "title": "以色列总理否认计划从叙利亚缓冲区撤军",
