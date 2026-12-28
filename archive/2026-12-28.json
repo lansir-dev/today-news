@@ -1,8 +1,56 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 21:05",
+ "fetched": "2026-12-28 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "这一年，外媒眼中的中国",
+   "link": "https://news.cctv.com/2026/12/28/ARTIXcabig1iyVpwzpQaFTMK261228.shtml",
+   "pub": "2026-12-28 21:15",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜从实验室到生产线 中国科技创新跑出加速度",
+   "link": "https://news.cctv.com/2026/12/28/ARTIfqcgvCEZhkH5l1EGUCiQ261228.shtml",
+   "pub": "2026-12-28 21:14",
+   "source": "央视网"
+  },
+  {
+   "title": "这一年，我们村有哪些新变化（干部状态新观察）",
+   "link": "https://news.cctv.com/2026/12/28/ARTIn2zcIWxQ8YNMX3sHnapC261228.shtml",
+   "pub": "2026-12-28 21:13",
+   "source": "央视网"
+  },
+  {
+   "title": "安徽创新发展四记",
+   "link": "https://news.cctv.com/2026/12/28/ARTIofclU9H0RQMYGwFi5HwJ261228.shtml",
+   "pub": "2026-12-28 21:12",
+   "source": "央视网"
+  },
+  {
+   "title": "澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景”",
+   "link": "https://news.cctv.com/2026/12/28/ARTI3oemhhunNgoJkZUsS2u7261228.shtml",
+   "pub": "2026-12-28 21:10",
+   "source": "央视网"
+  },
+  {
+   "title": "相向而行，读懂世界眼中的中国（望海楼）",
+   "link": "https://news.cctv.com/2026/12/28/ARTIfhlxr2yTrUo043zWJmex261228.shtml",
+   "pub": "2026-12-28 21:08",
+   "source": "央视网"
+  },
+  {
+   "title": "2026，世界这样好评中国",
+   "link": "https://news.cctv.com/2026/12/28/ARTIwRdK1h2neExnfyZEsboY261228.shtml",
+   "pub": "2026-12-28 21:07",
+   "source": "央视网"
+  },
+  {
+   "title": "接住“China Haul”入境消费流量（览胜观潮）",
+   "link": "https://news.cctv.com/2026/12/28/ARTIJSnUlMwPZoXCvoOeY4wK261228.shtml",
+   "pub": "2026-12-28 21:04",
+   "source": "央视网"
+  },
   {
    "title": "微光汇聚 情暖会宁——志愿者倾情服务抗震救灾一线",
    "link": "https://news.cctv.com/2026/12/28/ARTIBdoF2zQ28ThnV1owfHxH261228.shtml",
