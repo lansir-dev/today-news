@@ -1,8 +1,32 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 20:05",
+ "fetched": "2026-12-28 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "全国铁路实行新的列车运行图",
+   "link": "https://news.cctv.com/2026/12/28/ARTIpnhcnlz6YAuR2TrC0LQg261228.shtml",
+   "pub": "2026-12-28 20:23",
+   "source": "央视网"
+  },
+  {
+   "title": "中央广播电视总台发布2026国内十大新闻 国际十大新闻",
+   "link": "https://news.cctv.com/2026/12/28/ARTIW6S3H5FEEC42j8tiqOiX261228.shtml",
+   "pub": "2026-12-28 20:22",
+   "source": "央视网"
+  },
+  {
+   "title": "【学习贯彻党的二十届五中全会精神】丰富宣讲形式 推动全会精神落地生根",
+   "link": "https://news.cctv.com/2026/12/28/ARTIekVqImW0QoMU9aLDhhdF261228.shtml",
+   "pub": "2026-12-28 20:22",
+   "source": "央视网"
+  },
+  {
+   "title": "中央广播电视总台发布2026国内、国际十大财经新闻",
+   "link": "https://news.cctv.com/2026/12/28/ARTIX9GkibySaswVnd0H1PHP261228.shtml",
+   "pub": "2026-12-28 20:09",
+   "source": "央视网"
+  },
   {
    "title": "【我们的2026】在新的长征路上奋力创造新的辉煌",
    "link": "https://news.cctv.com/2026/12/28/ARTIRPo1ECAZqYDk8Re2BKGg261228.shtml",
