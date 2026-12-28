@@ -1,8 +1,74 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 11:05",
+ "fetched": "2026-12-28 11:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "习言道｜习近平：既防止“新官不理旧账”，也防止“三把火”乱烧",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755848.shtml",
+   "pub": "2026-12-28 11:26",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "转向“研发能力输出” 我国创新药对外授权规模再创新高",
+   "link": "https://news.cctv.com/2026/12/28/ARTIYCsoJEEj6hpTYrw1nVh3261228.shtml",
+   "pub": "2026-12-28 11:15",
+   "source": "央视网"
+  },
+  {
+   "title": "《机动车号牌自动识别系统》国家标准发布 明年6月1日起实施",
+   "link": "https://news.cctv.com/2026/12/28/ARTIVV9H1BvqrYve5myrPi6n261228.shtml",
+   "pub": "2026-12-28 11:13",
+   "source": "央视网"
+  },
+  {
+   "title": "山为底色 共生为答——武夷山国家公园设立五周年观察",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755856.shtml",
+   "pub": "2026-12-28 11:12",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新版家用清洁机器人性能测试国家标准发布",
+   "link": "https://news.cctv.com/2026/12/28/ARTIZ07z5WnkbAk0dOv4KmW3261228.shtml",
+   "pub": "2026-12-28 11:10",
+   "source": "央视网"
+  },
+  {
+   "title": "地下管网织密民生脉 长春把“暖意”送到百姓家",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755854.shtml",
+   "pub": "2026-12-28 11:09",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "抵御寒潮 多地加力保障电煤天然气供应",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755847.shtml",
+   "pub": "2026-12-28 11:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "会宁地震灾区：医疗服务进板房",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755840.shtml",
+   "pub": "2026-12-28 11:07",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "【新思想引领新征程】服务贸易提质向优 开放活力加速释放",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755778.shtml",
+   "pub": "2026-12-28 11:06",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "执大象 天下往",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755770.shtml",
+   "pub": "2026-12-28 11:06",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新增52个城市（地区） 我国公民出入境证件“全程网办”政策实施范围扩大",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755809.shtml",
+   "pub": "2026-12-28 11:05",
+   "source": "中国新闻网"
+  },
   {
    "title": "中国拟立产业工人队伍建设法 畅通产业工人发展通道",
    "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755850.shtml",
@@ -103,13 +169,13 @@
    "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪",
    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755817.shtml",
    "pub": "2026-12-28 10:40",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "苏丹指控埃塞俄比亚实施“侵略” 召回驻埃塞大使",
    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755755.shtml",
    "pub": "2026-12-28 10:39",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "上海交大校友赴昆寻访“滇批”里的工业抗战记忆",
@@ -373,7 +439,7 @@
    "title": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755747.shtml",
    "pub": "2026-12-28 08:49",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "中东部气温回升昼夜温差加大 新疆西藏等地警惕较强降雪",
@@ -385,7 +451,7 @@
    "title": "未来三天全国大部天气晴好 31日起寒潮影响中东部大部",
    "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755738.shtml",
    "pub": "2026-12-28 08:21",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "少年志｜了不起的甲骨文",
