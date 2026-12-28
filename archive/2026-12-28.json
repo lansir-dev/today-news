@@ -1,8 +1,26 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 19:35",
+ "fetched": "2026-12-28 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "【我们的2026】在新的长征路上奋力创造新的辉煌",
+   "link": "https://news.cctv.com/2026/12/28/ARTIRPo1ECAZqYDk8Re2BKGg261228.shtml",
+   "pub": "2026-12-28 19:52",
+   "source": "央视网"
+  },
+  {
+   "title": "外交部提醒中国公民近期暂勿前往古巴",
+   "link": "https://news.cctv.com/2026/12/28/ARTIcgU293konysrpyiBElJi261228.shtml",
+   "pub": "2026-12-28 19:39",
+   "source": "央视网"
+  },
+  {
+   "title": "美国对古巴发动打击 外交部：强烈谴责",
+   "link": "https://news.cctv.com/2026/12/28/ARTIdXfbT1yPpdZGNrFKarA7261228.shtml",
+   "pub": "2026-12-28 19:36",
+   "source": "央视网"
+  },
   {
    "title": "湖北孝感大悟县多名男孩广场上骑车撞击老人并脚踹？官方通报",
    "link": "https://news.cctv.com/2026/12/28/ARTI9q6ZIKugVY8lNp2BQlZe261228.shtml",
