@@ -1,8 +1,14 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 17:05",
+ "fetched": "2026-12-28 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "楼梯间岂能变储物间！多地消防部门集中整治楼道堆物",
+   "link": "https://news.cctv.com/2026/12/28/ARTIoSOYk8PUrNVnyj6hU2V3261228.shtml",
+   "pub": "2026-12-28 17:05",
+   "source": "央视网"
+  },
   {
    "title": "11月全国查处违反中央八项规定精神问题43332起",
    "link": "https://news.cctv.com/2026/12/28/ARTIXW67YOjCGdrZe6WOaf1d261228.shtml",
