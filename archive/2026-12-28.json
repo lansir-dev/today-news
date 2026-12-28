@@ -1,8 +1,14 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 21:35",
+ "fetched": "2026-12-28 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "美国航空取消24个往返古巴航班",
+   "link": "https://news.cctv.com/2026/12/28/ARTIVHZAem39wsWggEUWKj5X261228.shtml",
+   "pub": "2026-12-28 22:00",
+   "source": "央视网"
+  },
   {
    "title": "这一年，外媒眼中的中国",
    "link": "https://news.cctv.com/2026/12/28/ARTIXcabig1iyVpwzpQaFTMK261228.shtml",
