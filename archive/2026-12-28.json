@@ -1,8 +1,26 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 18:05",
+ "fetched": "2026-12-28 18:34",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国人权研究会发布《中国人权事业发展报告（2026）》",
+   "link": "https://news.cctv.com/2026/12/28/ARTIwIli4qDa219MXLHPGiUO261228.shtml",
+   "pub": "2026-12-28 18:30",
+   "source": "央视网"
+  },
+  {
+   "title": "中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》",
+   "link": "https://news.cctv.com/2026/12/28/ARTIHmSH70lCROaIMwu9Hoqe261228.shtml",
+   "pub": "2026-12-28 18:26",
+   "source": "央视网"
+  },
+  {
+   "title": "五年累计使用外资超3000亿美元 长三角开放格局稳步拓展",
+   "link": "https://news.cctv.com/2026/12/28/ARTICPk8Tt1ZfpwPiajrpBzw261228.shtml",
+   "pub": "2026-12-28 18:17",
+   "source": "央视网"
+  },
   {
    "title": "古巴外长：美国寻找借口对古巴发动攻击 背后或是佛罗里达州少数政客的野心",
    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756132.shtml",
