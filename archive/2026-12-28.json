@@ -1,8 +1,26 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 18:34",
+ "fetched": "2026-12-28 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "西藏那曲市巴青县发生3.7级地震 震源深度10千米",
+   "link": "https://news.cctv.com/2026/12/28/ARTIe7E22QSL8oU7jQstOqnP261228.shtml",
+   "pub": "2026-12-28 19:01",
+   "source": "央视网"
+  },
+  {
+   "title": "四川省巴中市人大常委会原党组副书记李本勇被“双开”",
+   "link": "https://news.cctv.com/2026/12/28/ARTITA82sTFajkBolCjTI2Hj261228.shtml",
+   "pub": "2026-12-28 18:59",
+   "source": "央视网"
+  },
+  {
+   "title": "明年起我国将调整部分商品关税税率税目",
+   "link": "https://news.cctv.com/2026/12/28/ARTIDoEG68Y0eamuUJIYovmd261228.shtml",
+   "pub": "2026-12-28 18:59",
+   "source": "央视网"
+  },
   {
    "title": "中国人权研究会发布《中国人权事业发展报告（2026）》",
    "link": "https://news.cctv.com/2026/12/28/ARTIwIli4qDa219MXLHPGiUO261228.shtml",
