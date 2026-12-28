@@ -1,8 +1,26 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 22:05",
+ "fetched": "2026-12-28 22:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "古巴否认与美国进行任何谈判",
+   "link": "https://news.cctv.com/2026/12/28/ARTIQszyeQQxbP0kKhU1FsLf261228.shtml",
+   "pub": "2026-12-28 22:26",
+   "source": "央视网"
+  },
+  {
+   "title": "古巴外长称美国外交人员必须立即撤离古巴",
+   "link": "https://news.cctv.com/2026/12/28/ARTIz2TCF3KpqA3H7hgBAtED261228.shtml",
+   "pub": "2026-12-28 22:16",
+   "source": "央视网"
+  },
+  {
+   "title": "古巴宣布与美国断交",
+   "link": "https://news.cctv.com/2026/12/28/ARTIgYA6quRAKJiiOroOWNVE261228.shtml",
+   "pub": "2026-12-28 22:08",
+   "source": "央视网"
+  },
   {
    "title": "美国航空取消24个往返古巴航班",
    "link": "https://news.cctv.com/2026/12/28/ARTIVHZAem39wsWggEUWKj5X261228.shtml",
