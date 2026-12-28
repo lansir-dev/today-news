@@ -1,8 +1,26 @@
 {
  "day": "2026-12-27",
- "fetched": "2026-12-27 22:35",
+ "fetched": "2026-12-28 10:08",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "总台报道有反馈丨湖南平江成立联合调查组 整改酒厂废水肆意外排问题",
+   "link": "https://news.cctv.com/2026/12/27/ARTIkURrUSw7puX86U4c7zft261227.shtml",
+   "pub": "2026-12-27 23:19",
+   "source": "央视网"
+  },
+  {
+   "title": "楼道堆物屡禁不止 该如何治理？",
+   "link": "https://news.cctv.com/2026/12/27/ARTIpILexgKlmjSBvb3miuu4261227.shtml",
+   "pub": "2026-12-27 23:12",
+   "source": "央视网"
+  },
+  {
+   "title": "内蒙古自治区党委老干部局原局长，自治区党委组织部原副部长（兼）辛晓瑞被开除党籍和公职",
+   "link": "https://news.cctv.com/2026/12/27/ARTIQ4AWrcRV0bZedtZmgVye261227.shtml",
+   "pub": "2026-12-27 23:00",
+   "source": "央视网"
+  },
   {
    "title": "上海警方通报“16岁女生持刀伤人”",
    "link": "https://news.cctv.com/2026/12/27/ARTIitpGexHdcDuDD4kqS3TF261227.shtml",
