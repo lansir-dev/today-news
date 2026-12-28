@@ -1,13 +1,169 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 17:35",
+ "fetched": "2026-12-28 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "古巴外长：美国寻找借口对古巴发动攻击 背后或是佛罗里达州少数政客的野心",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756132.shtml",
+   "pub": "2026-12-28 18:01",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "古巴副外长：“为了祖国，不惜牺牲；我们终将胜利！”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756130.shtml",
+   "pub": "2026-12-28 17:59",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10756105.shtml",
+   "pub": "2026-12-28 17:58",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "元旦的饭桌提前“热”了 特色菜、私厨到家成聚餐新亮点",
+   "link": "https://news.cctv.com/2026/12/28/ARTI6KDTXXnFFuA5XVnlTdGv261228.shtml",
+   "pub": "2026-12-28 17:56",
+   "source": "央视网"
+  },
+  {
+   "title": "美军袭击古巴四处军用仓库 美官员称“并未进入古巴领空”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756119.shtml",
+   "pub": "2026-12-28 17:51",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中柬泰三方领导人会晤发表桂林共识",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10756120.shtml",
+   "pub": "2026-12-28 17:50",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "盐城市水利局党委书记、局长周岚接受纪律审查和监察调查",
+   "link": "https://news.cctv.com/2026/12/28/ARTITYW9cLfxG1MHPvLI5lyl261228.shtml",
+   "pub": "2026-12-28 17:49",
+   "source": "央视网"
+  },
+  {
+   "title": "粉雪节+冬捕季 冰雪活动带热冬日文旅消费",
+   "link": "https://news.cctv.com/2026/12/28/ARTIfkr0aoygFDLS404KGJU3261228.shtml",
+   "pub": "2026-12-28 17:33",
+   "source": "央视网"
+  },
+  {
+   "title": "宁夏打通儿童福利机构收留抚养儿童成年安置 “最后一公里”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756091.shtml",
+   "pub": "2026-12-28 17:31",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "杭州延安路发生交通事故多人受伤 肇事车辆司机已被控制",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756070.shtml",
+   "pub": "2026-12-28 17:30",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "特朗普：鲁比奥正与古巴官员对话 行动不涉地面部队",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756106.shtml",
+   "pub": "2026-12-28 17:30",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "阿联酋驻华使馆举办“文化发现之旅”   望为阿中合作开辟更广阔空间",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756064.shtml",
+   "pub": "2026-12-28 17:25",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中央音乐学院新年音乐会在国家大剧院举行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10756082.shtml",
+   "pub": "2026-12-28 17:24",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "武汉天河机场口岸今年出入境人员突破150万人次",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756062.shtml",
+   "pub": "2026-12-28 17:23",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "外媒观察 | 年终特稿：2026年，全球视野下的中国观察",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10756094.shtml",
+   "pub": "2026-12-28 17:17",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "特朗普称已准备好与古巴谈判",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756102.shtml",
+   "pub": "2026-12-28 17:17",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "今年，浙江“爷爷奶奶”为什么频频出圈？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756049.shtml",
+   "pub": "2026-12-28 17:17",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "把创新答卷写在科研攻关一线（大国小家这一年）",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10756096.shtml",
+   "pub": "2026-12-28 17:15",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "古巴谴责美国发动侵略",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756099.shtml",
+   "pub": "2026-12-28 17:14",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "夜间门诊，让群众就医更方便",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756097.shtml",
+   "pub": "2026-12-28 17:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新财年预算再创新高 日本财政可持续性遭质疑",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756084.shtml",
+   "pub": "2026-12-28 17:10",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "银川至巴彦浩特铁路通车 两地50分钟可达",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756015.shtml",
+   "pub": "2026-12-28 17:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "以“证券知识培训”为名荐股非法经营数额超5亿元，廖某强获刑8年",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756014.shtml",
+   "pub": "2026-12-28 17:06",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“时机耐人寻味” 美国为何对古巴发动打击？",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756083.shtml",
+   "pub": "2026-12-28 17:06",
+   "source": "中国新闻网"
+  },
   {
    "title": "楼梯间岂能变储物间！多地消防部门集中整治楼道堆物",
    "link": "https://news.cctv.com/2026/12/28/ARTIoSOYk8PUrNVnyj6hU2V3261228.shtml",
    "pub": "2026-12-28 17:05",
    "source": "央视网"
+  },
+  {
+   "title": "福建漳州：民生综合体赋能基层治理 社区变化“天差地别”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755997.shtml",
+   "pub": "2026-12-28 17:04",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2026年11月全国查处违反中央八项规定精神问题43332起",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10756079.shtml",
+   "pub": "2026-12-28 17:03",
+   "source": "中国新闻网"
   },
   {
    "title": "11月全国查处违反中央八项规定精神问题43332起",
@@ -16,16 +172,40 @@
    "source": "央视网"
   },
   {
+   "title": "云南高铁开通十周年：运送旅客超3.2亿人次",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755992.shtml",
+   "pub": "2026-12-28 17:02",
+   "source": "中国新闻网·社会"
+  },
+  {
    "title": "在高原如何“捕风追光”？解锁雅砻江流域风光发电密码",
    "link": "https://news.cctv.com/2026/12/28/ARTIeoLv7842yZFfVdZ31AgA261228.shtml",
    "pub": "2026-12-28 17:02",
    "source": "央视网"
   },
   {
+   "title": "点赞经贸实力、点赞文化魅力、点赞开放活力——2026，世界这样好评中国",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10756075.shtml",
+   "pub": "2026-12-28 17:01",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "特朗普称美国战机向古巴投下32枚导弹",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756078.shtml",
+   "pub": "2026-12-28 17:01",
+   "source": "中国新闻网·国际"
+  },
+  {
    "title": "深圳高铁动卧扩容至36列 周中也能“睡一觉到目的地”",
    "link": "https://news.cctv.com/2026/12/28/ARTIVLi28591Aj43lTxwxGWL261228.shtml",
    "pub": "2026-12-28 17:01",
    "source": "央视网"
+  },
+  {
+   "title": "明年起我国将调整部分商品关税税率税目",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-28/10756053.shtml",
+   "pub": "2026-12-28 16:59",
+   "source": "中国新闻网"
   },
   {
    "title": "日月谈：一个“通”字，道出两岸同胞美好愿望",
@@ -136,6 +316,12 @@
    "source": "中国新闻网·国内"
   },
   {
+   "title": "“羊了个羊”开发公司成被执行人",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-28/10756009.shtml",
+   "pub": "2026-12-28 16:14",
+   "source": "中国新闻网"
+  },
+  {
    "title": "检察机关依法分别对徐景颜、彭显华、吴道明、杜海民提起公诉",
    "link": "https://news.cctv.com/2026/12/28/ARTILOG5sKdkUz0S1Ea4qJZt261228.shtml",
    "pub": "2026-12-28 16:14",
@@ -178,16 +364,16 @@
    "source": "央视网"
   },
   {
-   "title": "杭州交警通报一起交通事故 两人伤势较重 司机排除酒驾嫌疑",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756005.shtml",
-   "pub": "2026-12-28 15:58",
-   "source": "中国新闻网"
-  },
-  {
    "title": "伊朗谴责美国袭击古巴：公然违反《联合国宪章》",
    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756007.shtml",
    "pub": "2026-12-28 15:58",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "杭州交警通报一起交通事故 两人伤势较重 司机排除酒驾嫌疑",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756005.shtml",
+   "pub": "2026-12-28 15:58",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "美国防长警告：古巴若报复，将面临压倒性打击",
@@ -256,6 +442,12 @@
    "source": "中国新闻网·国际"
   },
   {
+   "title": "涉非法经营犯罪、上市公司退市等 最高法发布指导性案例",
+   "link": "https://www.chinanews.com.cn/fz/2026/12-28/10755969.shtml",
+   "pub": "2026-12-28 15:36",
+   "source": "中国新闻网"
+  },
+  {
    "title": "纸短情长 见字如面：《尺牍情深——习近平书信里的故事》引发热烈反响",
    "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755966.shtml",
    "pub": "2026-12-28 15:36",
@@ -307,12 +499,6 @@
    "title": "欧方领导人反对美通过出口管制法案 中方回应",
    "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755978.shtml",
    "pub": "2026-12-28 15:30",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755949.shtml",
-   "pub": "2026-12-28 15:25",
    "source": "中国新闻网·国内"
   },
   {
@@ -424,12 +610,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "托育服务法草案二审 明确普惠性托育机构收费实行政府指导价",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755938.shtml",
-   "pub": "2026-12-28 13:52",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "安徽新春文旅系列活动启动 邀八方游客体验中式美学生活",
    "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755936.shtml",
    "pub": "2026-12-28 13:50",
@@ -440,12 +620,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755933.shtml",
    "pub": "2026-12-28 13:47",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "金融法草案三审 进一步规范金融产品营销行为",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755927.shtml",
-   "pub": "2026-12-28 13:46",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "在高海拔山地如何“捕风追光”？记者探访雅砻江流域风光“双子电站”",
@@ -490,28 +664,10 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "2027年起中国将公民出入境证件“全程网办”扩至102城（地区）",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755891.shtml",
-   "pub": "2026-12-28 12:18",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "人工智能法草案提请全国人大常委会会议初次审议",
    "link": "https://news.cctv.com/2026/12/28/ARTIHRWoQyO0oz5pe6TTRxUA261228.shtml",
    "pub": "2026-12-28 12:09",
    "source": "央视网"
-  },
-  {
-   "title": "甘肃通报5起违反中央八项规定精神问题",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755888.shtml",
-   "pub": "2026-12-28 12:01",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "安徽通报5起违反中央八项规定精神问题",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755886.shtml",
-   "pub": "2026-12-28 12:01",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "灯火映雪夜 彩灯游园会点亮七台河冠军城冬夜",
@@ -568,12 +724,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "习言道｜习近平：既防止“新官不理旧账”，也防止“三把火”乱烧",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755848.shtml",
-   "pub": "2026-12-28 11:26",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "转向“研发能力输出” 我国创新药对外授权规模再创新高",
    "link": "https://news.cctv.com/2026/12/28/ARTIYCsoJEEj6hpTYrw1nVh3261228.shtml",
    "pub": "2026-12-28 11:15",
@@ -622,18 +772,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "哈尔滨铁路增开多趟列车保障假期运力",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755816.shtml",
-   "pub": "2026-12-28 10:53",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "政策“含金量”提升发展获得感（大国小家这一年）",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755836.shtml",
-   "pub": "2026-12-28 10:50",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "青岛：冬至时节 金沙滩海滨日出风光",
    "link": "https://photo.cctv.com/2026/12/28/PHOAuL0N9xgYAKp0jwzSpfmx261228.shtml",
    "pub": "2026-12-28 10:50",
@@ -658,18 +796,6 @@
    "source": "央视网"
   },
   {
-   "title": "服务送到街头、矛盾化解在源头（贯彻五中全会精神一线见闻）",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755814.shtml",
-   "pub": "2026-12-28 10:44",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "（乡村行·看振兴）从“猫冬”到“忙冬”  梅里斯达斡尔族区敖宝村平菇抢鲜出棚",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755811.shtml",
-   "pub": "2026-12-28 10:43",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "壶口瀑布冰挂映彩虹",
    "link": "https://photo.cctv.com/2026/12/28/PHOAL8xWqJKDJ4H6XbyOP8vp261228.shtml",
    "pub": "2026-12-28 10:43",
@@ -680,12 +806,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755839.shtml",
    "pub": "2026-12-28 10:42",
    "source": "中国新闻网"
-  },
-  {
-   "title": "2026年度生活关键词",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755790.shtml",
-   "pub": "2026-12-28 10:41",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "祁连山下村医变“鸟导”带客观鸟 深山小村共享生态红利",
@@ -712,18 +832,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "上海交大校友赴昆寻访“滇批”里的工业抗战记忆",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755810.shtml",
-   "pub": "2026-12-28 10:39",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "云南三地非遗精品亮相昆明 促非遗融入现代生活",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755806.shtml",
-   "pub": "2026-12-28 10:38",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "我国拟修法保障高素质专业化教师队伍建设",
    "link": "https://news.cctv.com/2026/12/28/ARTIJn965p110ljbxKghCmRZ261228.shtml",
    "pub": "2026-12-28 10:25",
@@ -736,22 +844,10 @@
    "source": "央视网"
   },
   {
-   "title": "75项土壤污染源头防控任务分解落实 我国净土保卫战持续推进",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755807.shtml",
-   "pub": "2026-12-28 10:20",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "前11月物流数据发布：市场运行平稳有序 发展质效稳步提升",
    "link": "https://news.cctv.com/2026/12/28/ARTIzJ9KiRT5OujTmGRXamiE261228.shtml",
    "pub": "2026-12-28 10:20",
    "source": "央视网"
-  },
-  {
-   "title": "疆小言·视评丨人潮涌动是新疆最鲜活的表情",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755786.shtml",
-   "pub": "2026-12-28 10:16",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "今起往来港澳人才签注政策实施范围扩大至全国",
@@ -772,40 +868,16 @@
    "source": "央视网"
   },
   {
-   "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举 武契奇祝贺",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755784.shtml",
-   "pub": "2026-12-28 10:07",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "黑龙江检察机关依法对孙绍骋涉嫌受贿案提起公诉",
    "link": "https://news.cctv.com/2026/12/28/ARTIOh2QjstvP9JXVrakF9po261228.shtml",
    "pub": "2026-12-28 10:04",
    "source": "央视网"
   },
   {
-   "title": "鞋架柜子扎堆，家门口成“私人领地”？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755793.shtml",
-   "pub": "2026-12-28 10:02",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "检察机关依法对孙绍骋涉嫌受贿案提起公诉",
    "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755791.shtml",
    "pub": "2026-12-28 10:01",
    "source": "中国新闻网"
-  },
-  {
-   "title": "日本“海外拜鬼”露出认知战獠牙",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755769.shtml",
-   "pub": "2026-12-28 09:58",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "中国冰雪旅游三号线七台河首推仪式举行",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755763.shtml",
-   "pub": "2026-12-28 09:43",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "仅需4小时08分！今起京沪高铁可“一站直达”",
@@ -844,12 +916,6 @@
    "source": "央视网"
   },
   {
-   "title": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755750.shtml",
-   "pub": "2026-12-28 09:07",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755747.shtml",
    "pub": "2026-12-28 08:49",
@@ -880,16 +946,10 @@
    "source": "央视网"
   },
   {
-   "title": "特朗普：古巴拥有并正在生产导弹和无人机",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml",
-   "pub": "2026-12-28 07:45",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "普京：“希望乌克兰实现和平，俄方愿恢复与欧洲全面关系”，并称“信任特朗普”",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755729.shtml",
-   "pub": "2026-12-28 07:44",
-   "source": "中国新闻网·国际"
+   "title": "哪些职业资格证书可享个税专项附加扣除",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755713.shtml",
+   "pub": "2026-12-28 06:38",
+   "source": "中国新闻网"
   },
   {
    "title": "我将无我 不负人民",
