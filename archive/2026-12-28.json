@@ -1,8 +1,74 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 11:35",
+ "fetched": "2026-12-28 12:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "甘肃通报5起违反中央八项规定精神问题",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755888.shtml",
+   "pub": "2026-12-28 12:01",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "安徽通报5起违反中央八项规定精神问题",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755886.shtml",
+   "pub": "2026-12-28 12:01",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "灯火映雪夜 彩灯游园会点亮七台河冠军城冬夜",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755885.shtml",
+   "pub": "2026-12-28 11:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "累计运送旅客超3.2亿人次 数说云南高铁开通运营这十年",
+   "link": "https://news.cctv.com/2026/12/28/ARTI0RghE4YiBqcT0CRcK8zF261228.shtml",
+   "pub": "2026-12-28 11:52",
+   "source": "央视网"
+  },
+  {
+   "title": "全国铁路今起调图 多个主要都市圈增加通勤列车",
+   "link": "https://news.cctv.com/2026/12/28/ARTIKsO3DQN1m2pyh9oFRH7x261228.shtml",
+   "pub": "2026-12-28 11:52",
+   "source": "央视网"
+  },
+  {
+   "title": "湖北鄂州至新疆阿克苏双向全货机首航",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755877.shtml",
+   "pub": "2026-12-28 11:51",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中东部先回温后迎跨年寒潮 气温起伏剧烈",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755874.shtml",
+   "pub": "2026-12-28 11:44",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "我国海滩清洁程度位居全球前列 这份海洋垃圾治理成绩单请查收",
+   "link": "https://news.cctv.com/2026/12/28/ARTIkF6RA9wyT7j7pqpCXkmc261228.shtml",
+   "pub": "2026-12-28 11:41",
+   "source": "央视网"
+  },
+  {
+   "title": "我国境内发现针对人工智能开发环境的木马病毒",
+   "link": "https://news.cctv.com/2026/12/28/ARTIpx7gTF7pR5CJdEfAF4AV261228.shtml",
+   "pub": "2026-12-28 11:40",
+   "source": "央视网"
+  },
+  {
+   "title": "气温降低，专家强调糖尿病患者过冬不能只盯着血糖",
+   "link": "https://news.cctv.com/2026/12/28/ARTI9kkexV30CODbm8erEooz261228.shtml",
+   "pub": "2026-12-28 11:40",
+   "source": "央视网"
+  },
+  {
+   "title": "1—11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7%",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-28/10755857.shtml",
+   "pub": "2026-12-28 11:27",
+   "source": "中国新闻网"
+  },
   {
    "title": "习言道｜习近平：既防止“新官不理旧账”，也防止“三把火”乱烧",
    "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755848.shtml",
@@ -484,12 +550,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "AI在数学城堡一路闯关，下一个会是物理学吗",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755727.shtml",
-   "pub": "2026-12-28 07:39",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "古巴国家主席：古巴不寻求战争，也不惧怕战争",
    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755722.shtml",
    "pub": "2026-12-28 07:25",
@@ -500,12 +560,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755720.shtml",
    "pub": "2026-12-28 07:24",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755717.shtml",
-   "pub": "2026-12-28 07:19",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "厄尔尼诺的影响，不只鱼油涨价",
