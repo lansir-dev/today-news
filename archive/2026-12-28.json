@@ -1,8 +1,146 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 15:35",
+ "fetched": "2026-12-28 16:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "拾光纪·2026年，习近平主席提出三道“必答题”",
+   "link": "https://news.cctv.com/2026/12/28/ARTITQrUJrJIoPO0gJI3AfLV261228.shtml",
+   "pub": "2026-12-28 16:03",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗谴责美国袭击古巴：公然违反《联合国宪章》",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756007.shtml",
+   "pub": "2026-12-28 15:58",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "杭州交警通报一起交通事故 两人伤势较重 司机排除酒驾嫌疑",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756005.shtml",
+   "pub": "2026-12-28 15:58",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "美国防长警告：古巴若报复，将面临压倒性打击",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756004.shtml",
+   "pub": "2026-12-28 15:57",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "山西文水“十五五”起笔：“减”酒、强农、治生态",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755991.shtml",
+   "pub": "2026-12-28 15:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "外媒：美官员称暂无进一步打击古巴计划",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756003.shtml",
+   "pub": "2026-12-28 15:56",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "西藏粮食年产量再创新高 青稞占比近八成",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755989.shtml",
+   "pub": "2026-12-28 15:55",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "美防长称F-35战机对古巴实施打击",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10756000.shtml",
+   "pub": "2026-12-28 15:52",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "孟加拉国前总理哈西娜计划回国 中方：相信孟方能妥善处理有关事态",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755999.shtml",
+   "pub": "2026-12-28 15:50",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "美称打击古巴“规模有限”  无进一步行动计划",
+   "link": "https://news.cctv.com/2026/12/28/ARTI47DtH2i02JTJvznXu9mU261228.shtml",
+   "pub": "2026-12-28 15:47",
+   "source": "央视网"
+  },
+  {
+   "title": "外交部：中俄在包括能源在内的各领域都保持着良好合作",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755995.shtml",
+   "pub": "2026-12-28 15:46",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "特朗普发布多张疑似哈瓦那港的照片",
+   "link": "https://news.cctv.com/2026/12/28/ARTI7xLiL1Wseb4QykLeRnQp261228.shtml",
+   "pub": "2026-12-28 15:44",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普称出口管制措施或引发台海军事冲突 中方回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755990.shtml",
+   "pub": "2026-12-28 15:39",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "美媒称美军打击古巴“规模有限”　无进一步行动计划",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755988.shtml",
+   "pub": "2026-12-28 15:37",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "纸短情长 见字如面：《尺牍情深——习近平书信里的故事》引发热烈反响",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755966.shtml",
+   "pub": "2026-12-28 15:36",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中方谈子弹库帛书全部回归祖国：中美开展文物返还合作的又一成功案例",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755987.shtml",
+   "pub": "2026-12-28 15:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "特朗普称台湾为中国的一部分 中方：一个中国原则是两国关系政治基础",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755985.shtml",
+   "pub": "2026-12-28 15:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "特朗普警告：若古巴采取进攻行动，将发动更大规模打击",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755984.shtml",
+   "pub": "2026-12-28 15:35",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "明年1月1日起办证更方便！出入境证件“全程网办”扩容",
+   "link": "https://news.cctv.com/2026/12/28/ARTIYMZKjuLA2vAr8xy5gaXm261228.shtml",
+   "pub": "2026-12-28 15:32",
+   "source": "央视网"
+  },
+  {
+   "title": "年宵花走俏 “菜篮子”丰盈 节前消费市场持续升温",
+   "link": "https://news.cctv.com/2026/12/28/ARTIW66Mn8DAg5ynrQJ4IPJe261228.shtml",
+   "pub": "2026-12-28 15:32",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普表示不会签署出口管制法案 中方回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755981.shtml",
+   "pub": "2026-12-28 15:31",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中方对萨伊契奇当选塞尔维亚总统表示祝贺",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755980.shtml",
+   "pub": "2026-12-28 15:31",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "欧方领导人反对美通过出口管制法案 中方回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755978.shtml",
+   "pub": "2026-12-28 15:30",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
    "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755949.shtml",
@@ -55,7 +193,7 @@
    "title": "歼-10CE性价比高获青睐，已有多国空军订购列装",
    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755896.shtml",
    "pub": "2026-12-28 15:09",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
@@ -478,12 +616,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "从“和平方舟”到“吉祥方舟”，跨越16年的重逢",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755775.shtml",
-   "pub": "2026-12-28 10:15",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "今起往来港澳人才签注政策实施范围扩大至全国",
    "link": "https://news.cctv.com/2026/12/28/ARTIVLp5FyzUTCSAwU3TyXoO261228.shtml",
    "pub": "2026-12-28 10:12",
@@ -496,52 +628,10 @@
    "source": "中国新闻网"
   },
   {
-   "title": "凝聚多边共识，携手应对全球性挑战",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755789.shtml",
-   "pub": "2026-12-28 10:11",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "银行业监督管理法修订草案三审 完善运用人工智能技术开展监管的规定",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755799.shtml",
-   "pub": "2026-12-28 10:11",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "中国三峡集团原总经理助理柳地接受审查调查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755797.shtml",
-   "pub": "2026-12-28 10:11",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "河南省科学院院长徐红星接受审查调查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755794.shtml",
-   "pub": "2026-12-28 10:11",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "海关总署推出支持北京（京津冀）国际科技创新中心建设15条举措",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755787.shtml",
-   "pub": "2026-12-28 10:10",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "国家移民管理局：扩大公民出入境证件“全程网办”政策实施范围",
    "link": "https://news.cctv.com/2026/12/28/ARTIb1pDo6u9Lnd3pSmpeuhk261228.shtml",
    "pub": "2026-12-28 10:08",
    "source": "央视网"
-  },
-  {
-   "title": "2026年全球“潮流中国”现象观察",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755767.shtml",
-   "pub": "2026-12-28 10:07",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "中国拟修法完善教师待遇保障 强化权益保障",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755798.shtml",
-   "pub": "2026-12-28 10:07",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举 武契奇祝贺",
@@ -616,12 +706,6 @@
    "source": "央视网"
   },
   {
-   "title": "京沪高铁首次开行一站直达列车",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755757.shtml",
-   "pub": "2026-12-28 09:23",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "最高运营时速250公里 衡港高铁正式开通运营",
    "link": "https://news.cctv.com/2026/12/28/ARTI8mj1MkvcQxbgVVfl2gAa261228.shtml",
    "pub": "2026-12-28 09:16",
@@ -638,12 +722,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755750.shtml",
    "pub": "2026-12-28 09:07",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "两万余人居住的保护区，如何成为候鸟天堂",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755748.shtml",
-   "pub": "2026-12-28 09:01",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
