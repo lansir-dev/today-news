@@ -1,8 +1,80 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 14:05",
+ "fetched": "2026-12-29 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "广东海丰湿地首次观测到中华凤头燕鸥",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756547.shtml",
+   "pub": "2026-12-29 14:32",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "青藏高原首次开行跨线高铁大站快车 直达上海",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756546.shtml",
+   "pub": "2026-12-29 14:29",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "李强会见柬埔寨首相洪玛奈",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756527.shtml",
+   "pub": "2026-12-29 14:27",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "从冈仁波齐到岭南 藏医公益展在穗开幕",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756541.shtml",
+   "pub": "2026-12-29 14:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "我国消费品以旧换新政策临近收官 年末消费热度持续升温",
+   "link": "https://news.cctv.com/2026/12/29/ARTIOn3AaaymoNxn6h9wvd8I261229.shtml",
+   "pub": "2026-12-29 14:26",
+   "source": "央视网"
+  },
+  {
+   "title": "三峡腹地再添快速通道 G6911奉节至巫山（渝鄂界）段通车",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756445.shtml",
+   "pub": "2026-12-29 14:24",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "甘肃会宁地震灾区安置有序 受灾群众吃得好穿得暖",
+   "link": "https://news.cctv.com/2026/12/29/ARTI2EHxNSViaQQIF13kAD3G261229.shtml",
+   "pub": "2026-12-29 14:24",
+   "source": "央视网"
+  },
+  {
+   "title": "国家移民局部署全国边检机关全力做好元旦假期口岸通关保障工作",
+   "link": "https://news.cctv.com/2026/12/29/ARTIFu7fuB7dXJ4QwAFX1t6w261229.shtml",
+   "pub": "2026-12-29 14:22",
+   "source": "央视网"
+  },
+  {
+   "title": "让爱走得更远：河南安阳大学生二次捐献造血干细胞",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756531.shtml",
+   "pub": "2026-12-29 14:21",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "四川：“十五五”多措提升自驾旅行体验 把公路打造成旅游新场景",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756533.shtml",
+   "pub": "2026-12-29 14:21",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "零下十几摄氏度天然“冷柜”开集 百年大集热气腾腾迎新年",
+   "link": "https://news.cctv.com/2026/12/29/ARTI67cXBby4Kr86Z9BUn8dB261229.shtml",
+   "pub": "2026-12-29 14:16",
+   "source": "央视网"
+  },
+  {
+   "title": "陕西丹凤中学疑似学生欺负教师 官方通报：涉事学生被给予记过处分",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756516.shtml",
+   "pub": "2026-12-29 14:14",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "白宫称特朗普将会见多个拉美国家领导人",
    "link": "https://news.cctv.com/2026/12/29/ARTI5sv7vhLEvfHyUzQtfXhJ261229.shtml",
@@ -48,12 +120,6 @@
   {
    "title": "李强会见缅甸总统敏昂莱",
    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756492.shtml",
-   "pub": "2026-12-29 13:25",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "李强会见柬埔寨首相洪玛奈",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756503.shtml",
    "pub": "2026-12-29 13:25",
    "source": "中国新闻网·国内"
   },
@@ -562,12 +628,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "“知音故里”崛起生态新城 打造城市可持续发展典范",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756379.shtml",
-   "pub": "2026-12-29 09:19",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "大学课堂如何更有生命力？“抬头率”不等于真正“在场”",
    "link": "https://news.cctv.com/2026/12/29/ARTICOBVdoA8TNJChJee5jSV261229.shtml",
    "pub": "2026-12-29 09:19",
@@ -646,12 +706,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "从“人找车”到“车找人”：城际客运靠什么重聚客流",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756356.shtml",
-   "pub": "2026-12-29 08:02",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "【8点见】陕西吴堡县通报“34岁中学教师坠楼身亡”",
    "link": "https://news.cctv.com/2026/12/29/ARTI360W78uTExGYeqb88SkG261229.shtml",
    "pub": "2026-12-29 08:00",
@@ -674,12 +728,6 @@
    "link": "https://news.cctv.com/2026/12/29/ARTISJCBUyb7miEglXlildKC261229.shtml",
    "pub": "2026-12-29 07:53",
    "source": "央视网"
-  },
-  {
-   "title": "今天北京晴最高气温6℃ 明后天冷空气来袭或重启全天冰冻模式",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756353.shtml",
-   "pub": "2026-12-29 07:48",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "谁在为“幽灵外卖”开门？——超40亿元罚单背后的产业链调查",
