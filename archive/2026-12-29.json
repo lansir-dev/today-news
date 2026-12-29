@@ -1,8 +1,62 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 13:05",
+ "fetched": "2026-12-29 13:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "疆小言·视评丨在人文叙事里感受活力新疆",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756411.shtml",
+   "pub": "2026-12-29 13:29",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "声动中国·年终盘点｜这一年，他们把日子过得滚烫",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756428.shtml",
+   "pub": "2026-12-29 13:28",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "李强会见缅甸总统敏昂莱",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756492.shtml",
+   "pub": "2026-12-29 13:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "李强会见柬埔寨首相洪玛奈",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756503.shtml",
+   "pub": "2026-12-29 13:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "【好评中国】调图启新程，摁下幸福“快进键”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756435.shtml",
+   "pub": "2026-12-29 13:20",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新年临近 节令产品产销两旺",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756434.shtml",
+   "pub": "2026-12-29 13:18",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "漫“说”2026 新规护航美好生活",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756430.shtml",
+   "pub": "2026-12-29 13:17",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "【世界说】日本创纪录防卫预算背后的裂痕：广岛不安与冲绳之痛",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756402.shtml",
+   "pub": "2026-12-29 13:13",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756479.shtml",
+   "pub": "2026-12-29 13:09",
+   "source": "中国新闻网"
+  },
   {
    "title": "美国务院更新古巴旅行警告",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756506.shtml",
@@ -73,7 +127,7 @@
    "title": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756494.shtml",
    "pub": "2026-12-29 12:05",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "一张供应网跨越南北 冬日鲜货如何做到不断档？",
@@ -196,12 +250,6 @@
    "source": "央视网"
   },
   {
-   "title": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756462.shtml",
-   "pub": "2026-12-29 11:14",
-   "source": "中国新闻网"
-  },
-  {
    "title": "同饮一江水，命运紧相连：澜湄合作的10年答卷",
    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756438.shtml",
    "pub": "2026-12-29 11:01",
@@ -212,6 +260,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756455.shtml",
    "pub": "2026-12-29 10:54",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "金融向新！“2026央视财经金融强国年度盛典”在京举办",
+   "link": "https://news.cctv.com/2026/12/29/ARTI5XAXUnL6wDFm4AjrtTTH261229.shtml",
+   "pub": "2026-12-29 10:53",
+   "source": "央视网"
   },
   {
    "title": "中餐非遗保护传承高层论坛在扬州举行 聚焦“传承、育人与产业”",
@@ -628,22 +682,10 @@
    "source": "央视网"
   },
   {
-   "title": "零下20℃也能吃上鲜 解锁冬日餐桌“新鲜密码”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756348.shtml",
-   "pub": "2026-12-29 07:28",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "宣传能保暖、安全、可机洗 网红加热马甲暗藏哪些隐患？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756347.shtml",
    "pub": "2026-12-29 07:26",
    "source": "中国新闻网"
-  },
-  {
-   "title": "成交额暴增超2500%！这门老手艺，火爆出圈",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756345.shtml",
-   "pub": "2026-12-29 07:18",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "应中俄要求 联合国安理会将召开涉古巴问题紧急会议",
@@ -730,12 +772,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "当下为何还需要“技术能手”荣誉称号？未来技能人才如何培养？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756342.shtml",
-   "pub": "2026-12-29 06:22",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "以军宣布设立“机器人”军种",
    "link": "https://news.cctv.com/2026/12/29/ARTIUMepN7b7hBWO6iQoWacp261229.shtml",
    "pub": "2026-12-29 03:38",
@@ -782,12 +818,6 @@
    "link": "https://news.cctv.com/2026/12/29/ARTInqW7oeLZInOfShTsklnf261229.shtml",
    "pub": "2026-12-29 00:32",
    "source": "央视网"
-  },
-  {
-   "title": "在青河县感受边境小城的“热”雪沸腾",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756335.shtml",
-   "pub": "2026-12-29 00:30",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？",
