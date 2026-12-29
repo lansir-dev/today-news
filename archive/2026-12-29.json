@@ -1,8 +1,26 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 18:05",
+ "fetched": "2026-12-29 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问",
+   "link": "https://news.cctv.com/2026/12/29/ARTI8OZyhmXJ2eu6sHefAfya261229.shtml",
+   "pub": "2026-12-29 18:57",
+   "source": "央视网"
+  },
+  {
+   "title": "市场监管总局开展元旦食品安全专项抽检 节日热销食品安全状况总体稳定",
+   "link": "https://news.cctv.com/2026/12/29/ARTIRekxxGYTvhd3TmRycRh3261229.shtml",
+   "pub": "2026-12-29 18:56",
+   "source": "央视网"
+  },
+  {
+   "title": "福建海警位金门附近海域依法开展常态执法巡查",
+   "link": "https://news.cctv.com/2026/12/29/ARTIXpv45aULJqZlEkIMgtt0261229.shtml",
+   "pub": "2026-12-29 18:50",
+   "source": "央视网"
+  },
   {
    "title": "尼日利亚中部交通事故致41死71伤",
    "link": "https://news.cctv.com/2026/12/29/ARTI8STTJIT4DRyOgfvpZbM5261229.shtml",
