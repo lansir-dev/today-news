@@ -1,8 +1,26 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 22:35",
+ "fetched": "2026-12-30 07:55",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "古特雷斯谴责美国对古巴实施军事打击",
+   "link": "https://news.cctv.com/2026/12/29/ARTItQzUiMRh22PNjWGa96NR261229.shtml",
+   "pub": "2026-12-29 23:33",
+   "source": "央视网"
+  },
+  {
+   "title": "审计署：2025年度审计已整改问题涉资金1.77万亿元",
+   "link": "https://news.cctv.com/2026/12/29/ARTIyJthO8ggP3VPJL0F6TUq261229.shtml",
+   "pub": "2026-12-29 23:18",
+   "source": "央视网"
+  },
+  {
+   "title": "6部门联合印发《全国城市基础设施建设“十五五”规划》",
+   "link": "https://news.cctv.com/2026/12/29/ARTIk5L4BOanT3G2HZuDt4fK261229.shtml",
+   "pub": "2026-12-29 22:36",
+   "source": "央视网"
+  },
   {
    "title": "在编教师被举报“吃空饷”，当地最新通报",
    "link": "https://news.cctv.com/2026/12/29/ARTIq14Ln4jZBpwBMHLN1YwE261229.shtml",
