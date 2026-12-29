@@ -1,8 +1,116 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 16:35",
+ "fetched": "2026-12-29 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "1名中国公民在澳大利亚下海游泳时遭遇离岸流溺亡 中领馆发布安全提醒",
+   "link": "https://news.cctv.com/2026/12/29/ARTIEZf2Iv9ErwbCvkn6UFqR261229.shtml",
+   "pub": "2026-12-29 17:02",
+   "source": "央视网"
+  },
+  {
+   "title": "国家药监局：抽检发现48批次化妆品不符合规定",
+   "link": "https://news.cctv.com/2026/12/29/ARTI64OZcjTeSGKk0JRA7tjG261229.shtml",
+   "pub": "2026-12-29 17:00",
+   "source": "央视网"
+  },
+  {
+   "title": "聚焦复兴路上的科学力量 中国科学院将推出2027跨年科学演讲",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756712.shtml",
+   "pub": "2026-12-29 16:58",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "河南省郑州市政协原党组副书记陈西川被开除党籍",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756707.shtml",
+   "pub": "2026-12-29 16:57",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "湖南省港航水利集团有限公司原党委委员周新章被“双开”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756705.shtml",
+   "pub": "2026-12-29 16:57",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "坐着火车去旅游 新年有了新安排",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756684.shtml",
+   "pub": "2026-12-29 16:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "贵州：兜住兜准兜牢基本民生底线",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756709.shtml",
+   "pub": "2026-12-29 16:56",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "守好“地下生命线” 广西“十五五”地下水水位控制指标印发实施",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756708.shtml",
+   "pub": "2026-12-29 16:56",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "凡人微光｜小小的我，也可以成为亮亮的光！",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756683.shtml",
+   "pub": "2026-12-29 16:53",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "这一年，那些令人感动的“重逢”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756677.shtml",
+   "pub": "2026-12-29 16:50",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "六部门：四类贷款贴息政策延至2027年底",
+   "link": "https://news.cctv.com/2026/12/29/ARTIgeuUIHeZUVBjY451WvlZ261229.shtml",
+   "pub": "2026-12-29 16:49",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜从实验室到生产线 中国科技创新跑出加速度",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756672.shtml",
+   "pub": "2026-12-29 16:47",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "特朗普接连称“中国台湾”，民进党崩溃一次又一次",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756686.shtml",
+   "pub": "2026-12-29 16:43",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "第二届国防军工文博会将于2027年9月底至10月初在武汉举办",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756675.shtml",
+   "pub": "2026-12-29 16:36",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "上海连续12年命案全破 2026年反诈挽损逾45亿元",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756676.shtml",
+   "pub": "2026-12-29 16:36",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "青海两部地方性法规明年起施行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756674.shtml",
+   "pub": "2026-12-29 16:34",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "【习声回响·聆听温暖中国】幸福古寨的欢声笑语",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756625.shtml",
+   "pub": "2026-12-29 16:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "【讲习所·2026和合共生】习近平：中国将长期成为各国可靠的合作伙伴",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756617.shtml",
+   "pub": "2026-12-29 16:24",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "海南在海口等5个沿海市县试点设立红树林管护片区林业中心站",
    "link": "https://news.cctv.com/2026/12/29/ARTIFuWKu5JSinLz13J2hEpH261229.shtml",
@@ -14,6 +122,12 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756560.shtml",
    "pub": "2026-12-29 16:20",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中新社推出5集纪录片《收信之后的日子》",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756513.shtml",
+   "pub": "2026-12-29 16:20",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "辽宁公安深入推进“平安护航”专项行动",
@@ -400,36 +514,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "声动中国·年终盘点｜这一年，他们把日子过得滚烫",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756428.shtml",
-   "pub": "2026-12-29 13:28",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "李强会见缅甸总统敏昂莱",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756492.shtml",
-   "pub": "2026-12-29 13:25",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "【好评中国】调图启新程，摁下幸福“快进键”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756435.shtml",
-   "pub": "2026-12-29 13:20",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "新年临近 节令产品产销两旺",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756434.shtml",
-   "pub": "2026-12-29 13:18",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "漫“说”2026 新规护航美好生活",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756430.shtml",
-   "pub": "2026-12-29 13:17",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "【世界说】日本创纪录防卫预算背后的裂痕：广岛不安与冲绳之痛",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756402.shtml",
    "pub": "2026-12-29 13:13",
@@ -454,22 +538,10 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "台湾“癌症时钟”再拨快一秒 肺癌连续4年居首",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756504.shtml",
-   "pub": "2026-12-29 12:55",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "中国最高法发布司法解释明确适用商标法时间效力",
    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756502.shtml",
    "pub": "2026-12-29 12:54",
    "source": "中国新闻网"
-  },
-  {
-   "title": "局地降幅或超14℃！多地将迎“断崖式”降温",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756501.shtml",
-   "pub": "2026-12-29 12:47",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "剩余待贯通路段不到1000公里 我国“黄金大外环”加速成型",
@@ -488,12 +560,6 @@
    "link": "https://news.cctv.com/2026/12/29/ARTIKRSXeShAW9C4zxg4jERr261229.shtml",
    "pub": "2026-12-29 12:27",
    "source": "央视网"
-  },
-  {
-   "title": "已建成约2.6万公里 环疆通海“黄金大外环”建设进度条刷新→",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756499.shtml",
-   "pub": "2026-12-29 12:22",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "美国航空暂停往返古巴航班至2027年1月1日",
@@ -520,18 +586,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "一张供应网跨越南北 冬日鲜货如何做到不断档？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756426.shtml",
-   "pub": "2026-12-29 12:05",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "“大陆是最好的出口市场”——走访台湾台东果农",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756419.shtml",
-   "pub": "2026-12-29 12:02",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "鸠山由纪夫怒批高市早苗：唯美是从！",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756490.shtml",
    "pub": "2026-12-29 12:02",
@@ -554,18 +608,6 @@
    "link": "https://news.cctv.com/2026/12/29/ARTILJFKtWKJSDFxm0OS9JvH261229.shtml",
    "pub": "2026-12-29 11:52",
    "source": "央视网"
-  },
-  {
-   "title": "天津积分落户新规发布 2027年1月1日起施行",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756485.shtml",
-   "pub": "2026-12-29 11:50",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "化妆品标签新国标来了 “零致敏”“食品级”都是违规词",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756484.shtml",
-   "pub": "2026-12-29 11:46",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
@@ -614,12 +656,6 @@
    "link": "https://news.cctv.com/2026/12/29/ARTI5XAXUnL6wDFm4AjrtTTH261229.shtml",
    "pub": "2026-12-29 10:53",
    "source": "央视网"
-  },
-  {
-   "title": "中国电信集团云网运营部原副总经理许洪接受审查调查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756451.shtml",
-   "pub": "2026-12-29 10:45",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "涉及电动自行车、童车等领域 35家实验室3C指定资格被注销",
@@ -938,12 +974,6 @@
    "link": "https://news.cctv.com/2026/12/29/ARTIYMphgdbgcSLOCUCyFpBa261229.shtml",
    "pub": "2026-12-29 07:34",
    "source": "央视网"
-  },
-  {
-   "title": "宣传能保暖、安全、可机洗 网红加热马甲暗藏哪些隐患？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756347.shtml",
-   "pub": "2026-12-29 07:26",
-   "source": "中国新闻网"
   },
   {
    "title": "应中俄要求 联合国安理会将召开涉古巴问题紧急会议",
