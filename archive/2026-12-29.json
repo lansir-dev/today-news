@@ -1,8 +1,74 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 15:35",
+ "fetched": "2026-12-29 16:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "公安部刑侦局：银企直联遭AI攻击，请企事业单位立即排查安全风险",
+   "link": "https://news.cctv.com/2026/12/29/ARTIw4jp012Z3DdBIIY7lrNg261229.shtml",
+   "pub": "2026-12-29 15:59",
+   "source": "央视网"
+  },
+  {
+   "title": "我国航天2026年成绩单亮眼 2027年发射次数有望破百",
+   "link": "https://news.cctv.com/2026/12/29/ARTItP754FBSUR3yr6sc2sd9261229.shtml",
+   "pub": "2026-12-29 15:59",
+   "source": "央视网"
+  },
+  {
+   "title": "澜湄合作第五次领导人会议在广西桂林成功举行 中方介绍会议成果",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756604.shtml",
+   "pub": "2026-12-29 15:52",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "日月谭天丨为何说2026年是“台独”被挫败的一年？",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756577.shtml",
+   "pub": "2026-12-29 15:48",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“赛事流量”变“度假留量” 山西榆社“一湖带全域”激活文旅产业",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756607.shtml",
+   "pub": "2026-12-29 15:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "经纬线·与中国同行，就是与未来同行",
+   "link": "https://news.cctv.com/2026/12/29/ARTIWHVAk2DQ82j7YdxG4khw261229.shtml",
+   "pub": "2026-12-29 15:48",
+   "source": "央视网"
+  },
+  {
+   "title": "中方：将继续为实现柬泰关系转圜、维护地区和平稳定发挥建设性作用",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756608.shtml",
+   "pub": "2026-12-29 15:43",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "总台羊年春晚分会场发布",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756602.shtml",
+   "pub": "2026-12-29 15:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "京沪4小时直达，跑出中国发展加速度",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756572.shtml",
+   "pub": "2026-12-29 15:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "妇女就业创业获全链条服务 娘家人暖“新”行动持续发力",
+   "link": "https://news.cctv.com/2026/12/29/ARTIhjy9rcg8a6C4DKeJsXje261229.shtml",
+   "pub": "2026-12-29 15:36",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃民生答卷有温度：既有“学位账”也有“暖心账”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756597.shtml",
+   "pub": "2026-12-29 15:34",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "国际法专家：应警惕日本扩军备武动向",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756571.shtml",
@@ -13,13 +79,37 @@
    "title": "“Hakuna Matata！”跨越山海的祝福，续写中肯情谊",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756564.shtml",
    "pub": "2026-12-29 15:32",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
+  },
+  {
+   "title": "连接渝鄂的奉建高速开通 串起三峡库区文旅热点",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756592.shtml",
+   "pub": "2026-12-29 15:32",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "建设两岸融合发展示范区 福建出台第六批19条政策措施",
    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756589.shtml",
    "pub": "2026-12-29 15:31",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "全球瞭望｜俄媒：中国创新发展经验值得借鉴",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756565.shtml",
+   "pub": "2026-12-29 15:31",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "济枣铁路全线最长隧道杏花峪隧道贯通",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756588.shtml",
+   "pub": "2026-12-29 15:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "全球媒体聚焦｜全球“种草”中式生活！外媒热议中国软实力提升！",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756559.shtml",
+   "pub": "2026-12-29 15:29",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "美国古巴紧张关系升级：一年来，特朗普政府如何一步步走向动武？",
@@ -97,13 +187,19 @@
    "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言",
    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756563.shtml",
    "pub": "2026-12-29 14:55",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "元旦假期日均出入境旅客将达236万人次 较去年同期增长7%",
    "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756553.shtml",
    "pub": "2026-12-29 14:38",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "跨域轨交持续上新，带来哪些新变化？",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756551.shtml",
+   "pub": "2026-12-29 14:34",
+   "source": "中国新闻网"
   },
   {
    "title": "“台独”顽固分子滥用“罄竹难书”闹笑话，台湾退休语文教师用两个成语犀利点评：沐猴而冠、贻笑大方",
@@ -188,6 +284,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756516.shtml",
    "pub": "2026-12-29 14:14",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "市场监管总局2026年发布国家计量技术规范222项",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756525.shtml",
+   "pub": "2026-12-29 14:04",
+   "source": "中国新闻网"
   },
   {
    "title": "白宫称特朗普将会见多个拉美国家领导人",
@@ -331,7 +433,7 @@
    "title": "古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756466.shtml",
    "pub": "2026-12-29 12:08",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”",
@@ -430,18 +532,6 @@
    "source": "央视网"
   },
   {
-   "title": "广东多举措抓好烟花爆竹安全监管",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756460.shtml",
-   "pub": "2026-12-29 11:22",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "“跨年寒潮”蓄势待发 中国中东部大部将现大风降温天气",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756467.shtml",
-   "pub": "2026-12-29 11:21",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "来得方便滑得尽兴留得下来 崇礼这样留住雪友",
    "link": "https://news.cctv.com/2026/12/29/ARTIlOnAh8AOPmtGD4tirxTv261229.shtml",
    "pub": "2026-12-29 11:21",
@@ -466,40 +556,16 @@
    "source": "中国新闻网"
   },
   {
-   "title": "广东·翁源兰花促销大会：兰韵迎新促产销",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756455.shtml",
-   "pub": "2026-12-29 10:54",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "金融向新！“2026央视财经金融强国年度盛典”在京举办",
    "link": "https://news.cctv.com/2026/12/29/ARTI5XAXUnL6wDFm4AjrtTTH261229.shtml",
    "pub": "2026-12-29 10:53",
    "source": "央视网"
   },
   {
-   "title": "中餐非遗保护传承高层论坛在扬州举行 聚焦“传承、育人与产业”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756453.shtml",
-   "pub": "2026-12-29 10:52",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "嵩山上的“气象哨兵”",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756450.shtml",
-   "pub": "2026-12-29 10:47",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "中国电信集团云网运营部原副总经理许洪接受审查调查",
    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756451.shtml",
    "pub": "2026-12-29 10:45",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "盐碱地里何以长出“世界最佳”？解码三亚博后村的振兴之路",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756444.shtml",
-   "pub": "2026-12-29 10:37",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "涉及电动自行车、童车等领域 35家实验室3C指定资格被注销",
@@ -620,12 +686,6 @@
    "link": "https://news.cctv.com/2026/12/29/ARTIx5nTMbajl0r29LnHKb5X261229.shtml",
    "pub": "2026-12-29 09:59",
    "source": "央视网"
-  },
-  {
-   "title": "【我们的2026】在新的长征路上奋力创造新的辉煌",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756374.shtml",
-   "pub": "2026-12-29 09:57",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "浙江杭州：西湖冬景美如画",
@@ -764,12 +824,6 @@
    "link": "https://news.cctv.com/2026/12/29/ARTI4JifAXz66kyD2caIlTlo261229.shtml",
    "pub": "2026-12-29 09:03",
    "source": "央视网"
-  },
-  {
-   "title": "2026世界年度账单出炉：150亿世界杯进项、483亿军费支出、1.18亿人背井离乡……还有多少“挂账”留给2027？",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756362.shtml",
-   "pub": "2026-12-29 08:42",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "未来两天全国大部天气晴好 31日起寒潮影响中东部大部地区",
@@ -919,19 +973,19 @@
    "title": "普京：俄导弹因技术故障侵入芬兰领空",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756341.shtml",
    "pub": "2026-12-29 06:33",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml",
    "pub": "2026-12-29 06:32",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "美国对古巴发动军事行动 特朗普称“完全成功”",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756339.shtml",
    "pub": "2026-12-29 06:32",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "雪豹新成员+2！一图带你认识大名鼎鼎的“凌氏家族”",
@@ -943,7 +997,7 @@
    "title": "联合国秘书长谴责美国袭击古巴",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756338.shtml",
    "pub": "2026-12-29 06:27",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "泰国新年假期旅游收入预计超200亿泰铢",
@@ -1010,12 +1064,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756333.shtml",
    "pub": "2026-12-29 00:17",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "陕西：城乡融合重塑区域发展格局",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756332.shtml",
-   "pub": "2026-12-29 00:06",
-   "source": "中国新闻网·国内"
   }
  ],
  "ai": []
