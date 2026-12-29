@@ -1,8 +1,14 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 22:05",
+ "fetched": "2026-12-29 22:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "在编教师被举报“吃空饷”，当地最新通报",
+   "link": "https://news.cctv.com/2026/12/29/ARTIq14Ln4jZBpwBMHLN1YwE261229.shtml",
+   "pub": "2026-12-29 22:17",
+   "source": "央视网"
+  },
   {
    "title": "年终报道丨风好正扬帆——2026年澳门“三五”开局年终观察",
    "link": "https://news.cctv.com/2026/12/29/ARTIpfjhn9aJnZvkRRkm7ybA261229.shtml",
