@@ -1,8 +1,38 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 13:35",
+ "fetched": "2026-12-29 14:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "白宫称特朗普将会见多个拉美国家领导人",
+   "link": "https://news.cctv.com/2026/12/29/ARTI5sv7vhLEvfHyUzQtfXhJ261229.shtml",
+   "pub": "2026-12-29 13:57",
+   "source": "央视网"
+  },
+  {
+   "title": "雪橇，雪地摩托，冬季漂流……台湾网红分享东北游：“人没冻坏，技术还得练”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756512.shtml",
+   "pub": "2026-12-29 13:53",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "最高人民法院民三庭庭长李剑就《最高人民法院关于适用〈中华人民共和国商标法〉时间效力的若干规定》答记者问",
+   "link": "https://news.cctv.com/2026/12/29/ARTIrw8JOhQNfSOuuyNTSSq7261229.shtml",
+   "pub": "2026-12-29 13:52",
+   "source": "央视网"
+  },
+  {
+   "title": "2026年全国人大常委会备案审查“成绩单”发布",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756511.shtml",
+   "pub": "2026-12-29 13:40",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "云南临沧市耿马县发生3.3级地震，震源深度8千米",
+   "link": "https://news.cctv.com/2026/12/29/ARTIDSITpBpgp73oLGwO5WE7261229.shtml",
+   "pub": "2026-12-29 13:33",
+   "source": "央视网"
+  },
   {
    "title": "疆小言·视评丨在人文叙事里感受活力新疆",
    "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756411.shtml",
