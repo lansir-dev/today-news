@@ -1,13 +1,61 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 10:35",
+ "fetched": "2026-12-29 11:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "同饮一江水，命运紧相连：澜湄合作的10年答卷",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756438.shtml",
+   "pub": "2026-12-29 11:01",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "广东·翁源兰花促销大会：兰韵迎新促产销",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756455.shtml",
+   "pub": "2026-12-29 10:54",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中餐非遗保护传承高层论坛在扬州举行 聚焦“传承、育人与产业”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756453.shtml",
+   "pub": "2026-12-29 10:52",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "嵩山上的“气象哨兵”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756450.shtml",
+   "pub": "2026-12-29 10:47",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国电信集团云网运营部原副总经理许洪接受审查调查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756451.shtml",
+   "pub": "2026-12-29 10:45",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "盐碱地里何以长出“世界最佳”？解码三亚博后村的振兴之路",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756444.shtml",
+   "pub": "2026-12-29 10:37",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "涉及电动自行车、童车等领域 35家实验室3C指定资格被注销",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756443.shtml",
+   "pub": "2026-12-29 10:35",
+   "source": "中国新闻网"
+  },
   {
    "title": "巴西、加拿大、墨西哥就古巴局势发表联合声明",
    "link": "https://news.cctv.com/2026/12/29/ARTIRjix4pT0d1K5lGF40yNx261229.shtml",
    "pub": "2026-12-29 10:33",
    "source": "央视网"
+  },
+  {
+   "title": "违规收集个人信息、窗口乱跳转……41款APP及SDK被通报",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756433.shtml",
+   "pub": "2026-12-29 10:31",
+   "source": "中国新闻网"
   },
   {
    "title": "河南省南阳市委原副书记、市政府原市长路红卫被“双开”",
@@ -19,7 +67,7 @@
    "title": "超半数美国人反对军事打击古巴，民众在白宫外举行抗议集会",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756427.shtml",
    "pub": "2026-12-29 10:27",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "卫星图像显示美军空袭致古巴至少8栋建筑损毁",
