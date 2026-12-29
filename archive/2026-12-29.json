@@ -1,8 +1,92 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 15:05",
+ "fetched": "2026-12-29 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国际法专家：应警惕日本扩军备武动向",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756571.shtml",
+   "pub": "2026-12-29 15:34",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“Hakuna Matata！”跨越山海的祝福，续写中肯情谊",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756564.shtml",
+   "pub": "2026-12-29 15:32",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "建设两岸融合发展示范区 福建出台第六批19条政策措施",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756589.shtml",
+   "pub": "2026-12-29 15:31",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "美国古巴紧张关系升级：一年来，特朗普政府如何一步步走向动武？",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756594.shtml",
+   "pub": "2026-12-29 15:28",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "纪录片丨《新疆之治》第三集《文脉里的新疆》",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756567.shtml",
+   "pub": "2026-12-29 15:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "外交部：美方应当立即停止对古巴的军事行动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756593.shtml",
+   "pub": "2026-12-29 15:23",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中方：美方应当立即停止对古巴的军事行动",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756591.shtml",
+   "pub": "2026-12-29 15:22",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "从北到南雪场陆续开板 冰雪消费持续升温",
+   "link": "https://news.cctv.com/2026/12/29/ARTIlWRRhyjKTEXrCBpc5lp0261229.shtml",
+   "pub": "2026-12-29 15:22",
+   "source": "央视网"
+  },
+  {
+   "title": "上海通报5起违反中央八项规定精神问题",
+   "link": "https://news.cctv.com/2026/12/29/ARTIWCD1rmBS5J6DnHXJdAXe261229.shtml",
+   "pub": "2026-12-29 15:22",
+   "source": "央视网"
+  },
+  {
+   "title": "中央广播电视总台发布2026年度乡村振兴十大新闻",
+   "link": "https://news.cctv.com/2026/12/29/ARTICSgY9c2eKQAyWOi4fjSK261229.shtml",
+   "pub": "2026-12-29 15:19",
+   "source": "央视网"
+  },
+  {
+   "title": "“赤霄”再出鞘 中国“人造太阳”核心测试装置取得新突破",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756578.shtml",
+   "pub": "2026-12-29 15:13",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国家航天局：明年将继续推动商业航天健康有序发展",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756575.shtml",
+   "pub": "2026-12-29 15:11",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "2026年全国人大常委会备案审查“成绩单”发布",
+   "link": "https://news.cctv.com/2026/12/29/ARTI2XbQisgQUtfxRGallwaN261229.shtml",
+   "pub": "2026-12-29 15:05",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃：蓄一池水暖一方人",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756566.shtml",
+   "pub": "2026-12-29 15:04",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "创新高 2026年我国航天发射次数达99次",
    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756569.shtml",
@@ -124,12 +208,6 @@
    "source": "央视网"
   },
   {
-   "title": "2026年全国人大常委会备案审查“成绩单”发布",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756511.shtml",
-   "pub": "2026-12-29 13:40",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "云南临沧市耿马县发生3.3级地震，震源深度8千米",
    "link": "https://news.cctv.com/2026/12/29/ARTIDSITpBpgp73oLGwO5WE7261229.shtml",
    "pub": "2026-12-29 13:33",
@@ -181,6 +259,12 @@
    "title": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
    "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756479.shtml",
    "pub": "2026-12-29 13:09",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中国财长：要解决钱从哪里来、钱该怎么用的问题",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756505.shtml",
+   "pub": "2026-12-29 12:57",
    "source": "中国新闻网"
   },
   {
@@ -482,12 +566,6 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756396.shtml",
    "pub": "2026-12-29 10:07",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "投资加码网架升级 长春新型电网建设筑牢城市能源底座",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756405.shtml",
-   "pub": "2026-12-29 10:07",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "戴高乐将军乡间故居被法国列为历史古迹",
