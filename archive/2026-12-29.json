@@ -1,8 +1,38 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 20:05",
+ "fetched": "2026-12-29 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "2026年我国航天发射次数创历史新高",
+   "link": "https://news.cctv.com/2026/12/29/ARTIvhq3pNlpQ4BRJsz8Jl8f261229.shtml",
+   "pub": "2026-12-29 20:24",
+   "source": "央视网"
+  },
+  {
+   "title": "国务院新闻办举行“新征程上的奋斗者”中外记者见面会",
+   "link": "https://news.cctv.com/2026/12/29/ARTIqOsKKQVw5wIP1qIhm43S261229.shtml",
+   "pub": "2026-12-29 20:23",
+   "source": "央视网"
+  },
+  {
+   "title": "我国将延续并优化实施财政金融协同促内需政策“组合拳”",
+   "link": "https://news.cctv.com/2026/12/29/ARTIyEaUzBCsc7gtpar7fysB261229.shtml",
+   "pub": "2026-12-29 20:23",
+   "source": "央视网"
+  },
+  {
+   "title": "党的二十届五中全会主要文件外文版和民族文版出版发行",
+   "link": "https://news.cctv.com/2026/12/29/ARTIrnAEEYMQpcYyAgL186BY261229.shtml",
+   "pub": "2026-12-29 20:13",
+   "source": "央视网"
+  },
+  {
+   "title": "【我们的2026】于细微处暖民生",
+   "link": "https://news.cctv.com/2026/12/29/ARTI8Jbz5HK66ZjkNnaD9w1X261229.shtml",
+   "pub": "2026-12-29 20:08",
+   "source": "央视网"
+  },
   {
    "title": "国家发展改革委有关负责同志就《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》答记者问",
    "link": "https://news.cctv.com/2026/12/29/ARTI9Gn1m4MNCCQlaglOeFA1261229.shtml",
