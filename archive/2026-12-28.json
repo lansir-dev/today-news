@@ -1,8 +1,32 @@
 {
  "day": "2026-12-28",
- "fetched": "2026-12-28 22:35",
+ "fetched": "2026-12-29 10:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "特朗普称不认为有必要对古巴采取更多行动",
+   "link": "https://news.cctv.com/2026/12/28/ARTIGrCvvWM6dNOeqt2reCvn261228.shtml",
+   "pub": "2026-12-28 23:07",
+   "source": "央视网"
+  },
+  {
+   "title": "一中国公民在瓦加杜古遭枪击身亡，中使馆通报",
+   "link": "https://news.cctv.com/2026/12/28/ARTITQWOiQlYn4TltM01xX2A261228.shtml",
+   "pub": "2026-12-28 23:04",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普宣称对古巴的打击“完全成功”",
+   "link": "https://news.cctv.com/2026/12/28/ARTI9peJuDk68EjjDGUswt4L261228.shtml",
+   "pub": "2026-12-28 23:01",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普称可能会对古巴发动更多军事打击",
+   "link": "https://news.cctv.com/2026/12/28/ARTIYDldBr7SZHYJYQk5vGm3261228.shtml",
+   "pub": "2026-12-28 22:53",
+   "source": "央视网"
+  },
   {
    "title": "古巴否认与美国进行任何谈判",
    "link": "https://news.cctv.com/2026/12/28/ARTIQszyeQQxbP0kKhU1FsLf261228.shtml",
