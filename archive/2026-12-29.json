@@ -1,8 +1,20 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 17:35",
+ "fetched": "2026-12-29 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "尼日利亚中部交通事故致41死71伤",
+   "link": "https://news.cctv.com/2026/12/29/ARTI8STTJIT4DRyOgfvpZbM5261229.shtml",
+   "pub": "2026-12-29 18:03",
+   "source": "央视网"
+  },
+  {
+   "title": "中领馆紧急提醒在西澳中国公民注意涉水安全",
+   "link": "https://news.cctv.com/2026/12/29/ARTI9ERFcPxPcZakvcSbWFx9261229.shtml",
+   "pub": "2026-12-29 17:44",
+   "source": "央视网"
+  },
   {
    "title": "90天灯彩盛宴迎新春 大湾区灯会准备就绪待客来",
    "link": "https://news.cctv.com/2026/12/29/ARTI9h7U4tfDbyNwaGSCVRNc261229.shtml",
