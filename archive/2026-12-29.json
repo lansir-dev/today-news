@@ -1,8 +1,26 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 20:35",
+ "fetched": "2026-12-29 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "近镜头·总书记的2026｜步履所至 牵挂绵长",
+   "link": "https://news.cctv.com/2026/12/29/ARTINbMt7vaeZ2nYozOb4W6E261229.shtml",
+   "pub": "2026-12-29 20:58",
+   "source": "央视网"
+  },
+  {
+   "title": "英监管机构警告勿向AI智能体透露银行账户信息",
+   "link": "https://news.cctv.com/2026/12/29/ARTIxQeFSIjhDFuzwETDOTmJ261229.shtml",
+   "pub": "2026-12-29 20:46",
+   "source": "央视网"
+  },
+  {
+   "title": "加沙卫生部门：以色列军事行动已造成7.5万人死亡",
+   "link": "https://news.cctv.com/2026/12/29/ARTIsJ21vz90AMmqYOMnOBr2261229.shtml",
+   "pub": "2026-12-29 20:43",
+   "source": "央视网"
+  },
   {
    "title": "2026年我国航天发射次数创历史新高",
    "link": "https://news.cctv.com/2026/12/29/ARTIvhq3pNlpQ4BRJsz8Jl8f261229.shtml",
