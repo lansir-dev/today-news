@@ -1,8 +1,26 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 17:05",
+ "fetched": "2026-12-29 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "90天灯彩盛宴迎新春 大湾区灯会准备就绪待客来",
+   "link": "https://news.cctv.com/2026/12/29/ARTI9h7U4tfDbyNwaGSCVRNc261229.shtml",
+   "pub": "2026-12-29 17:24",
+   "source": "央视网"
+  },
+  {
+   "title": "海南省委原常委、秘书长倪强受贿案一审宣判",
+   "link": "https://news.cctv.com/2026/12/29/ARTI5TkKTFxZhrg5gfpUawVL261229.shtml",
+   "pub": "2026-12-29 17:23",
+   "source": "央视网"
+  },
+  {
+   "title": "总台羊年春晚分会场发布",
+   "link": "https://news.cctv.com/2026/12/29/ARTIcUwK8DA4x7iUcGF7ZWDX261229.shtml",
+   "pub": "2026-12-29 17:16",
+   "source": "央视网"
+  },
   {
    "title": "1名中国公民在澳大利亚下海游泳时遭遇离岸流溺亡 中领馆发布安全提醒",
    "link": "https://news.cctv.com/2026/12/29/ARTIEZf2Iv9ErwbCvkn6UFqR261229.shtml",
