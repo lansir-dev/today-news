@@ -1,8 +1,68 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 11:35",
+ "fetched": "2026-12-29 12:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "陕西一中学女老师被多名学生推到墙角霸凌 官方通报",
+   "link": "https://news.cctv.com/2026/12/29/ARTIY3jm6ze1D7YW5lhY0R1W261229.shtml",
+   "pub": "2026-12-29 11:56",
+   "source": "央视网"
+  },
+  {
+   "title": "俄罗斯要建伯力审判博物馆，日军细菌战罪行不容抵赖",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756404.shtml",
+   "pub": "2026-12-29 11:55",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "西藏那曲市巴青县发生3.1级地震，震源深度10千米",
+   "link": "https://news.cctv.com/2026/12/29/ARTILJFKtWKJSDFxm0OS9JvH261229.shtml",
+   "pub": "2026-12-29 11:52",
+   "source": "央视网"
+  },
+  {
+   "title": "天津积分落户新规发布 2027年1月1日起施行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756485.shtml",
+   "pub": "2026-12-29 11:50",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "化妆品标签新国标来了 “零致敏”“食品级”都是违规词",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756484.shtml",
+   "pub": "2026-12-29 11:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2026 不容易 了不起丨坚持到底 一定能成功",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756397.shtml",
+   "pub": "2026-12-29 11:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "全国专家学者广州交流林草生物质高值化利用产业技术",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756482.shtml",
+   "pub": "2026-12-29 11:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "罗源“罗川宴”入藏闽菜文化博物馆 推动县域美食向产业资产转化",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756476.shtml",
+   "pub": "2026-12-29 11:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "注意防风保暖 元旦假期天气情况最新预报",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756481.shtml",
+   "pub": "2026-12-29 11:37",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "特朗普再施压古巴：如果不能给出满意答复，将有条不紊推进“下一步”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756472.shtml",
+   "pub": "2026-12-29 11:33",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "单抗类药物联盟集采开标 可用于治疗癌症、感染性疾病等",
    "link": "https://news.cctv.com/2026/12/29/ARTIIYESEQuMKMQ4ILbrDIs6261229.shtml",
@@ -226,6 +286,12 @@
    "source": "央视网"
   },
   {
+   "title": "事关万亿美妆市场 化妆品标签新国标发布",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756408.shtml",
+   "pub": "2026-12-29 09:55",
+   "source": "中国新闻网"
+  },
+  {
    "title": "别点！这种类型的“年度报告”，可能有风险",
    "link": "https://news.cctv.com/2026/12/29/ARTIE1GOQQuYcy9Q30I6ltgn261229.shtml",
    "pub": "2026-12-29 09:55",
@@ -253,7 +319,7 @@
    "title": "不止于通勤，跨域轨交持续上新带来哪些新变化？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756399.shtml",
    "pub": "2026-12-29 09:50",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "塞上绿电再上新台阶！宁夏电网装机突破1亿千瓦",
@@ -487,7 +553,7 @@
    "title": "成交额暴增超2500%！这门老手艺，火爆出圈",
    "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756345.shtml",
    "pub": "2026-12-29 07:18",
-   "source": "中国新闻网"
+   "source": "中国新闻网·社会"
   },
   {
    "title": "应中俄要求 联合国安理会将召开涉古巴问题紧急会议",
