@@ -1,8 +1,14 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 19:05",
+ "fetched": "2026-12-29 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "2027年“两新”政策“上新”",
+   "link": "https://news.cctv.com/2026/12/29/ARTIUyRPjpAlDn5zjxaz4Vm9261229.shtml",
+   "pub": "2026-12-29 19:09",
+   "source": "央视网"
+  },
   {
    "title": "国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问",
    "link": "https://news.cctv.com/2026/12/29/ARTI8OZyhmXJ2eu6sHefAfya261229.shtml",
