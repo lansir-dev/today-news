@@ -1,8 +1,38 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 12:35",
+ "fetched": "2026-12-29 13:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "美国务院更新古巴旅行警告",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756506.shtml",
+   "pub": "2026-12-29 12:56",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "台湾“癌症时钟”再拨快一秒 肺癌连续4年居首",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756504.shtml",
+   "pub": "2026-12-29 12:55",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国最高法发布司法解释明确适用商标法时间效力",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756502.shtml",
+   "pub": "2026-12-29 12:54",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "局地降幅或超14℃！多地将迎“断崖式”降温",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756501.shtml",
+   "pub": "2026-12-29 12:47",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "剩余待贯通路段不到1000公里 我国“黄金大外环”加速成型",
+   "link": "https://news.cctv.com/2026/12/29/ARTIeL1DGUTnToQZ5QgGyDO9261229.shtml",
+   "pub": "2026-12-29 12:42",
+   "source": "央视网"
+  },
   {
    "title": "我国化妆品标签新国标出台 儿童化妆品禁用“食品级”等标注",
    "link": "https://news.cctv.com/2026/12/29/ARTIgAC3UUJU4JCI66dnOQLd261229.shtml",
