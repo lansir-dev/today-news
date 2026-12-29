@@ -1,8 +1,68 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 12:05",
+ "fetched": "2026-12-29 12:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "我国化妆品标签新国标出台 儿童化妆品禁用“食品级”等标注",
+   "link": "https://news.cctv.com/2026/12/29/ARTIgAC3UUJU4JCI66dnOQLd261229.shtml",
+   "pub": "2026-12-29 12:28",
+   "source": "央视网"
+  },
+  {
+   "title": "我国治水护绿降碳同步推进 生态优势加速转化为发展优势",
+   "link": "https://news.cctv.com/2026/12/29/ARTIKRSXeShAW9C4zxg4jERr261229.shtml",
+   "pub": "2026-12-29 12:27",
+   "source": "央视网"
+  },
+  {
+   "title": "已建成约2.6万公里 环疆通海“黄金大外环”建设进度条刷新→",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756499.shtml",
+   "pub": "2026-12-29 12:22",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "美国航空暂停往返古巴航班至2027年1月1日",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756497.shtml",
+   "pub": "2026-12-29 12:20",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中央广播电视总台发布2026年度国内、国际十大考古新闻",
+   "link": "https://news.cctv.com/2026/12/29/ARTINaJVXFiqgDyNuO1tZoB8261229.shtml",
+   "pub": "2026-12-29 12:12",
+   "source": "央视网"
+  },
+  {
+   "title": "古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756466.shtml",
+   "pub": "2026-12-29 12:08",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756494.shtml",
+   "pub": "2026-12-29 12:05",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "一张供应网跨越南北 冬日鲜货如何做到不断档？",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756426.shtml",
+   "pub": "2026-12-29 12:05",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“大陆是最好的出口市场”——走访台湾台东果农",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756419.shtml",
+   "pub": "2026-12-29 12:02",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "鸠山由纪夫怒批高市早苗：唯美是从！",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756490.shtml",
+   "pub": "2026-12-29 12:02",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "陕西一中学女老师被多名学生推到墙角霸凌 官方通报",
    "link": "https://news.cctv.com/2026/12/29/ARTIY3jm6ze1D7YW5lhY0R1W261229.shtml",
@@ -50,6 +110,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756476.shtml",
    "pub": "2026-12-29 11:41",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
+   "pub": "2026-12-29 11:40",
+   "source": "中国新闻网"
   },
   {
    "title": "注意防风保暖 元旦假期天气情况最新预报",
@@ -350,12 +416,6 @@
    "link": "https://news.cctv.com/2026/12/29/ARTIjMvzBoO8yXT5zuKdnRXu261229.shtml",
    "pub": "2026-12-29 09:40",
    "source": "央视网"
-  },
-  {
-   "title": "A股开盘：三大指数集体高开，超2300只个股飘红",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756393.shtml",
-   "pub": "2026-12-29 09:39",
-   "source": "中国新闻网"
   },
   {
    "title": "美国警告：法国、西班牙、瑞士、冰岛、墨西哥、智利使领馆周边或现示威活动，可能升级为暴力事件，美国公民避开受影响区域",
