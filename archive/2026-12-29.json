@@ -1,8 +1,92 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 16:05",
+ "fetched": "2026-12-29 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "海南在海口等5个沿海市县试点设立红树林管护片区林业中心站",
+   "link": "https://news.cctv.com/2026/12/29/ARTIFuWKu5JSinLz13J2hEpH261229.shtml",
+   "pub": "2026-12-29 16:23",
+   "source": "央视网"
+  },
+  {
+   "title": "海峡零距离｜台胞的回家路，今年更“短”了",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756560.shtml",
+   "pub": "2026-12-29 16:20",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "辽宁公安深入推进“平安护航”专项行动",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756647.shtml",
+   "pub": "2026-12-29 16:17",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "首届智能机器人应用技能大展启幕 产业对接助机器人落地应用",
+   "link": "https://news.cctv.com/2026/12/29/ARTIeEEadQABoQ9UzJ8AtwgZ261229.shtml",
+   "pub": "2026-12-29 16:17",
+   "source": "央视网"
+  },
+  {
+   "title": "河南省郑州市政协原副主席陈西川被开除党籍",
+   "link": "https://news.cctv.com/2026/12/29/ARTIk4iV6vektX3SNgQqfKKe261229.shtml",
+   "pub": "2026-12-29 16:17",
+   "source": "央视网"
+  },
+  {
+   "title": "江西生产安全事故起数较前三年同期下降28.77%",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756645.shtml",
+   "pub": "2026-12-29 16:14",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "上海警方披露针对海外留学生新骗局：诱骗回国取现、购金",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756640.shtml",
+   "pub": "2026-12-29 16:14",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "一颗番茄的风味之旅 科技让好味道从种子到餐桌",
+   "link": "https://news.cctv.com/2026/12/29/ARTIGWtxRM74VHkx2CRYUJJi261229.shtml",
+   "pub": "2026-12-29 16:14",
+   "source": "央视网"
+  },
+  {
+   "title": "元旦假期中国日均出入境旅客预计将达236万人次",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756637.shtml",
+   "pub": "2026-12-29 16:12",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "银企直联遭AI攻击，请企事业单位立即排查安全风险",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756639.shtml",
+   "pub": "2026-12-29 16:12",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "校馆弦歌｜从“人找书”到“书找人” 智慧服务拓宽育人新空间",
+   "link": "https://news.cctv.com/2026/12/29/ARTIPddEW0oLvizk4o7xjit3261229.shtml",
+   "pub": "2026-12-29 16:11",
+   "source": "央视网"
+  },
+  {
+   "title": "澜湄合作迈向2.0，中方与各方共启“金色新十年”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756627.shtml",
+   "pub": "2026-12-29 16:09",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“赤霄”再出鞘 中国“人造太阳”核心测试装置取得新突破",
+   "link": "https://news.cctv.com/2026/12/29/ARTII3ssgleXnNYGHMqaXyj6261229.shtml",
+   "pub": "2026-12-29 16:07",
+   "source": "央视网"
+  },
+  {
+   "title": "十四届全国人大四次会议8406件代表建议全部办理完毕",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756623.shtml",
+   "pub": "2026-12-29 16:01",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "公安部刑侦局：银企直联遭AI攻击，请企事业单位立即排查安全风险",
    "link": "https://news.cctv.com/2026/12/29/ARTIw4jp012Z3DdBIIY7lrNg261229.shtml",
@@ -154,12 +238,6 @@
    "source": "央视网"
   },
   {
-   "title": "“赤霄”再出鞘 中国“人造太阳”核心测试装置取得新突破",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756578.shtml",
-   "pub": "2026-12-29 15:13",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "国家航天局：明年将继续推动商业航天健康有序发展",
    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756575.shtml",
    "pub": "2026-12-29 15:11",
@@ -283,7 +361,7 @@
    "title": "陕西丹凤中学疑似学生欺负教师 官方通报：涉事学生被给予记过处分",
    "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756516.shtml",
    "pub": "2026-12-29 14:14",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "市场监管总局2026年发布国家计量技术规范222项",
@@ -490,34 +568,10 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "2026 不容易 了不起丨坚持到底 一定能成功",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756397.shtml",
-   "pub": "2026-12-29 11:46",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "全国专家学者广州交流林草生物质高值化利用产业技术",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756482.shtml",
-   "pub": "2026-12-29 11:43",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "罗源“罗川宴”入藏闽菜文化博物馆 推动县域美食向产业资产转化",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756476.shtml",
-   "pub": "2026-12-29 11:41",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
    "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
    "pub": "2026-12-29 11:40",
    "source": "中国新闻网"
-  },
-  {
-   "title": "注意防风保暖 元旦假期天气情况最新预报",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756481.shtml",
-   "pub": "2026-12-29 11:37",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "特朗普再施压古巴：如果不能给出满意答复，将有条不紊推进“下一步”",
@@ -586,12 +640,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "河南省南阳市委原副书记、市政府原市长路红卫被“双开”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756423.shtml",
-   "pub": "2026-12-29 10:30",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "超半数美国人反对军事打击古巴，民众在白宫外举行抗议集会",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756427.shtml",
    "pub": "2026-12-29 10:27",
@@ -622,18 +670,6 @@
    "source": "央视网"
   },
   {
-   "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756422.shtml",
-   "pub": "2026-12-29 10:12",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "广东湛江市选举产生新一届市委领导班子",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756396.shtml",
-   "pub": "2026-12-29 10:07",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "戴高乐将军乡间故居被法国列为历史古迹",
    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756388.shtml",
    "pub": "2026-12-29 10:06",
@@ -658,22 +694,10 @@
    "source": "央视网"
   },
   {
-   "title": "习言道｜习近平：干出实实在在的业绩，力戒形式主义和官僚主义",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756390.shtml",
-   "pub": "2026-12-29 10:02",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "违规收集个人信息、窗口乱跳转，工信部通报41款APP及SDK",
    "link": "https://news.cctv.com/2026/12/29/ARTIy5HRbF6rtjHGN3EJ5qc3261229.shtml",
    "pub": "2026-12-29 10:02",
    "source": "央视网"
-  },
-  {
-   "title": "中国科学院科技创新发展中心原主任伍浩被提起公诉",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756414.shtml",
-   "pub": "2026-12-29 10:01",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "河南省南阳市委原副书记、市政府原市长路红卫被\"双开\"",
