@@ -1,8 +1,20 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 19:35",
+ "fetched": "2026-12-29 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国家发展改革委有关负责同志就《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》答记者问",
+   "link": "https://news.cctv.com/2026/12/29/ARTI9Gn1m4MNCCQlaglOeFA1261229.shtml",
+   "pub": "2026-12-29 19:42",
+   "source": "央视网"
+  },
+  {
+   "title": "《如果国宝会说话》：文明连接，从故宫出发",
+   "link": "https://news.cctv.com/2026/12/29/ARTIe5usghjJBYxqPpPVQRur261229.shtml",
+   "pub": "2026-12-29 19:38",
+   "source": "央视网"
+  },
   {
    "title": "2027年“两新”政策“上新”",
    "link": "https://news.cctv.com/2026/12/29/ARTIUyRPjpAlDn5zjxaz4Vm9261229.shtml",
