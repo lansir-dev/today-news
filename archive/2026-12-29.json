@@ -1,13 +1,55 @@
 {
  "day": "2026-12-29",
- "fetched": "2026-12-29 11:05",
+ "fetched": "2026-12-29 11:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "单抗类药物联盟集采开标 可用于治疗癌症、感染性疾病等",
+   "link": "https://news.cctv.com/2026/12/29/ARTIIYESEQuMKMQ4ILbrDIs6261229.shtml",
+   "pub": "2026-12-29 11:23",
+   "source": "央视网"
+  },
+  {
+   "title": "广东多举措抓好烟花爆竹安全监管",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756460.shtml",
+   "pub": "2026-12-29 11:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“跨年寒潮”蓄势待发 中国中东部大部将现大风降温天气",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756467.shtml",
+   "pub": "2026-12-29 11:21",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "来得方便滑得尽兴留得下来 崇礼这样留住雪友",
+   "link": "https://news.cctv.com/2026/12/29/ARTIlOnAh8AOPmtGD4tirxTv261229.shtml",
+   "pub": "2026-12-29 11:21",
+   "source": "央视网"
+  },
+  {
+   "title": "火箭海上发射点燃观礼热 “航天游”带火冬日文旅经济",
+   "link": "https://news.cctv.com/2026/12/29/ARTI3EYNz1ABEF7yvSLj9HVP261229.shtml",
+   "pub": "2026-12-29 11:21",
+   "source": "央视网"
+  },
+  {
+   "title": "一线调研｜一座AI岛的“架桥”记 让技术与需求“对上话”",
+   "link": "https://news.cctv.com/2026/12/29/ARTI1dErK8V59W7hEtEwmdVI261229.shtml",
+   "pub": "2026-12-29 11:19",
+   "source": "央视网"
+  },
+  {
+   "title": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756462.shtml",
+   "pub": "2026-12-29 11:14",
+   "source": "中国新闻网"
+  },
   {
    "title": "同饮一江水，命运紧相连：澜湄合作的10年答卷",
    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756438.shtml",
    "pub": "2026-12-29 11:01",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "广东·翁源兰花促销大会：兰韵迎新促产销",
