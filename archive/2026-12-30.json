@@ -1,8 +1,50 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 20:05",
+ "fetched": "2026-12-30 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "【我们的2026】倡导命运与共 引领时代潮流",
+   "link": "https://news.cctv.com/2026/12/30/ARTI661LQgc5QElqerKUvF8v261230.shtml",
+   "pub": "2026-12-30 20:20",
+   "source": "央视网"
+  },
+  {
+   "title": "农业农村部等四部门部署元旦春节期间“菜篮子”产品稳产保供工作",
+   "link": "https://news.cctv.com/2026/12/30/ARTIaHc7itFgW3uG7o0rPelc261230.shtml",
+   "pub": "2026-12-30 20:13",
+   "source": "央视网"
+  },
+  {
+   "title": "海采：致敬了不起的你",
+   "link": "https://news.cctv.com/2026/12/30/ARTImMaE96sVXqAnbWa1YoWZ261230.shtml",
+   "pub": "2026-12-30 20:11",
+   "source": "央视网"
+  },
+  {
+   "title": "节日市场供应物丰价稳",
+   "link": "https://news.cctv.com/2026/12/30/ARTIAdpHsdPBwssafPggymX9261230.shtml",
+   "pub": "2026-12-30 20:11",
+   "source": "央视网"
+  },
+  {
+   "title": "住房公积金惠民红利不断释放",
+   "link": "https://news.cctv.com/2026/12/30/ARTIgRlF41FBNunTSN4Yf3Jr261230.shtml",
+   "pub": "2026-12-30 20:08",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年“两新”政策发布 首批资金已经下达",
+   "link": "https://news.cctv.com/2026/12/30/ARTIDStaeFL9QKXiJM8fTVns261230.shtml",
+   "pub": "2026-12-30 20:03",
+   "source": "央视网"
+  },
+  {
+   "title": "【学习贯彻党的二十届五中全会精神】多种形式宣讲 推动全会精神走深走实",
+   "link": "https://news.cctv.com/2026/12/30/ARTIlPxXXXERWS4lQ4ljb6XR261230.shtml",
+   "pub": "2026-12-30 20:03",
+   "source": "央视网"
+  },
   {
    "title": "伊媒称本月死于汽车爆炸的伊朗科学家系遭以色列暗杀",
    "link": "https://news.cctv.com/2026/12/30/ARTIVzlYYdJEC3GrH80hW4zE261230.shtml",
