@@ -1,8 +1,20 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 22:05",
+ "fetched": "2026-12-30 22:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "元旦高速不免费 三个短时出行高峰要注意→",
+   "link": "https://news.cctv.com/2026/12/30/ARTIrtu77NdFoCAHHoNPyw7e261230.shtml",
+   "pub": "2026-12-30 22:21",
+   "source": "央视网"
+  },
+  {
+   "title": "新年戏曲晚会在京举行 习近平等出席观看",
+   "link": "https://news.cctv.com/2026/12/30/ARTIQc92Mtq1ZwVkBpbtnNfc261230.shtml",
+   "pub": "2026-12-30 22:06",
+   "source": "央视网"
+  },
   {
    "title": "习言道｜外国政要眼中的习近平",
    "link": "https://news.cctv.com/2026/12/30/ARTI1JwCAna5os2exgWNEjwj261230.shtml",
