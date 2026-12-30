@@ -1,8 +1,86 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 12:35",
+ "fetched": "2026-12-30 13:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "比利时警方新年前夕挫败枪击及爆炸图谋 逮捕未成年人等嫌犯",
+   "link": "https://news.cctv.com/2026/12/30/ARTIBiOIeSHvhWjfjsfo1Emi261230.shtml",
+   "pub": "2026-12-30 13:00",
+   "source": "央视网"
+  },
+  {
+   "title": "中国气象局：2025年二氧化碳年平均近地面浓度年增量明显回落",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757144.shtml",
+   "pub": "2026-12-30 12:55",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "金正恩称对美强硬基调未变 强烈谴责美军事攻击古巴",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757178.shtml",
+   "pub": "2026-12-30 12:53",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "也门胡塞武装称沙特袭击红海港口城市穆哈已致37人死亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757168.shtml",
+   "pub": "2026-12-30 12:52",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国气象局：明年1月将有6次冷空气过程",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757130.shtml",
+   "pub": "2026-12-30 12:52",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "金门新任局长大陆学历遭台当局拒认 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757177.shtml",
+   "pub": "2026-12-30 12:49",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "江西新余袁河航道龙尾洲枢纽二期围堰顺利合龙",
+   "link": "https://news.cctv.com/2026/12/30/ARTI1VJHuLNHBhaSrGZCdcxE261230.shtml",
+   "pub": "2026-12-30 12:46",
+   "source": "央视网"
+  },
+  {
+   "title": "金正恩：朝鲜为应对美国敌视政策所采取的最强硬基调未变",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757173.shtml",
+   "pub": "2026-12-30 12:45",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "国际社会谴责美国打击古巴 特朗普称美古正在谈判",
+   "link": "https://news.cctv.com/2026/12/30/ARTItvKi9sou14WdJbHOlCRF261230.shtml",
+   "pub": "2026-12-30 12:43",
+   "source": "央视网"
+  },
+  {
+   "title": "到2030年我国抽水蓄能装机规模将达到1.6亿千瓦左右",
+   "link": "https://news.cctv.com/2026/12/30/ARTI6IJ9OBQlueoxaNx72lhX261230.shtml",
+   "pub": "2026-12-30 12:41",
+   "source": "央视网"
+  },
+  {
+   "title": "中国支付清算协会回应黑客借AI攻击：支付机构未接入企业与银行间的直连付款通道",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757170.shtml",
+   "pub": "2026-12-30 12:37",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "我国平台经济领域首个强制性国家标准发布",
+   "link": "https://news.cctv.com/2026/12/30/ARTIjbd4tibEUsQXSNCPOZRd261230.shtml",
+   "pub": "2026-12-30 12:36",
+   "source": "央视网"
+  },
+  {
+   "title": "日本4445种食品饮料计划涨价 物价走高引发民众对高市不满",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757167.shtml",
+   "pub": "2026-12-30 12:32",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "平台经济领域强制性“国标”发布 管好商家“进门核验”和“亮证经营”",
    "link": "https://news.cctv.com/2026/12/30/ARTIfdfkm7r9b23KOnRuJeoF261230.shtml",
@@ -44,12 +122,6 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757162.shtml",
    "pub": "2026-12-30 12:12",
    "source": "中国新闻网·社会"
-  },
-  {
-   "title": "到2030年我国抽水蓄能装机规模将达到1.6亿千瓦左右",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757164.shtml",
-   "pub": "2026-12-30 12:11",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "野生丹顶鹤现身河南，缘何引发观鸟界关注？",
@@ -496,12 +568,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "我国平台经济领域首个强制性国家标准发布",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757038.shtml",
-   "pub": "2026-12-30 10:28",
-   "source": "中国新闻网"
-  },
-  {
    "title": "贵州大数据产业集团有限公司副总经理邓龙江接受审查调查",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757042.shtml",
    "pub": "2026-12-30 10:28",
@@ -640,18 +706,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "跨年寒潮蓄势待发 南北方气温将再度下跌",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756989.shtml",
-   "pub": "2026-12-30 09:41",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "海南法院集中公开宣判5件涉黑恶犯罪案件",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757020.shtml",
-   "pub": "2026-12-30 09:39",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "2027年1月起，这些新规将影响你我生活！",
    "link": "https://news.cctv.com/2026/12/30/ARTIhKP2p60ULFN7iZdNZV1f261230.shtml",
    "pub": "2026-12-30 09:32",
@@ -662,12 +716,6 @@
    "link": "https://news.cctv.com/2026/12/30/ARTIuaGjOvdwp1HkXVBXgfzd261230.shtml",
    "pub": "2026-12-30 09:30",
    "source": "央视网"
-  },
-  {
-   "title": "山西祁县举办油画写生展 91幅作品展现古城秋韵",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757004.shtml",
-   "pub": "2026-12-30 09:27",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "河北发布寒潮蓝色预警信号",
