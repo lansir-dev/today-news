@@ -1,8 +1,26 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 21:35",
+ "fetched": "2026-12-30 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习言道｜外国政要眼中的习近平",
+   "link": "https://news.cctv.com/2026/12/30/ARTI1JwCAna5os2exgWNEjwj261230.shtml",
+   "pub": "2026-12-30 21:46",
+   "source": "央视网"
+  },
+  {
+   "title": "韩国拟通过签证新措施吸引理工人才留韩",
+   "link": "https://news.cctv.com/2026/12/30/ARTIHG7CGN4wk1vaSKJmNFsk261230.shtml",
+   "pub": "2026-12-30 21:44",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜从跟随创新到源头创新 更多中国品牌闯出全新出海路",
+   "link": "https://news.cctv.com/2026/12/30/ARTIVgHGphwIj9FWQkpCkL1A261230.shtml",
+   "pub": "2026-12-30 21:41",
+   "source": "央视网"
+  },
   {
    "title": "空间站已有AI同事“悟空”，航天员会被替代吗？",
    "link": "https://news.cctv.com/2026/12/30/ARTItXNZNXHaypdw3S0cWAVK261230.shtml",
