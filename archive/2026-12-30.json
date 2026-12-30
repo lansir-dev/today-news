@@ -1,8 +1,26 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 18:05",
+ "fetched": "2026-12-30 18:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "美美与共，推动文明交流互鉴（和音）",
+   "link": "https://news.cctv.com/2026/12/30/ARTIiGTB6mAOM5dXH86eYT1p261230.shtml",
+   "pub": "2026-12-30 18:20",
+   "source": "央视网"
+  },
+  {
+   "title": "市场监管总局依法对多家公司经营者违法实施经营者集中作出从轻处罚决定",
+   "link": "https://news.cctv.com/2026/12/30/ARTIkpxOTYPDjc0UxQeBi47c261230.shtml",
+   "pub": "2026-12-30 18:08",
+   "source": "央视网"
+  },
+  {
+   "title": "时政微观察丨重温习主席新年贺词，感悟欣欣向荣的中国",
+   "link": "https://news.cctv.com/2026/12/30/ARTIdQQbJSC460zxmwSi1Ou7261230.shtml",
+   "pub": "2026-12-30 18:06",
+   "source": "央视网"
+  },
   {
    "title": "澳大利亚多地发布最高级别火险警报",
    "link": "https://news.cctv.com/2026/12/30/ARTIv2c7tzndWVFiz5vzgkx8261230.shtml",
