@@ -1,8 +1,38 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 19:35",
+ "fetched": "2026-12-30 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "伊媒称本月死于汽车爆炸的伊朗科学家系遭以色列暗杀",
+   "link": "https://news.cctv.com/2026/12/30/ARTIVzlYYdJEC3GrH80hW4zE261230.shtml",
+   "pub": "2026-12-30 20:01",
+   "source": "央视网"
+  },
+  {
+   "title": "驻澳大利亚使馆提醒假期来澳中国游客注意海边与游泳活动安全",
+   "link": "https://news.cctv.com/2026/12/30/ARTIDBJ04v7sCAnCmjUBYqG6261230.shtml",
+   "pub": "2026-12-30 19:53",
+   "source": "央视网"
+  },
+  {
+   "title": "《中华人民共和国反间谍法实施条例》公布 自2027年2月1日起施行",
+   "link": "https://news.cctv.com/2026/12/30/ARTInWQFaaPoDqcmNzAUzsXY261230.shtml",
+   "pub": "2026-12-30 19:49",
+   "source": "央视网"
+  },
+  {
+   "title": "广西灵山通报“‘电蚯蚓机’黑色产业链”：案件正在依法依规处置",
+   "link": "https://news.cctv.com/2026/12/30/ARTIHOJyCEBal0qOZhCKFYg6261230.shtml",
+   "pub": "2026-12-30 19:33",
+   "source": "央视网"
+  },
+  {
+   "title": "今年全国新增普惠托位20万个",
+   "link": "https://news.cctv.com/2026/12/30/ARTILzLgzGyIVJHgkuwxTQct261230.shtml",
+   "pub": "2026-12-30 19:33",
+   "source": "央视网"
+  },
   {
    "title": "国家主席习近平将发表二〇二七年新年贺词",
    "link": "https://news.cctv.com/2026/12/30/ARTIF3HurhtqGTI4ZszUrB2n261230.shtml",
