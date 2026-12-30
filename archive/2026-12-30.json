@@ -1,8 +1,80 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 14:05",
- "note": "今日抓取",
+ "fetched": "2026-12-30 14:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中央广播电视总台评出2026年度国际十大体育新闻",
+   "link": "https://news.cctv.com/2026/12/30/ARTIeL7wg6wI3RTZjVsdffVJ261230.shtml",
+   "pub": "2026-12-30 14:31",
+   "source": "央视网"
+  },
+  {
+   "title": "海南通报6起违反中央八项规定精神问题",
+   "link": "https://news.cctv.com/2026/12/30/ARTIIylF95oszyqiQxstbqQv261230.shtml",
+   "pub": "2026-12-30 14:29",
+   "source": "央视网"
+  },
+  {
+   "title": "年宵花走俏、入境游升温 元旦消费燃旺“烟火气”澎湃冬日经济滚烫暖流",
+   "link": "https://news.cctv.com/2026/12/30/ARTIR21wak33iKzumx0vXgOF261230.shtml",
+   "pub": "2026-12-30 14:28",
+   "source": "央视网"
+  },
+  {
+   "title": "SpaceX拟部署605颗卫星打造“月链”地月通信网络，马斯克发声",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757228.shtml",
+   "pub": "2026-12-30 14:27",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
+   "link": "https://news.cctv.com/2026/12/30/ARTIJKjuNcjUUoSM1DUXbHwH261230.shtml",
+   "pub": "2026-12-30 14:27",
+   "source": "央视网"
+  },
+  {
+   "title": "仁心跨越山海，健康照亮时代！首届CMG健康中国盛典即将播出",
+   "link": "https://news.cctv.com/2026/12/30/ARTI3Mos2RMvGQQb2jJo16d3261230.shtml",
+   "pub": "2026-12-30 14:24",
+   "source": "央视网"
+  },
+  {
+   "title": "中国地震科学实验场红河断裂科学钻探工程主孔顺利钻达3000米",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757222.shtml",
+   "pub": "2026-12-30 14:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中央广播电视总台评出2026年度国内十大体育新闻",
+   "link": "https://news.cctv.com/2026/12/30/ARTI2VopPToa4xE4DWg6dS2f261230.shtml",
+   "pub": "2026-12-30 14:19",
+   "source": "央视网"
+  },
+  {
+   "title": "日本青森县突发4.9级地震 多地有震感",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757221.shtml",
+   "pub": "2026-12-30 14:14",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "报告：“十四五”时期中国卫生健康资金投入力度持续加大",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757219.shtml",
+   "pub": "2026-12-30 14:12",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "公安部交通管理局发布2027年元旦交通安全预警 筑牢出行“安全网”",
+   "link": "https://news.cctv.com/2026/12/30/ARTIkoBA1MDMHDB5jLkS4Jl5261230.shtml",
+   "pub": "2026-12-30 14:11",
+   "source": "央视网"
+  },
+  {
+   "title": "武汉直飞台南航线正式复航",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757211.shtml",
+   "pub": "2026-12-30 14:06",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "法国数千万房产所有者税务数据因网络攻击失窃",
    "link": "https://news.cctv.com/2026/12/30/ARTI1ZlNGInHMOmVpVhWisUU261230.shtml",
@@ -67,7 +139,7 @@
    "title": "也门胡塞武装称沙特袭击红海港口城市穆哈已致37人死亡",
    "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757168.shtml",
    "pub": "2026-12-30 12:52",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "中国气象局：明年1月将有6次冷空气过程",
@@ -148,6 +220,12 @@
    "source": "中国新闻网·社会"
   },
   {
+   "title": "乐启新程 2027辽宁省新年音乐会在沈阳上演",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757162.shtml",
+   "pub": "2026-12-30 12:12",
+   "source": "中国新闻网·社会"
+  },
+  {
    "title": "2027年1月1日起实施！组合驾驶辅助系统首项强制性国家标准将实施",
    "link": "https://news.cctv.com/2026/12/30/ARTIUf3TIRHmSN1vxG1zrUjz261230.shtml",
    "pub": "2026-12-30 12:12",
@@ -158,12 +236,6 @@
    "link": "https://news.cctv.com/2026/12/30/ARTIr4UzXG0N96iS1nDLcN8V261230.shtml",
    "pub": "2026-12-30 12:12",
    "source": "央视网"
-  },
-  {
-   "title": "乐启新程 2027辽宁省新年音乐会在沈阳上演",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757162.shtml",
-   "pub": "2026-12-30 12:12",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "野生丹顶鹤现身河南，缘何引发观鸟界关注？",
@@ -184,16 +256,16 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "2027年第一批“两新”项目资金已下达 “真金白银”惠企惠民",
-   "link": "https://news.cctv.com/2026/12/30/ARTIfFB1GZSBsNJQAlxkjLWs261230.shtml",
-   "pub": "2026-12-30 12:02",
-   "source": "央视网"
-  },
-  {
    "title": "AI时代 影视创作者的“护城河”在哪里？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757151.shtml",
    "pub": "2026-12-30 12:02",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2027年第一批“两新”项目资金已下达 “真金白银”惠企惠民",
+   "link": "https://news.cctv.com/2026/12/30/ARTIfFB1GZSBsNJQAlxkjLWs261230.shtml",
+   "pub": "2026-12-30 12:02",
+   "source": "央视网"
   },
   {
    "title": "特朗普错失“大结果”，内塔尼亚胡有了新“退展”，黄仁勋打赢“复活赛”……2026国际面孔大盘点",
@@ -238,12 +310,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "多路工作组赴广西、江西等受灾地区 实地指导受灾群众安全温暖过冬",
-   "link": "https://news.cctv.com/2026/12/30/ARTIjXpGJt4IKyFaPmt11nPx261230.shtml",
-   "pub": "2026-12-30 11:42",
-   "source": "央视网"
-  },
-  {
    "title": "台湾青年张志宏：让公益成为连接两岸的“微光”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757140.shtml",
    "pub": "2026-12-30 11:42",
@@ -254,6 +320,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757062.shtml",
    "pub": "2026-12-30 11:42",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "多路工作组赴广西、江西等受灾地区 实地指导受灾群众安全温暖过冬",
+   "link": "https://news.cctv.com/2026/12/30/ARTIjXpGJt4IKyFaPmt11nPx261230.shtml",
+   "pub": "2026-12-30 11:42",
+   "source": "央视网"
   },
   {
    "title": "浙江义乌：新年节庆用品热销",
@@ -274,16 +346,16 @@
    "source": "央视网"
   },
   {
-   "title": "云南弥勒：玉米丰收风光",
-   "link": "https://photo.cctv.com/2026/12/30/PHOANhPx4dChz0oIiJEerQuq261230.shtml",
-   "pub": "2026-12-30 11:37",
-   "source": "央视网"
-  },
-  {
    "title": "里程200公里+日均100万客流 长春轨道交通2026织网成势",
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757136.shtml",
    "pub": "2026-12-30 11:37",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "云南弥勒：玉米丰收风光",
+   "link": "https://photo.cctv.com/2026/12/30/PHOANhPx4dChz0oIiJEerQuq261230.shtml",
+   "pub": "2026-12-30 11:37",
+   "source": "央视网"
   },
   {
    "title": "雄安城市文化广场今日正式启幕",
@@ -304,16 +376,16 @@
    "source": "央视网"
   },
   {
-   "title": "山西运城：冬日盐湖现“硝花”景观",
-   "link": "https://photo.cctv.com/2026/12/30/PHOAOXsLJ7K5P0zbM69pC20r261230.shtml",
-   "pub": "2026-12-30 11:29",
-   "source": "央视网"
-  },
-  {
    "title": "1月北方冬麦区气象条件总体利于安全越冬 气象部门加密监测防冻害",
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757133.shtml",
    "pub": "2026-12-30 11:29",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "山西运城：冬日盐湖现“硝花”景观",
+   "link": "https://photo.cctv.com/2026/12/30/PHOAOXsLJ7K5P0zbM69pC20r261230.shtml",
+   "pub": "2026-12-30 11:29",
+   "source": "央视网"
   },
   {
    "title": "中国气象局：元旦假期我国大部地区天气以晴为主 降水稀少",
@@ -328,22 +400,10 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "阿根廷西北部高温致34人死亡",
-   "link": "https://news.cctv.com/2026/12/30/ARTIYSrwlrD8OL1NR3RODtcs261230.shtml",
-   "pub": "2026-12-30 11:26",
-   "source": "央视网"
-  },
-  {
    "title": "我国将开展健康口腔行动 到2030年力争实现四大目标",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757082.shtml",
    "pub": "2026-12-30 11:26",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "海南通报6起违反中央八项规定精神问题",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757075.shtml",
-   "pub": "2026-12-30 11:26",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "金正恩强烈谴责美国袭击古巴：美方再次越过了不应逾越的红线",
@@ -358,9 +418,9 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "中国疾控中心发布元旦假期健康防护提示",
-   "link": "https://news.cctv.com/2026/12/30/ARTI1Gv8OwLmUtkCCThxVX5f261230.shtml",
-   "pub": "2026-12-30 11:23",
+   "title": "阿根廷西北部高温致34人死亡",
+   "link": "https://news.cctv.com/2026/12/30/ARTIYSrwlrD8OL1NR3RODtcs261230.shtml",
+   "pub": "2026-12-30 11:26",
    "source": "央视网"
   },
   {
@@ -370,22 +430,28 @@
    "source": "中国新闻网·社会"
   },
   {
+   "title": "中国疾控中心发布元旦假期健康防护提示",
+   "link": "https://news.cctv.com/2026/12/30/ARTI1Gv8OwLmUtkCCThxVX5f261230.shtml",
+   "pub": "2026-12-30 11:23",
+   "source": "央视网"
+  },
+  {
    "title": "攻克多年难题 我国自主软件强认证技术纳入国际标准",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757127.shtml",
    "pub": "2026-12-30 11:22",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "多种清洁能源协同筑牢冬季保供防线 让千家万户温暖过冬有“底气”",
-   "link": "https://news.cctv.com/2026/12/30/ARTI3wn65TYG2NYUXVaSDtqZ261230.shtml",
-   "pub": "2026-12-30 11:20",
-   "source": "央视网"
+   "source": "中国新闻网"
   },
   {
    "title": "全年行情大反转，金价或创2013年以来最大年度跌幅！明年黄金怎么走？最新判断来了",
    "link": "https://www.chinanews.com.cn/gsztc/2026/12-30/10757122.shtml",
    "pub": "2026-12-30 11:20",
    "source": "中国新闻网"
+  },
+  {
+   "title": "多种清洁能源协同筑牢冬季保供防线 让千家万户温暖过冬有“底气”",
+   "link": "https://news.cctv.com/2026/12/30/ARTI3wn65TYG2NYUXVaSDtqZ261230.shtml",
+   "pub": "2026-12-30 11:20",
+   "source": "央视网"
   },
   {
    "title": "甘肃近两年省内有感或破坏性地震均实现震后6秒内预警",
@@ -400,16 +466,16 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "民调显示近六成美国受访者反对美军空袭古巴",
-   "link": "https://news.cctv.com/2026/12/30/ARTIpaYD8ZbGP1HPku9yyqbO261230.shtml",
-   "pub": "2026-12-30 11:15",
-   "source": "央视网"
-  },
-  {
    "title": "2027元旦天气地图：全国大部以晴为主 跨年寒潮来袭多地寒冷开场",
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757120.shtml",
    "pub": "2026-12-30 11:15",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "民调显示近六成美国受访者反对美军空袭古巴",
+   "link": "https://news.cctv.com/2026/12/30/ARTIpaYD8ZbGP1HPku9yyqbO261230.shtml",
+   "pub": "2026-12-30 11:15",
+   "source": "央视网"
   },
   {
    "title": "国台办发言人朱凤莲用闽南话客家话送2027新年祝福",
@@ -460,16 +526,16 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "青海省委统战部原副部长高静宇被\"双开\"",
-   "link": "https://news.cctv.com/2026/12/30/ARTI9TEf1clIsTuiP7BGJLC1261230.shtml",
-   "pub": "2026-12-30 11:04",
-   "source": "央视网"
-  },
-  {
    "title": "国台办：民进党当局所作所为确实罄竹难书",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757103.shtml",
    "pub": "2026-12-30 11:04",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "青海省委统战部原副部长高静宇被\"双开\"",
+   "link": "https://news.cctv.com/2026/12/30/ARTI9TEf1clIsTuiP7BGJLC1261230.shtml",
+   "pub": "2026-12-30 11:04",
+   "source": "央视网"
   },
   {
    "title": "台当局称吴克群“戏子”引岛内舆论哗然 国台办回应",
@@ -484,16 +550,16 @@
    "source": "央视网"
   },
   {
-   "title": "“电影+”活动精彩纷呈持续拓展产业新边界 激活消费、助力城市更新",
-   "link": "https://news.cctv.com/2026/12/30/ARTIyjil55MQRJ3mdZFwlvwx261230.shtml",
-   "pub": "2026-12-30 10:59",
-   "source": "央视网"
-  },
-  {
    "title": "新华述评｜包容增长，让发展成果更多更公平惠及各国人民",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757085.shtml",
    "pub": "2026-12-30 10:59",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“电影+”活动精彩纷呈持续拓展产业新边界 激活消费、助力城市更新",
+   "link": "https://news.cctv.com/2026/12/30/ARTIyjil55MQRJ3mdZFwlvwx261230.shtml",
+   "pub": "2026-12-30 10:59",
+   "source": "央视网"
   },
   {
    "title": "国台办回应武汉台南航线停飞10年后复航",
@@ -544,18 +610,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "1.77万亿元、9.56亿元……透过2025年度审计整改报告看“整改成效”",
-   "link": "https://news.cctv.com/2026/12/30/ARTIbtKO78V8Lw3wf3nArTQH261230.shtml",
-   "pub": "2026-12-30 10:38",
-   "source": "央视网"
-  },
-  {
-   "title": "国家能源局：11月核发绿证4.75亿个 环比增加52%",
-   "link": "https://news.cctv.com/2026/12/30/ARTIMtX19eEb22tXqh6fwbxM261230.shtml",
-   "pub": "2026-12-30 10:38",
-   "source": "央视网"
-  },
-  {
    "title": "融聚同心 共向未来——2026年两岸交流合作与融合发展回眸",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757050.shtml",
    "pub": "2026-12-30 10:38",
@@ -566,6 +620,18 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757064.shtml",
    "pub": "2026-12-30 10:38",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "1.77万亿元、9.56亿元……透过2025年度审计整改报告看“整改成效”",
+   "link": "https://news.cctv.com/2026/12/30/ARTIbtKO78V8Lw3wf3nArTQH261230.shtml",
+   "pub": "2026-12-30 10:38",
+   "source": "央视网"
+  },
+  {
+   "title": "国家能源局：11月核发绿证4.75亿个 环比增加52%",
+   "link": "https://news.cctv.com/2026/12/30/ARTIMtX19eEb22tXqh6fwbxM261230.shtml",
+   "pub": "2026-12-30 10:38",
+   "source": "央视网"
   },
   {
    "title": "引领的力量——中国作为负责任大国的历史主动与时代担当",
@@ -592,33 +658,21 @@
    "source": "央视网"
   },
   {
-   "title": "基金投顾业务、做市商制度……“多点发力”推动资本市场内生动力不断增强",
-   "link": "https://news.cctv.com/2026/12/30/ARTIRWS2mtxb3EcgOUVU61pz261230.shtml",
-   "pub": "2026-12-30 10:30",
-   "source": "央视网"
-  },
-  {
    "title": "民进党当局指责特朗普发表“错误言论” 国台办回应",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757069.shtml",
    "pub": "2026-12-30 10:30",
    "source": "中国新闻网·国内"
   },
   {
+   "title": "基金投顾业务、做市商制度……“多点发力”推动资本市场内生动力不断增强",
+   "link": "https://news.cctv.com/2026/12/30/ARTIRWS2mtxb3EcgOUVU61pz261230.shtml",
+   "pub": "2026-12-30 10:30",
+   "source": "央视网"
+  },
+  {
    "title": "“China”热词照见开放中国",
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756998.shtml",
    "pub": "2026-12-30 10:29",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "贵州大数据产业集团有限公司副总经理邓龙江接受审查调查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757042.shtml",
-   "pub": "2026-12-30 10:28",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "平均海拔超5100米 西藏最大风电基地一期项目实现全容量并网发电",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757065.shtml",
-   "pub": "2026-12-30 10:28",
    "source": "中国新闻网·社会"
   },
   {
@@ -730,6 +784,12 @@
    "source": "中国新闻网"
   },
   {
+   "title": "男子酒店发现HIV检测试纸？公安部网安局：系摆拍牟取非法利益",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756992.shtml",
+   "pub": "2026-12-30 09:41",
+   "source": "中国新闻网"
+  },
+  {
    "title": "2027年1月起，这些新规将影响你我生活！",
    "link": "https://news.cctv.com/2026/12/30/ARTIhKP2p60ULFN7iZdNZV1f261230.shtml",
    "pub": "2026-12-30 09:32",
@@ -763,6 +823,12 @@
    "title": "河南新野通报在编教师吃空饷：涉事教师被解聘 两校长被立案",
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756985.shtml",
    "pub": "2026-12-30 08:42",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "31日起寒潮影响我国中东部大部地区",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756984.shtml",
+   "pub": "2026-12-30 08:40",
    "source": "中国新闻网"
   },
   {
