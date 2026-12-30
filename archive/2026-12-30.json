@@ -1,13 +1,37 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 07:55",
+ "fetched": "2026-12-30 08:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "【8点见】在编教师被举报“吃空饷”，当地最新通报",
+   "link": "https://news.cctv.com/2026/12/30/ARTIbaOFZ0N7uJp4XFSVpjtT261230.shtml",
+   "pub": "2026-12-30 08:00",
+   "source": "央视网"
+  },
+  {
+   "title": "少年志｜我们的足球梦",
+   "link": "https://news.cctv.com/2026/12/30/ARTId4EoWzNPEptGfL28dyUT261229.shtml",
+   "pub": "2026-12-30 08:00",
+   "source": "央视网"
+  },
+  {
+   "title": "党的二十届五中全会主要文件外文版和民族文版出版发行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10756972.shtml",
+   "pub": "2026-12-30 07:51",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "普京与古巴国家主席通话：俄方坚定支持古巴政府和人民",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10756970.shtml",
    "pub": "2026-12-30 07:47",
    "source": "中国新闻网"
+  },
+  {
+   "title": "元旦要冻透，雨雪冻雨冰粒落区看这里→",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756971.shtml",
+   "pub": "2026-12-30 07:47",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "外媒：两架美F-16战机在机场发生碰撞并起火",
@@ -16,14 +40,14 @@
    "source": "中国新闻网"
   },
   {
-   "title": "今明天北京有大风降温天气 今夜部分地区或现弱降雪",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756968.shtml",
-   "pub": "2026-12-30 07:43",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "人这一辈子，一定要去一趟悦己的海口！",
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756967.shtml",
+   "pub": "2026-12-30 07:43",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "今明天北京有大风降温天气 今夜部分地区或现弱降雪",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756968.shtml",
    "pub": "2026-12-30 07:43",
    "source": "中国新闻网·社会"
   },
