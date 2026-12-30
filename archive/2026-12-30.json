@@ -1,8 +1,32 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 13:35",
+ "fetched": "2026-12-30 14:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "法国数千万房产所有者税务数据因网络攻击失窃",
+   "link": "https://news.cctv.com/2026/12/30/ARTI1ZlNGInHMOmVpVhWisUU261230.shtml",
+   "pub": "2026-12-30 13:56",
+   "source": "央视网"
+  },
+  {
+   "title": "全球持续变暖 超强厄尔尼诺加剧气候风险",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757206.shtml",
+   "pub": "2026-12-30 13:51",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "受冷空气影响 黄河山东河段本年度首次封河",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757203.shtml",
+   "pub": "2026-12-30 13:45",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "纪录片丨《新疆之治》第四集《昆仑神话成真记》",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757180.shtml",
+   "pub": "2026-12-30 13:31",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "青海省委统战部原副部长高静宇被“双开”",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757155.shtml",
@@ -37,7 +61,7 @@
    "title": "金正恩称对美强硬基调未变 强烈谴责美军事攻击古巴",
    "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757178.shtml",
    "pub": "2026-12-30 12:53",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "也门胡塞武装称沙特袭击红海港口城市穆哈已致37人死亡",
@@ -598,12 +622,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "海关查获进境旅客藏匿大麻卷烟4支，毛重6克",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757032.shtml",
-   "pub": "2026-12-30 10:27",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "日本政府信息系统遭非法访问 约6.1万条个人信息疑泄露",
    "link": "https://news.cctv.com/2026/12/30/ARTIhKJrYuvfnDPFQO4zV8Di261230.shtml",
    "pub": "2026-12-30 10:20",
@@ -614,12 +632,6 @@
    "link": "https://news.cctv.com/2026/12/30/ARTI1f4OYvxDfVLeTtkX0FKW261230.shtml",
    "pub": "2026-12-30 10:18",
    "source": "央视网"
-  },
-  {
-   "title": "民进党当局歪曲抹黑“一国两制” 国台办回应",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757054.shtml",
-   "pub": "2026-12-30 10:15",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "“直播陪跑”未达预期效果，能否主张退费？法院判了",
