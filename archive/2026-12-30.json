@@ -1,8 +1,14 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 18:35",
+ "fetched": "2026-12-30 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国家主席习近平将发表二〇二七年新年贺词",
+   "link": "https://news.cctv.com/2026/12/30/ARTIF3HurhtqGTI4ZszUrB2n261230.shtml",
+   "pub": "2026-12-30 19:10",
+   "source": "央视网"
+  },
   {
    "title": "美美与共，推动文明交流互鉴（和音）",
    "link": "https://news.cctv.com/2026/12/30/ARTIiGTB6mAOM5dXH86eYT1p261230.shtml",
