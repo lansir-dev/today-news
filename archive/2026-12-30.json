@@ -1,8 +1,98 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 10:35",
+ "fetched": "2026-12-30 11:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "驻古巴使馆特别提醒中国公民关注国航航班调整",
+   "link": "https://news.cctv.com/2026/12/30/ARTIZAhAfvYtm2SLTk4P3xdL261230.shtml",
+   "pub": "2026-12-30 11:01",
+   "source": "央视网"
+  },
+  {
+   "title": "“电影+”活动精彩纷呈持续拓展产业新边界 激活消费、助力城市更新",
+   "link": "https://news.cctv.com/2026/12/30/ARTIyjil55MQRJ3mdZFwlvwx261230.shtml",
+   "pub": "2026-12-30 10:59",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
+   "link": "https://news.cctv.com/2026/12/30/ARTIdShslQCOkqNS7H3BVntl261230.shtml",
+   "pub": "2026-12-30 10:56",
+   "source": "央视网"
+  },
+  {
+   "title": "国台办重申制度不同非两岸统一障碍",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757092.shtml",
+   "pub": "2026-12-30 10:54",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "去墨脱奔赴“冬日暖阳”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757055.shtml",
+   "pub": "2026-12-30 10:50",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "12月全国降水量为1961年以来历史同期最多 气温略偏低",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757079.shtml",
+   "pub": "2026-12-30 10:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "大国外交2026｜多边主义",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757057.shtml",
+   "pub": "2026-12-30 10:43",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "巴西总统卢拉与古巴国家主席通电话，声援古巴人民",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757066.shtml",
+   "pub": "2026-12-30 10:41",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "暖意安居 甘肃会宁地震受灾群众生活秩序逐渐恢复",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757051.shtml",
+   "pub": "2026-12-30 10:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "1.77万亿元、9.56亿元……透过2025年度审计整改报告看“整改成效”",
+   "link": "https://news.cctv.com/2026/12/30/ARTIbtKO78V8Lw3wf3nArTQH261230.shtml",
+   "pub": "2026-12-30 10:38",
+   "source": "央视网"
+  },
+  {
+   "title": "国家能源局：11月核发绿证4.75亿个 环比增加52%",
+   "link": "https://news.cctv.com/2026/12/30/ARTIMtX19eEb22tXqh6fwbxM261230.shtml",
+   "pub": "2026-12-30 10:38",
+   "source": "央视网"
+  },
+  {
+   "title": "融聚同心 共向未来——2026年两岸交流合作与融合发展回眸",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757050.shtml",
+   "pub": "2026-12-30 10:38",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "一个比利时人与大熊猫的不解情缘",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757064.shtml",
+   "pub": "2026-12-30 10:38",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "引领的力量——中国作为负责任大国的历史主动与时代担当",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757052.shtml",
+   "pub": "2026-12-30 10:35",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "拾光纪·2027年“是党和国家政治生活中的重要一年”",
+   "link": "https://news.cctv.com/2026/12/30/ARTI9TKyemfJHsFXYmBUNJZ7261230.shtml",
+   "pub": "2026-12-30 10:33",
+   "source": "央视网"
+  },
   {
    "title": "国台办：民进党政客刻薄评论台湾同胞善举，毫无人性",
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757071.shtml",
@@ -32,6 +122,12 @@
    "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757069.shtml",
    "pub": "2026-12-30 10:30",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“China”热词照见开放中国",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756998.shtml",
+   "pub": "2026-12-30 10:29",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "我国平台经济领域首个强制性国家标准发布",
