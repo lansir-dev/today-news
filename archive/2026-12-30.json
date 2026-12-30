@@ -1,8 +1,14 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 20:35",
+ "fetched": "2026-12-30 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "空间站已有AI同事“悟空”，航天员会被替代吗？",
+   "link": "https://news.cctv.com/2026/12/30/ARTItXNZNXHaypdw3S0cWAVK261230.shtml",
+   "pub": "2026-12-30 21:12",
+   "source": "央视网"
+  },
   {
    "title": "【我们的2026】倡导命运与共 引领时代潮流",
    "link": "https://news.cctv.com/2026/12/30/ARTI661LQgc5QElqerKUvF8v261230.shtml",
