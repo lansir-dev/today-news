@@ -1,19 +1,145 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 10:05",
+ "fetched": "2026-12-30 10:35",
  "note": "今日抓取",
  "items": [
   {
-   "title": "中国海警位中国黄岩岛领海及周边区域执法巡查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757040.shtml",
-   "pub": "2026-12-30 10:01",
+   "title": "国台办：民进党政客刻薄评论台湾同胞善举，毫无人性",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757071.shtml",
+   "pub": "2026-12-30 10:32",
    "source": "中国新闻网·国内"
   },
   {
-   "title": "南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
-   "link": "https://www.chinanews.com.cn/${mypath}/2026/12-30/10757036.shtml",
-   "pub": "2026-12-30 09:54",
+   "title": "千年诗韵，四海知音｜总台大型跨文化交流节目《中国诗词大会· 国际专场》即将开播",
+   "link": "https://news.cctv.com/2026/12/30/ARTITskGPR2lFSO6KLfo9ZuU261230.shtml",
+   "pub": "2026-12-30 10:31",
+   "source": "央视网"
+  },
+  {
+   "title": "基金投顾业务、做市商制度……“多点发力”推动资本市场内生动力不断增强",
+   "link": "https://news.cctv.com/2026/12/30/ARTIRWS2mtxb3EcgOUVU61pz261230.shtml",
+   "pub": "2026-12-30 10:30",
+   "source": "央视网"
+  },
+  {
+   "title": "国台办：民进党当局所作所为确实罄竹难书",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757070.shtml",
+   "pub": "2026-12-30 10:30",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "民进党当局指责特朗普发表“错误言论” 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757069.shtml",
+   "pub": "2026-12-30 10:30",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "我国平台经济领域首个强制性国家标准发布",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757038.shtml",
+   "pub": "2026-12-30 10:28",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "贵州大数据产业集团有限公司副总经理邓龙江接受审查调查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757042.shtml",
+   "pub": "2026-12-30 10:28",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "平均海拔超5100米 西藏最大风电基地一期项目实现全容量并网发电",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757065.shtml",
+   "pub": "2026-12-30 10:28",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "海关查获进境旅客藏匿大麻卷烟4支，毛重6克",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757032.shtml",
+   "pub": "2026-12-30 10:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "日本政府信息系统遭非法访问 约6.1万条个人信息疑泄露",
+   "link": "https://news.cctv.com/2026/12/30/ARTIhKJrYuvfnDPFQO4zV8Di261230.shtml",
+   "pub": "2026-12-30 10:20",
+   "source": "央视网"
+  },
+  {
+   "title": "国台办：大陆在台湾岛以东海域专项执法是正义之举",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757059.shtml",
+   "pub": "2026-12-30 10:20",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "财政金融“组合拳”协同促内需持续发力 更好激发民间投资、促进居民消费",
+   "link": "https://news.cctv.com/2026/12/30/ARTI1f4OYvxDfVLeTtkX0FKW261230.shtml",
+   "pub": "2026-12-30 10:18",
+   "source": "央视网"
+  },
+  {
+   "title": "民进党当局歪曲抹黑“一国两制” 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757054.shtml",
+   "pub": "2026-12-30 10:15",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“直播陪跑”未达预期效果，能否主张退费？法院判了",
+   "link": "https://www.chinanews.com.cn/fz/2026/12-30/10757049.shtml",
+   "pub": "2026-12-30 10:11",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "中国海警位中国黄岩岛领海及周边区域执法巡查",
+   "link": "https://news.cctv.com/2026/12/30/ARTItD1OhiPR3fV3eTIGc5gq261230.shtml",
+   "pub": "2026-12-30 10:06",
+   "source": "央视网"
+  },
+  {
+   "title": "国家主席习近平将发表二〇二七年新年贺词",
+   "link": "https://news.cctv.com/2026/12/30/ARTIzd2sAdldR6AY3EFrRwdD261230.shtml",
+   "pub": "2026-12-30 10:06",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年“两新”政策新目录来了 哪些可以帮老百姓省钱？一起快速了解↓",
+   "link": "https://news.cctv.com/2026/12/30/ARTIETVIhngpajnsxYVvrWpY261230.shtml",
+   "pub": "2026-12-30 10:06",
+   "source": "央视网"
+  },
+  {
+   "title": "南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
+   "link": "https://news.cctv.com/2026/12/30/ARTIOsuEwChKVEYYCgcaU2o3261230.shtml",
+   "pub": "2026-12-30 10:05",
+   "source": "央视网"
+  },
+  {
+   "title": "四类贷款贴息政策的优化调整 将如何惠及企业和居民？",
+   "link": "https://news.cctv.com/2026/12/30/ARTIdcaiSSaBNXiHw1uzYbXN261230.shtml",
+   "pub": "2026-12-30 10:05",
+   "source": "央视网"
+  },
+  {
+   "title": "规则藏在小字里、清零不提醒 消费积分到底谁说了算？",
+   "link": "https://news.cctv.com/2026/12/30/ARTIwKVJBZs7VLsGKbDfwS8j261230.shtml",
+   "pub": "2026-12-30 10:05",
+   "source": "央视网"
+  },
+  {
+   "title": "两架F-16战机在美国亚利桑那州一机场发生碰撞并起火",
+   "link": "https://news.cctv.com/2026/12/30/ARTIhkVvHCQrWgRF1jsMrO9M261230.shtml",
+   "pub": "2026-12-30 10:05",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普称美古正在谈判 进展“非常顺利”",
+   "link": "https://news.cctv.com/2026/12/30/ARTIdnhJTgH4RcOw5WQqS3KW261230.shtml",
+   "pub": "2026-12-30 10:04",
+   "source": "央视网"
+  },
+  {
+   "title": "多地将迎“断崖式”降温！元旦假期天气如何？最新研判",
+   "link": "https://news.cctv.com/2026/12/30/ARTIkOrAkQZdcGVQMAtHbBtE261230.shtml",
+   "pub": "2026-12-30 10:04",
+   "source": "央视网"
   },
   {
    "title": "古巴驻华大使四度感谢中国，谈及美军袭击时用中文说了六个字",
