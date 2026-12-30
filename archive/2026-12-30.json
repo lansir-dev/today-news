@@ -1,8 +1,74 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 09:35",
+ "fetched": "2026-12-30 10:05",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "中国海警位中国黄岩岛领海及周边区域执法巡查",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757040.shtml",
+   "pub": "2026-12-30 10:01",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
+   "link": "https://www.chinanews.com.cn/${mypath}/2026/12-30/10757036.shtml",
+   "pub": "2026-12-30 09:54",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "古巴驻华大使四度感谢中国，谈及美军袭击时用中文说了六个字",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757030.shtml",
+   "pub": "2026-12-30 09:52",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
+   "link": "https://news.cctv.com/2026/12/30/ARTIsMSUKTYQ3YXdH3kXhKpy261230.shtml",
+   "pub": "2026-12-30 09:51",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普称鲁比奥正与古巴代表谈判 进展“非常顺利”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757023.shtml",
+   "pub": "2026-12-30 09:47",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "支付破题：商保创新药目录纾解高值药“用不起”困境",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757027.shtml",
+   "pub": "2026-12-30 09:44",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "上海首家银发商店运营满一周年交出“好评”成绩单 银发经济发展态势良好",
+   "link": "https://news.cctv.com/2026/12/30/ARTIuFyAQwRvcBnn3UasPi6I261230.shtml",
+   "pub": "2026-12-30 09:43",
+   "source": "央视网"
+  },
+  {
+   "title": "12月30日央行开展2115亿元隔夜逆回购操作",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757016.shtml",
+   "pub": "2026-12-30 09:42",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "男子酒店发现HIV检测试纸？公安部网安局：系摆拍牟取非法利益",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756992.shtml",
+   "pub": "2026-12-30 09:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "跨年寒潮蓄势待发 南北方气温将再度下跌",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756989.shtml",
+   "pub": "2026-12-30 09:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "海南法院集中公开宣判5件涉黑恶犯罪案件",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757020.shtml",
+   "pub": "2026-12-30 09:39",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "2027年1月起，这些新规将影响你我生活！",
    "link": "https://news.cctv.com/2026/12/30/ARTIhKP2p60ULFN7iZdNZV1f261230.shtml",
@@ -109,7 +175,7 @@
    "title": "韩国济州航空空难两周年之际 韩政府发布中期调查报告",
    "link": "https://www.chinanews.com.cn/gj/2026/12-30/10756979.shtml",
    "pub": "2026-12-30 08:14",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "赵乐际同全国人大常委会会议列席代表座谈时强调 围绕大局依法履职 充分发挥代表作用",
@@ -163,7 +229,7 @@
    "title": "外媒：两架美F-16战机在机场发生碰撞并起火",
    "link": "https://www.chinanews.com.cn/gj/2026/12-30/10756969.shtml",
    "pub": "2026-12-30 07:46",
-   "source": "中国新闻网"
+   "source": "中国新闻网·国际"
   },
   {
    "title": "人这一辈子，一定要去一趟悦己的海口！",
