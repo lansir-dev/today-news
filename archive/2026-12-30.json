@@ -1,8 +1,200 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 11:05",
+ "fetched": "2026-12-30 11:35",
  "note": "今日抓取",
  "items": [
+  {
+   "title": "雄安城市文化广场今日正式启幕",
+   "link": "https://news.cctv.com/2026/12/30/ARTIz79aoDAYsHBtxfZKlUxK261230.shtml",
+   "pub": "2026-12-30 11:33",
+   "source": "央视网"
+  },
+  {
+   "title": "假期旅游探亲增多 交通安全风险突出 公安部交通管理局发布元旦交通安全预警",
+   "link": "https://news.cctv.com/2026/12/30/ARTI5w2JtUX5DX3jS8Bcm1BZ261230.shtml",
+   "pub": "2026-12-30 11:31",
+   "source": "央视网"
+  },
+  {
+   "title": "哈尔滨：冰雪大世界璀璨冰景引客来",
+   "link": "https://photo.cctv.com/2026/12/30/PHOAcj8d9FciFEBi296o8z1j261230.shtml",
+   "pub": "2026-12-30 11:31",
+   "source": "央视网"
+  },
+  {
+   "title": "山西运城：冬日盐湖现“硝花”景观",
+   "link": "https://photo.cctv.com/2026/12/30/PHOAOXsLJ7K5P0zbM69pC20r261230.shtml",
+   "pub": "2026-12-30 11:29",
+   "source": "央视网"
+  },
+  {
+   "title": "1月北方冬麦区气象条件总体利于安全越冬 气象部门加密监测防冻害",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757133.shtml",
+   "pub": "2026-12-30 11:29",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国气象局：元旦假期我国大部地区天气以晴为主 降水稀少",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757124.shtml",
+   "pub": "2026-12-30 11:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国气象局：12月全国降水量为1961年以来历史同期最多",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757112.shtml",
+   "pub": "2026-12-30 11:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "阿根廷西北部高温致34人死亡",
+   "link": "https://news.cctv.com/2026/12/30/ARTIYSrwlrD8OL1NR3RODtcs261230.shtml",
+   "pub": "2026-12-30 11:26",
+   "source": "央视网"
+  },
+  {
+   "title": "我国将开展健康口腔行动 到2030年力争实现四大目标",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757082.shtml",
+   "pub": "2026-12-30 11:26",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "海南通报6起违反中央八项规定精神问题",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757075.shtml",
+   "pub": "2026-12-30 11:26",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "金正恩强烈谴责美国袭击古巴：美方再次越过了不应逾越的红线",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757125.shtml",
+   "pub": "2026-12-30 11:26",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "假期旅游探亲增多 公安部交通管理局发布元旦交通安全预警",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757111.shtml",
+   "pub": "2026-12-30 11:26",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国疾控中心发布元旦假期健康防护提示",
+   "link": "https://news.cctv.com/2026/12/30/ARTI1Gv8OwLmUtkCCThxVX5f261230.shtml",
+   "pub": "2026-12-30 11:23",
+   "source": "央视网"
+  },
+  {
+   "title": "典籍古法邂逅浙江羊肉 浙旅院生肖宴“祥羊开泰”上新",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757118.shtml",
+   "pub": "2026-12-30 11:23",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "攻克多年难题 我国自主软件强认证技术纳入国际标准",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757127.shtml",
+   "pub": "2026-12-30 11:22",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "多种清洁能源协同筑牢冬季保供防线 让千家万户温暖过冬有“底气”",
+   "link": "https://news.cctv.com/2026/12/30/ARTI3wn65TYG2NYUXVaSDtqZ261230.shtml",
+   "pub": "2026-12-30 11:20",
+   "source": "央视网"
+  },
+  {
+   "title": "全年行情大反转，金价或创2013年以来最大年度跌幅！明年黄金怎么走？最新判断来了",
+   "link": "https://www.chinanews.com.cn/gsztc/2026/12-30/10757122.shtml",
+   "pub": "2026-12-30 11:20",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "甘肃近两年省内有感或破坏性地震均实现震后6秒内预警",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757113.shtml",
+   "pub": "2026-12-30 11:17",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“青鸟”妄称台北铺红路面替解放军指路 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757121.shtml",
+   "pub": "2026-12-30 11:16",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "民调显示近六成美国受访者反对美军空袭古巴",
+   "link": "https://news.cctv.com/2026/12/30/ARTIpaYD8ZbGP1HPku9yyqbO261230.shtml",
+   "pub": "2026-12-30 11:15",
+   "source": "央视网"
+  },
+  {
+   "title": "2027元旦天气地图：全国大部以晴为主 跨年寒潮来袭多地寒冷开场",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757120.shtml",
+   "pub": "2026-12-30 11:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "国台办发言人朱凤莲用闽南话客家话送2027新年祝福",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757115.shtml",
+   "pub": "2026-12-30 11:13",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "解放军南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757104.shtml",
+   "pub": "2026-12-30 11:12",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "民进党政客欲将中药草改名为“台草药” 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757109.shtml",
+   "pub": "2026-12-30 11:11",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办回应特朗普表态称台湾属中国",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757106.shtml",
+   "pub": "2026-12-30 11:08",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办警告日本停止在台海煽风点火",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757105.shtml",
+   "pub": "2026-12-30 11:07",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "朝中社：朱昌日被补选为朝鲜最高人民会议常任委员会委员长",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757108.shtml",
+   "pub": "2026-12-30 11:07",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "专家：2027年“两新”政策重在精准提效",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757100.shtml",
+   "pub": "2026-12-30 11:06",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "印尼海丝学院举办2027级学生开学典礼",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757098.shtml",
+   "pub": "2026-12-30 11:05",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "青海省委统战部原副部长高静宇被\"双开\"",
+   "link": "https://news.cctv.com/2026/12/30/ARTI9TEf1clIsTuiP7BGJLC1261230.shtml",
+   "pub": "2026-12-30 11:04",
+   "source": "央视网"
+  },
+  {
+   "title": "国台办：民进党当局所作所为确实罄竹难书",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757103.shtml",
+   "pub": "2026-12-30 11:04",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "台当局称吴克群“戏子”引岛内舆论哗然 国台办回应",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757099.shtml",
+   "pub": "2026-12-30 11:02",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "驻古巴使馆特别提醒中国公民关注国航航班调整",
    "link": "https://news.cctv.com/2026/12/30/ARTIZAhAfvYtm2SLTk4P3xdL261230.shtml",
@@ -14,6 +206,18 @@
    "link": "https://news.cctv.com/2026/12/30/ARTIyjil55MQRJ3mdZFwlvwx261230.shtml",
    "pub": "2026-12-30 10:59",
    "source": "央视网"
+  },
+  {
+   "title": "新华述评｜包容增长，让发展成果更多更公平惠及各国人民",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757085.shtml",
+   "pub": "2026-12-30 10:59",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国台办回应武汉台南航线停飞10年后复航",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757080.shtml",
+   "pub": "2026-12-30 10:58",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
@@ -110,12 +314,6 @@
    "link": "https://news.cctv.com/2026/12/30/ARTIRWS2mtxb3EcgOUVU61pz261230.shtml",
    "pub": "2026-12-30 10:30",
    "source": "央视网"
-  },
-  {
-   "title": "国台办：民进党当局所作所为确实罄竹难书",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757070.shtml",
-   "pub": "2026-12-30 10:30",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "民进党当局指责特朗普发表“错误言论” 国台办回应",
@@ -400,12 +598,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "赵乐际同全国人大常委会会议列席代表座谈时强调 围绕大局依法履职 充分发挥代表作用",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10756960.shtml",
-   "pub": "2026-12-30 08:10",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "北京冰场陆续开放 冰面为啥滑？多厚才安全？",
    "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756977.shtml",
    "pub": "2026-12-30 08:02",
@@ -428,12 +620,6 @@
    "link": "https://www.chinanews.com.cn/cj/2026/12-30/10756975.shtml",
    "pub": "2026-12-30 07:56",
    "source": "中国新闻网"
-  },
-  {
-   "title": "党的二十届五中全会主要文件外文版和民族文版出版发行",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10756972.shtml",
-   "pub": "2026-12-30 07:51",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "普京与古巴国家主席通话：俄方坚定支持古巴政府和人民",
@@ -466,22 +652,10 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "2026年度字词 为何指向“人工智能”？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756962.shtml",
-   "pub": "2026-12-30 07:29",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "依规治党是新时代管党治党的基本方式（论点撷萃）",
    "link": "https://news.cctv.com/2026/12/30/ARTIuyHHdEjUrDURzzXYwH90261230.shtml",
    "pub": "2026-12-30 07:21",
    "source": "央视网"
-  },
-  {
-   "title": "第三届中国记协新闻道德委员会成立",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10756959.shtml",
-   "pub": "2026-12-30 07:20",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "国家高等教育智慧教育平台2.0正式发布",
@@ -620,18 +794,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-30/10756952.shtml",
    "pub": "2026-12-30 01:27",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "“好好吃饭”！饭碗里的新变化：吃饱、吃好、吃放心",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756950.shtml",
-   "pub": "2026-12-30 00:38",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "新华解码｜促发展、惠民生，解读2027年关税调整方案",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10756949.shtml",
-   "pub": "2026-12-30 00:35",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "企业利润增长14.8%，电子行业利润翻番",
