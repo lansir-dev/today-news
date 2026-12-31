@@ -1,8 +1,38 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 17:05",
+ "fetched": "2026-12-31 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国务院决定开展第三次全国污染源普查",
+   "link": "https://news.cctv.com/2026/12/31/ARTIWavyYocGeFQbFbGiypDP261231.shtml",
+   "pub": "2026-12-31 17:31",
+   "source": "央视网"
+  },
+  {
+   "title": "以军称正为联黎部队逐步撤出黎巴嫩南部做准备",
+   "link": "https://news.cctv.com/2026/12/31/ARTIsXV2tHS73uw6RU0h5NZ8261231.shtml",
+   "pub": "2026-12-31 17:25",
+   "source": "央视网"
+  },
+  {
+   "title": "观天下·人物丨古特雷斯这十年：在风暴中守护联合国",
+   "link": "https://news.cctv.com/2026/12/31/ARTIp0Bwlq1GbVguGQ8zJ5S9261231.shtml",
+   "pub": "2026-12-31 17:24",
+   "source": "央视网"
+  },
+  {
+   "title": "国防部：任何阻挠中国实现统一的图谋都不会得逞",
+   "link": "https://news.cctv.com/2026/12/31/ARTIhdKhVSzRoQyYTiYJVLyK261231.shtml",
+   "pub": "2026-12-31 17:07",
+   "source": "央视网"
+  },
+  {
+   "title": "铁路元旦假期运输迎来“新图+新线+新车次” 保障“迎寒而上”让旅客温暖出行",
+   "link": "https://news.cctv.com/2026/12/31/ARTIVWECfNFxwGhLXlnRHYQ2261231.shtml",
+   "pub": "2026-12-31 17:07",
+   "source": "央视网"
+  },
   {
    "title": "国防部：爱好和平的国家要用坚决有力的行动遏阻日本“新型军国主义”妄动",
    "link": "https://news.cctv.com/2026/12/31/ARTIPYRikeBahGvZhiMG76GZ261231.shtml",
