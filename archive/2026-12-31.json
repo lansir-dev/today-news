@@ -1,8 +1,44 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 16:35",
+ "fetched": "2026-12-31 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国防部：爱好和平的国家要用坚决有力的行动遏阻日本“新型军国主义”妄动",
+   "link": "https://news.cctv.com/2026/12/31/ARTIPYRikeBahGvZhiMG76GZ261231.shtml",
+   "pub": "2026-12-31 17:03",
+   "source": "央视网"
+  },
+  {
+   "title": "国防部：积极开展国防教育 让居安思危的清醒根植心底",
+   "link": "https://news.cctv.com/2026/12/31/ARTIWCKtbCTc7AXkC5XfWBuc261231.shtml",
+   "pub": "2026-12-31 16:56",
+   "source": "央视网"
+  },
+  {
+   "title": "国家消防救援人员法2027年1月1日起施行",
+   "link": "https://news.cctv.com/2026/12/31/ARTIQVuVEd5PNktaq6GfYeNP261231.shtml",
+   "pub": "2026-12-31 16:53",
+   "source": "央视网"
+  },
+  {
+   "title": "三部金融领域重要法律完成制定修改",
+   "link": "https://news.cctv.com/2026/12/31/ARTIG0qxZWdgWezM2v2oA6EB261231.shtml",
+   "pub": "2026-12-31 16:51",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年全国两会召开时间来了",
+   "link": "https://news.cctv.com/2026/12/31/ARTIKN0jWmPj3B31ncQmLOhP261231.shtml",
+   "pub": "2026-12-31 16:51",
+   "source": "央视网"
+  },
+  {
+   "title": "“真金白银”护航民生账本 百姓获得感成为“投资于人”最实在的注脚",
+   "link": "https://news.cctv.com/2026/12/31/ARTIGX0WJ01eYeCELEAvFqco261231.shtml",
+   "pub": "2026-12-31 16:47",
+   "source": "央视网"
+  },
   {
    "title": "非遗美食迎来四方宾客 一起沉浸式感受中餐里的“烟火人间”",
    "link": "https://news.cctv.com/2026/12/31/ARTIFempOWo77jRI3CcPk6T8261231.shtml",
