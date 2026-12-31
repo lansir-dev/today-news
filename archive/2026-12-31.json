@@ -1,8 +1,50 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 14:05",
+ "fetched": "2026-12-31 14:36",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "“哈铁”今冬首趟东北民俗主题列车“焕新”启程",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757879.shtml",
+   "pub": "2026-12-31 14:28",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "京广高铁、京广铁路新增火车票预约购票服务",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757909.shtml",
+   "pub": "2026-12-31 14:28",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国发布黄岩岛国家级自然保护区首份生态调查报告",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757902.shtml",
+   "pub": "2026-12-31 14:24",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "虚假汽车召回短信暗藏陷阱 多地车主接连中招",
+   "link": "https://www.chinanews.com.cn/fz/2026/12-31/10757899.shtml",
+   "pub": "2026-12-31 14:14",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "日本新潟县发生交通事故 3名中国香港游客死亡",
+   "link": "https://news.cctv.com/2026/12/31/ARTIov8Pt6eDvL7GGle02PnD261231.shtml",
+   "pub": "2026-12-31 14:08",
+   "source": "央视网"
+  },
+  {
+   "title": "纽约举行抗议活动 反对美政府对古巴滥用武力",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757886.shtml",
+   "pub": "2026-12-31 14:05",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "广西灵山通报“一水库被附近养殖场污染”：相关处置工作正有序进行",
+   "link": "https://news.cctv.com/2026/12/31/ARTISyP5DrYwAi7EZ693hgFi261231.shtml",
+   "pub": "2026-12-31 14:04",
+   "source": "央视网"
+  },
   {
    "title": "习近平致信祝贺中国国际电视台开播10周年",
    "link": "https://news.cctv.com/2026/12/31/ARTIlXhfYhLthF8rWvOtUL6g261231.shtml",
@@ -628,12 +670,6 @@
    "source": "央视网"
   },
   {
-   "title": "黄岩岛保护区首次发现高密度文昌鱼种群",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757673.shtml",
-   "pub": "2026-12-31 09:07",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "透过2026年卫生健康领域民生实事成绩单看“变化” 看病、保健、托育更方便",
    "link": "https://news.cctv.com/2026/12/31/ARTIs6kYEum1M6pIrLFMC7D9261231.shtml",
    "pub": "2026-12-31 09:07",
@@ -668,6 +704,12 @@
    "link": "https://news.cctv.com/2026/12/31/ARTIQxBOntWLVlFBqtx2WYWj261231.shtml",
    "pub": "2026-12-31 08:51",
    "source": "央视网"
+  },
+  {
+   "title": "因“AI转型、岗位消亡”被辞退，法院怎么判？",
+   "link": "https://www.chinanews.com.cn/fz/2026/12-31/10757664.shtml",
+   "pub": "2026-12-31 08:46",
+   "source": "中国新闻网"
   },
   {
    "title": "金正恩发表施政演说：2027年要更加重视发展同中国的关系",
@@ -710,12 +752,6 @@
    "link": "https://news.cctv.com/2026/12/31/ARTIvD8IPpN6g8zCiuiARcx9261231.shtml",
    "pub": "2026-12-31 08:01",
    "source": "央视网"
-  },
-  {
-   "title": "十四届全国人大常委会举行第七十八次委员长会议 听取有关草案和议案审议情况汇报 赵乐际主持",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757644.shtml",
-   "pub": "2026-12-31 07:51",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题",
