@@ -1,8 +1,26 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 16:05",
+ "fetched": "2026-12-31 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "非遗美食迎来四方宾客 一起沉浸式感受中餐里的“烟火人间”",
+   "link": "https://news.cctv.com/2026/12/31/ARTIFempOWo77jRI3CcPk6T8261231.shtml",
+   "pub": "2026-12-31 16:27",
+   "source": "央视网"
+  },
+  {
+   "title": "国防部：航母的征途在远海大洋 我们的使命是捍卫和平",
+   "link": "https://news.cctv.com/2026/12/31/ARTIMCiTY8JMy5wVHibhcudc261231.shtml",
+   "pub": "2026-12-31 16:20",
+   "source": "央视网"
+  },
+  {
+   "title": "《世界青年说》纪念中国航天事业创建70周年特别对话 | 每一公里，都通向星空",
+   "link": "https://news.cctv.com/2026/12/31/ARTI6AM2lTq97euwInXJDq5k261231.shtml",
+   "pub": "2026-12-31 16:13",
+   "source": "央视网"
+  },
   {
    "title": "深入学习贯彻党的二十届五中全会精神",
    "link": "https://news.cctv.com/2026/12/31/ARTIdWBdws5lzKEPQWcQdauP261231.shtml",
