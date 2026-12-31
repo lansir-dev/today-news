@@ -1,8 +1,20 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 19:35",
+ "fetched": "2026-12-31 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "新年戏曲晚会在京举行 习近平等出席观看",
+   "link": "https://news.cctv.com/2026/12/31/ARTIeKSMNMTdIYYYRXSCXaDZ261231.shtml",
+   "pub": "2026-12-31 20:01",
+   "source": "央视网"
+  },
+  {
+   "title": "全国政协举行新年茶话会 习近平发表重要讲话",
+   "link": "https://news.cctv.com/2026/12/31/ARTIPzZBoQ7ee5DlNIlEXV61261231.shtml",
+   "pub": "2026-12-31 20:01",
+   "source": "央视网"
+  },
   {
    "title": "国家主席习近平发表二〇二七年新年贺词",
    "link": "https://news.cctv.com/2026/12/31/ARTInbNl36bqNKr6mGIeZ6W0261231.shtml",
