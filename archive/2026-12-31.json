@@ -1,8 +1,26 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 13:35",
+ "fetched": "2026-12-31 14:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平致信祝贺中国国际电视台开播10周年",
+   "link": "https://news.cctv.com/2026/12/31/ARTIlXhfYhLthF8rWvOtUL6g261231.shtml",
+   "pub": "2026-12-31 13:58",
+   "source": "央视网"
+  },
+  {
+   "title": "“最严”芯片禁令损人害己 “美国封堵不住中国”成为集体共识与稳定预期",
+   "link": "https://news.cctv.com/2026/12/31/ARTIGeiEwak3KS2Zas5sSuKc261231.shtml",
+   "pub": "2026-12-31 13:39",
+   "source": "央视网"
+  },
+  {
+   "title": "2026年四季度中国非制造业景气平稳趋升",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757848.shtml",
+   "pub": "2026-12-31 13:28",
+   "source": "中国新闻网"
+  },
   {
    "title": "赶大集、观花灯、赏冰雪……新年氛围浓 文旅“热气腾腾”尽显澎湃活力",
    "link": "https://news.cctv.com/2026/12/31/ARTIwutcPCN0nxr0Qb1GsEPu261231.shtml",
@@ -412,12 +430,6 @@
    "source": "中国新闻网"
   },
   {
-   "title": "12月份中国制造业采购经理指数为49.5%",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757705.shtml",
-   "pub": "2026-12-31 10:31",
-   "source": "中国新闻网"
-  },
-  {
    "title": "广西壮族自治区桂林市政协副主席谢立品接受审查调查",
    "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757719.shtml",
    "pub": "2026-12-31 10:31",
@@ -602,6 +614,12 @@
    "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757694.shtml",
    "pub": "2026-12-31 09:33",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "看中国经济三本账：读懂韧性与活力",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757693.shtml",
+   "pub": "2026-12-31 09:31",
+   "source": "中国新闻网"
   },
   {
    "title": "破解创新难、融资难、市场拓展难 让大小企业拧成一股绳有了“路线图”",
