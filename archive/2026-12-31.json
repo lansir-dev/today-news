@@ -1,8 +1,152 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 15:05",
+ "fetched": "2026-12-31 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "年宵花“新”意足、产销旺“拉满”节日氛围感 新春消费“繁花似锦”",
+   "link": "https://news.cctv.com/2026/12/31/ARTIu42tiymoBmZeLnljqbOE261231.shtml",
+   "pub": "2026-12-31 15:30",
+   "source": "央视网"
+  },
+  {
+   "title": "中方：人工智能不是少数国家和企业的专属",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757957.shtml",
+   "pub": "2026-12-31 15:28",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国出台国家消防救援人员法 自2027年1月1日起施行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757955.shtml",
+   "pub": "2026-12-31 15:27",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "宁夏“十五五”打造城市“10分钟健身圈”",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757938.shtml",
+   "pub": "2026-12-31 15:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "上海外滩、豫园均无迎新倒计时活动 部分地铁站将封站跳停",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757937.shtml",
+   "pub": "2026-12-31 15:26",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2026年最后一场外交部例行记者会 毛宁：祝大家新年快乐，明年蓝厅再见",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757950.shtml",
+   "pub": "2026-12-31 15:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "广东省“五一劳动奖章”获得者万焕：大山走出的技术能手",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757929.shtml",
+   "pub": "2026-12-31 15:24",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "国防部：航母的征途在远海大洋 我们的使命是捍卫和平",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757948.shtml",
+   "pub": "2026-12-31 15:23",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“中国太极拳之乡”古稀老人：“候鸟式”传拳让太极从古城“飞”向世界",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757927.shtml",
+   "pub": "2026-12-31 15:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "特朗普签署法案禁止中国汽车进入美国市场 中方坚决反对",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757946.shtml",
+   "pub": "2026-12-31 15:20",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "“友谊之桥·岁和中柬”2027新年联欢晚会在金边举行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757920.shtml",
+   "pub": "2026-12-31 15:20",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "南非2026：政坛“悬峙”、治安承压与国际角力",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757915.shtml",
+   "pub": "2026-12-31 15:20",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "新疆兵团公路总里程突破4万公里",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757923.shtml",
+   "pub": "2026-12-31 15:20",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "泉州肖厝口岸锂辉石年吞吐量近90万吨 创历史新高",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757922.shtml",
+   "pub": "2026-12-31 15:20",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "雅万高铁在圣诞新年假期期间发送外籍旅客逾1.5万人次",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757904.shtml",
+   "pub": "2026-12-31 15:19",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "印尼东爪哇附近海域发生6.8级地震",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757881.shtml",
+   "pub": "2026-12-31 15:19",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "澜湄合作铸就区域合作的“金色样板”",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757919.shtml",
+   "pub": "2026-12-31 15:17",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "广东出台新政奖励举报破坏陆生野生动物资源行为",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757917.shtml",
+   "pub": "2026-12-31 15:17",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》",
+   "link": "https://news.cctv.com/2026/12/31/ARTIe2CmTDemDV6VB9B9Knf8261231.shtml",
+   "pub": "2026-12-31 15:16",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年全国两会召开时间来了",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757935.shtml",
+   "pub": "2026-12-31 15:13",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "A股2026年最后一个交易日收盘：超4700只个股飘红",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757931.shtml",
+   "pub": "2026-12-31 15:12",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "国家消防救援人员法2027年1月1日起施行",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757933.shtml",
+   "pub": "2026-12-31 15:11",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "特色民俗、多彩非遗为假期增添“文化之美” 市民游客在喜庆祥和中迎新年",
+   "link": "https://news.cctv.com/2026/12/31/ARTI9jyBLtAvr6KJDIvHX8Cu261231.shtml",
+   "pub": "2026-12-31 15:08",
+   "source": "央视网"
+  },
+  {
+   "title": "聚焦“囤词元”等五大科学热词 中国科技馆推出2027科学文化跨年对谈",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757870.shtml",
+   "pub": "2026-12-31 14:36",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "暖心护航喜迎元旦 各地各部门多措并举守护群众平安顺畅出行",
    "link": "https://news.cctv.com/2026/12/31/ARTIzvYiLgKG6ZSGtV7arY6o261231.shtml",
@@ -10,14 +154,26 @@
    "source": "央视网"
   },
   {
-   "title": "“哈铁”今冬首趟东北民俗主题列车“焕新”启程",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757879.shtml",
-   "pub": "2026-12-31 14:28",
+   "title": "美出口管制法案损人害己",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml",
+   "pub": "2026-12-31 14:35",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "黑龙江元旦假期晴冷少雪 “赏冰乐雪”正当时",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757877.shtml",
+   "pub": "2026-12-31 14:30",
    "source": "中国新闻网·社会"
   },
   {
    "title": "京广高铁、京广铁路新增火车票预约购票服务",
    "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757909.shtml",
+   "pub": "2026-12-31 14:28",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“哈铁”今冬首趟东北民俗主题列车“焕新”启程",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757879.shtml",
    "pub": "2026-12-31 14:28",
    "source": "中国新闻网·社会"
   },
@@ -454,18 +610,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "第33届世界大冬会火炬传递活动将于元旦举行",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757751.shtml",
-   "pub": "2026-12-31 10:32",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "中央气象台发布寒潮黄色预警 部分地区降温16℃以上",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757746.shtml",
-   "pub": "2026-12-31 10:32",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "透过中国采购经理指数看制造业景气水平继续回升 全年经济平稳向好运行",
    "link": "https://news.cctv.com/2026/12/31/ARTI6sNmie7V1f5y4VuLTj9Z261231.shtml",
    "pub": "2026-12-31 10:32",
@@ -496,22 +640,10 @@
    "source": "中国新闻网"
   },
   {
-   "title": "寒潮黄色预警！部分地区降温16℃以上 注意防范",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757745.shtml",
-   "pub": "2026-12-31 10:29",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "雄安城市文化广场启幕",
    "link": "https://photo.cctv.com/2026/12/31/PHOA4SnMc62Uc8i1iYP8UeaY261231.shtml",
    "pub": "2026-12-31 10:28",
    "source": "央视网"
-  },
-  {
-   "title": "中国入境游持续升温的驱动力何在？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757743.shtml",
-   "pub": "2026-12-31 10:27",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "我们的2026丨中国特色大国外交续写和平、发展、合作、共赢时代篇章",
@@ -520,22 +652,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "近镜头｜每年新年贺词 人民都是主角",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757727.shtml",
-   "pub": "2026-12-31 10:26",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "元旦假期国家铁路预计发送旅客7800万人次",
    "link": "https://news.cctv.com/2026/12/31/ARTItM9OPqGeWLyuspbENeFX261231.shtml",
    "pub": "2026-12-31 10:26",
    "source": "央视网"
-  },
-  {
-   "title": "回望2026，人民军队全面加强练兵备战，努力答好“胜战之问”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757733.shtml",
-   "pub": "2026-12-31 10:25",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "国际锐评丨认清日本海外“洗脑”工程的深层图谋",
@@ -548,12 +668,6 @@
    "link": "https://news.cctv.com/2026/12/31/ARTIe7GUOmnPRSIIEzIItxJ3261231.shtml",
    "pub": "2026-12-31 10:18",
    "source": "央视网"
-  },
-  {
-   "title": "各地节日市场供应量足价稳 满足群众消费需求",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757709.shtml",
-   "pub": "2026-12-31 10:16",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "节水科技创新取得突破 多部门印发《节水型社会建设行动方案》",
@@ -604,12 +718,6 @@
    "source": "央视网"
   },
   {
-   "title": "铁路元旦假期运输今日启动，预计发送旅客7800万人次",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757724.shtml",
-   "pub": "2026-12-31 10:11",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "国家统计局：12月中国采购经理指数有所回升",
    "link": "https://news.cctv.com/2026/12/31/ARTIHMG2yA98uhWMxw01Be0Y261231.shtml",
    "pub": "2026-12-31 10:07",
@@ -620,12 +728,6 @@
    "link": "https://news.cctv.com/2026/12/31/ARTIGkTjS7CC64vL7WVeL50M261231.shtml",
    "pub": "2026-12-31 10:01",
    "source": "央视网"
-  },
-  {
-   "title": "废旧电池如何从千家万户回到生产线？",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757717.shtml",
-   "pub": "2026-12-31 10:00",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "第一观察｜总书记的2026，一言一行的力量",
@@ -644,24 +746,6 @@
    "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757687.shtml",
    "pub": "2026-12-31 09:43",
    "source": "中国新闻网"
-  },
-  {
-   "title": "我国牵头修订的锰矿铁含量测定国际标准发布",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757698.shtml",
-   "pub": "2026-12-31 09:42",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "北方多地将在寒冷中跨年 东北局地降温将超过18℃",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757665.shtml",
-   "pub": "2026-12-31 09:42",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "跨年寒潮大风明显 元旦假期天气早知道",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757694.shtml",
-   "pub": "2026-12-31 09:33",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "看中国经济三本账：读懂韧性与活力",
@@ -746,12 +830,6 @@
    "link": "https://news.cctv.com/2026/12/31/ARTIfXNCwyDTDJ3AU8zk0TDt261231.shtml",
    "pub": "2026-12-31 08:22",
    "source": "央视网"
-  },
-  {
-   "title": "重庆市荣昌区委原常委李皓接受审查调查",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757640.shtml",
-   "pub": "2026-12-31 08:09",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "少年志｜放歌的红领巾",
