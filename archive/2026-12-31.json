@@ -1,8 +1,14 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 18:05",
+ "fetched": "2026-12-31 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国家主席习近平即将发表二〇二七年新年贺词",
+   "link": "https://news.cctv.com/2026/12/31/ARTIY3bblfIklhDJm9CG7yY6261231.shtml",
+   "pub": "2026-12-31 18:52",
+   "source": "央视网"
+  },
   {
    "title": "消费市场暖意升腾释放新动能 假日消费成为拉动经济增长“新引擎”",
    "link": "https://news.cctv.com/2026/12/31/ARTIMlcbKpoLtxG4xfhTAN45261231.shtml",
