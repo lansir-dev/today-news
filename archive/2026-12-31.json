@@ -1,8 +1,32 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 19:05",
+ "fetched": "2026-12-31 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国家主席习近平发表二〇二七年新年贺词",
+   "link": "https://news.cctv.com/2026/12/31/ARTInbNl36bqNKr6mGIeZ6W0261231.shtml",
+   "pub": "2026-12-31 19:29",
+   "source": "央视网"
+  },
+  {
+   "title": "国家主席习近平发表二〇二七年新年贺词",
+   "link": "https://news.cctv.com/2026/12/31/ARTItdNJ2XhwKZhzVl9pzGwx261231.shtml",
+   "pub": "2026-12-31 19:19",
+   "source": "央视网"
+  },
+  {
+   "title": "独家视频丨国家主席习近平向大家致以美好的祝福",
+   "link": "https://news.cctv.com/2026/12/31/ARTI3kXO2AzBx9znNoX78YS6261231.shtml",
+   "pub": "2026-12-31 19:12",
+   "source": "央视网"
+  },
+  {
+   "title": "国家主席习近平发表二〇二七年新年贺词",
+   "link": "https://news.cctv.com/2026/12/31/ARTIJR3a8Jq5FMCPhZ2qMikt261231.shtml",
+   "pub": "2026-12-31 19:04",
+   "source": "央视网"
+  },
   {
    "title": "国家主席习近平即将发表二〇二七年新年贺词",
    "link": "https://news.cctv.com/2026/12/31/ARTIY3bblfIklhDJm9CG7yY6261231.shtml",
