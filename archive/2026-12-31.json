@@ -1,8 +1,50 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 13:05",
+ "fetched": "2026-12-31 13:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "赶大集、观花灯、赏冰雪……新年氛围浓 文旅“热气腾腾”尽显澎湃活力",
+   "link": "https://news.cctv.com/2026/12/31/ARTIwutcPCN0nxr0Qb1GsEPu261231.shtml",
+   "pub": "2026-12-31 13:28",
+   "source": "央视网"
+  },
+  {
+   "title": "【大使共话“十五五”】马尔代夫驻华大使：中国的经济体量和增速给全球经济带来积极影响",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757729.shtml",
+   "pub": "2026-12-31 13:27",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "元旦假期铁路运输今天启动 “白天看景、夜里赶路”成新玩法",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757845.shtml",
+   "pub": "2026-12-31 13:25",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "直播海报：四海同迎崭新岁 接力共赴2027",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757835.shtml",
+   "pub": "2026-12-31 13:06",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“预约购票”和“候补购票”区别在哪？铁路出行提前理清",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757834.shtml",
+   "pub": "2026-12-31 13:05",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "土耳其一大巴坠崖致23人死亡25人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757833.shtml",
+   "pub": "2026-12-31 13:01",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "纪录片丨《新疆之治》第五集《绿色传奇》",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757831.shtml",
+   "pub": "2026-12-31 13:01",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "土耳其一大巴坠入峡谷致20余人死亡",
    "link": "https://news.cctv.com/2026/12/31/ARTIVaIPjJSCbUR4UPWLlQjy261231.shtml",
@@ -13,7 +55,7 @@
    "title": "日本宫崎县拟设外国人“监视员”？ 民众猛批：赤裸裸的歧视",
    "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757832.shtml",
    "pub": "2026-12-31 12:48",
-   "source": "中国新闻网·国际"
+   "source": "中国新闻网"
   },
   {
    "title": "寒潮登场！全国跨年夜穿衣指数地图出炉，外出该如何穿衣？",
@@ -604,12 +646,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "在App年度报告里“看见”自己 支付账单是受访青年必看“年度报告”首选",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757667.shtml",
-   "pub": "2026-12-31 08:52",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "元旦去哪玩？从大数据透视“流动中国”人气旺 冰雪产业成“强劲引擎”",
    "link": "https://news.cctv.com/2026/12/31/ARTIQxBOntWLVlFBqtx2WYWj261231.shtml",
    "pub": "2026-12-31 08:51",
@@ -638,12 +674,6 @@
    "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml",
    "pub": "2026-12-31 08:24",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "全国已建成覆盖城乡的老年助餐点超8万个——助老食堂里三笔民生账",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757653.shtml",
-   "pub": "2026-12-31 08:24",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "跨年寒潮发力！未来三天中东部迎明显降温 南方阴雨天气频繁",
