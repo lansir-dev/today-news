@@ -1,8 +1,14 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 15:35",
+ "fetched": "2026-12-31 16:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "深入学习贯彻党的二十届五中全会精神",
+   "link": "https://news.cctv.com/2026/12/31/ARTIdWBdws5lzKEPQWcQdauP261231.shtml",
+   "pub": "2026-12-31 15:54",
+   "source": "央视网"
+  },
   {
    "title": "年宵花“新”意足、产销旺“拉满”节日氛围感 新春消费“繁花似锦”",
    "link": "https://news.cctv.com/2026/12/31/ARTIu42tiymoBmZeLnljqbOE261231.shtml",
