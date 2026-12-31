@@ -1,8 +1,26 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 17:35",
+ "fetched": "2026-12-31 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "消费市场暖意升腾释放新动能 假日消费成为拉动经济增长“新引擎”",
+   "link": "https://news.cctv.com/2026/12/31/ARTIMlcbKpoLtxG4xfhTAN45261231.shtml",
+   "pub": "2026-12-31 17:51",
+   "source": "央视网"
+  },
+  {
+   "title": "总台《启航2027》跨年晚会今晚八点播出！",
+   "link": "https://news.cctv.com/2026/12/31/ARTI0tcPx64vjVY1BLw7CjI3261231.shtml",
+   "pub": "2026-12-31 17:49",
+   "source": "央视网"
+  },
+  {
+   "title": "全国政协举行新年茶话会 习近平发表重要讲话",
+   "link": "https://news.cctv.com/2026/12/31/ARTIWlR3TvVpILU5dLwhkoXR261231.shtml",
+   "pub": "2026-12-31 17:36",
+   "source": "央视网"
+  },
   {
    "title": "国务院决定开展第三次全国污染源普查",
    "link": "https://news.cctv.com/2026/12/31/ARTIWavyYocGeFQbFbGiypDP261231.shtml",
