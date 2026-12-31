@@ -1,8 +1,32 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 20:05",
+ "fetched": "2026-12-31 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "刚果（布）总统将访华",
+   "link": "https://news.cctv.com/2026/12/31/ARTIF18FBkD79eVKWptRuOZ6261231.shtml",
+   "pub": "2026-12-31 20:12",
+   "source": "央视网"
+  },
+  {
+   "title": "金句来了！国家主席习近平发表二〇二七年新年贺词",
+   "link": "https://news.cctv.com/2026/12/31/ARTIvfxYWOFnrQJhga6GTrdL261231.shtml",
+   "pub": "2026-12-31 20:09",
+   "source": "央视网"
+  },
+  {
+   "title": "中俄两国元首互致新年贺电",
+   "link": "https://news.cctv.com/2026/12/31/ARTITRfIXz5BwFdE9NYSJa0P261231.shtml",
+   "pub": "2026-12-31 20:06",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平致信祝贺中国国际电视台开播10周年",
+   "link": "https://news.cctv.com/2026/12/31/ARTIQM2it241lqXYZn6mkyUn261231.shtml",
+   "pub": "2026-12-31 20:05",
+   "source": "央视网"
+  },
   {
    "title": "新年戏曲晚会在京举行 习近平等出席观看",
    "link": "https://news.cctv.com/2026/12/31/ARTIeKSMNMTdIYYYRXSCXaDZ261231.shtml",
