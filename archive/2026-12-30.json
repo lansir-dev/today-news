@@ -1,8 +1,38 @@
 {
  "day": "2026-12-30",
- "fetched": "2026-12-30 22:35",
+ "fetched": "2026-12-31 13:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "回眸2026 中国人的文化生活蒸蒸日上",
+   "link": "https://news.cctv.com/2026/12/30/ARTIAEU45Qwrqjh2pgMghaO1261230.shtml",
+   "pub": "2026-12-30 23:23",
+   "source": "央视网"
+  },
+  {
+   "title": "“非正式运动空间”让校园动起来——广西校园体育创新纪事之一",
+   "link": "https://news.cctv.com/2026/12/30/ARTIQncsiTCiE3wMIh9UyLzK261230.shtml",
+   "pub": "2026-12-30 23:13",
+   "source": "央视网"
+  },
+  {
+   "title": "大国重器 奔赴未来！《CMG直通未来年度盛典》在京举办",
+   "link": "https://news.cctv.com/2026/12/30/ARTIzHk9ge7TG0zl7DxXENcy261230.shtml",
+   "pub": "2026-12-30 23:13",
+   "source": "央视网"
+  },
+  {
+   "title": "古巴国家主席：古巴无人机从未对美国造成威胁",
+   "link": "https://news.cctv.com/2026/12/30/ARTIGmEYSgzLkTF03VgaR5iE261230.shtml",
+   "pub": "2026-12-30 23:10",
+   "source": "央视网"
+  },
+  {
+   "title": "“稀见珍本——中国年画版本特展”开展",
+   "link": "https://news.cctv.com/2026/12/30/ARTIFfqKFfN7wptJ6SmOuBBE261230.shtml",
+   "pub": "2026-12-30 22:32",
+   "source": "央视网"
+  },
   {
    "title": "元旦高速不免费 三个短时出行高峰要注意→",
    "link": "https://news.cctv.com/2026/12/30/ARTIrtu77NdFoCAHHoNPyw7e261230.shtml",
