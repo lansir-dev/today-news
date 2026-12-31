@@ -1,8 +1,14 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 14:36",
+ "fetched": "2026-12-31 15:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "暖心护航喜迎元旦 各地各部门多措并举守护群众平安顺畅出行",
+   "link": "https://news.cctv.com/2026/12/31/ARTIzvYiLgKG6ZSGtV7arY6o261231.shtml",
+   "pub": "2026-12-31 14:36",
+   "source": "央视网"
+  },
   {
    "title": "“哈铁”今冬首趟东北民俗主题列车“焕新”启程",
    "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757879.shtml",
