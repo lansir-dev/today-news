@@ -1,8 +1,44 @@
 {
  "day": "2026-12-31",
- "fetched": "2026-12-31 22:05",
- "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
+ "fetched": "2027-01-01 11:05",
+ "note": "由次日抓取补存的昨日列表",
  "items": [
+  {
+   "title": "天问二号发“礼包” 科学探测数据开放申领",
+   "link": "https://news.cctv.com/2026/12/31/ARTIjP89BtS3836ddLEB8hHt261231.shtml",
+   "pub": "2026-12-31 23:51",
+   "source": "央视网"
+  },
+  {
+   "title": "中国证监会：维护广大投资者合法权益 促进资本市场高质量发展",
+   "link": "https://news.cctv.com/2026/12/31/ARTI9idkB0alf0PnDyGgiixj261231.shtml",
+   "pub": "2026-12-31 23:19",
+   "source": "央视网"
+  },
+  {
+   "title": "市场监管总局公布5起打击劣质低价典型案例",
+   "link": "https://news.cctv.com/2026/12/31/ARTI5rAfc5Y9M8W5IKr5swFB261231.shtml",
+   "pub": "2026-12-31 23:19",
+   "source": "央视网"
+  },
+  {
+   "title": "上海约谈10家重点网约车和聚合平台 要求节日期间交通保障有力有序",
+   "link": "https://news.cctv.com/2026/12/31/ARTIA0V0iqHk7h68o7AWphyE261231.shtml",
+   "pub": "2026-12-31 23:18",
+   "source": "央视网"
+  },
+  {
+   "title": "时政新闻眼丨从习主席2027年新年贺词，感受家国同心的最美画卷",
+   "link": "https://news.cctv.com/2026/12/31/ARTIRssE6uKixIgI2QoEw5Bs261231.shtml",
+   "pub": "2026-12-31 22:58",
+   "source": "央视网"
+  },
+  {
+   "title": "99次 从2026年发射新纪录看航天强国新征程",
+   "link": "https://news.cctv.com/2026/12/31/ARTII0fiNIrzRXuuY1VBNjLl261231.shtml",
+   "pub": "2026-12-31 22:38",
+   "source": "央视网"
+  },
   {
    "title": "老师被学生围堵墙角 尊师重教不能只停留在口头上",
    "link": "https://news.cctv.com/2026/12/31/ARTI7Tyn9ZBWeAvmvHhTYoGL261231.shtml",
