@@ -1,8 +1,38 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 15:05",
+ "fetched": "2027-01-01 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "事关老幼困弱，2027年民生保障网这么织",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758476.shtml",
+   "pub": "2027-01-01 15:32",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国首个气象灾害防御跨省四市协同立法正式施行",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758463.shtml",
+   "pub": "2027-01-01 15:31",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "星空有约丨公历2027年为何比农历丁未羊年长11天",
+   "link": "https://news.cctv.com/2027/01/01/ARTI87YBJXAxAmImy02YtN6y270101.shtml",
+   "pub": "2027-01-01 15:22",
+   "source": "央视网"
+  },
+  {
+   "title": "甘肃会宁震区民众板房中迎新年 吃穿有保障休闲有去处",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758458.shtml",
+   "pub": "2027-01-01 15:19",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "北京加快分级诊疗 鼓励社区开展儿科、血透等服务",
+   "link": "https://news.cctv.com/2027/01/01/ARTIsEeWyxMuaACqSD3Jdi2M270101.shtml",
+   "pub": "2027-01-01 15:16",
+   "source": "央视网"
+  },
   {
    "title": "破340亿元、8.6亿人次、1.4亿场 从银幕故事到票根经济“数”看文化消费新增量",
    "link": "https://news.cctv.com/2027/01/01/ARTIZmHUxbSp8UvOHpJTdbHw270101.shtml",
@@ -520,28 +550,10 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "送单路上突发车辆故障，谁来为骑手提供稳定应急救援？",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758299.shtml",
-   "pub": "2027-01-01 08:26",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "千亿消费补贴“续费”，如何释放更大效能？",
    "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
    "pub": "2027-01-01 08:21",
    "source": "中国新闻网"
-  },
-  {
-   "title": "AI，让养老更有“智”感",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758297.shtml",
-   "pub": "2027-01-01 08:18",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "在旅途中迎接新年",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758296.shtml",
-   "pub": "2027-01-01 08:13",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "元旦假期寒潮影响持续 南方冷意回归北方寒意加剧",
