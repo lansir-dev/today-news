@@ -1,13 +1,85 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 16:05",
+ "fetched": "2027-01-01 16:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "一条线，“丈量”2026",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758471.shtml",
+   "pub": "2027-01-01 16:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "总台2027大湾区新年音乐会今晚九点档播出！",
+   "link": "https://news.cctv.com/2027/01/01/ARTIUlTyPRMOw8HGp1QX5zXQ270101.shtml",
+   "pub": "2027-01-01 16:11",
+   "source": "央视网"
+  },
+  {
+   "title": "学习笔记丨新年贺词里的这些金句，温暖又有力！",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758319.shtml",
+   "pub": "2027-01-01 16:09",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "总台海峡时评丨希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758326.shtml",
+   "pub": "2027-01-01 16:07",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "零下30摄氏度 大庆油田48口新井的跨年守护",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758512.shtml",
+   "pub": "2027-01-01 16:07",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "黑龙江漠河：游客欢聚北极村 体验冰雪跨年夜",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758513.shtml",
+   "pub": "2027-01-01 16:05",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "湖北五峰加快建设全国康养度假旅游目的地",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758506.shtml",
+   "pub": "2027-01-01 16:05",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "黑龙江黑河：“跨江·跨国·跨年夜”燃爆冬夜",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758514.shtml",
+   "pub": "2027-01-01 16:05",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“东亚之窗”满洲里上演跨国联欢 中俄蒙万人共迎新年",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758504.shtml",
+   "pub": "2027-01-01 16:04",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "中外游客相聚吉林珲春迎接新年第一缕阳光",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758500.shtml",
    "pub": "2027-01-01 16:04",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "用新的奋斗书写新的华章（社论）",
+   "link": "https://news.cctv.com/2027/01/01/ARTIJTXOz7mjI4QHoblDtGcN270101.shtml",
+   "pub": "2027-01-01 16:04",
+   "source": "央视网"
+  },
+  {
+   "title": "天山焕彩谱新篇",
+   "link": "https://news.cctv.com/2027/01/01/ARTIUZbFflbDp8s5xIftdA39270101.shtml",
+   "pub": "2027-01-01 16:03",
+   "source": "央视网"
+  },
+  {
+   "title": "做动荡世界的稳定力量",
+   "link": "https://news.cctv.com/2027/01/01/ARTIyFe3QGEzy99fswo35ZUv270101.shtml",
+   "pub": "2027-01-01 16:03",
+   "source": "央视网"
   },
   {
    "title": "共赴冰雪之约！长春大冬会火种分发仪式举行",
@@ -58,10 +130,22 @@
    "source": "中国新闻网·社会"
   },
   {
+   "title": "学习手记·聆听新年贺词｜相互支撑的“人”字 立己达人的胸怀",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758317.shtml",
+   "pub": "2027-01-01 15:57",
+   "source": "中国新闻网·国内"
+  },
+  {
    "title": "3万平方米冰面今起开放 北京北海公园冰场重回大湖区域",
    "link": "https://news.cctv.com/2027/01/01/ARTI852mwd5SGTctStw8xuF0270101.shtml",
    "pub": "2027-01-01 15:57",
    "source": "央视网"
+  },
+  {
+   "title": "【央视快评】为深化文明交流互鉴 推动构建人类命运共同体作出新贡献",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758318.shtml",
+   "pub": "2027-01-01 15:56",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "民俗点燃“年经济” 湖南乡村年货市场悄然升温",
@@ -382,18 +466,6 @@
    "source": "央视网"
   },
   {
-   "title": "湖北宜来高速宜昌段通车",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758370.shtml",
-   "pub": "2027-01-01 11:31",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "新年第一钟敲响 2027上海佘山元旦登高如约而至",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758368.shtml",
-   "pub": "2027-01-01 11:30",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "甘肃会宁安置点群众生活井然有序 剪刀翻飞间“剪出”红火好日子",
    "link": "https://news.cctv.com/2027/01/01/ARTI6TEm6hfsDAyIagrnhF9M270101.shtml",
    "pub": "2027-01-01 11:27",
@@ -500,24 +572,6 @@
    "link": "https://news.cctv.com/2027/01/01/ARTIXAvTs9q14ahM2717YFCh270101.shtml",
    "pub": "2027-01-01 10:35",
    "source": "央视网"
-  },
-  {
-   "title": "沉浸式湖岛喜宴剧场《小乔初嫁了》在安徽舒城启幕",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758321.shtml",
-   "pub": "2027-01-01 10:26",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "2027北京新年倒计时活动举办  钟鼓齐鸣上演“时间接力”",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758325.shtml",
-   "pub": "2027-01-01 10:25",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "四川西昌至云南昭通高速公路正式通车试运行",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758335.shtml",
-   "pub": "2027-01-01 10:23",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "2026年电影总票房超341亿元",
