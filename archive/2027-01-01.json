@@ -1,8 +1,32 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 20:05",
+ "fetched": "2027-01-01 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "时政微纪录丨直抵人心的声音2027",
+   "link": "https://news.cctv.com/2027/01/01/ARTI2yHZPFjDyrXuVjjLZ1tQ270101.shtml",
+   "pub": "2027-01-01 20:14",
+   "source": "央视网"
+  },
+  {
+   "title": "续写中国奇迹新篇章——习近平总书记2026年治国理政纪实",
+   "link": "https://news.cctv.com/2027/01/01/ARTIy604PwmuxaCJZnvoUJNe270101.shtml",
+   "pub": "2027-01-01 20:07",
+   "source": "央视网"
+  },
+  {
+   "title": "天南地北迎新年 喜气洋洋庆元旦",
+   "link": "https://news.cctv.com/2027/01/01/ARTIp1boKhFK2VUtPWVcQjb3270101.shtml",
+   "pub": "2027-01-01 20:06",
+   "source": "央视网"
+  },
+  {
+   "title": "北京天安门广场隆重举行2027年元旦升国旗仪式",
+   "link": "https://news.cctv.com/2027/01/01/ARTIzgShHfMDMHAfiUQvLhYG270101.shtml",
+   "pub": "2027-01-01 20:06",
+   "source": "央视网"
+  },
   {
    "title": "总台《启航2027——跨年晚会》唱响美好新程",
    "link": "https://news.cctv.com/2027/01/01/ARTIOQ7tchmokS6dGdEkIouy270101.shtml",
