@@ -1,8 +1,128 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 17:05",
+ "fetched": "2027-01-01 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "北京城市更新最佳实践再发力 798艺术区慢街迎新市集",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758579.shtml",
+   "pub": "2027-01-01 17:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "云南发布高森林火险橙色预警",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758577.shtml",
+   "pub": "2027-01-01 17:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "味道里，藏着新年的第一份期待！既熟悉又新鲜的中国味道“撞出”新体验",
+   "link": "https://news.cctv.com/2027/01/01/ARTIwwvEod44g9wZ8WMPX1DT270101.shtml",
+   "pub": "2027-01-01 17:26",
+   "source": "央视网"
+  },
+  {
+   "title": "国务院安委办等三部门调度元旦假期安全防范工作",
+   "link": "https://news.cctv.com/2027/01/01/ARTIiGicorosK7QlWNBKlXQu270101.shtml",
+   "pub": "2027-01-01 17:25",
+   "source": "央视网"
+  },
+  {
+   "title": "从“打卡一地”转向“品读一城” 全域文旅消费活力持续释放",
+   "link": "https://news.cctv.com/2027/01/01/ARTITsKEvldyipYKnwJMlnEX270101.shtml",
+   "pub": "2027-01-01 17:25",
+   "source": "央视网"
+  },
+  {
+   "title": "“第一单”观察 | 义乌“新年第一单”量得出市场冷暖、测得出城市反应速度",
+   "link": "https://news.cctv.com/2027/01/01/ARTIzL0oMZsfA2GzizIPFqaO270101.shtml",
+   "pub": "2027-01-01 17:25",
+   "source": "央视网"
+  },
+  {
+   "title": "创意设计赋能老街 从“看雪”到“带雪”冰雪游向深度体验延伸",
+   "link": "https://news.cctv.com/2027/01/01/ARTIBqzZjBfe1H4YPKH4wNfl270101.shtml",
+   "pub": "2027-01-01 17:25",
+   "source": "央视网"
+  },
+  {
+   "title": "冬闲变冬忙 冰雪“冷资源”转化为群众增收“热产业”",
+   "link": "https://news.cctv.com/2027/01/01/ARTIN1iNhXu9U14zFPg6TcAP270101.shtml",
+   "pub": "2027-01-01 17:24",
+   "source": "央视网"
+  },
+  {
+   "title": "中国平孟—越南近烟边民大联欢活动在中越边境举行",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758571.shtml",
+   "pub": "2027-01-01 17:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2027“四海一家大巡游”绽放深圳",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758572.shtml",
+   "pub": "2027-01-01 17:14",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新年首日3000余人青海湖畔徒步 志愿者接力十六载守护高原大湖",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758565.shtml",
+   "pub": "2027-01-01 17:14",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "昆玉铁路扩能改造项目既有段铺轨完成",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758563.shtml",
+   "pub": "2027-01-01 17:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "江苏无锡甘露青鱼新年开捕 江南年货市场飘香",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758562.shtml",
+   "pub": "2027-01-01 17:13",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "北京未来科技馆开启科学跨年 探索“科普+夜游”消费新场景",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758561.shtml",
+   "pub": "2027-01-01 17:12",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "巴基斯坦外交部：印巴交换在押人员名单",
+   "link": "https://news.cctv.com/2027/01/01/ARTIjqkWstGZa6X2rA2QzBFl270101.shtml",
+   "pub": "2027-01-01 17:11",
+   "source": "央视网"
+  },
+  {
+   "title": "元旦迎日启新活动启幕 日照海岸线上共守第一缕曙光",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758557.shtml",
+   "pub": "2027-01-01 17:09",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "湖面晨光映新年 河北衡水湖候鸟翔集",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758556.shtml",
+   "pub": "2027-01-01 17:08",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "印度与巴基斯坦互换核设施清单",
+   "link": "https://news.cctv.com/2027/01/01/ARTI3b26xBU9TpMH0yimvMmV270101.shtml",
+   "pub": "2027-01-01 17:08",
+   "source": "央视网"
+  },
+  {
+   "title": "瘦西湖元旦游园会启幕 八方游客共赴新年之约",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758554.shtml",
+   "pub": "2027-01-01 17:07",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "美国宣布对加拿大乘用车加征关税 加方强硬回应",
+   "link": "https://news.cctv.com/2027/01/01/ARTIgjfKAZAF81FZN9fsDPgW270101.shtml",
+   "pub": "2027-01-01 17:04",
+   "source": "央视网"
+  },
   {
    "title": "国家海洋预报台发布海浪蓝色警报",
    "link": "https://news.cctv.com/2027/01/01/ARTIcUIeYEeZHCNgd5EkwWjx270101.shtml",
@@ -118,6 +238,42 @@
    "source": "中国新闻网·国内"
   },
   {
+   "title": "一个“人”字，诠释大国胸怀担当",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758408.shtml",
+   "pub": "2027-01-01 16:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "近镜头｜一起奔赴2027",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758406.shtml",
+   "pub": "2027-01-01 16:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "向着光荣梦想风雨兼程——元旦献词",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758426.shtml",
+   "pub": "2027-01-01 16:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "好评中国|未来网评：新年贺词温暖人心，“一撇一捺”撑起奋进中国",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758424.shtml",
+   "pub": "2027-01-01 16:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "【央视快评】辉煌靠实干铸就",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758412.shtml",
+   "pub": "2027-01-01 16:14",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "时政新闻眼丨从习主席2027年新年贺词，感受家国同心的最美画卷",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758411.shtml",
+   "pub": "2027-01-01 16:13",
+   "source": "中国新闻网·国内"
+  },
+  {
    "title": "总台2027大湾区新年音乐会今晚九点档播出！",
    "link": "https://news.cctv.com/2027/01/01/ARTIUlTyPRMOw8HGp1QX5zXQ270101.shtml",
    "pub": "2027-01-01 16:11",
@@ -154,24 +310,6 @@
    "source": "中国新闻网·社会"
   },
   {
-   "title": "黑龙江黑河：“跨江·跨国·跨年夜”燃爆冬夜",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758514.shtml",
-   "pub": "2027-01-01 16:05",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "“东亚之窗”满洲里上演跨国联欢 中俄蒙万人共迎新年",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758504.shtml",
-   "pub": "2027-01-01 16:04",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "中外游客相聚吉林珲春迎接新年第一缕阳光",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758500.shtml",
-   "pub": "2027-01-01 16:04",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "用新的奋斗书写新的华章（社论）",
    "link": "https://news.cctv.com/2027/01/01/ARTIJTXOz7mjI4QHoblDtGcN270101.shtml",
    "pub": "2027-01-01 16:04",
@@ -194,12 +332,6 @@
    "link": "https://news.cctv.com/2027/01/01/ARTIHjFd5lYmx5EuPmNUsghE270101.shtml",
    "pub": "2027-01-01 16:01",
    "source": "央视网"
-  },
-  {
-   "title": "元旦假期宁波机场预计运送旅客11.7万人次",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758485.shtml",
-   "pub": "2027-01-01 16:00",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "看中国经济三本账：读懂韧性与活力丨经参年终特稿",
@@ -232,12 +364,6 @@
    "source": "央视网"
   },
   {
-   "title": "上海西岸 “开放舞台”火热迎新",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758479.shtml",
-   "pub": "2027-01-01 15:58",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "学习手记·聆听新年贺词｜相互支撑的“人”字 立己达人的胸怀",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758317.shtml",
    "pub": "2027-01-01 15:57",
@@ -256,12 +382,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "民俗点燃“年经济” 湖南乡村年货市场悄然升温",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758469.shtml",
-   "pub": "2027-01-01 15:56",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "印尼中苏拉威西省洪灾已致5人死亡 约12人失踪",
    "link": "https://news.cctv.com/2027/01/01/ARTIF83oyIbJgvr4aLDrIbMk270101.shtml",
    "pub": "2027-01-01 15:49",
@@ -274,28 +394,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "厦金“小三通”客运航线2026年客流量超217万人次",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758464.shtml",
-   "pub": "2027-01-01 15:41",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "12月31日，全社会跨区域人员流动量20170.5万人次",
    "link": "https://news.cctv.com/2027/01/01/ARTIIAvmuKuyq42vRF9U7gGA270101.shtml",
    "pub": "2027-01-01 15:40",
    "source": "央视网"
-  },
-  {
-   "title": "（走进中国乡村）浙南霞关虾皮飘香 “海味”产业迭代带民富",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758466.shtml",
-   "pub": "2027-01-01 15:38",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "事关老幼困弱，2027年民生保障网这么织",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758476.shtml",
-   "pub": "2027-01-01 15:32",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "这一年，我们瞰见了什么",
@@ -304,22 +406,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "中国首个气象灾害防御跨省四市协同立法正式施行",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758463.shtml",
-   "pub": "2027-01-01 15:31",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "星空有约丨公历2027年为何比农历丁未羊年长11天",
    "link": "https://news.cctv.com/2027/01/01/ARTI87YBJXAxAmImy02YtN6y270101.shtml",
    "pub": "2027-01-01 15:22",
    "source": "央视网"
-  },
-  {
-   "title": "甘肃会宁震区民众板房中迎新年 吃穿有保障休闲有去处",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758458.shtml",
-   "pub": "2027-01-01 15:19",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "北京加快分级诊疗 鼓励社区开展儿科、血透等服务",
@@ -380,12 +470,6 @@
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758450.shtml",
    "pub": "2027-01-01 14:05",
    "source": "中国新闻网"
-  },
-  {
-   "title": "（走进中国乡村）新生代拓展新赛道 绍兴“手工黄酒第一村”酿出新酒香",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758447.shtml",
-   "pub": "2027-01-01 14:00",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "（近观中国）从一盏灯到人间烟火，习近平新年贺词里的“好日子”",
@@ -890,12 +974,6 @@
    "link": "https://news.cctv.com/2027/01/01/ARTIFWacLwHfnJvbWHSaXgCi270101.shtml",
    "pub": "2027-01-01 00:20",
    "source": "央视网"
-  },
-  {
-   "title": "（近观中国）习近平新年贺词里的中国科技创新“长跑”",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml",
-   "pub": "2027-01-01 00:01",
-   "source": "中国新闻网·国内"
   }
  ],
  "ai": []
