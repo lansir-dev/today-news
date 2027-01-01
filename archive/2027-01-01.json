@@ -1,8 +1,74 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 11:05",
- "note": "今日抓取",
+ "fetched": "2027-01-01 11:35",
+ "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "新年第一钟敲响 2027上海佘山元旦登高如约而至",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758368.shtml",
+   "pub": "2027-01-01 11:30",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "甘肃会宁安置点群众生活井然有序 剪刀翻飞间“剪出”红火好日子",
+   "link": "https://news.cctv.com/2027/01/01/ARTI6TEm6hfsDAyIagrnhF9M270101.shtml",
+   "pub": "2027-01-01 11:27",
+   "source": "央视网"
+  },
+  {
+   "title": "洞察·行业新势力 | 关键技术接连突破 新赛道成片“破土”",
+   "link": "https://news.cctv.com/2027/01/01/ARTIT0XQyAziZ7pb4dkIsgnv270101.shtml",
+   "pub": "2027-01-01 11:26",
+   "source": "央视网"
+  },
+  {
+   "title": "法国发生新年篝火爆燃事故 已致20人受伤",
+   "link": "https://news.cctv.com/2027/01/01/ARTIm5UZqbOuSVFsM9yUAQhq270101.shtml",
+   "pub": "2027-01-01 11:23",
+   "source": "央视网"
+  },
+  {
+   "title": "挪威将担任2027年欧安组织轮值主席国",
+   "link": "https://news.cctv.com/2027/01/01/ARTIH12AycWEZcXMld7D6tgd270101.shtml",
+   "pub": "2027-01-01 11:21",
+   "source": "央视网"
+  },
+  {
+   "title": "刚果（金）政府与反政府联盟同意人道主义停火",
+   "link": "https://news.cctv.com/2027/01/01/ARTID0HZVZHQ4Bj6qjAQ2Meo270101.shtml",
+   "pub": "2027-01-01 11:17",
+   "source": "央视网"
+  },
+  {
+   "title": "新疆博尔塔拉州温泉县发生3.1级地震，震源深度11千米",
+   "link": "https://news.cctv.com/2027/01/01/ARTIjZxtdnk6eajSDepGcQ3C270101.shtml",
+   "pub": "2027-01-01 11:13",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758361.shtml",
+   "pub": "2027-01-01 11:08",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+   "link": "https://news.cctv.com/2027/01/01/ARTIIQcqw7rpaXJswdPCGAEh270101.shtml",
+   "pub": "2027-01-01 11:08",
+   "source": "央视网"
+  },
+  {
+   "title": "特朗普称对伊朗没有“迫在眉睫”的行动",
+   "link": "https://news.cctv.com/2027/01/01/ARTI7pHsRFyn7dYhB7kZmjoO270101.shtml",
+   "pub": "2027-01-01 11:06",
+   "source": "央视网"
+  },
+  {
+   "title": "西安交警通报“车辆冲撞收费车道”：未造成人员受伤",
+   "link": "https://news.cctv.com/2027/01/01/ARTIm1tlPV22QnHLjiWSb2ND270101.shtml",
+   "pub": "2027-01-01 11:06",
+   "source": "央视网"
+  },
   {
    "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
    "link": "https://news.cctv.com/2027/01/01/ARTIUO5X5nZLNRUU9dg1VrrI270101.shtml",
@@ -304,16 +370,16 @@
    "source": "央视网"
   },
   {
-   "title": "健康之路 | 巧运动护关节",
-   "link": "https://news.cctv.com/2027/01/01/ARTIJT7vHkN5ztqkOnBqw4Ex261231.shtml",
-   "pub": "2027-01-01 05:19",
-   "source": "央视网"
-  },
-  {
    "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
    "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
    "pub": "2027-01-01 05:19",
    "source": "中国新闻网·国际"
+  },
+  {
+   "title": "健康之路 | 巧运动护关节",
+   "link": "https://news.cctv.com/2027/01/01/ARTIJT7vHkN5ztqkOnBqw4Ex261231.shtml",
+   "pub": "2027-01-01 05:19",
+   "source": "央视网"
   },
   {
    "title": "德总理默茨呼吁民众以信心和耐心迎接2027年",
@@ -406,16 +472,16 @@
    "source": "央视网"
   },
   {
-   "title": "国产商用飞机C909和C919载客超5000万人次",
-   "link": "https://news.cctv.com/2027/01/01/ARTIRv92CFiXrwI6NKJWsGCS270101.shtml",
-   "pub": "2027-01-01 00:24",
-   "source": "央视网"
-  },
-  {
    "title": "前瞻2027：党的二十一大召开 人民军队迎建军百年",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758278.shtml",
    "pub": "2027-01-01 00:24",
    "source": "中国新闻网·国内"
+  },
+  {
+   "title": "国产商用飞机C909和C919载客超5000万人次",
+   "link": "https://news.cctv.com/2027/01/01/ARTIRv92CFiXrwI6NKJWsGCS270101.shtml",
+   "pub": "2027-01-01 00:24",
+   "source": "央视网"
   },
   {
    "title": "2027，来签到！",
