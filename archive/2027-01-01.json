@@ -1,8 +1,26 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 19:35",
+ "fetched": "2027-01-01 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "总台《启航2027——跨年晚会》唱响美好新程",
+   "link": "https://news.cctv.com/2027/01/01/ARTIOQ7tchmokS6dGdEkIouy270101.shtml",
+   "pub": "2027-01-01 19:56",
+   "source": "央视网"
+  },
+  {
+   "title": "加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响",
+   "link": "https://news.cctv.com/2027/01/01/ARTIG0UjVLWmzjKZEOr1O9wD270101.shtml",
+   "pub": "2027-01-01 19:48",
+   "source": "央视网"
+  },
+  {
+   "title": "团结一心拼搏进取 走好新的长征路——习近平主席二〇二七年新年贺词引发热烈反响",
+   "link": "https://news.cctv.com/2027/01/01/ARTIOqCkwyq9yeQsXP5kTHqe270101.shtml",
+   "pub": "2027-01-01 19:47",
+   "source": "央视网"
+  },
   {
    "title": "大国外交最前线丨2026年终特别节目·何为大国 大国何为",
    "link": "https://news.cctv.com/2027/01/01/ARTISrwG7LtDzdovH5t4g0pK270101.shtml",
