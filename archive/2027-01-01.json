@@ -1,8 +1,14 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 21:35",
+ "fetched": "2027-01-01 23:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "时政微观察丨联接中外、沟通世界，讲好中国故事",
+   "link": "https://news.cctv.com/2027/01/01/ARTIKPQiza2Ceps7XlJNAx0z270101.shtml",
+   "pub": "2027-01-01 22:35",
+   "source": "央视网"
+  },
   {
    "title": "在旅途中迎接新年！2027首个出游高峰来临",
    "link": "https://news.cctv.com/2027/01/01/ARTIRA6DHIrsYEpCvSxo504C270101.shtml",
