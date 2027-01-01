@@ -1,8 +1,26 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 21:05",
+ "fetched": "2027-01-01 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "在旅途中迎接新年！2027首个出游高峰来临",
+   "link": "https://news.cctv.com/2027/01/01/ARTIRA6DHIrsYEpCvSxo504C270101.shtml",
+   "pub": "2027-01-01 21:25",
+   "source": "央视网"
+  },
+  {
+   "title": "会宁5.8级地震灾区群众热热乎乎迎新年",
+   "link": "https://news.cctv.com/2027/01/01/ARTIMAIHEIeJLk30RfLCEtFS270101.shtml",
+   "pub": "2027-01-01 21:24",
+   "source": "央视网"
+  },
+  {
+   "title": "焦点访谈｜以实干开创发展新局面 以奋斗奔赴美好新未来",
+   "link": "https://news.cctv.com/2027/01/01/ARTINoHqtsjOu3624sptcLRx270101.shtml",
+   "pub": "2027-01-01 21:10",
+   "source": "央视网"
+  },
   {
    "title": "贺词里的中国丨人间烟火里的温情 千万奋斗者的奉献",
    "link": "https://news.cctv.com/2027/01/01/ARTI09oARw7OaVcSi4YSxiI2270101.shtml",
