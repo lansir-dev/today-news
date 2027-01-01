@@ -1,8 +1,38 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 14:05",
+ "fetched": "2027-01-01 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758453.shtml",
+   "pub": "2027-01-01 14:14",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "国家林草局调度部署元旦期间森林草原防火和安全生产工作",
+   "link": "https://news.cctv.com/2027/01/01/ARTIQi7zENG1LurTB4ch4lZY270101.shtml",
+   "pub": "2027-01-01 14:14",
+   "source": "央视网"
+  },
+  {
+   "title": "单位群里发“退税通知”？这些补贴类套路千万别信！",
+   "link": "https://www.chinanews.com.cn/fz/2027/01-01/10758452.shtml",
+   "pub": "2027-01-01 14:09",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "我国完成万米级浮空风电试验验证",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758450.shtml",
+   "pub": "2027-01-01 14:05",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "（走进中国乡村）新生代拓展新赛道 绍兴“手工黄酒第一村”酿出新酒香",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758447.shtml",
+   "pub": "2027-01-01 14:00",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "（近观中国）从一盏灯到人间烟火，习近平新年贺词里的“好日子”",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758443.shtml",
@@ -44,6 +74,12 @@
    "link": "https://news.cctv.com/2027/01/01/ARTIrQqHJWA8NEObrez9dKsM270101.shtml",
    "pub": "2027-01-01 13:44",
    "source": "央视网"
+  },
+  {
+   "title": "中国内地2026年电影总票房超341亿元 《给阿嬷的情书》成超级黑马",
+   "link": "https://www.chinanews.com.cn/cul/2027/01-01/10758437.shtml",
+   "pub": "2027-01-01 13:43",
+   "source": "中国新闻网"
   },
   {
    "title": "热词藏大势，一字见全年 透视N个年度热词感受发展蓬勃“脉动”",
@@ -566,12 +602,6 @@
    "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758289.shtml",
    "pub": "2027-01-01 05:18",
    "source": "中国新闻网·国际"
-  },
-  {
-   "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml",
-   "pub": "2027-01-01 05:13",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "服务提效 中欧班列（西安）2026年开行超过6000列",
