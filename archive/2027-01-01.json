@@ -1,8 +1,38 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 14:35",
+ "fetched": "2027-01-01 15:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "破340亿元、8.6亿人次、1.4亿场 从银幕故事到票根经济“数”看文化消费新增量",
+   "link": "https://news.cctv.com/2027/01/01/ARTIZmHUxbSp8UvOHpJTdbHw270101.shtml",
+   "pub": "2027-01-01 14:46",
+   "source": "央视网"
+  },
+  {
+   "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758456.shtml",
+   "pub": "2027-01-01 14:43",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "“智慧”“绿色”“买全球”“体验中国”……从关键词中看懂外贸新机遇",
+   "link": "https://news.cctv.com/2027/01/01/ARTIS1Tn2iv9G3gOhgNSigYD270101.shtml",
+   "pub": "2027-01-01 14:43",
+   "source": "央视网"
+  },
+  {
+   "title": "智能迭代“耕”新作业边界 多方协力撑起仓廪实，天下安的这份从容",
+   "link": "https://news.cctv.com/2027/01/01/ARTIzd4EyvXJI13uOycXrlXY270101.shtml",
+   "pub": "2027-01-01 14:43",
+   "source": "央视网"
+  },
+  {
+   "title": "新赛道变身城市“新名片” 风光、暗夜、老街、滩涂“长”出新产业",
+   "link": "https://news.cctv.com/2027/01/01/ARTICIfFCYNAojq4LJkBtMVx270101.shtml",
+   "pub": "2027-01-01 14:43",
+   "source": "央视网"
+  },
   {
    "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758453.shtml",
