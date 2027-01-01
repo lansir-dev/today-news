@@ -1,8 +1,56 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 12:05",
+ "fetched": "2027-01-01 12:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml",
+   "pub": "2027-01-01 12:17",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "火树银花映新年 长沙铜官窑上演 “窑火国潮夜”",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758393.shtml",
+   "pub": "2027-01-01 12:14",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "第38届中国·哈尔滨国际冰雪雕比赛组合冰雕比赛颁奖仪式举行",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758394.shtml",
+   "pub": "2027-01-01 12:14",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "厦门高崎国际机场最后一个跨年夜：厦航空乘不舍 闲暇时想拍飞机起降",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758389.shtml",
+   "pub": "2027-01-01 12:14",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "登顶中国第一高楼迎新 非遗展演亮相上海546米高空",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758385.shtml",
+   "pub": "2027-01-01 12:11",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "铁路12306优化候补购票功能",
+   "link": "https://news.cctv.com/2027/01/01/ARTIRuIpfJ3ZT6XMinma54r9270101.shtml",
+   "pub": "2027-01-01 12:09",
+   "source": "央视网"
+  },
+  {
+   "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+   "link": "https://news.cctv.com/2027/01/01/ARTI7iI1DvJDSd6L8h9Hpojl270101.shtml",
+   "pub": "2027-01-01 12:06",
+   "source": "央视网"
+  },
+  {
+   "title": "海外侨胞热议习近平新年贺词：感受发展脉动 读出深切牵挂",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758377.shtml",
+   "pub": "2027-01-01 11:59",
+   "source": "中国新闻网"
+  },
   {
    "title": "主题乐园联手具身智能跨界融合 为科技文旅市场打开增长新空间",
    "link": "https://news.cctv.com/2027/01/01/ARTIFxFx0gTNIxGuiRomLX8g270101.shtml",
