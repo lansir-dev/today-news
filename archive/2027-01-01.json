@@ -1,8 +1,14 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 20:35",
+ "fetched": "2027-01-01 21:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "贺词里的中国丨人间烟火里的温情 千万奋斗者的奉献",
+   "link": "https://news.cctv.com/2027/01/01/ARTI09oARw7OaVcSi4YSxiI2270101.shtml",
+   "pub": "2027-01-01 20:51",
+   "source": "央视网"
+  },
   {
    "title": "时政微纪录丨直抵人心的声音2027",
    "link": "https://news.cctv.com/2027/01/01/ARTI2yHZPFjDyrXuVjjLZ1tQ270101.shtml",
