@@ -1,8 +1,56 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 11:35",
+ "fetched": "2027-01-01 12:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "主题乐园联手具身智能跨界融合 为科技文旅市场打开增长新空间",
+   "link": "https://news.cctv.com/2027/01/01/ARTIFxFx0gTNIxGuiRomLX8g270101.shtml",
+   "pub": "2027-01-01 11:52",
+   "source": "央视网"
+  },
+  {
+   "title": "从验证走向应用，从跟跑迈向领跑！290秒解锁国之重器新突破",
+   "link": "https://news.cctv.com/2027/01/01/ARTIEReG2OaqngM4HprThMwa270101.shtml",
+   "pub": "2027-01-01 11:51",
+   "source": "央视网"
+  },
+  {
+   "title": "为汽车安全划红线 车门把手、辅助驾驶国标开始实施",
+   "link": "https://news.cctv.com/2027/01/01/ARTI8IeRWLlnwj6a7GQeq4zI270101.shtml",
+   "pub": "2027-01-01 11:45",
+   "source": "央视网"
+  },
+  {
+   "title": "湖北宜来高速全线通车 便利沿线30万群众出行",
+   "link": "https://news.cctv.com/2027/01/01/ARTIUaZHTcZtbTKMSb9NQBXp270101.shtml",
+   "pub": "2027-01-01 11:39",
+   "source": "央视网"
+  },
+  {
+   "title": "泉金客运航线2026年出入境旅客逾11.87万人次 创复航3年来新高",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758376.shtml",
+   "pub": "2027-01-01 11:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2026年上海浦东机场出入境外籍人员数占比创口岸历史新高",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758375.shtml",
+   "pub": "2027-01-01 11:32",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
+   "link": "https://news.cctv.com/2027/01/01/ARTIbVUMtX7N8HSoZhhUoskT270101.shtml",
+   "pub": "2027-01-01 11:32",
+   "source": "央视网"
+  },
+  {
+   "title": "湖北宜来高速宜昌段通车",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758370.shtml",
+   "pub": "2027-01-01 11:31",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "新年第一钟敲响 2027上海佘山元旦登高如约而至",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758368.shtml",
@@ -254,12 +302,6 @@
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758311.shtml",
    "pub": "2027-01-01 09:14",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml",
-   "pub": "2027-01-01 08:56",
-   "source": "中国新闻网"
   },
   {
    "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
