@@ -1,8 +1,68 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 13:05",
+ "fetched": "2027-01-01 14:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "（近观中国）从一盏灯到人间烟火，习近平新年贺词里的“好日子”",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758443.shtml",
+   "pub": "2027-01-01 13:58",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "北京大兴机场国际及地区旅客年吞吐量首次突破600万人次",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758445.shtml",
+   "pub": "2027-01-01 13:53",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "美《2026年网联汽车安全法案》成法 中方将适时公布反制措施",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758444.shtml",
+   "pub": "2027-01-01 13:51",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新年首日 江西南昌升国旗仪式引各界观礼",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758438.shtml",
+   "pub": "2027-01-01 13:44",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从“看海”到“玩海”邮轮消费热力全开 国产大邮轮开启“双轮并航”新阶段",
+   "link": "https://news.cctv.com/2027/01/01/ARTIxNyPZpTCZVpFvwSQkzqG270101.shtml",
+   "pub": "2027-01-01 13:44",
+   "source": "央视网"
+  },
+  {
+   "title": "消费标尺换了刻度，这份“体验清单”上的“常客”新意十足",
+   "link": "https://news.cctv.com/2027/01/01/ARTIGqop7spH6h0zu0W2anYN270101.shtml",
+   "pub": "2027-01-01 13:44",
+   "source": "央视网"
+  },
+  {
+   "title": "灵巧手造灵巧手 机器人产业迎来从“能造”到“会造”跃迁",
+   "link": "https://news.cctv.com/2027/01/01/ARTIrQqHJWA8NEObrez9dKsM270101.shtml",
+   "pub": "2027-01-01 13:44",
+   "source": "央视网"
+  },
+  {
+   "title": "热词藏大势，一字见全年 透视N个年度热词感受发展蓬勃“脉动”",
+   "link": "https://news.cctv.com/2027/01/01/ARTI5XXMd6YGvYwfjYoUpIiE270101.shtml",
+   "pub": "2027-01-01 13:43",
+   "source": "央视网"
+  },
+  {
+   "title": "中外游客欢聚内蒙古迎新年",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758436.shtml",
+   "pub": "2027-01-01 13:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "安徽一女子每天定时出餐，为何却想“早点打烊”？",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758431.shtml",
+   "pub": "2027-01-01 13:32",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "民生总关情",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758423.shtml",
@@ -574,18 +634,6 @@
    "source": "央视网"
   },
   {
-   "title": "2027年的第一篇推文，写给你",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758288.shtml",
-   "pub": "2027-01-01 00:54",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "2027，幸会~",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758287.shtml",
-   "pub": "2027-01-01 00:53",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "2027年1月1日起 一批国家标准将实施",
    "link": "https://news.cctv.com/2027/01/01/ARTIOchpgVVzbz5vUbbEELyx261231.shtml",
    "pub": "2027-01-01 00:41",
@@ -604,12 +652,6 @@
    "source": "央视网"
   },
   {
-   "title": "2027，来签到！",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758283.shtml",
-   "pub": "2027-01-01 00:22",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "国际媒体热议习近平主席新年贺词：传递中华文化“光彩熠熠”的魅力",
    "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758284.shtml",
    "pub": "2027-01-01 00:21",
@@ -620,12 +662,6 @@
    "link": "https://news.cctv.com/2027/01/01/ARTIFWacLwHfnJvbWHSaXgCi270101.shtml",
    "pub": "2027-01-01 00:20",
    "source": "央视网"
-  },
-  {
-   "title": "赶大集、观花灯、赏冰雪……新年氛围浓 文旅“热气腾腾”尽显澎湃活力",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758281.shtml",
-   "pub": "2027-01-01 00:09",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "（近观中国）习近平新年贺词里的中国科技创新“长跑”",
