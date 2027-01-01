@@ -1,8 +1,32 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 17:35",
+ "fetched": "2027-01-01 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "大国外交最前线丨2026年终特别节目·何为大国 大国何为",
+   "link": "https://news.cctv.com/2027/01/01/ARTISrwG7LtDzdovH5t4g0pK270101.shtml",
+   "pub": "2027-01-01 19:24",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+   "link": "https://news.cctv.com/2027/01/01/ARTI0OtdiRphV4OZS1QJePFq270101.shtml",
+   "pub": "2027-01-01 19:23",
+   "source": "央视网"
+  },
+  {
+   "title": "《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》",
+   "link": "https://news.cctv.com/2027/01/01/ARTIgBJiPv9Q8Y0sM94rXS2I270101.shtml",
+   "pub": "2027-01-01 19:22",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年1月全国自然灾害风险形势发布 部分地区阶段性雪灾风险高",
+   "link": "https://news.cctv.com/2027/01/01/ARTIJnIR3W1eCQhEAZ3MWtlp270101.shtml",
+   "pub": "2027-01-01 19:04",
+   "source": "央视网"
+  },
   {
    "title": "北京城市更新最佳实践再发力 798艺术区慢街迎新市集",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758579.shtml",
