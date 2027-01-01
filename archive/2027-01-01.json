@@ -1,8 +1,116 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 16:35",
+ "fetched": "2027-01-01 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "国家海洋预报台发布海浪蓝色警报",
+   "link": "https://news.cctv.com/2027/01/01/ARTIcUIeYEeZHCNgd5EkwWjx270101.shtml",
+   "pub": "2027-01-01 16:56",
+   "source": "央视网"
+  },
+  {
+   "title": "北京警方多措并举筑牢安全防线 全力保障元旦假期平安有序",
+   "link": "https://news.cctv.com/2027/01/01/ARTIlJNo5hLD8c4v9pgOhZej270101.shtml",
+   "pub": "2027-01-01 16:52",
+   "source": "央视网"
+  },
+  {
+   "title": "2026年上海口岸人员和货物跨境流动更加活跃",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758552.shtml",
+   "pub": "2027-01-01 16:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "福建漳州口岸开辟至坦桑尼亚新航线",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758549.shtml",
+   "pub": "2027-01-01 16:48",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "黑龙江漠河：-44.2℃极寒天气现云海奇观",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758535.shtml",
+   "pub": "2027-01-01 16:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“最美日出”带火小城 浙江海盐近万人“追光”迎新年",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758544.shtml",
+   "pub": "2027-01-01 16:43",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "伊春林海深处 “年味”正浓",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758547.shtml",
+   "pub": "2027-01-01 16:42",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "广西柳州开出新年首趟旅游专列 180名游客赴粤迎新",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758531.shtml",
+   "pub": "2027-01-01 16:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "青藏高原北部为何“阶梯式”隆升？玉树杂多盆地综合研究发现新证据",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758546.shtml",
+   "pub": "2027-01-01 16:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "上海：新年首日，在党的诞生地开启别开生面的“新年第一课”",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758538.shtml",
+   "pub": "2027-01-01 16:38",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "150名安徽游客乘“长三角之星”旅游列车抵沪跨年",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758539.shtml",
+   "pub": "2027-01-01 16:37",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "冰雪燃动“神舟家园” 乌兰察布第四届冰雪那达慕开幕",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758525.shtml",
+   "pub": "2027-01-01 16:37",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "西藏自治区普兰口岸举行新年升国旗仪式",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758528.shtml",
+   "pub": "2027-01-01 16:36",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "2027年新年首日 “东极”边境民警踏冰巡守界江",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758541.shtml",
+   "pub": "2027-01-01 16:36",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "受寒潮大风影响 浙江沿海96条水上客运航线停航",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758523.shtml",
+   "pub": "2027-01-01 16:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "从《雪山飞狐》到东北短剧：台胞在光影中读懂东北",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758521.shtml",
+   "pub": "2027-01-01 16:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "《宜昌市关陵保护条例》正式施行",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758515.shtml",
+   "pub": "2027-01-01 16:31",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "这里有个“八一”班：当过兵的人，就不怕苦累！",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758477.shtml",
+   "pub": "2027-01-01 16:25",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "一条线，“丈量”2026",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758471.shtml",
@@ -286,22 +394,10 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "北京大兴机场国际及地区旅客年吞吐量首次突破600万人次",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758445.shtml",
-   "pub": "2027-01-01 13:53",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "美《2026年网联汽车安全法案》成法 中方将适时公布反制措施",
    "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758444.shtml",
    "pub": "2027-01-01 13:51",
    "source": "中国新闻网·国内"
-  },
-  {
-   "title": "新年首日 江西南昌升国旗仪式引各界观礼",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758438.shtml",
-   "pub": "2027-01-01 13:44",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "从“看海”到“玩海”邮轮消费热力全开 国产大邮轮开启“双轮并航”新阶段",
@@ -334,76 +430,16 @@
    "source": "央视网"
   },
   {
-   "title": "中外游客欢聚内蒙古迎新年",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758436.shtml",
-   "pub": "2027-01-01 13:41",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "安徽一女子每天定时出餐，为何却想“早点打烊”？",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758431.shtml",
-   "pub": "2027-01-01 13:32",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "民生总关情",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758423.shtml",
-   "pub": "2027-01-01 12:42",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "新增夜间兑现、预填转候补等 铁路12306优化候补购票功能",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758395.shtml",
    "pub": "2027-01-01 12:37",
    "source": "中国新闻网"
   },
   {
-   "title": "北京首列京内观光旅游列车正式开通",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758403.shtml",
-   "pub": "2027-01-01 12:37",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "数万民众天安门广场观升旗迎接新年",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758404.shtml",
-   "pub": "2027-01-01 12:36",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "台商咖啡老手艺搭上海南自贸港新机遇",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758405.shtml",
-   "pub": "2027-01-01 12:35",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
    "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml",
    "pub": "2027-01-01 12:17",
    "source": "中国新闻网"
-  },
-  {
-   "title": "火树银花映新年 长沙铜官窑上演 “窑火国潮夜”",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758393.shtml",
-   "pub": "2027-01-01 12:14",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "第38届中国·哈尔滨国际冰雪雕比赛组合冰雕比赛颁奖仪式举行",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758394.shtml",
-   "pub": "2027-01-01 12:14",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "厦门高崎国际机场最后一个跨年夜：厦航空乘不舍 闲暇时想拍飞机起降",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758389.shtml",
-   "pub": "2027-01-01 12:14",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "登顶中国第一高楼迎新 非遗展演亮相上海546米高空",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758385.shtml",
-   "pub": "2027-01-01 12:11",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "铁路12306优化候补购票功能",
@@ -446,18 +482,6 @@
    "link": "https://news.cctv.com/2027/01/01/ARTIUaZHTcZtbTKMSb9NQBXp270101.shtml",
    "pub": "2027-01-01 11:39",
    "source": "央视网"
-  },
-  {
-   "title": "泉金客运航线2026年出入境旅客逾11.87万人次 创复航3年来新高",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758376.shtml",
-   "pub": "2027-01-01 11:33",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "2026年上海浦东机场出入境外籍人员数占比创口岸历史新高",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758375.shtml",
-   "pub": "2027-01-01 11:32",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
