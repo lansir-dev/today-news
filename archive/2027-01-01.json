@@ -1,13 +1,115 @@
 {
  "day": "2027-01-01",
- "fetched": "2027-01-01 15:35",
+ "fetched": "2027-01-01 16:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中外游客相聚吉林珲春迎接新年第一缕阳光",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758500.shtml",
+   "pub": "2027-01-01 16:04",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "共赴冰雪之约！长春大冬会火种分发仪式举行",
+   "link": "https://news.cctv.com/2027/01/01/ARTIHjFd5lYmx5EuPmNUsghE270101.shtml",
+   "pub": "2027-01-01 16:01",
+   "source": "央视网"
+  },
+  {
+   "title": "元旦假期宁波机场预计运送旅客11.7万人次",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758485.shtml",
+   "pub": "2027-01-01 16:00",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "看中国经济三本账：读懂韧性与活力丨经参年终特稿",
+   "link": "https://news.cctv.com/2027/01/01/ARTIQ2xG2gclSZWLFyzS9tke270101.shtml",
+   "pub": "2027-01-01 16:00",
+   "source": "央视网"
+  },
+  {
+   "title": "海南算力券政策今起施行：买智能算力补20%",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758480.shtml",
+   "pub": "2027-01-01 15:59",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "三峡枢纽2026年通过量达1.64亿吨",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758508.shtml",
+   "pub": "2027-01-01 15:59",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新华鲜报｜事关老幼困弱，2027年民生保障网这么织",
+   "link": "https://news.cctv.com/2027/01/01/ARTI3uDGxJqnnMb4GgkBGhb6270101.shtml",
+   "pub": "2027-01-01 15:59",
+   "source": "央视网"
+  },
+  {
+   "title": "向梦想进发 为赶路加油",
+   "link": "https://news.cctv.com/2027/01/01/ARTIwILAOgh5hQNVAxPU9CUP270101.shtml",
+   "pub": "2027-01-01 15:59",
+   "source": "央视网"
+  },
+  {
+   "title": "上海西岸 “开放舞台”火热迎新",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758479.shtml",
+   "pub": "2027-01-01 15:58",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "3万平方米冰面今起开放 北京北海公园冰场重回大湖区域",
+   "link": "https://news.cctv.com/2027/01/01/ARTI852mwd5SGTctStw8xuF0270101.shtml",
+   "pub": "2027-01-01 15:57",
+   "source": "央视网"
+  },
+  {
+   "title": "民俗点燃“年经济” 湖南乡村年货市场悄然升温",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758469.shtml",
+   "pub": "2027-01-01 15:56",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "印尼中苏拉威西省洪灾已致5人死亡 约12人失踪",
+   "link": "https://news.cctv.com/2027/01/01/ARTIF83oyIbJgvr4aLDrIbMk270101.shtml",
+   "pub": "2027-01-01 15:49",
+   "source": "央视网"
+  },
+  {
+   "title": "香港、澳门特区行政长官：习近平主席新年贺词激励港澳更好融入和服务国家发展大局",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758468.shtml",
+   "pub": "2027-01-01 15:46",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "厦金“小三通”客运航线2026年客流量超217万人次",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758464.shtml",
+   "pub": "2027-01-01 15:41",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "12月31日，全社会跨区域人员流动量20170.5万人次",
+   "link": "https://news.cctv.com/2027/01/01/ARTIIAvmuKuyq42vRF9U7gGA270101.shtml",
+   "pub": "2027-01-01 15:40",
+   "source": "央视网"
+  },
+  {
+   "title": "（走进中国乡村）浙南霞关虾皮飘香 “海味”产业迭代带民富",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758466.shtml",
+   "pub": "2027-01-01 15:38",
+   "source": "中国新闻网·社会"
+  },
   {
    "title": "事关老幼困弱，2027年民生保障网这么织",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758476.shtml",
    "pub": "2027-01-01 15:32",
    "source": "中国新闻网·社会"
+  },
+  {
+   "title": "这一年，我们瞰见了什么",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758475.shtml",
+   "pub": "2027-01-01 15:31",
+   "source": "中国新闻网·国内"
   },
   {
    "title": "中国首个气象灾害防御跨省四市协同立法正式施行",
@@ -484,12 +586,6 @@
    "source": "央视网"
   },
   {
-   "title": "雪场脚下的马队圈粉了",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758328.shtml",
-   "pub": "2027-01-01 09:48",
-   "source": "中国新闻网·社会"
-  },
-  {
    "title": "寒潮继续影响我国南方地区和黑龙江等地 元旦期间全国大部降水稀少",
    "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758305.shtml",
    "pub": "2027-01-01 09:47",
@@ -512,24 +608,6 @@
    "link": "https://news.cctv.com/2027/01/01/ARTIsix6FdxDht0MhYb5wBDl270101.shtml",
    "pub": "2027-01-01 09:26",
    "source": "央视网"
-  },
-  {
-   "title": "沈阳冰雪梦工场欢乐启幕 千架无人机点亮棋盘山跨年夜",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758310.shtml",
-   "pub": "2027-01-01 09:17",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "北京白塔寺上演民族音乐会 民众在经典旋律中辞旧迎新",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758309.shtml",
-   "pub": "2027-01-01 09:17",
-   "source": "中国新闻网·社会"
-  },
-  {
-   "title": "广州铁路警方多措并举护航元旦旅客平安出行",
-   "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758308.shtml",
-   "pub": "2027-01-01 09:16",
-   "source": "中国新闻网·社会"
   },
   {
    "title": "习言道｜习近平新年贺词中，这一词从未缺席",
