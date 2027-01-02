@@ -1,8 +1,56 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 17:35",
+ "fetched": "2027-01-02 18:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "学习时节｜习近平主席的新年贺词：温暖寄期许 奋进启新程",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758980.shtml",
+   "pub": "2027-01-02 17:47",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "视频丨立己达人美美与共 携手同行共创未来——国际人士高度评价习近平主席二〇二七年新年贺词",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758962.shtml",
+   "pub": "2027-01-02 17:47",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "续写中国奇迹新篇章——习近平总书记2026年治国理政纪实",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758958.shtml",
+   "pub": "2027-01-02 17:46",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "伊朗革命卫队总司令瓦希迪通过伊媒发声",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759012.shtml",
+   "pub": "2027-01-02 17:43",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国驻阿曼大使馆提醒在阿曼中国公民加强安全防范",
+   "link": "https://news.cctv.com/2027/01/02/ARTIPBNXxLqCmGMm9jNRNGAW270102.shtml",
+   "pub": "2027-01-02 17:41",
+   "source": "央视网"
+  },
+  {
+   "title": "外媒：伊朗前科学技术部长在美以袭击中身亡",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759011.shtml",
+   "pub": "2027-01-02 17:38",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "云南实施常态化防止返贫致贫产业帮扶到户奖补 每户每年最高2万元",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759008.shtml",
+   "pub": "2027-01-02 17:33",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "伊朗前科学技术部长在美以袭击中身亡",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759009.shtml",
+   "pub": "2027-01-02 17:32",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "（走进中国乡村）星宿计划：让浙江传统村落“走进”更多创作者眼中",
    "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759001.shtml",
@@ -628,12 +676,6 @@
    "source": "央视网"
   },
   {
-   "title": "伊朗媒体：伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758867.shtml",
-   "pub": "2027-01-02 10:12",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "四川泸州市泸县发生4.2级地震 暂未收到伤损报告",
    "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758865.shtml",
    "pub": "2027-01-02 10:12",
@@ -650,18 +692,6 @@
    "link": "https://photo.cctv.com/2027/01/02/PHOACmilGSjuhTBbIEGdXfEE270102.shtml",
    "pub": "2027-01-02 10:11",
    "source": "央视网"
-  },
-  {
-   "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758861.shtml",
-   "pub": "2027-01-02 10:04",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "美军称对伊朗发起“重大作战行动” 公布飞机行动画面",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758862.shtml",
-   "pub": "2027-01-02 10:04",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "家国同行｜草原“云谷”：零下20℃里的人间烟火",
@@ -836,6 +866,12 @@
    "link": "https://news.cctv.com/2027/01/02/ARTIlVOT6NTeBZbN5tmgnowm270102.shtml",
    "pub": "2027-01-02 07:10",
    "source": "央视网"
+  },
+  {
+   "title": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
+   "pub": "2027-01-02 07:09",
+   "source": "中国新闻网·社会"
   },
   {
    "title": "消息人士称特朗普下令对伊朗发动新一轮大规模空袭",
