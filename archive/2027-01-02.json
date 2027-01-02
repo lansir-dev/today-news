@@ -1,8 +1,20 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 14:35",
+ "fetched": "2027-01-02 15:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国驻科威特使馆提醒在科中国公民加强安全防范",
+   "link": "https://news.cctv.com/2027/01/02/ARTIeVPcImmwyp5Xe3rLjhyW270102.shtml",
+   "pub": "2027-01-02 14:43",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗总统称将对侵略者予以有力回击",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758944.shtml",
+   "pub": "2027-01-02 14:42",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
    "link": "https://news.cctv.com/2027/01/02/ARTIlgIKgVHAXsPuWvW67RYM270102.shtml",
@@ -43,7 +55,7 @@
    "title": "吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
    "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758913.shtml",
    "pub": "2027-01-02 13:39",
-   "source": "中国新闻网·社会"
+   "source": "中国新闻网"
   },
   {
    "title": "郭弘扬：见证台湾青年在川创业之变",
@@ -409,7 +421,7 @@
    "title": "宋涛致台湾同胞新年寄语：乘势而上 阔步向前",
    "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758875.shtml",
    "pub": "2027-01-02 10:37",
-   "source": "中国新闻网·国内"
+   "source": "中国新闻网"
   },
   {
    "title": "元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
@@ -592,6 +604,12 @@
    "source": "中国新闻网·社会"
   },
   {
+   "title": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
+   "pub": "2027-01-02 09:19",
+   "source": "中国新闻网"
+  },
+  {
    "title": "以色列总理发声明 警告“以色列的敌人不要重蹈覆辙”",
    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758829.shtml",
    "pub": "2027-01-02 09:18",
@@ -602,12 +620,6 @@
    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758826.shtml",
    "pub": "2027-01-02 09:17",
    "source": "中国新闻网"
-  },
-  {
-   "title": "特朗普发声明：美国对伊朗发动导弹、空中和无人机袭击，“规模罕见”",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758825.shtml",
-   "pub": "2027-01-02 09:15",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "青海海南州兴海县4.2级地震 暂未接到人员伤亡报告",
