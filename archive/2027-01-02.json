@@ -1,8 +1,44 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 17:05",
+ "fetched": "2027-01-02 17:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "（走进中国乡村）星宿计划：让浙江传统村落“走进”更多创作者眼中",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759001.shtml",
+   "pub": "2027-01-02 17:27",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新华网评·蒸蒸日上的中国丨光影品百味，荧屏映家国",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758997.shtml",
+   "pub": "2027-01-02 17:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "@求职者 2027年全国公共就业招聘专项活动启动",
+   "link": "https://news.cctv.com/2027/01/02/ARTIWuvhKxjx0hz9gdrzJlo4270102.shtml",
+   "pub": "2027-01-02 17:15",
+   "source": "央视网"
+  },
+  {
+   "title": "海外人士热议习近平新年贺词",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758993.shtml",
+   "pub": "2027-01-02 17:10",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "外交部发言人就美国、以色列再次打击伊朗答记者问",
+   "link": "https://news.cctv.com/2027/01/02/ARTIYvzh5tUwN7aDu8bqMqHf270102.shtml",
+   "pub": "2027-01-02 17:09",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗最高领袖社媒账号更新动态",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758996.shtml",
+   "pub": "2027-01-02 17:05",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "沙特首都利雅得传出爆炸声",
    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758995.shtml",
@@ -625,12 +661,6 @@
    "title": "美军称对伊朗发起“重大作战行动” 公布飞机行动画面",
    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758862.shtml",
    "pub": "2027-01-02 10:04",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "特朗普说对伊军事打击动用了B-1轰炸机 B-2轰炸机已准备就绪",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758860.shtml",
-   "pub": "2027-01-02 10:01",
    "source": "中国新闻网·国际"
   },
   {
