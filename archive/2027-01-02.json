@@ -1,8 +1,68 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 11:05",
+ "fetched": "2027-01-02 11:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "亲属证实伊斯兰革命领袖高级顾问贾利利及家人遭袭身亡",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758889.shtml",
+   "pub": "2027-01-02 11:25",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "伊朗媒体称伊朗福尔多核设施遭美以袭击",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758884.shtml",
+   "pub": "2027-01-02 11:14",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "我驻伊朗使馆特别提醒在伊中国公民切实加强安全防范",
+   "link": "https://news.cctv.com/2027/01/02/ARTIJKpOvALuhvTtpyvublto270102.shtml",
+   "pub": "2027-01-02 11:11",
+   "source": "央视网"
+  },
+  {
+   "title": "请查收！2027年，这一份份实打实民生福利正陆续送到你我手里→",
+   "link": "https://news.cctv.com/2027/01/02/ARTIxSfxFrefhwMDyPSSmHCI270102.shtml",
+   "pub": "2027-01-02 11:09",
+   "source": "央视网"
+  },
+  {
+   "title": "兜牢民生幸福，攒足发展底气！大国工程建设稳步推进 开启新年新篇章",
+   "link": "https://news.cctv.com/2027/01/02/ARTIa4o4iKtsd3t96CZ1IIbF270102.shtml",
+   "pub": "2027-01-02 11:09",
+   "source": "央视网"
+  },
+  {
+   "title": "“短板”变“王牌”，种Token！乘时代之势 站上属于自己的“C位”",
+   "link": "https://news.cctv.com/2027/01/02/ARTIHkTv7FH5TzE47Pd5sAaZ270102.shtml",
+   "pub": "2027-01-02 11:09",
+   "source": "央视网"
+  },
+  {
+   "title": "观察 | 透过综保区“数”看外贸新亮点",
+   "link": "https://news.cctv.com/2027/01/02/ARTIlxGrdXsb73f1zDrPqf06270102.shtml",
+   "pub": "2027-01-02 11:09",
+   "source": "央视网"
+  },
+  {
+   "title": "保障人工智能以人为本、向上向善、造福人类 为人工智能发展系好“安全带”",
+   "link": "https://news.cctv.com/2027/01/02/ARTIH8ok3RBVkcRMhzxSjKA5270102.shtml",
+   "pub": "2027-01-02 11:08",
+   "source": "央视网"
+  },
+  {
+   "title": "资本市场生态持续优化“含科量”提升 科技创新“助推器”强劲有力",
+   "link": "https://news.cctv.com/2027/01/02/ARTIOQwXpooxVLc3aVsAOACH270102.shtml",
+   "pub": "2027-01-02 11:08",
+   "source": "央视网"
+  },
+  {
+   "title": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758882.shtml",
+   "pub": "2027-01-02 11:07",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "深夜在行驶摩托上放“加特林”烟花，湖北浠水两男子被处罚",
    "link": "https://news.cctv.com/2027/01/02/ARTIIGnW4PmfLj7G6BX0Wtrz270102.shtml",
@@ -406,12 +466,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "消息称以色列试图刺杀伊朗最高领袖",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758808.shtml",
-   "pub": "2027-01-02 07:26",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "新的一年 请查收这些民生福利",
    "link": "https://news.cctv.com/2027/01/02/ARTIkLX668ZpNHAhuW98vVCo270102.shtml",
    "pub": "2027-01-02 07:24",
@@ -422,12 +476,6 @@
    "link": "https://news.cctv.com/2027/01/02/ARTIGB2GwtiJoJYSsS1SzOUX270102.shtml",
    "pub": "2027-01-02 07:18",
    "source": "央视网"
-  },
-  {
-   "title": "伊朗武装部队已向敌方目标发射导弹",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml",
-   "pub": "2027-01-02 07:15",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "逛集市 办年货 喜庆欢乐庆元旦",
@@ -446,12 +494,6 @@
    "link": "https://news.cctv.com/2027/01/02/ARTIlVOT6NTeBZbN5tmgnowm270102.shtml",
    "pub": "2027-01-02 07:10",
    "source": "央视网"
-  },
-  {
-   "title": "耶路撒冷响起防空警报",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758804.shtml",
-   "pub": "2027-01-02 07:05",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "消息人士称特朗普下令对伊朗发动新一轮大规模空袭",
