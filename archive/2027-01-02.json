@@ -1,8 +1,56 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 13:35",
+ "fetched": "2027-01-02 14:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "超10万条知识、近2万种文献免费查！中餐知识库上线试运行",
+   "link": "https://news.cctv.com/2027/01/02/ARTIDRK2ATdg3sX2V6u3CSQC270102.shtml",
+   "pub": "2027-01-02 13:55",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗称将直接打击违规油轮及装载点",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758936.shtml",
+   "pub": "2027-01-02 13:50",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "“中式美学”进入新年贺词，跨越山海走向世界",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758893.shtml",
+   "pub": "2027-01-02 13:39",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758913.shtml",
+   "pub": "2027-01-02 13:39",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "郭弘扬：见证台湾青年在川创业之变",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758909.shtml",
+   "pub": "2027-01-02 13:38",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "高铁串起冰雪廊道 伊春铁力打造冬季旅游新场景",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758908.shtml",
+   "pub": "2027-01-02 13:38",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "多地优化公积金政策 一地装修最高可提25万元",
+   "link": "https://news.cctv.com/2027/01/02/ARTIXKPRIMU4wqzW2jWESuw5270102.shtml",
+   "pub": "2027-01-02 13:36",
+   "source": "央视网"
+  },
+  {
+   "title": "（经济观察）福建古雷加快建设世界一流石化基地",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758926.shtml",
+   "pub": "2027-01-02 13:33",
+   "source": "中国新闻网"
+  },
   {
    "title": "（走进中国乡村）西塞山前“古道热” 历史文脉赋能中国乡村新文旅",
    "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758919.shtml",
@@ -571,12 +619,6 @@
    "title": "伊斯兰革命卫队：对美以发动代号为“明确胜利”的首轮反击",
    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758822.shtml",
    "pub": "2027-01-02 09:02",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "特朗普宣布对伊朗发动新一轮打击",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758819.shtml",
-   "pub": "2027-01-02 08:48",
    "source": "中国新闻网·国际"
   },
   {
