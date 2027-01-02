@@ -1,8 +1,26 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 16:35",
+ "fetched": "2027-01-02 17:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "沙特首都利雅得传出爆炸声",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758995.shtml",
+   "pub": "2027-01-02 16:50",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "弦声迎新年 琵琶造型舞台亮相无锡古运河畔",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758984.shtml",
+   "pub": "2027-01-02 16:46",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "特朗普称打击了伊朗27个省159个地点",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758992.shtml",
+   "pub": "2027-01-02 16:45",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "变局与作答｜2026 中国外交这一年",
    "link": "https://news.cctv.com/2027/01/02/ARTI9qi5N8HqyOXbe8TddEsu270102.shtml",
