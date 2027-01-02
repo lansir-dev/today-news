@@ -1,8 +1,26 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 15:05",
+ "fetched": "2027-01-02 15:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "近镜头 | 时光镌刻征途，奋斗成就梦想",
+   "link": "https://news.cctv.com/2027/01/02/ARTIW9PGpVduyCxsYMiZ1P5Z270102.shtml",
+   "pub": "2027-01-02 15:23",
+   "source": "央视网"
+  },
+  {
+   "title": "美国会民主党人：对伊军事行动“鲁莽且代价高昂”",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758925.shtml",
+   "pub": "2027-01-02 15:06",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "美军向伊朗一座岛屿投下一枚“炸弹之母”",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758916.shtml",
+   "pub": "2027-01-02 15:05",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "中国驻科威特使馆提醒在科中国公民加强安全防范",
    "link": "https://news.cctv.com/2027/01/02/ARTIeVPcImmwyp5Xe3rLjhyW270102.shtml",
