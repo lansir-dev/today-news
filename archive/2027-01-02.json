@@ -1,8 +1,50 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 13:05",
+ "fetched": "2027-01-02 13:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "（走进中国乡村）西塞山前“古道热” 历史文脉赋能中国乡村新文旅",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758919.shtml",
+   "pub": "2027-01-02 13:29",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“澳车北上”政策实施四年 | 想去就去！政策红利从“尝鲜体验”变“日常刚需”",
+   "link": "https://news.cctv.com/2027/01/02/ARTI518sU8Eio3FMLqwpzFSC270102.shtml",
+   "pub": "2027-01-02 13:24",
+   "source": "央视网"
+  },
+  {
+   "title": "打造完整老龄友好生态 一条街串联老年公寓、父母食堂、卫生服务站",
+   "link": "https://news.cctv.com/2027/01/02/ARTIZJUwmr1d4eG1GZo2zn5q270102.shtml",
+   "pub": "2027-01-02 13:24",
+   "source": "央视网"
+  },
+  {
+   "title": "“筑巢兴业”年轻人回来了！文脉新韵 “老手艺+新设计”打开大市场",
+   "link": "https://news.cctv.com/2027/01/02/ARTIIW1MIxbmFKG6WaptbJUi270102.shtml",
+   "pub": "2027-01-02 13:24",
+   "source": "央视网"
+  },
+  {
+   "title": "伊朗议长称将对敌人及其盟友实施“毁灭性打击”",
+   "link": "https://news.cctv.com/2027/01/02/ARTI2et9N4vTRbxvxMsF3qsq270102.shtml",
+   "pub": "2027-01-02 13:18",
+   "source": "央视网"
+  },
+  {
+   "title": "以军开始对伊朗军事设施发动新一轮打击",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758917.shtml",
+   "pub": "2027-01-02 13:10",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "中国驻巴林大使馆提醒在巴林中国公民加强安全防范",
+   "link": "https://news.cctv.com/2027/01/02/ARTIQPQ1vGRGqTlE4vcNiLb9270102.shtml",
+   "pub": "2027-01-02 13:03",
+   "source": "央视网"
+  },
   {
    "title": "战事还有可能进一步扩大 中国驻沙特大使馆发布安全提醒",
    "link": "https://news.cctv.com/2027/01/02/ARTIKSXoM8nNWzFDjHr6v3DP270102.shtml",
@@ -535,12 +577,6 @@
    "title": "特朗普宣布对伊朗发动新一轮打击",
    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758819.shtml",
    "pub": "2027-01-02 08:48",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "伊朗最高国家安全委员会秘书处就美以对伊袭击发表声明",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758818.shtml",
-   "pub": "2027-01-02 08:43",
    "source": "中国新闻网·国际"
   },
   {
