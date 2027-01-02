@@ -1,8 +1,26 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 14:05",
+ "fetched": "2027-01-02 14:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
+   "link": "https://news.cctv.com/2027/01/02/ARTIlgIKgVHAXsPuWvW67RYM270102.shtml",
+   "pub": "2027-01-02 14:25",
+   "source": "央视网"
+  },
+  {
+   "title": "分析人士称特朗普视重启伊朗战事为“最后一击”",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758942.shtml",
+   "pub": "2027-01-02 14:19",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
+   "link": "https://news.cctv.com/2027/01/02/ARTIHA4QD2oUg11MUnXXniqx270102.shtml",
+   "pub": "2027-01-02 14:06",
+   "source": "央视网"
+  },
   {
    "title": "超10万条知识、近2万种文献免费查！中餐知识库上线试运行",
    "link": "https://news.cctv.com/2027/01/02/ARTIDRK2ATdg3sX2V6u3CSQC270102.shtml",
@@ -614,12 +632,6 @@
    "link": "https://news.cctv.com/2027/01/02/ARTIxjGaMC5pCyIvRuGS8Aon270102.shtml",
    "pub": "2027-01-02 09:03",
    "source": "央视网"
-  },
-  {
-   "title": "伊斯兰革命卫队：对美以发动代号为“明确胜利”的首轮反击",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758822.shtml",
-   "pub": "2027-01-02 09:02",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "【8点见】12306优化候补购票，新增多个功能",
