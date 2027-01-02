@@ -1,8 +1,14 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 21:35",
+ "fetched": "2027-01-02 22:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "伊朗革命卫队总司令回应最高领袖遇害说法",
+   "link": "https://news.cctv.com/2027/01/02/ARTI7TV3sg0sV5baXbfTr6LG270102.shtml",
+   "pub": "2027-01-02 21:39",
+   "source": "央视网"
+  },
   {
    "title": "两岸年礼市集杭州开市 宝岛好物“增色”大陆年味",
    "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759106.shtml",
