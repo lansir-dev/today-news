@@ -1,8 +1,32 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 15:35",
+ "fetched": "2027-01-02 16:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "秦岭建140万千瓦“充电宝” 佛坪抽水蓄能电站加速施工",
+   "link": "https://news.cctv.com/2027/01/02/ARTIRqIWF9tPqNhjvgX4oYwf270102.shtml",
+   "pub": "2027-01-02 16:00",
+   "source": "央视网"
+  },
+  {
+   "title": "2027年黑龙江省茶艺师职业技能竞赛在哈尔滨开幕",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758970.shtml",
+   "pub": "2027-01-02 15:58",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "元旦假期首日我国交通出行人数超2亿人次",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758969.shtml",
+   "pub": "2027-01-02 15:51",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "1月1日，全社会跨区域人员流动量20508.3万人次",
+   "link": "https://news.cctv.com/2027/01/02/ARTIEs24paBHrBhr8RXal1cD270102.shtml",
+   "pub": "2027-01-02 15:51",
+   "source": "央视网"
+  },
   {
    "title": "近镜头 | 时光镌刻征途，奋斗成就梦想",
    "link": "https://news.cctv.com/2027/01/02/ARTIW9PGpVduyCxsYMiZ1P5Z270102.shtml",
