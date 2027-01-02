@@ -1,8 +1,68 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 12:05",
+ "fetched": "2027-01-02 12:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国驻阿联酋使领馆提醒在阿中国公民注意加强安全防范",
+   "link": "https://news.cctv.com/2027/01/02/ARTIMGp0YlKttc2W7oRzkBdB270102.shtml",
+   "pub": "2027-01-02 12:30",
+   "source": "央视网"
+  },
+  {
+   "title": "团结一心拼搏进取 走好新的长征路——习近平主席二〇二七年新年贺词引发热烈反响",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758883.shtml",
+   "pub": "2027-01-02 12:26",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "近镜头｜团结一心 拼搏进取",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758881.shtml",
+   "pub": "2027-01-02 12:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "一见·平陆运河，新年贺词为何提到这项工程",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758880.shtml",
+   "pub": "2027-01-02 12:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "时政微纪录丨直抵人心的声音2027",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758873.shtml",
+   "pub": "2027-01-02 12:25",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "全球跨入2027 世界各地民众有什么新年愿望？",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758886.shtml",
+   "pub": "2027-01-02 12:17",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "伊朗伊斯兰革命卫队：摧毁以色列国防部建筑",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758901.shtml",
+   "pub": "2027-01-02 12:15",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "外媒：伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758899.shtml",
+   "pub": "2027-01-02 12:11",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758898.shtml",
+   "pub": "2027-01-02 12:09",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "伊朗称打击中东多国美军基地",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758897.shtml",
+   "pub": "2027-01-02 12:06",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "中国驻卡塔尔大使馆提醒在卡中国公民加强安全防范",
    "link": "https://news.cctv.com/2027/01/02/ARTI0AxFuTFj25LIDvfdr9qu270102.shtml",
@@ -415,30 +475,6 @@
    "title": "伊朗最高国家安全委员会秘书处就美以对伊袭击发表声明",
    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758818.shtml",
    "pub": "2027-01-02 08:43",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "美媒称伊朗最高领袖位于马什哈德的地堡遭袭",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758817.shtml",
-   "pub": "2027-01-02 08:40",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "美以袭击伊朗马什哈德造成2人死亡",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758816.shtml",
-   "pub": "2027-01-02 08:36",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "据伊朗媒体2日报道，一名儿童在美以对伊朗的袭击中丧生，多名儿童受伤",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758815.shtml",
-   "pub": "2027-01-02 08:21",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "美媒：美以对伊朗军事打击将持续数天",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758814.shtml",
-   "pub": "2027-01-02 08:15",
    "source": "中国新闻网·国际"
   },
   {
