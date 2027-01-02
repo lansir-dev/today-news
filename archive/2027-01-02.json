@@ -1,8 +1,44 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 11:35",
+ "fetched": "2027-01-02 12:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "中国驻卡塔尔大使馆提醒在卡中国公民加强安全防范",
+   "link": "https://news.cctv.com/2027/01/02/ARTI0AxFuTFj25LIDvfdr9qu270102.shtml",
+   "pub": "2027-01-02 11:54",
+   "source": "央视网"
+  },
+  {
+   "title": "法国北部跨年夜篝火活动发生爆炸致30余人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml",
+   "pub": "2027-01-02 11:49",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "尼泊尔国有乳业公司涉腐案50人被起诉",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758866.shtml",
+   "pub": "2027-01-02 11:48",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "法国2026年新车销量增长6.55%",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758842.shtml",
+   "pub": "2027-01-02 11:48",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "美以对伊朗发动新一轮军事打击",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml",
+   "pub": "2027-01-02 11:46",
+   "source": "中国新闻网"
+  },
+  {
+   "title": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml",
+   "pub": "2027-01-02 11:41",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "亲属证实伊斯兰革命领袖高级顾问贾利利及家人遭袭身亡",
    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758889.shtml",
@@ -406,18 +442,6 @@
    "source": "中国新闻网·国际"
   },
   {
-   "title": "美国国会民主党领袖称将动用一切宪法工具制约特朗普",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758813.shtml",
-   "pub": "2027-01-02 08:14",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "伊拉克首都巴格达传出爆炸声",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758812.shtml",
-   "pub": "2027-01-02 08:12",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "【8点见】12306优化候补购票，新增多个功能",
    "link": "https://news.cctv.com/2027/01/02/ARTIImHAFAquUALcGtqKQ2ZY270102.shtml",
    "pub": "2027-01-02 08:00",
@@ -436,12 +460,6 @@
    "source": "央视网"
   },
   {
-   "title": "以军证实与美军对伊朗发起联合军事打击",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758810.shtml",
-   "pub": "2027-01-02 07:42",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "2026年约12亿人次走进电影院",
    "link": "https://news.cctv.com/2027/01/02/ARTIUKyf5lGwohXRkehVSpxK270102.shtml",
    "pub": "2027-01-02 07:41",
@@ -458,12 +476,6 @@
    "link": "https://news.cctv.com/2027/01/02/ARTIaWHBCPu2VHA1Ju61tOPc270102.shtml",
    "pub": "2027-01-02 07:33",
    "source": "央视网"
-  },
-  {
-   "title": "特朗普证实对伊朗发动新一轮军事打击",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758809.shtml",
-   "pub": "2027-01-02 07:30",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "新的一年 请查收这些民生福利",
