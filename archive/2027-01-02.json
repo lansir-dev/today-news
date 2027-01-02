@@ -1,8 +1,128 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 20:35",
+ "fetched": "2027-01-02 21:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "两岸年礼市集杭州开市 宝岛好物“增色”大陆年味",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759106.shtml",
+   "pub": "2027-01-02 21:25",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "让我们带着热爱和期许，一起奔赴2027（望海楼·共读新年贺词 汲取奋进力量）",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759092.shtml",
+   "pub": "2027-01-02 21:22",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "多彩活动庆新年 各地新年仪式感“溢出屏幕”",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759104.shtml",
+   "pub": "2027-01-02 21:22",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "“新新三样”擦亮中国名片",
+   "link": "https://news.cctv.com/2027/01/02/ARTIIytkXHJ3EGX2pgcstFfF270102.shtml",
+   "pub": "2027-01-02 21:21",
+   "source": "央视网"
+  },
+  {
+   "title": "【讲习所·2026和合共生】从习主席复信中感悟“以心相交者，成其久远”",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759082.shtml",
+   "pub": "2027-01-02 21:20",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "新华鲜报｜国旗升起，2027向我们走来",
+   "link": "https://news.cctv.com/2027/01/02/ARTIgtPqHCKub2RKPBeCUulf270102.shtml",
+   "pub": "2027-01-02 21:20",
+   "source": "央视网"
+  },
+  {
+   "title": "此行间·展望2027，新年贺词提到了这两件大事",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759063.shtml",
+   "pub": "2027-01-02 21:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "拾光纪·时隔11年，习主席再提“人”字之喻",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759062.shtml",
+   "pub": "2027-01-02 21:19",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "独家看点丨聆听习近平主席新年贺词 回眸我们共同走过的这一年",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759076.shtml",
+   "pub": "2027-01-02 21:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "时政微观察丨聆听新年贺词，凝聚奋发向上的力量",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759070.shtml",
+   "pub": "2027-01-02 21:18",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "焦点访谈｜从人员流动到产业协同 轨道交通为京津冀发展增添新动能",
+   "link": "https://news.cctv.com/2027/01/02/ARTIu7i9nKktpghvRXTJtetk270102.shtml",
+   "pub": "2027-01-02 21:15",
+   "source": "央视网"
+  },
+  {
+   "title": "全球媒体聚焦 | 外媒：这项禁令最终损害的是美国消费者",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759099.shtml",
+   "pub": "2027-01-02 21:14",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "在雨林深处，赶摆跨年",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759098.shtml",
+   "pub": "2027-01-02 21:09",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "东西问｜美以再袭已成废墟的米纳卜小学，“播种风的人，收获的将是风暴”",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759097.shtml",
+   "pub": "2027-01-02 21:08",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "巴基斯坦军方在开伯尔-普什图省开展反恐行动",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759064.shtml",
+   "pub": "2027-01-02 21:00",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "元旦凌晨四点的杭州，他们为城市守护者送早餐",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759095.shtml",
+   "pub": "2027-01-02 21:00",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "浙南山乡迎冬游热潮 文泰高速铺就生态富民通途",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759090.shtml",
+   "pub": "2027-01-02 20:57",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国外交部提醒中国公民暂勿前往伊朗",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759083.shtml",
+   "pub": "2027-01-02 20:51",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "伊朗军方：在最高领袖的领导下打击敌人",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759079.shtml",
+   "pub": "2027-01-02 20:35",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "伊朗革命卫队总司令回应最高领袖遇害说法",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759078.shtml",
+   "pub": "2027-01-02 20:27",
+   "source": "中国新闻网·国际"
+  },
   {
    "title": "【美丽中国行】为海南长臂猿搭建雨林“鹊桥”",
    "link": "https://news.cctv.com/2027/01/02/ARTIPKZtnszDbFP2eRtE1TLi270102.shtml",
@@ -52,16 +172,82 @@
    "source": "央视网"
   },
   {
+   "title": "第38届中国·哈尔滨国际冰雪雕比赛冰雕项目开赛",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759067.shtml",
+   "pub": "2027-01-02 20:15",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "中国地震台网中心制作发布人工智能生成内容科普影片《震鉴》",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759049.shtml",
+   "pub": "2027-01-02 19:58",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "年猪宴里品畲味 浙江畲乡特色民俗激活假日消费",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759053.shtml",
+   "pub": "2027-01-02 19:58",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "海南规模化清除外来红树“拉关木” 守护本土“海上森林”",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759043.shtml",
+   "pub": "2027-01-02 19:58",
+   "source": "中国新闻网·社会"
+  },
+  {
    "title": "勇担历史重任 创造新的辉煌——习近平主席新年贺词引发广大干部群众热烈反响",
    "link": "https://news.cctv.com/2027/01/02/ARTI5NnmggI2LMAx1EqrRlUs270102.shtml",
    "pub": "2027-01-02 19:53",
    "source": "央视网"
   },
   {
+   "title": "具身智能融入文旅商业 江西首条机器人主题街区落地迎客",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759045.shtml",
+   "pub": "2027-01-02 19:49",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "外媒：美以袭击已致伊朗97人死亡、389人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759060.shtml",
+   "pub": "2027-01-02 19:45",
+   "source": "中国新闻网·国际"
+  },
+  {
    "title": "近镜头｜深情的牵挂",
    "link": "https://news.cctv.com/2027/01/02/ARTI9cOLyQruC82BTluvZfcC270102.shtml",
    "pub": "2027-01-02 19:45",
    "source": "央视网"
+  },
+  {
+   "title": "外交部提醒中国公民暂勿前往伊朗",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759054.shtml",
+   "pub": "2027-01-02 19:42",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "焦点访谈｜以实干开创发展新局面 以奋斗奔赴美好新未来",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759014.shtml",
+   "pub": "2027-01-02 19:38",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "尼泊尔启动全国水鸟调查",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759051.shtml",
+   "pub": "2027-01-02 19:38",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "特朗普最新发图：伊朗27省159地点发生爆炸袭击；美以通报战况",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759056.shtml",
+   "pub": "2027-01-02 19:35",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "日美同盟建立在天价“保护费”下",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759017.shtml",
+   "pub": "2027-01-02 19:30",
+   "source": "中国新闻网"
   },
   {
    "title": "外交部领事司提醒中国公民暂勿前往伊朗",
@@ -76,10 +262,28 @@
    "source": "央视网"
   },
   {
+   "title": "西藏改则投放饲草料助羌塘野生动物越冬",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759038.shtml",
+   "pub": "2027-01-02 19:21",
+   "source": "中国新闻网·社会"
+  },
+  {
    "title": "网传“云南昭通市昭阳区发生二死三伤欠薪杀人” 警方辟谣",
    "link": "https://news.cctv.com/2027/01/02/ARTIQvsar01uGlpASk5GUZ4F270102.shtml",
    "pub": "2027-01-02 19:21",
    "source": "央视网"
+  },
+  {
+   "title": "这一次，伊朗会屈服吗？",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759050.shtml",
+   "pub": "2027-01-02 19:14",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "新年停火协议结束  俄军继续打击乌军目标",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759042.shtml",
+   "pub": "2027-01-02 19:07",
+   "source": "中国新闻网"
   },
   {
    "title": "新家、新田，受灾群众开启新生活 从“住有所居”到“住得安心、舒心”",
@@ -544,18 +748,6 @@
    "source": "中国新闻网·国内"
   },
   {
-   "title": "一见·平陆运河，新年贺词为何提到这项工程",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758880.shtml",
-   "pub": "2027-01-02 12:25",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "时政微纪录丨直抵人心的声音2027",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758873.shtml",
-   "pub": "2027-01-02 12:25",
-   "source": "中国新闻网·国内"
-  },
-  {
    "title": "全球跨入2027 世界各地民众有什么新年愿望？",
    "link": "https://www.chinanews.com.cn/sh/2027/01-02/10758886.shtml",
    "pub": "2027-01-02 12:17",
@@ -571,18 +763,6 @@
    "title": "外媒：伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758899.shtml",
    "pub": "2027-01-02 12:11",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758898.shtml",
-   "pub": "2027-01-02 12:09",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "伊朗称打击中东多国美军基地",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758897.shtml",
-   "pub": "2027-01-02 12:06",
    "source": "中国新闻网·国际"
   },
   {
@@ -604,34 +784,10 @@
    "source": "中国新闻网"
   },
   {
-   "title": "法国2026年新车销量增长6.55%",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758842.shtml",
-   "pub": "2027-01-02 11:48",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "美以对伊朗发动新一轮军事打击",
    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml",
    "pub": "2027-01-02 11:46",
    "source": "中国新闻网"
-  },
-  {
-   "title": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml",
-   "pub": "2027-01-02 11:41",
-   "source": "中国新闻网·国内"
-  },
-  {
-   "title": "亲属证实伊斯兰革命领袖高级顾问贾利利及家人遭袭身亡",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758889.shtml",
-   "pub": "2027-01-02 11:25",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "伊朗媒体称伊朗福尔多核设施遭美以袭击",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758884.shtml",
-   "pub": "2027-01-02 11:14",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "我驻伊朗使馆特别提醒在伊中国公民切实加强安全防范",
@@ -676,12 +832,6 @@
    "source": "央视网"
   },
   {
-   "title": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758882.shtml",
-   "pub": "2027-01-02 11:07",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "深夜在行驶摩托上放“加特林”烟花，湖北浠水两男子被处罚",
    "link": "https://news.cctv.com/2027/01/02/ARTIIGnW4PmfLj7G6BX0Wtrz270102.shtml",
    "pub": "2027-01-02 10:58",
@@ -692,12 +842,6 @@
    "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
    "pub": "2027-01-02 10:52",
    "source": "中国新闻网"
-  },
-  {
-   "title": "伊朗媒体称发布红色网络警报应对可能发生的网络安全事件",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758879.shtml",
-   "pub": "2027-01-02 10:52",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "薪酬最高本科专业“易主” 专家：不宜放大解读薪酬榜单、盲目跟风",
@@ -824,12 +968,6 @@
    "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758858.shtml",
    "pub": "2027-01-02 09:56",
    "source": "中国新闻网"
-  },
-  {
-   "title": "西藏阿里集中记录到雪豹、猞猁等顶级食肉物种种群繁殖",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758851.shtml",
-   "pub": "2027-01-02 09:56",
-   "source": "中国新闻网·国内"
   },
   {
    "title": "外媒：美官员称美军对伊朗使用“炸弹之母”",
