@@ -1,8 +1,26 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 19:05",
+ "fetched": "2027-01-02 19:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "外交部领事司提醒中国公民暂勿前往伊朗",
+   "link": "https://news.cctv.com/2027/01/02/ARTIAugOybUIP7HVWi1AWIai270102.shtml",
+   "pub": "2027-01-02 19:27",
+   "source": "央视网"
+  },
+  {
+   "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
+   "link": "https://news.cctv.com/2027/01/02/ARTIiNSBAU6sm2aqjBIaDNwW270102.shtml",
+   "pub": "2027-01-02 19:25",
+   "source": "央视网"
+  },
+  {
+   "title": "网传“云南昭通市昭阳区发生二死三伤欠薪杀人” 警方辟谣",
+   "link": "https://news.cctv.com/2027/01/02/ARTIQvsar01uGlpASk5GUZ4F270102.shtml",
+   "pub": "2027-01-02 19:21",
+   "source": "央视网"
+  },
   {
    "title": "新家、新田，受灾群众开启新生活 从“住有所居”到“住得安心、舒心”",
    "link": "https://news.cctv.com/2027/01/02/ARTIMENAOBWhIRQZT0V9MEMt270102.shtml",
