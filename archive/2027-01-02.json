@@ -1,8 +1,56 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 20:05",
+ "fetched": "2027-01-02 20:35",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "【美丽中国行】为海南长臂猿搭建雨林“鹊桥”",
+   "link": "https://news.cctv.com/2027/01/02/ARTIPKZtnszDbFP2eRtE1TLi270102.shtml",
+   "pub": "2027-01-02 20:26",
+   "source": "央视网"
+  },
+  {
+   "title": "多领域新法新规1月1日起实施",
+   "link": "https://news.cctv.com/2027/01/02/ARTIyTPopH2JxaQudfEISKhL270102.shtml",
+   "pub": "2027-01-02 20:26",
+   "source": "央视网"
+  },
+  {
+   "title": "藏北高原的冬日暖意",
+   "link": "https://news.cctv.com/2027/01/02/ARTIVfBWiGUEmOuFjzhjLMwm270102.shtml",
+   "pub": "2027-01-02 20:26",
+   "source": "央视网"
+  },
+  {
+   "title": "节日坚守岗位 重大工程加速推进",
+   "link": "https://news.cctv.com/2027/01/02/ARTIoUFxJdqmHhJknkhnmmzk270102.shtml",
+   "pub": "2027-01-02 20:26",
+   "source": "央视网"
+  },
+  {
+   "title": "新华鲜报｜高速通到大凉山深处的三河村",
+   "link": "https://news.cctv.com/2027/01/02/ARTIO2JuwCFBvIpYu3yb6QFf270102.shtml",
+   "pub": "2027-01-02 20:26",
+   "source": "央视网"
+  },
+  {
+   "title": "迈向新一年 奔跑有底气",
+   "link": "https://news.cctv.com/2027/01/02/ARTILX6X34MEuZFBBJMPJcZF270102.shtml",
+   "pub": "2027-01-02 20:26",
+   "source": "央视网"
+  },
+  {
+   "title": "交通等部门细化服务 确保假期出行平稳有序",
+   "link": "https://news.cctv.com/2027/01/02/ARTIg7B6AQ6LuiuBVyO1TMaT270102.shtml",
+   "pub": "2027-01-02 20:26",
+   "source": "央视网"
+  },
+  {
+   "title": "各地推出特色活动 丰富假日生活",
+   "link": "https://news.cctv.com/2027/01/02/ARTIJLvA7pnVu3ugvJtEqpcX270102.shtml",
+   "pub": "2027-01-02 20:25",
+   "source": "央视网"
+  },
   {
    "title": "勇担历史重任 创造新的辉煌——习近平主席新年贺词引发广大干部群众热烈反响",
    "link": "https://news.cctv.com/2027/01/02/ARTI5NnmggI2LMAx1EqrRlUs270102.shtml",
