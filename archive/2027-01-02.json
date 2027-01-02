@@ -1,8 +1,74 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 12:35",
+ "fetched": "2027-01-02 13:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "战事还有可能进一步扩大 中国驻沙特大使馆发布安全提醒",
+   "link": "https://news.cctv.com/2027/01/02/ARTIKSXoM8nNWzFDjHr6v3DP270102.shtml",
+   "pub": "2027-01-02 12:59",
+   "source": "央视网"
+  },
+  {
+   "title": "中国驻伊拉克大使馆提醒在伊拉克中国公民加强安全防范",
+   "link": "https://news.cctv.com/2027/01/02/ARTIf5LlneLJ8jKqtX0ITu8n270102.shtml",
+   "pub": "2027-01-02 12:55",
+   "source": "央视网"
+  },
+  {
+   "title": "习言道｜从习近平新年贺词里，世界读懂汉字的“人”",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758903.shtml",
+   "pub": "2027-01-02 12:52",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "12%、8%、6% 以旧换新新政拓宽补贴范围 降低新能源汽车消费门槛",
+   "link": "https://news.cctv.com/2027/01/02/ARTIPyXLWug0S58ElM7z7qH0270102.shtml",
+   "pub": "2027-01-02 12:40",
+   "source": "央视网"
+  },
+  {
+   "title": "企业两头采购实实在在享惠 跟着一滴香精、一卷材料看这笔账怎么算",
+   "link": "https://news.cctv.com/2027/01/02/ARTIGANN8uAyzgZ6I6K7Mo3o270102.shtml",
+   "pub": "2027-01-02 12:40",
+   "source": "央视网"
+  },
+  {
+   "title": "从高速公路到跨江跨海通道 大湾区“硬联通”“软联通”水平持续提升",
+   "link": "https://news.cctv.com/2027/01/02/ARTIshzVHEcwBpqP3NER02K4270102.shtml",
+   "pub": "2027-01-02 12:40",
+   "source": "央视网"
+  },
+  {
+   "title": "高空风电打开风能利用空间维度 | 科普·“云端电站”→",
+   "link": "https://news.cctv.com/2027/01/02/ARTIrntgJyKaWKWKtPcRAJFK270102.shtml",
+   "pub": "2027-01-02 12:40",
+   "source": "央视网"
+  },
+  {
+   "title": "千年文脉、民族风情融入假日体验 传统非遗在乡野舞台绽放光彩",
+   "link": "https://news.cctv.com/2027/01/02/ARTIfVNMkdZgi9MvtdW5XtWJ270102.shtml",
+   "pub": "2027-01-02 12:40",
+   "source": "央视网"
+  },
+  {
+   "title": "“数”说各景区假期“开门红” 百姓乐享旅途新年美好时光",
+   "link": "https://news.cctv.com/2027/01/02/ARTIhqRb2x84OT48Pw1fNnsK270102.shtml",
+   "pub": "2027-01-02 12:39",
+   "source": "央视网"
+  },
+  {
+   "title": "大江南北热闹庆新年 焕新、上新为假日游玩添新意、假日消费添活力",
+   "link": "https://news.cctv.com/2027/01/02/ARTInCYMHXQsc1vDjrosg6Z4270102.shtml",
+   "pub": "2027-01-02 12:39",
+   "source": "央视网"
+  },
+  {
+   "title": "国际锐评丨勇毅前行的中国 为2027年的世界注入更多确定性",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758890.shtml",
+   "pub": "2027-01-02 12:35",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "中国驻阿联酋使领馆提醒在阿中国公民注意加强安全防范",
    "link": "https://news.cctv.com/2027/01/02/ARTIMGp0YlKttc2W7oRzkBdB270102.shtml",
