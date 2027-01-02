@@ -1,8 +1,20 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 19:35",
+ "fetched": "2027-01-02 20:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "勇担历史重任 创造新的辉煌——习近平主席新年贺词引发广大干部群众热烈反响",
+   "link": "https://news.cctv.com/2027/01/02/ARTI5NnmggI2LMAx1EqrRlUs270102.shtml",
+   "pub": "2027-01-02 19:53",
+   "source": "央视网"
+  },
+  {
+   "title": "近镜头｜深情的牵挂",
+   "link": "https://news.cctv.com/2027/01/02/ARTI9cOLyQruC82BTluvZfcC270102.shtml",
+   "pub": "2027-01-02 19:45",
+   "source": "央视网"
+  },
   {
    "title": "外交部领事司提醒中国公民暂勿前往伊朗",
    "link": "https://news.cctv.com/2027/01/02/ARTIAugOybUIP7HVWi1AWIai270102.shtml",
