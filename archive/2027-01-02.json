@@ -1,8 +1,68 @@
 {
  "day": "2027-01-02",
- "fetched": "2027-01-02 18:05",
+ "fetched": "2027-01-02 19:05",
  "note": "央视列表补抓（只替换央视条目，其余源与 ai 保留）",
  "items": [
+  {
+   "title": "新家、新田，受灾群众开启新生活 从“住有所居”到“住得安心、舒心”",
+   "link": "https://news.cctv.com/2027/01/02/ARTIMENAOBWhIRQZT0V9MEMt270102.shtml",
+   "pub": "2027-01-02 18:54",
+   "source": "央视网"
+  },
+  {
+   "title": "协同、均衡、突破，超1000亿元、6.99万亿元 透过“关键词+数据”看外贸",
+   "link": "https://news.cctv.com/2027/01/02/ARTIZqjF5Puuk9LSC8tAuSv0270102.shtml",
+   "pub": "2027-01-02 18:53",
+   "source": "央视网"
+  },
+  {
+   "title": "逛传统大集买“全球年货” 热气腾腾年味转化成实实在在消费力",
+   "link": "https://news.cctv.com/2027/01/02/ARTIeYEvXrIcCXNDCg0b9fjc270102.shtml",
+   "pub": "2027-01-02 18:53",
+   "source": "央视网"
+  },
+  {
+   "title": "“硬支撑+软衔接+心相通”服务全球来客 感知大湾区科创活力与烟火气息",
+   "link": "https://news.cctv.com/2027/01/02/ARTI9oI6VMDpCHfanDzSaUAm270102.shtml",
+   "pub": "2027-01-02 18:53",
+   "source": "央视网"
+  },
+  {
+   "title": "中东媒体称伊朗最高领袖穆杰塔巴在袭击中身亡",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759046.shtml",
+   "pub": "2027-01-02 18:52",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "英国媒体称伊朗最高领袖未在袭击中身亡",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759039.shtml",
+   "pub": "2027-01-02 18:46",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "英媒称伊朗最高领袖未在袭击中身亡",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759035.shtml",
+   "pub": "2027-01-02 18:43",
+   "source": "中国新闻网·国际"
+  },
+  {
+   "title": "元旦假期首日三亚水上出行超5万人次",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759022.shtml",
+   "pub": "2027-01-02 18:40",
+   "source": "中国新闻网·社会"
+  },
+  {
+   "title": "新年贺词中的这些创新突破，有你有我！",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759020.shtml",
+   "pub": "2027-01-02 18:17",
+   "source": "中国新闻网·国内"
+  },
+  {
+   "title": "中国外交部发言人就美国、以色列再次打击伊朗答记者问",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759013.shtml",
+   "pub": "2027-01-02 18:06",
+   "source": "中国新闻网·国内"
+  },
   {
    "title": "学习时节｜习近平主席的新年贺词：温暖寄期许 奋进启新程",
    "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758980.shtml",
@@ -634,12 +694,6 @@
    "source": "央视网"
   },
   {
-   "title": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758874.shtml",
-   "pub": "2027-01-02 10:28",
-   "source": "中国新闻网·国际"
-  },
-  {
    "title": "东西问｜朱炳仁：中国古老铜雕技艺如何叩开世界市场大门？",
    "link": "https://www.chinanews.com.cn/dxw/2027/01-02/10758864.shtml",
    "pub": "2027-01-02 10:25",
@@ -650,18 +704,6 @@
    "link": "https://news.cctv.com/2027/01/02/ARTIYh9m9GJLeSMvvpN5NbrA270102.shtml",
    "pub": "2027-01-02 10:22",
    "source": "央视网"
-  },
-  {
-   "title": "特朗普：对伊朗的打击“十分成功”，将召开新闻发布会",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758872.shtml",
-   "pub": "2027-01-02 10:21",
-   "source": "中国新闻网·国际"
-  },
-  {
-   "title": "以官员称以方正在评估伊朗最高领袖是否在袭击中死亡",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758870.shtml",
-   "pub": "2027-01-02 10:16",
-   "source": "中国新闻网·国际"
   },
   {
    "title": "南京：夫子庙张灯结彩迎新年",
